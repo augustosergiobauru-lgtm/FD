@@ -1,0 +1,253 @@
+{
+  "minute": 90,
+  "score": [
+    1,
+    1
+  ],
+  "stats": [
+    {
+      "possession": 44,
+      "shots": 8,
+      "on_target": 2,
+      "xg": 1.0362848205238935,
+      "fouls": 2,
+      "passes": 44,
+      "completed": 38,
+      "corners": 0,
+      "offsides": 0
+    },
+    {
+      "possession": 46,
+      "shots": 6,
+      "on_target": 5,
+      "xg": 0.7035376162807349,
+      "fouls": 7,
+      "passes": 46,
+      "completed": 33,
+      "corners": 1,
+      "offsides": 2
+    }
+  ],
+  "events": [
+    {
+      "minute": 6,
+      "side": 0,
+      "event": "shot_off",
+      "player": "FD Azul-3"
+    },
+    {
+      "minute": 7,
+      "side": 0,
+      "event": "shot_off",
+      "player": "FD Azul-7"
+    },
+    {
+      "minute": 8,
+      "side": 0,
+      "event": "save",
+      "player": "FD Azul-0"
+    },
+    {
+      "minute": 10,
+      "side": 1,
+      "event": "interception",
+      "player": "FD Verde-5"
+    },
+    {
+      "minute": 12,
+      "side": 1,
+      "event": "foul",
+      "player": "FD Verde-2"
+    },
+    {
+      "minute": 15,
+      "side": 1,
+      "event": "interception",
+      "player": "FD Verde-5"
+    },
+    {
+      "minute": 19,
+      "side": 1,
+      "event": "foul",
+      "player": "FD Verde-9"
+    },
+    {
+      "minute": 19,
+      "side": 0,
+      "event": "shot_off",
+      "player": "FD Azul-4"
+    },
+    {
+      "minute": 24,
+      "side": 0,
+      "event": "goal",
+      "player": "FD Azul-1",
+      "kind": "long_shot",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "minute": 28,
+      "side": 1,
+      "event": "shot_off",
+      "player": "FD Verde-8"
+    },
+    {
+      "minute": 34,
+      "side": 1,
+      "event": "offside",
+      "player": "FD Verde-10"
+    },
+    {
+      "minute": 36,
+      "side": 0,
+      "event": "interception",
+      "player": "FD Azul-3"
+    },
+    {
+      "minute": 37,
+      "side": 0,
+      "event": "save",
+      "player": "FD Azul-0"
+    },
+    {
+      "minute": 37,
+      "side": 1,
+      "event": "corner",
+      "player": "FD Verde-8"
+    },
+    {
+      "minute": 40,
+      "side": 1,
+      "event": "foul",
+      "player": "FD Verde-8"
+    },
+    {
+      "minute": 43,
+      "side": 1,
+      "event": "foul",
+      "player": "FD Verde-10"
+    },
+    {
+      "minute": 44,
+      "side": 0,
+      "event": "interception",
+      "player": "FD Azul-10"
+    },
+    {
+      "minute": 50,
+      "side": 1,
+      "event": "save",
+      "player": "FD Verde-0"
+    },
+    {
+      "minute": 53,
+      "side": 0,
+      "event": "interception",
+      "player": "FD Azul-2"
+    },
+    {
+      "minute": 59,
+      "side": 1,
+      "event": "foul",
+      "player": "FD Verde-6"
+    },
+    {
+      "minute": 64,
+      "side": 0,
+      "event": "shot_off",
+      "player": "FD Azul-8"
+    },
+    {
+      "minute": 65,
+      "side": 0,
+      "event": "save",
+      "player": "FD Azul-0"
+    },
+    {
+      "minute": 67,
+      "side": 0,
+      "event": "shot_off",
+      "player": "FD Azul-6"
+    },
+    {
+      "minute": 68,
+      "side": 0,
+      "event": "save",
+      "player": "FD Azul-0"
+    },
+    {
+      "minute": 69,
+      "side": 1,
+      "event": "interception",
+      "player": "FD Verde-7"
+    },
+    {
+      "minute": 74,
+      "side": 1,
+      "event": "foul",
+      "player": "FD Verde-2"
+    },
+    {
+      "minute": 74,
+      "side": 1,
+      "event": "yellow",
+      "player": "FD Verde-2"
+    },
+    {
+      "minute": 74,
+      "side": 0,
+      "event": "shot_off",
+      "player": "FD Azul-7"
+    },
+    {
+      "minute": 76,
+      "side": 1,
+      "event": "goal",
+      "player": "FD Verde-9",
+      "kind": "header_shot",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "minute": 78,
+      "side": 0,
+      "event": "foul",
+      "player": "FD Azul-6"
+    },
+    {
+      "minute": 78,
+      "side": 1,
+      "event": "offside",
+      "player": "FD Verde-6"
+    },
+    {
+      "minute": 80,
+      "side": 0,
+      "event": "interception",
+      "player": "FD Azul-8"
+    },
+    {
+      "minute": 84,
+      "side": 1,
+      "event": "foul",
+      "player": "FD Verde-4"
+    },
+    {
+      "minute": 90,
+      "side": 0,
+      "event": "foul",
+      "player": "FD Azul-4"
+    },
+    {
+      "minute": 90,
+      "side": 0,
+      "event": "yellow",
+      "player": "FD Azul-4"
+    }
+  ]
+}
