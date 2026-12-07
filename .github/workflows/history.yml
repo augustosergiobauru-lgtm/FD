@@ -1,0 +1,29 @@
+name: FD history validation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install duckdb==1.4.3
+      - run: python fetch.py
+      - run: python build.py > report.json
+      - run: python enrich.py > history_report.json
+      - run: python -m unittest -v test_build test_history
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fd-history
+          path: |
+            fd.sqlite
+            fd_history.sqlite
+            report.json
+            history_report.json
+            HISTORY.md
+          retention-days: 7
