@@ -364,3 +364,37 @@ func _daily_attempt(day: String, opponent: String) -> Dictionary:
 	score["reward"] = reward
 	score["cards"] = drawn
 	return score if persist(next) else {}
+
+const CONSUMABLE_PACK_PRICE = 300
+
+func buy_consumables() -> bool:
+	if state.get("coach","") == "" or state.coins < CONSUMABLE_PACK_PRICE:
+		return false
+	var next := state.duplicate(true)
+	next["consumables"] = next.get("consumables",{})
+	next.consumables["fitness"] = int(next.consumables.get("fitness",0))+2
+	next.consumables["medical"] = int(next.consumables.get("medical",0))+1
+	next.coins -= CONSUMABLE_PACK_PRICE
+	return persist(next)
+
+func use_consumable(kind: String, owned_index: int) -> bool:
+	if kind not in ["fitness","medical"] or owned_index < 0 or owned_index >= state.get("owned",[]).size():
+		return false
+	var next := state.duplicate(true)
+	var stock: Dictionary = next.get("consumables",{})
+	if int(stock.get(kind,0)) < 1:
+		return false
+	var conditions: Dictionary = next.get("conditions",{})
+	var key := str(owned_index)
+	var condition: Dictionary = conditions.get(key,{"energy":100,"injured":false})
+	if kind == "fitness":
+		if float(condition.energy) >= 100.0: return false
+		condition.energy = minf(100.0,float(condition.energy)+40.0)
+	else:
+		if not condition.injured: return false
+		condition.injured = false
+	stock[kind] = int(stock[kind])-1
+	conditions[key] = condition
+	next["conditions"] = conditions
+	next["consumables"] = stock
+	return persist(next)
