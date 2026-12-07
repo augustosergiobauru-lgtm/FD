@@ -1,0 +1,14 @@
+{
+  "versions": 271615,
+  "attributes": 2172920,
+  "club_ratings": 9427,
+  "facecard_queue": 271615,
+  "coach_profiles": 4387,
+  "confidence": {
+    "award_supported": 577,
+    "prior_only": 271038
+  },
+  "conflicting_positions": 0,
+  "integrity": "ok",
+  "foreign_key_errors": 0
+}
