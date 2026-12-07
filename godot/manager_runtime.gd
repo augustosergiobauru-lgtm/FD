@@ -188,3 +188,42 @@ func chemistry() -> int:
 					points += 1
 		total += mini(3,points)
 	return total
+
+func pair_key(a: int, b: int) -> String:
+	return "%d:%d" % [mini(a,b),maxi(a,b)]
+
+func bonding() -> float:
+	var players := lineup()
+	if players.size() != 11:
+		return 0.0
+	var pairs: Dictionary = state.get("pair_games",{})
+	var total := 0.0
+	for i in range(11):
+		for j in range(i+1,11):
+			total += minf(1.0,float(pairs.get(pair_key(players[i].owned_index,players[j].owned_index),0))/30.0)
+	return total/55.0
+
+# Internal settlement for completed matches. Do not expose as a user action.
+func settle_match(match_id: String, goals_for: int, goals_against: int, home: bool) -> Dictionary:
+	var players := lineup()
+	if match_id.is_empty() or goals_for < 0 or goals_against < 0 or players.size() != 11:
+		return {}
+	var existing: Dictionary = state.get("matches",{})
+	if existing.has(match_id):
+		return {}
+	var next := state.duplicate(true)
+	var occupancy: float = float(next.get("occupancy",0.5))
+	var outcome := "win" if goals_for > goals_against else ("draw" if goals_for == goals_against else "loss")
+	var base: int = {"win":300,"draw":180,"loss":100}[outcome]
+	var reward := roundi(base * (1.0 + 0.5 * occupancy if home else 1.0))
+	var result := {"outcome":outcome,"goals_for":goals_for,"goals_against":goals_against,"coins":reward,"home":home}
+	next.coins += reward
+	next["matches"] = existing.duplicate(true)
+	next.matches[match_id] = result
+	next["pair_games"] = next.get("pair_games",{})
+	for i in range(11):
+		for j in range(i+1,11):
+			var key := pair_key(players[i].owned_index,players[j].owned_index)
+			next.pair_games[key] = mini(30,int(next.pair_games.get(key,0))+1)
+	next["occupancy"] = clampf(occupancy + float({"win":0.06,"draw":0.01,"loss":-0.05}[outcome]),0.15,1.0)
+	return result if persist(next) else {}
