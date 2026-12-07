@@ -34,6 +34,19 @@ func initialize(catalog_path: String, path: String) -> bool:
 		for id in previous.owned:
 			if not cards.has(id):
 				return false
+		if previous.has("lineup"):
+			if not previous.lineup is Array or previous.lineup.size() != 11:
+				return false
+			var people: Dictionary = {}
+			for i in range(11):
+				var index = previous.lineup[i]
+				if not index is float or index != floor(index) or index < 0 or index >= previous.owned.size():
+					return false
+				var card: Dictionary = cards[previous.owned[int(index)]]
+				if people.has(card.person_id) or (i == 0) != (card.position == "GK"):
+					return false
+				people[card.person_id] = true
+				previous.lineup[i] = int(index)
 		previous.coins = int(previous.coins)
 		previous.schema = int(previous.schema)
 		state = previous
@@ -87,3 +100,91 @@ func inventory() -> Array:
 	for id in state.get("owned",[]):
 		result.append(cards[id].duplicate(true))
 	return result
+
+const PACKS = {"bronze":[400,{"bronze":90,"silver":10}], "silver":[900,{"bronze":15,"silver":75,"gold":10}], "gold":[2000,{"silver":25,"gold":70,"elite":5}]}
+
+func rarity(ovr: int) -> String:
+	if ovr <= 64: return "bronze"
+	if ovr <= 74: return "silver"
+	if ovr <= 84: return "gold"
+	return "elite"
+
+func open_pack(name: String) -> Array:
+	if not PACKS.has(name) or state.get("coach","") == "":
+		return []
+	var pack: Array = PACKS[name]
+	if state.coins < pack[0]:
+		return []
+	var pools: Dictionary = {}
+	for tier in pack[1]:
+		pools[tier] = []
+	for card in cards.values():
+		var tier := rarity(int(card.ovr))
+		if pools.has(tier):
+			pools[tier].append(card.id)
+	for tier in pools:
+		if pools[tier].is_empty():
+			return []
+	var drawn: Array = []
+	for i in range(3):
+		var roll := rng.randi_range(1,100)
+		for tier in pack[1]:
+			roll -= pack[1][tier]
+			if roll <= 0:
+				var pool: Array = pools[tier]
+				drawn.append(pool[rng.randi_range(0,pool.size()-1)])
+				break
+	var next := state.duplicate(true)
+	next.coins -= pack[0]
+	next.owned.append_array(drawn)
+	return drawn if persist(next) else []
+
+# Owned instances use stable append-only inventory indices, not player IDs.
+func lineup() -> Array:
+	var indices: Array = state.get("lineup", range(11) if state.get("owned",[]).size() >= 11 else [])
+	var result: Array = []
+	for index in indices:
+		var card: Dictionary = cards[state.owned[int(index)]].duplicate(true)
+		card.owned_index = int(index)
+		result.append(card)
+	return result
+
+func set_lineup(indices: Array) -> bool:
+	if indices.size() != 11 or state.get("coach","") == "":
+		return false
+	var people: Dictionary = {}
+	for i in range(11):
+		if not indices[i] is int or indices[i] < 0 or indices[i] >= state.owned.size():
+			return false
+		var card: Dictionary = cards[state.owned[indices[i]]]
+		if people.has(card.person_id) or (i == 0 and card.position != "GK") or (i != 0 and card.position == "GK"):
+			return false
+		people[card.person_id] = true
+	var next := state.duplicate(true)
+	next.lineup = indices.duplicate()
+	return persist(next)
+
+func chemistry() -> int:
+	var players := lineup()
+	if players.size() != 11:
+		return 0
+	var thresholds := {"club":[2,4,7],"league":[3,5,8],"nation":[2,5,8]}
+	var counts := {"club":{},"league":{},"nation":{}}
+	for i in range(11):
+		if players[i].position != ROLES[i]:
+			continue
+		for key in counts:
+			var value = players[i].get(key)
+			if value != null and value != "":
+				counts[key][value] = counts[key].get(value,0)+1
+	var total := 0
+	for i in range(11):
+		if players[i].position != ROLES[i]:
+			continue
+		var points := 0
+		for key in counts:
+			for threshold in thresholds[key]:
+				if counts[key].get(players[i].get(key),0) >= threshold:
+					points += 1
+		total += mini(3,points)
+	return total
