@@ -204,7 +204,7 @@ func bonding() -> float:
 	return total/55.0
 
 # Internal settlement for completed matches. Do not expose as a user action.
-func settle_match(match_id: String, goals_for: int, goals_against: int, home: bool) -> Dictionary:
+func settle_match(match_id: String, goals_for: int, goals_against: int, home: bool, conditions: Dictionary = {}, events: Array = []) -> Dictionary:
 	var players := lineup()
 	if match_id.is_empty() or goals_for < 0 or goals_against < 0 or players.size() != 11:
 		return {}
@@ -217,6 +217,9 @@ func settle_match(match_id: String, goals_for: int, goals_against: int, home: bo
 	var base: int = {"win":300,"draw":180,"loss":100}[outcome]
 	var reward := roundi(base * (1.0 + 0.5 * occupancy if home else 1.0))
 	var result := {"outcome":outcome,"goals_for":goals_for,"goals_against":goals_against,"coins":reward,"home":home}
+	if not conditions.is_empty():
+		next["conditions"] = conditions.duplicate(true)
+	result["events"] = events.duplicate(true)
 	next.coins += reward
 	next["matches"] = existing.duplicate(true)
 	next.matches[match_id] = result
@@ -227,3 +230,64 @@ func settle_match(match_id: String, goals_for: int, goals_against: int, home: bo
 			next.pair_games[key] = mini(30,int(next.pair_games.get(key,0))+1)
 	next["occupancy"] = clampf(occupancy + float({"win":0.06,"draw":0.01,"loss":-0.05}[outcome]),0.15,1.0)
 	return result if persist(next) else {}
+
+# Prototype event simulation; ratings are provisional, not an exact Python engine port.
+func play_match(match_id: String, opponent_club: String, home: bool, rain: bool = false) -> Dictionary:
+	if match_id.is_empty() or state.get("matches",{}).has(match_id):
+		return {}
+	var players := lineup()
+	if players.size() != 11:
+		return {}
+	var conditions: Dictionary = state.get("conditions",{}).duplicate(true)
+	var rival: Array = []
+	var seen: Dictionary = {}
+	for role in ROLES:
+		var best: Dictionary = {}
+		for card in cards.values():
+			if card.club == opponent_club and card.position == role and not seen.has(card.person_id):
+				if best.is_empty() or card.ovr > best.ovr:
+					best = card
+		if best.is_empty():
+			return {}
+		seen[best.person_id] = true
+		rival.append(best)
+	var strengths := [0.0,0.0]
+	for i in range(11):
+		var p: Dictionary = players[i]
+		var condition: Dictionary = conditions.get(str(p.owned_index),{"energy":100,"injured":false})
+		if condition.injured:
+			return {}
+		var fit := 1.0 if p.position == ROLES[i] else 0.82
+		strengths[0] += float(p.ovr)*fit*(0.65+0.35*float(condition.energy)/100.0)
+		strengths[1] += float(rival[i].ovr)
+	strengths[0] *= 0.94+0.06*chemistry()/33.0+0.05*bonding()
+	if home: strengths[0] *= 1.0+0.03*float(state.get("occupancy",0.5))
+	else: strengths[1] *= 1.03
+	var goals := [0,0]
+	var events: Array = []
+	for minute in range(1,91):
+		for side in range(2):
+			var chance: float = 0.018*pow(strengths[side]/maxf(1.0,strengths[1-side]),2.0)
+			if rain: chance *= 0.9
+			if rng.randf() < clampf(chance,0.002,0.12):
+				goals[side] += 1
+				events.append({"minute":minute,"side":side,"event":"goal"})
+	for p in players:
+		var key := str(p.owned_index)
+		var old: Dictionary = conditions.get(key,{"energy":100,"injured":false})
+		var energy := maxf(0.0,float(old.energy)-rng.randf_range(12.0,22.0))
+		var injured := rng.randf() < (0.015+0.05*(1.0-energy/100.0))
+		conditions[key] = {"energy":energy,"injured":injured}
+		if injured:
+			events.append({"minute":90,"side":0,"event":"injury","owned_index":p.owned_index})
+	return settle_match(match_id,goals[0],goals[1],home,conditions,events)
+
+func recover_energy() -> bool:
+	if state.get("coach","") == "":
+		return false
+	var next := state.duplicate(true)
+	var conditions: Dictionary = next.get("conditions",{})
+	for key in conditions:
+		conditions[key].energy = minf(100.0,float(conditions[key].energy)+20.0)
+	next["conditions"] = conditions
+	return persist(next)
