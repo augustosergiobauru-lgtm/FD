@@ -28,10 +28,15 @@ class Manager:
                '3-5-2':['GK']+['DF']*3+['MF']*5+['FW']*2}
         if formation not in slots or not coach: raise ValueError('coach')
         chosen=[]
+        people=set()
         for role in slots[formation]:
-            pool=[c for c in self.pools['bronze'] if c['position']==role and c['id'] not in chosen]
+            pool=[c for c in self.pools['bronze'] if c['position']==role and c['id'] not in chosen and c.get('person_id',c['id']) not in people]
+            if not pool:
+                pool=[c for c in self.pools['silver'] if c['position']==role and c['id'] not in chosen and c.get('person_id',c['id']) not in people]
             if not pool: raise ValueError('insufficient starter catalog')
-            chosen.append(self.rng.choice(pool)['id'])
+            card=self.rng.choice(pool)
+            chosen.append(card['id'])
+            people.add(card.get('person_id',card['id']))
         with self.db:
             cur=self.db.execute('UPDATE manager_account SET coach=?,formation=?,coins=1000 WHERE id=1 AND coach IS NULL',(coach,formation))
             if cur.rowcount!=1: raise ValueError('starter already claimed')
@@ -55,3 +60,4 @@ class Manager:
             if not cur.rowcount:return 0
             self.db.execute('UPDATE manager_account SET coins=coins+? WHERE id=1',(coins,))
         return coins
+
