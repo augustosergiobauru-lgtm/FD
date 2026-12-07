@@ -1,0 +1,22 @@
+{
+  "clubs": {
+    "file": "clubs.zip",
+    "revision": "ae3800227c449447b3a337fc0aac79a8f02f4c8b",
+    "tree": "ae3800227c449447b3a337fc0aac79a8f02f4c8b",
+    "url": "https://codeload.github.com/openfootball/clubs/zip/ae3800227c449447b3a337fc0aac79a8f02f4c8b",
+    "sha256": "48c52b08bedda282ecaf9f5dfed666da3d0b3584b070b1c5115b8a3e32169ae4"
+  },
+  "leagues": {
+    "file": "leagues.zip",
+    "revision": "500b3eb4958e57849f93f816261149e0286e25c4",
+    "tree": "500b3eb4958e57849f93f816261149e0286e25c4",
+    "url": "https://codeload.github.com/openfootball/leagues/zip/500b3eb4958e57849f93f816261149e0286e25c4",
+    "sha256": "e6f06ab2826520ae6239a9a91d699ad08a9fa7bcf434dad0b3bcfc42b44b51cb"
+  },
+  "reep": {
+    "file": "people.csv",
+    "revision": "0ec59faa5d81615b7a8200ae6121023a3bc14ce3",
+    "url": "https://raw.githubusercontent.com/withqwerty/reep/0ec59faa5d81615b7a8200ae6121023a3bc14ce3/data/people.csv",
+    "sha256": "9c3c1eb59ab149dfd45ba43eceafd8f71820aad0451adee8be9d2d9e279adf7e"
+  }
+}
