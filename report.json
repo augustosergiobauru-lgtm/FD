@@ -1,0 +1,21 @@
+{
+  "people": 404972,
+  "players": 401061,
+  "coaches": 43646,
+  "clubs": 3476,
+  "stadiums": 258,
+  "leagues": 480,
+  "aliases": 8704,
+  "memberships": 0,
+  "player_versions": 0,
+  "facecards": 0,
+  "skipped_people": 0,
+  "merged_person_rows": 39735,
+  "skipped_lines": {
+    "clubs": 76,
+    "stadiums": 82,
+    "leagues": 44
+  },
+  "integrity": "ok",
+  "foreign_key_errors": 0
+}
