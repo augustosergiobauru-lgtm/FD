@@ -1,0 +1,20 @@
+{
+  "clubs": 26832,
+  "competitions": 151,
+  "people": 69358,
+  "club_seasons": 26674,
+  "squads": 272803,
+  "coach_tenures": 8710,
+  "linked_people": 68111,
+  "distinct_players": 66088,
+  "distinct_coaches": 4387,
+  "seasons_with_squads": 27,
+  "clubs_with_squads": 1478,
+  "latest_squad_rows": 22533,
+  "integrity": "ok",
+  "foreign_key_errors": 0,
+  "skipped": {
+    "no_qid": 30500,
+    "inferred": 17874
+  }
+}
