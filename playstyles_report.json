@@ -1,0 +1,14 @@
+{
+  "styles": 40,
+  "categories": {
+    "attack": 8,
+    "creation": 8,
+    "defense": 6,
+    "goalkeeper": 6,
+    "mental": 6,
+    "physical": 6
+  },
+  "assigned": 0,
+  "integrity": "ok",
+  "foreign_key_errors": 0
+}
