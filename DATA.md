@@ -1,0 +1,7 @@
+# Catálogo inicial — 07/12/2026
+Reep v0 (2026.25), declarado CC0, fornece identidade e biografias, não garante elenco atual. OpenFootball clubs e leagues CC0 fornecem registros de clubes, estádios e competições. A base de jogadores OpenFootball foi inspecionada, mas não mesclada para evitar duplicatas entre fontes sem identificador comum.
+Os registros de pessoa são unificados por QID ou ID Reep; jogadores/treinadores podem compartilhar pessoa. Clubes/estádios/ligas são deduplicados por nome e contexto normalizados; aliases ficam separados. Nomes históricos, qualificatórias e copas podem constar em leagues; não equivale a ligas jogáveis.
+Campos sem evidência permanecem nulos. Não há elencos atuais, notas, cartas, imagens, versões históricas nem regras finais preenchidas. Linhas não reconhecidas são omitidas e contabilizadas. O catálogo ainda requer revisão de ambiguidades e cobertura.
+Facecards: arte original detalhada, retrato individual reconhecível, por pessoa e época, referência/licença rastreável, revisão antes de aprovação; nada de retrato genérico. Sem imagens importadas nesta etapa.
+Manager: packs únicos para aquisição, moeda virtual, primeiro dono, formação fixa do treinador, química e entrosamento, estádio e torcida, Draft e desafios. Treinador: clube real, mercado, contratos, base, finanças e carreira. Clima, lesões e simulação são etapas posteriores.
+Gerar banco: python fetch.py && python build.py && python -m unittest -v test_build. O workflow é manual para controlar uso de minutos gratuitos; não depende de servidor durante o jogo.
