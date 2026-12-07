@@ -398,3 +398,94 @@ func use_consumable(kind: String, owned_index: int) -> bool:
 	next["conditions"] = conditions
 	next["consumables"] = stock
 	return persist(next)
+
+# Season schedule. Opponents must have a playable positional roster.
+func start_season(clubs: Array) -> bool:
+	if state.get("coach","") == "" or state.has("league"):
+		return false
+	if clubs.size() != 19:
+		return false
+	var ring: Array = ["FD_USER"]
+	var seen: Dictionary = {"FD_USER":true}
+	var counts: Dictionary = {}
+	for card in cards.values():
+		var club = card.get("club")
+		if club == null: continue
+		if not counts.has(club): counts[club] = {}
+		var positions: Dictionary = counts[club]
+		if not positions.has(card.position): positions[card.position] = {}
+		positions[card.position][card.person_id] = true
+	for club in clubs:
+		if not club is String or seen.has(club) or not counts.has(club): return false
+		for role in ["GK","DF","MF","FW"]:
+			if counts[club].get(role,{}).size() < ROLES.count(role): return false
+		seen[club] = true
+		ring.append(club)
+	var fixtures: Array = []
+	for r in range(19):
+		for i in range(10):
+			var a = ring[i]
+			var b = ring[19-i]
+			if (r+i)%2 == 1:
+				var temp = a
+				a = b
+				b = temp
+			fixtures.append({"round":r+1,"home":a,"away":b,"hg":-1,"ag":-1})
+			fixtures.append({"round":r+20,"home":b,"away":a,"hg":-1,"ag":-1})
+		ring.insert(1,ring.pop_back())
+	var next := state.duplicate(true)
+	next["league"] = {"fixtures":fixtures,"division":5}
+	return persist(next)
+
+func next_league_fixture() -> Dictionary:
+	var best: Dictionary = {}
+	for f in state.get("league",{}).get("fixtures",[]):
+		if f.hg < 0 and (f.home == "FD_USER" or f.away == "FD_USER"):
+			if best.is_empty() or f.round < best.round: best = f
+	return best.duplicate(true)
+
+func league_table() -> Array:
+	var table: Dictionary = {}
+	for f in state.get("league",{}).get("fixtures",[]):
+		for club in [f.home,f.away]:
+			if not table.has(club): table[club] = {"club":club,"played":0,"wins":0,"draws":0,"losses":0,"gf":0,"ga":0,"points":0,"gd":0}
+		if f.hg < 0: continue
+		for side in range(2):
+			var t: Dictionary = table[f.home if side == 0 else f.away]
+			var g: int = int(f.hg if side == 0 else f.ag)
+			var a: int = int(f.ag if side == 0 else f.hg)
+			t.played += 1
+			t.gf += g
+			t.ga += a
+			t.gd = t.gf-t.ga
+			if g > a:
+				t.wins += 1
+				t.points += 3
+			elif g == a:
+				t.draws += 1
+				t.points += 1
+			else: t.losses += 1
+	var rows: Array = table.values()
+	rows.sort_custom(func(a,b):
+		for key in ["points","gd","gf"]:
+			if a[key] != b[key]: return a[key] > b[key]
+		return a.club < b.club)
+	return rows
+
+# Recover an already settled match after an interruption before recording the fixture.
+func play_league_fixture() -> Dictionary:
+	var f := next_league_fixture()
+	if f.is_empty(): return {}
+	var id := "season1:round:"+str(int(f.round))
+	var home: bool = f.home == "FD_USER"
+	var result: Dictionary = state.get("matches",{}).get(id,{})
+	if result.is_empty():
+		result = play_match(id,f.away if home else f.home,home)
+	if result.is_empty(): return {}
+	var next := state.duplicate(true)
+	for fixture in next.league.fixtures:
+		if fixture.round == f.round and fixture.home == f.home and fixture.away == f.away:
+			fixture.hg = result.goals_for if home else result.goals_against
+			fixture.ag = result.goals_against if home else result.goals_for
+			break
+	return result if persist(next) else {}
