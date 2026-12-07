@@ -1,0 +1,2 @@
+# FD Football Manager
+Projeto pessoal Android, horizontal, offline, custo zero. Dois modos: Manager (packs, primeiro dono, química, entrosamento, treinador com sistema fixo, estádio, Draft e desafios) e Treinador (clubes, carreira, mercado, finanças, base). Arte original Pixel Art 16-bit premium, rostos individualizados, fundo escuro e dourado. Referência visual aprovada em 07/12/2026. Sem monetização real. Banco SQLite local; nenhum serviço de produção necessário.
