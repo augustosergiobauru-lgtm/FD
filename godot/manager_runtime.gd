@@ -232,13 +232,13 @@ func settle_match(match_id: String, goals_for: int, goals_against: int, home: bo
 	return result if persist(next) else {}
 
 # Prototype event simulation; ratings are provisional, not an exact Python engine port.
-func play_match(match_id: String, opponent_club: String, home: bool, rain: bool = false) -> Dictionary:
+func play_match(match_id: String, opponent_club: String, home: bool, rain: bool = false, daily: bool = false) -> Dictionary:
 	if match_id.is_empty() or state.get("matches",{}).has(match_id):
 		return {}
 	var players := lineup()
 	if players.size() != 11:
 		return {}
-	var conditions: Dictionary = state.get("conditions",{}).duplicate(true)
+	var conditions: Dictionary = {} if daily else state.get("conditions",{}).duplicate(true)
 	var rival: Array = []
 	var seen: Dictionary = {}
 	for role in ROLES:
@@ -272,6 +272,8 @@ func play_match(match_id: String, opponent_club: String, home: bool, rain: bool 
 			if rng.randf() < clampf(chance,0.002,0.12):
 				goals[side] += 1
 				events.append({"minute":minute,"side":side,"event":"goal"})
+	if daily:
+		return {"goals_for":goals[0],"goals_against":goals[1],"events":events}
 	for p in players:
 		var key := str(p.owned_index)
 		var old: Dictionary = conditions.get(key,{"energy":100,"injured":false})
@@ -291,3 +293,74 @@ func recover_energy() -> bool:
 		conditions[key].energy = minf(100.0,float(conditions[key].energy)+20.0)
 	next["conditions"] = conditions
 	return persist(next)
+
+func daily_definition(day: String) -> Dictionary:
+	var random := RandomNumberGenerator.new()
+	random.seed = ("FD-daily-v1:"+day).hash()
+	var objective: String = ["win","score_two","clean_sheet","win_by_two"][random.randi_range(0,3)]
+	var options: Array = []
+	for amount in [500,1000,1500,2500]:
+		options.append({"kind":"coins","coins":amount})
+	for minimum in [75,80,83,85]:
+		for card in cards.values():
+			if card.ovr >= minimum:
+				options.append({"kind":"player","min_ovr":minimum})
+				break
+	var available: Dictionary = {}
+	for card in cards.values():
+		available[rarity(int(card.ovr))] = true
+	for name in PACKS:
+		var valid := true
+		for tier in PACKS[name][1]:
+			if not available.has(tier): valid = false
+		if valid: options.append({"kind":"pack","pack":name})
+	return {"day":day,"objective":objective,"reward":options[random.randi_range(0,options.size()-1)]}
+
+func daily_today(opponent: String) -> Dictionary:
+	return _daily_attempt(Time.get_date_string_from_system(),opponent)
+
+func _daily_attempt(day: String, opponent: String) -> Dictionary:
+	if state.get("daily_claims",{}).has(day):
+		return {}
+	var challenge := daily_definition(day)
+	var score := play_match("daily:"+day,opponent,false,false,true)
+	if score.is_empty(): return {}
+	var a: int = score.goals_for
+	var b: int = score.goals_against
+	var success: bool = {"win":a>b,"score_two":a>=2,"clean_sheet":b==0,"win_by_two":a-b>=2}[challenge.objective]
+	score["completed"] = success
+	if not success: return score
+	var next := state.duplicate(true)
+	var reward: Dictionary = challenge.reward
+	var drawn: Array = []
+	match reward.kind:
+		"coins": next.coins += reward.coins
+		"player":
+			var pool: Array = []
+			for card in cards.values():
+				if card.ovr >= reward.min_ovr: pool.append(card.id)
+			if pool.is_empty(): return {}
+			drawn.append(pool[rng.randi_range(0,pool.size()-1)])
+		"pack":
+			var odds: Dictionary = PACKS[reward.pack][1]
+			var pools: Dictionary = {}
+			for tier in odds: pools[tier] = []
+			for card in cards.values():
+				var tier := rarity(int(card.ovr))
+				if pools.has(tier): pools[tier].append(card.id)
+			for tier in pools:
+				if pools[tier].is_empty(): return {}
+			for i in range(3):
+				var roll := rng.randi_range(1,100)
+				for tier in odds:
+					roll -= odds[tier]
+					if roll <= 0:
+						var pool: Array = pools[tier]
+						drawn.append(pool[rng.randi_range(0,pool.size()-1)])
+						break
+	next.owned.append_array(drawn)
+	next["daily_claims"] = next.get("daily_claims",{})
+	next.daily_claims[day] = reward
+	score["reward"] = reward
+	score["cards"] = drawn
+	return score if persist(next) else {}
