@@ -1,0 +1,33 @@
+name: FD replay validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'godot/**'
+      - '*replay*.py'
+      - 'match.py'
+      - 'playstyles.py'
+      - '.github/workflows/replay.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v test_match test_playstyles test_replay
+      - run: python export_replay.py
+      - run: |
+          curl -fL --retry 2 -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.4.1-stable/Godot_v4.4.1-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp/godot
+          /tmp/godot/Godot_v4.4.1-stable_linux.x86_64 --headless --path godot --editor --import --quit
+          /tmp/godot/Godot_v4.4.1-stable_linux.x86_64 --headless --path godot --quit-after 120
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fd-replay
+          path: godot/
+          retention-days: 3
