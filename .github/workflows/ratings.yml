@@ -13,8 +13,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install duckdb==1.4.3
-      - run: python fetch.py && python build.py && python enrich.py && python ratings.py
-      - run: python -m unittest -v test_build test_history test_ratings
+      - run: python fetch.py && python build.py && python enrich.py && python ratings.py && python playstyles.py
+      - run: python -m unittest -v test_build test_history test_ratings test_playstyles
       - uses: actions/upload-artifact@v4
         with:
           name: fd-ratings
@@ -22,4 +22,5 @@ jobs:
             fd_ratings.sqlite
             RATINGS.md
             HISTORY.md
+            PLAYSTYLES.md
           retention-days: 7
