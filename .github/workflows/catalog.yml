@@ -1,0 +1,24 @@
+name: FD catalog validation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python fetch.py
+      - run: python build.py > report.json
+      - run: python -m unittest -v test_build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fd-catalog
+          path: |
+            fd.sqlite
+            report.json
+          retention-days: 7
