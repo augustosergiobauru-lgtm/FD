@@ -8,18 +8,25 @@ class RealCatalog:
         self.db=sqlite3.connect(Path(ratings).resolve().as_uri()+'?mode=ro',uri=True)
         self.db.execute('ATTACH DATABASE ? AS history',(Path(history).resolve().as_uri()+'?mode=ro',))
     def cards(self,season,club=None):
-        sql="""SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.confidence,p.name,
-        (SELECT min(s.competition) FROM history.squads s WHERE s.person_id=v.person_id AND s.club_id=v.club_id AND s.season=v.season AND s.competition LIKE '%-L%'),
-        (SELECT CASE WHEN count(DISTINCT s.nationality)=1 THEN min(s.nationality) END FROM history.squads s WHERE s.person_id=v.person_id AND s.club_id=v.club_id AND s.season=v.season),
-        a.attribute,a.value FROM versions v JOIN history.people p ON p.id=v.person_id JOIN attributes a ON a.version_id=v.id WHERE v.season=?"""
-        args=[season]
+        sql="""WITH membership AS (
+        SELECT person_id,club_id,season,
+        min(CASE WHEN competition LIKE '%-L%' THEN competition END) league,
+        CASE WHEN count(DISTINCT nationality)=1 THEN min(nationality) END nation
+        FROM history.squads WHERE season=? GROUP BY person_id,club_id,season)
+        SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.confidence,p.name,
+        m.league,m.nation,a.attribute,a.value
+        FROM versions v JOIN history.people p ON p.id=v.person_id
+        JOIN attributes a ON a.version_id=v.id
+        LEFT JOIN membership m ON m.person_id=v.person_id AND m.club_id=v.club_id AND m.season=v.season
+        WHERE v.season=?"""
+        args=[season,season]
         if club is not None:sql+=' AND v.club_id=?';args.append(club)
         cards={}
         for vid,pid,cid,pos,ovr,confidence,name,league,nation,key,value in self.db.execute(sql,args):
             c=cards.setdefault(vid,dict(id=vid,person_id=pid,club=cid,position=pos,ovr=ovr,confidence=confidence,name=name,league=league,nation=nation,attributes={},styles={}))
             c['attributes'][key]=value
         if self.db.execute("SELECT 1 FROM sqlite_master WHERE name='version_playstyles' AND type='table'").fetchone():
-            for vid,style,level in self.db.execute('SELECT version_id,playstyle_id,level FROM version_playstyles WHERE approved=1'):
+            for vid,style,level in self.db.execute('SELECT version_id,style_id,level FROM version_playstyles WHERE approved=1'):
                 if vid in cards:cards[vid]['styles'][style]=level
         return [c for c in cards.values() if set(c['attributes'])==ATTR]
     def team(self,club,season,tactics):
@@ -35,3 +42,4 @@ class RealCatalog:
         if not row:raise ValueError('club')
         return Team(row[0],players,tactics)
     def close(self):self.db.close()
+
