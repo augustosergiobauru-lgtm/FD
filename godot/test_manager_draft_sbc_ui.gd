@@ -55,6 +55,8 @@ func run():
 	assert(click(home,home.runtime.state.draft.coach_options[0]))
 	assert(click(home,"Assistir"))
 	assert(home.live_mode=="Draft")
+	assert(home.live_pitch.players.size()==22)
+	assert(home.live_pitch.players.filter(func(p): return p.side==0).size()==11)
 	assert(not home.live_tactical.disabled)
 	assert(home.live_finish.disabled)
 	home.open_live_tactics()
@@ -68,6 +70,7 @@ func run():
 	var slot := 0 if reserve.position=="GK" else 1
 	assert(home.apply_live_substitution(slot,int(reserve.owned_index)))
 	assert(not home.apply_live_substitution(slot,int(reserve.owned_index)))
+	assert(home.live_pitch.players.any(func(p): return p.side==0 and p.id==reserve.id))
 	dialog.hide()
 	dialog.queue_free()
 	home.set_live_speed(8)
