@@ -15,6 +15,7 @@ var live_mode := ""
 var live_clock := 0.0
 var live_score: Label
 var live_feed: Label
+var live_pitch: Control
 var live_tactical: Button
 var live_finish: Button
 var sbc_challenge := ""
@@ -415,6 +416,8 @@ func show_live_panel() -> void:
 		button.text = "%dx" % speed
 		button.pressed.connect(set_live_speed.bind(speed))
 		controls.add_child(button)
+	live_pitch = preload("res://live_pitch.gd").new()
+	content.add_child(live_pitch)
 	live_feed = Label.new()
 	content.add_child(live_feed)
 	action("Tática / Substituições",open_live_tactics)
@@ -446,11 +449,12 @@ func _process(delta: float) -> void:
 func refresh_live() -> void:
 	var live = current_live()
 	if live == null: return
+	live_pitch.update_match(live)
 	live_tactical.disabled = not live.paused or live.finished
 	live_finish.disabled = not live.finished
 	live_score.text = "%d'  |  %d x %d  |  %s" % [live.minute,live.score[0],live.score[1],"Fim" if live.finished else ("Pausa" if live.paused else "%dx" % live.speed)]
 	var lines: Array[String] = []
-	for e in live.events.slice(maxi(0,live.events.size()-5)):
+	for e in live.events.slice(maxi(0,live.events.size()-2)):
 		var card: Dictionary = runtime.cards.get(e.get("player_id",""),{})
 		lines.append("%d' · %s · %s" % [int(e.minute),str(e.event),card.get("name",e.get("player_id",""))])
 	live_feed.text = "\n".join(lines)
