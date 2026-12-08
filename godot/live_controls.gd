@@ -82,6 +82,7 @@ var weather_rain: bool = false
 func configure_opponent(team: Array, seed_value: int, is_home: bool, rain: bool) -> bool:
 	if minute != 0 or team.size() != 11 or not opponent.is_empty(): return false
 	opponent = team.duplicate(true)
+	update_spatial_positions()
 	random.seed = seed_value
 	home = is_home
 	weather_rain = rain
@@ -261,18 +262,24 @@ func spatial_step(chances: Array) -> void:
 	var carrier: Dictionary = available[0]
 	for p in available:
 		if str(p.id)==carrier_id: carrier = p
-	var receiver: Dictionary = available[random.randi_range(0,available.size()-1)]
+	var targets := available.filter(func(p): return p.id!=carrier.id)
+	var receiver: Dictionary = carrier if targets.is_empty() else targets[random.randi_range(0,targets.size()-1)]
+	var origin: Vector2 = spatial_positions.get(str(possession_side)+":"+str(carrier.id),Vector2(0.5,0.5))
+	var destination: Vector2 = spatial_positions.get(str(possession_side)+":"+str(receiver.id),origin)
+	var pass_kind := classify_pass(origin,destination)
+	var style_id: String = {"short":"short_pass","long":"switch","cross":"cross"}[pass_kind]
 	var defender: Dictionary = defenders[random.randi_range(0,defenders.size()-1)]
-	var pass_prob := trait_odds(clampf(0.65+(skill(carrier,"passing")-skill(defender,"defending"))/200.0,0.2,0.95),carrier,"short_pass")
-	var tackle_prob := trait_odds(1.0-pass_prob,defender,"intercept")
+	var pass_prob := trait_odds(clampf(0.65+(skill(carrier,"passing")-skill(defender,"defending"))/200.0,0.2,0.95),carrier,style_id)
+	var duel_kind := "tackle" if pass_kind=="short" else "intercept"
+	var tackle_prob := trait_odds(1.0-pass_prob,defender,duel_kind)
 	if random.randf()<tackle_prob:
 		possession_side = 1-possession_side
 		carrier_id = str(defender.id)
-		events.append({"minute":minute,"event":"intercept","side":possession_side,"player_id":carrier_id})
+		events.append({"minute":minute,"event":duel_kind,"side":possession_side,"player_id":carrier_id})
 	else:
 		carrier_id = str(receiver.id)
 		if receiver.id!=carrier.id:
-			events.append({"minute":minute,"event":"pass","side":possession_side,"player_id":carrier.id,"receiver_id":receiver.id})
+			events.append({"minute":minute,"event":"pass","side":possession_side,"player_id":carrier.id,"receiver_id":receiver.id,"kind":pass_kind})
 		var chance := clampf(float(chances[possession_side])*6.0,0.01,0.65)
 		if weather_rain: chance *= 0.9
 		if random.randf()<chance:
@@ -283,7 +290,7 @@ func spatial_step(chances: Array) -> void:
 				var conversion := trait_odds(clampf(0.32+(skill(shooter,"finishing")-skill(keeper,"goalkeeping"))/200.0,0.08,0.65),shooter,"clinical")
 				conversion = 1.0-trait_odds(1.0-conversion,keeper,"reflex")
 				var goal := random.randf()<conversion
-				var outcome := "goal" if goal else ("save" if random.randf()<0.65 else "miss")
+				var outcome := "goal" if goal else ("save" if random.randf()<clampf(0.4+skill(keeper,"goalkeeping")/200.0,0.4,0.9) else "miss")
 				events.append({"minute":minute,"event":"shot","side":possession_side,"player_id":shooter.id,"outcome":outcome})
 				if goal:
 					score[possession_side]+=1
@@ -309,3 +316,9 @@ func update_spatial_positions() -> void:
 				spatial_positions[str(side)+":"+str(p.id)] = pt
 				if side==possession_side and str(p.id)==carrier_id: spatial_ball=pt
 	if carrier_id.is_empty(): spatial_ball=Vector2(0.5,0.5)
+
+
+func classify_pass(origin: Vector2,destination: Vector2) -> String:
+	if absf(origin.y-destination.y)>0.4 and absf(origin.x-destination.x)>0.08: return "cross"
+	if origin.distance_to(destination)>0.28: return "long"
+	return "short"
