@@ -251,7 +251,13 @@ var spatial_ball := Vector2(0.5,0.5)
 var spatial_positions: Dictionary = {}
 
 func skill(p: Dictionary, key: String) -> float:
-	return clampf(float(p.get("attributes",{}).get(key,p.get("ovr",50))),0,100)
+	return clampf(float(p.get("attributes",{}).get(key,p.get("ovr",50))),0,100)*fitness_factor(p)
+
+func fitness_factor(p: Dictionary) -> float:
+	return 0.80+0.20*clampf(float(p.get("energy",100))/100.0,0,1)
+
+func protection_bonus(carrier: Dictionary, defender: Dictionary, distance: float) -> float:
+	return clampf((skill(carrier,"physical")-skill(defender,"physical"))/250.0,-0.15,0.15)*clampf(1.0-distance/0.12,0,1)
 
 func trait_odds(probability: float, p: Dictionary, style_id: String) -> float:
 	var level := clampi(int(p.get("styles",{}).get(style_id,0)),0,3)
@@ -287,12 +293,12 @@ func spatial_step(chances: Array) -> void:
 			defender = candidate
 	var action := choose_action(carrier,origin,possession_side,nearest)
 	if action=="dribble":
-		var probability := trait_odds(clampf(0.67+0.18*clampf(nearest/0.25,0,1)+(skill(carrier,"dribbling")+skill(carrier,"pace")+skill(carrier,"physical")-3*skill(defender,"defending"))/300.0,0.15,0.9),carrier,"dribbler")
+		var probability := trait_odds(clampf(0.67+0.18*clampf(nearest/0.25,0,1)+(skill(carrier,"dribbling")+skill(carrier,"pace")+skill(carrier,"physical")-3*skill(defender,"defending"))/300.0+protection_bonus(carrier,defender,nearest),0.15,0.9),carrier,"dribbler")
 		var successful := random.randf()<probability
 		events.append({"minute":minute,"event":"dribble","side":possession_side,"player_id":carrier.id,"success":successful})
 		if successful:
 			carrier_id = str(carrier.id)
-			advance_run = minf(0.22,advance_run+0.06)
+			advance_run = minf(0.22,advance_run+0.035+skill(carrier,"pace")/3000.0+style_level(carrier,"burst")*0.005)
 		else:
 			recover_possession(defender)
 			carrier_id = str(defender.id)
@@ -351,7 +357,7 @@ func update_spatial_positions() -> void:
 				var y := float(i+1)/float(group.size()+1)
 				if role!="GK" and possession_side==side and str(p.id)!=carrier_id and carrier_id!="":
 					x += (skill(p,"pace")/100.0*0.035+style_level(p,"teamwork")*0.012)*(1.0 if role in ["FW","MF"] else 0.35)
-					y = clampf(y+(0.5-y)*0.10,0.06,0.94)
+					y = clampf(y+(reference_ball.y-y)*0.12+(y-0.5)*0.10,0.06,0.94)
 				elif role!="GK" and possession_side!=side:
 					var press := float(tactics.get("pressing",50)) if side==0 else 50.0
 					y = clampf(lerpf(lerpf(y,0.5,0.18),reference_ball.y,0.12+press/500.0+style_level(p,"mark")*0.02),0.06,0.94)
@@ -363,7 +369,22 @@ func update_spatial_positions() -> void:
 					pt = old.move_toward(pt,0.045+0.0012*skill(p,"pace")+0.008*style_level(p,"burst"))
 				spatial_positions[key] = pt
 				if side==possession_side and str(p.id)==carrier_id: spatial_ball=pt
+	separate_players()
 	if carrier_id.is_empty(): spatial_ball=Vector2(0.5,0.5)
+	else: spatial_ball=spatial_positions.get(str(possession_side)+":"+carrier_id,spatial_ball)
+
+func separate_players() -> void:
+	var keys := spatial_positions.keys()
+	for i in range(keys.size()):
+		for j in range(i+1,keys.size()):
+			var a: Vector2 = spatial_positions[keys[i]]
+			var b: Vector2 = spatial_positions[keys[j]]
+			var d := b-a
+			if d.length()>=0.018: continue
+			var normal := d.normalized() if d.length()>0.00001 else Vector2(0,1)
+			var correction := normal*(0.018-d.length())*0.5
+			spatial_positions[keys[i]] = (a-correction).clamp(Vector2(0.04,0.06),Vector2(0.96,0.94))
+			spatial_positions[keys[j]] = (b+correction).clamp(Vector2(0.04,0.06),Vector2(0.96,0.94))
 
 
 func classify_pass(origin: Vector2,destination: Vector2) -> String:
@@ -427,7 +448,7 @@ func resolve_open_shot(shooter: Dictionary, rival: Array, kind: String, assist_i
 	events.append({"minute":minute,"event":"shot","side":possession_side,"player_id":shooter.id,"kind":kind,"outcome":outcome,"from":from,"target":goal_point})
 	if goal:
 		score[possession_side]+=1
-		events.append({"minute":minute,"event":"goal","side":possession_side,"score":score.duplicate(),"player_id":shooter.id,"owned_index":shooter.get("owned_index",-1),"assist_id":assist_id,"assist_index":assist_index})
+		events.append({"minute":minute,"event":"goal","side":possession_side,"score":score.duplicate(),"player_id":shooter.id,"owned_index":shooter.get("owned_index",-1),"assist_id":assist_id,"assist_index":assist_index,"kind":kind})
 	if outcome=="blocked":
 		events.append({"minute":minute,"event":"block","side":1-possession_side,"player_id":blocker.id})
 		recover_possession(blocker)
