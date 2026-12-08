@@ -8,6 +8,14 @@ var animation: Dictionary = {}
 var progress := 0.0
 var frozen := true
 var field_ball := Vector2(-1,-1)
+var displayed_ball := Vector2(-1,-1)
+var ball_start := Vector2(-1,-1)
+var motion_progress := 1.0
+var motion_duration := 0.4
+var flight_height := 0.0
+var displayed_players: Dictionary = {}
+var start_players: Dictionary = {}
+var motion_minute := -1
 
 func _ready():
 	custom_minimum_size = Vector2(300,170)
@@ -15,6 +23,14 @@ func _ready():
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 func update_match(live) -> void:
+	var new_motion: bool = live.minute != motion_minute
+	if new_motion:
+		start_players = displayed_players.duplicate()
+		ball_start = displayed_ball
+		motion_progress = 0.0
+		motion_duration = 0.4 / maxf(1.0,float(live.speed))
+		flight_height = 0.0
+		motion_minute = live.minute
 	players.clear()
 	field_ball = live.spatial_ball if not live.spatial_positions.is_empty() else Vector2(-1,-1)
 	for side in range(2):
@@ -28,6 +44,14 @@ func update_match(live) -> void:
 	frozen = live.paused and not live.finished
 	for e in live.events.slice(seen_events):
 		if e.event == "goal": goal_queue.append(e.duplicate())
+		if new_motion and e.event == "pass":
+			flight_height = {"short":0.0,"long":0.09,"cross":0.14}.get(e.get("kind","short"),0.0)
+	for p in players:
+		var key := str(p.side)+":"+str(p.id)
+		if not start_players.has(key): start_players[key] = p.point
+		if not displayed_players.has(key): displayed_players[key] = p.point
+	if ball_start.x < 0: ball_start = field_ball
+	if displayed_ball.x < 0: displayed_ball = field_ball
 	seen_events = live.events.size()
 	if animation.is_empty(): next_goal()
 	queue_redraw()
@@ -51,13 +75,20 @@ func next_goal() -> void:
 		break
 
 func _process(delta: float) -> void:
-	if frozen or animation.is_empty(): return
-	progress += delta / 0.8
-	if progress >= 1.0: next_goal()
+	if frozen: return
+	motion_progress = minf(1.0,motion_progress+delta/motion_duration)
+	for p in players:
+		var key := str(p.side)+":"+str(p.id)
+		var from: Vector2 = start_players.get(key,p.point)
+		displayed_players[key] = from.lerp(p.point,motion_progress)
+	displayed_ball = ball_start.lerp(field_ball,motion_progress)
+	if not animation.is_empty():
+		progress += delta / 0.8
+		if progress >= 1.0: next_goal()
 	queue_redraw()
 
 func ball_point() -> Vector2:
-	if animation.is_empty(): return field_ball
+	if animation.is_empty(): return displayed_ball
 	if animation.assist.x >= 0 and progress < 0.4:
 		return animation.assist.lerp(animation.start,progress/0.4)
 	var t := (progress-0.4)/0.6 if animation.assist.x >= 0 else progress
@@ -76,7 +107,7 @@ func _draw():
 		draw_rect(Rect2(x,pitch.position.y+pitch.size.y*0.25,pitch.size.x*0.15,pitch.size.y*0.5),Color.WHITE,false,1)
 	for p in players:
 		if p.out: continue
-		var at: Vector2 = (pitch.position+p.point*pitch.size).round()
+		var at: Vector2 = (pitch.position+displayed_players.get(str(p.side)+":"+str(p.id),p.point)*pitch.size).round()
 		var color := Color("#68aaff") if p.side==0 else Color("#f2c45c")
 		draw_rect(Rect2(at+Vector2(-4,-5),Vector2(8,9)),color)
 		draw_rect(Rect2(at+Vector2(-2,-8),Vector2(4,3)),Color("#d3a17b"))
@@ -88,4 +119,7 @@ func _draw():
 
 	var ball := ball_point()
 	if ball.x >= 0:
-		draw_circle((pitch.position+ball*pitch.size).round(),3,Color.WHITE)
+		var ground := (pitch.position+ball*pitch.size).round()
+		var height := 4.0*motion_progress*(1.0-motion_progress)*flight_height*pitch.size.y if animation.is_empty() else 0.0
+		if height > 0: draw_circle(ground,2,Color("#183523"))
+		draw_circle(ground-Vector2(0,height),3,Color.WHITE)
