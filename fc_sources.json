@@ -16,5 +16,16 @@
     "rows": 9962,
     "used_for": "PlayStyles only (playstyles_plus/playstyles_base); FC 26 is the fallback"
   },
+  "efootball": {
+    "dataset": "eFootball (Konami) standard base cards, via efootballdb.com team pages",
+    "url": "https://efootballdb.com/teams/profile?id=1247",
+    "file": "raw/efootball_base.csv",
+    "rows": 418,
+    "clubs": 14,
+    "collected": "2026-12-08",
+    "used_for": "OVR calibration only, for leagues missing from FC 26/27 (Brasileirao first). Base cards only, never POTM/special/event cards. Converted, never copied directly: FD_OVR = round(-21.78 + 1.329 * eFoot_base), clamped to [48, 94] (trimmed OLS on 56 players present in both FC 26 and eFootball, R2=0.815, MAE 1.50; fit range efoot 71-85).",
+    "excluded": "Palmeiras, Cruzeiro, Botafogo, Coritiba, Internacional and RB Bragantino serve stale efootballdb snapshots (crawled 2026-11-16/17, OVRs ~10 below the fresh scale); Remo's eFootball squad is fictional (fake names), so no real player can match. Santos, Fluminense and Athletico Paranaense values come from search-index snippets of the verbatim efootballdb team URLs, not fresh page opens — re-verify on next refresh. pesmaster team pages were not used (OVRs ~3-4 above efootballdb base).",
+    "sha256": null
+  },
   "note": "FC 26/FC 27 never replace the FD base (OpenFootball/Reep). They only calibrate OVR and add PlayStyles where a safe unique name+club+position match exists. Raw files are git-ignored (raw/); this manifest pins URL + sha256 for reproducibility."
 }

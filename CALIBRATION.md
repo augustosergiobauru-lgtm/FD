@@ -114,14 +114,19 @@ esperado, pois FC 26/27 cobrem só as principais ligas e o FD tem
 1.662 seguem sem correspondência (ver `calibration_report.json`,
 `pending_ovr_75plus`). Nenhuma versão ficou ambígua (0).
 
-## Auditoria depois dos passos 2 + 3
+## Auditoria depois dos passos 2 + 3 e da calibração 4
 
 `python audit_catalog.py --season 2026/27` (ver `audit_catalog_report.json`;
-números atualizados depois da calibração 2, abaixo):
+números atualizados depois da calibração 2 e da calibração 4, abaixo):
 
 - `missing_nationality`: 580 → **100**
 - `history_people_unlinked`: 1.247 → **1.126**
-- `approved_playstyle_links`: 0 → **14.648**
+- `approved_playstyle_links`: 0 → **16.796**
+- OVR com correspondência: 3.451 (início) → **9.687** (9.437 FC 26 + 250
+  eFootball), de 22.499; ainda FD-v0.2: **13.397**
+- Clubes uniformes (11+ versões, mesmo OVR): 192 → **179** (os clubes
+  brasileiros já eram quase todos não-uniformes desde a calibração 3,
+  via fallback de jogadores em clubes estrangeiros)
 - integridade ok em todas as bases, 0 erros de chave estrangeira
 - `release_ready`: **false** (facecards adiados, fonte de performance
   não verificada, notas restantes são estimativas FD)
@@ -275,7 +280,125 @@ Brasileirão, mas o download no Kaggle exige login do Augusto
 não há como calibrar esses jogadores sem inventar nota. Clubes mais
 afetados: Johor Darul Ta'zim (58), Santos (49), Remo (45), Kashiwa
 Reysol (41), Vissel Kobe (38), Mamelodi Sundowns (36), Al Ahly (33),
-Vitória (33), Gamba Osaka (33), JEF United Chiba (32).
+Vitória (33), Gamba Osaka (33), JEF United Chiba (32). **Atualização:
+a calibração 4 (abaixo) resolveu o Brasileirão com o eFootball — o
+FC 25 não foi mais necessário para esses clubes.**
+
+## Calibração 4 — eFootball, cartas base (08/12/2026, mesma branch)
+
+O FC 26/27 não tem Brasileirão, J-League e outras ligas: 13.626
+versões seguiam FD-v0.2. O banco de dados do eFootball (Konami) tem o
+Brasileirão, então suas cartas **base** foram usadas como segunda fonte
+de calibração — nunca POTM / especial / evento (OVR 90–93 inflado).
+Fonte pinada em `raw/efootball_base.csv` (418 linhas, 14 clubes da
+Série A, coletados em 08/12/2026 das páginas de time do
+efootballdb.com; ver `fc_sources.json` — sem sha256, pois a coleta foi
+via navegador, com data e URLs pinadas). Só versões ainda FD-v0.2
+foram tocadas; versões FC26-calibradas nunca são sobrescritas.
+
+**Conversão de escala.** O OVR do eFootball não é copiado direto: foi
+ajustado por regressão linear (OLS aparada) sobre os jogadores
+presentes nas duas bases (n=56, FC26 = **−21,78 + 1,329 × eFoot**,
+R²=0,815, MAE 1,50, máx|res| 3,2; faixa do ajuste eFoot 71–85, então
+valores abaixo de 71 são extrapolação — registrado, não escondido) e
+limitado a [48, 94] (94 = teto do boost de premiação). O OVR
+convertido é o alvo passado a `ratings.estimate_target()`; fica
+registrado em `versions.method='eFootball-calibrated'` e na tabela
+`version_calibration` (origem `eFootball`, `fc_id`
+`efootballdb-team-<id>`, `fc_overall` = OVR convertido, `match_key`
+com o OVR base entre parênteses). O eFootball não traz PlayStyles.
+
+**Correspondência segura** (nome + clube + posição, com posições
+compatíveis DF↔MF, MF↔FW, como na calibração 3), em três níveis:
+
+1. nome normalizado exato + clube + posição (201 versões);
+2. nome FD de um token só: o token é o primeiro token de **exatamente
+   um** jogador do eFootball naquele clube (ex.: FD `Gabriel` →
+   `Gabriel Paulista`, com data de nascimento 1990-11-26 confirmando;
+   FD `Neymar` → `Neymar Jr`; FD `Emerson` → `Emerson Royal`).
+   Rejeitado quando o token é compartilhado (FD `André` no
+   Corinthians: Ramalho, Carrillo e Luís; FD `Matheus`: Bidu, Pereira
+   e Donelli; FD `Hugo` não precisou — o eFootball tem um `Hugo`
+   próprio, além de `Hugo Souza`, e bateu exato);
+3. nome FD completo + nome eFootball de um token só = último token do
+   FD, único naquele clube (ex.: FD `Guilherme Arana` → `Arana`, FD
+   `Giorgian de Arrascaeta` → `Arrascaeta`, FD `Lucas Paquetá` →
+   `Paquetá` — este só aparece nas divergências, abaixo).
+
+Sem correspondência única, a versão fica como está.
+
+**Clubes que NÃO puderam ser usados.** Palmeiras, Cruzeiro,
+Botafogo, Coritiba, Internacional e RB Bragantino servem snapshots
+obsoletos no efootballdb (rastreados em 16–17/11/2026, OVRs ~10 abaixo
+da escala fresca — reabrir devolve a mesma cópia em cache); o elenco
+do Remo no eFootball é fictício (nomes inventados como `Batatinha
+Delfim`), então nenhum jogador real casa. Fallback documentado para
+os obsoletos: cartas Standard jogador a jogador no pesdb.net (não
+feito nesta rodada). As páginas de time do pesmaster **não** foram
+usadas: os OVRs delas ficam ~3–4 acima da base do efootballdb para os
+mesmos jogadores (ex.: Hugo Souza 80 no pesmaster, 76 no efootballdb).
+Santos, Fluminense e Athletico-PR vieram de snippets do índice de
+busca das URLs literais do efootballdb (não de abertura fresca) —
+reverificar na próxima atualização.
+
+Resultado desta rodada (temporada 2026/27, 22.499 versões):
+
+| | Antes (calib. 3) | Depois (calib. 4) |
+|---|---|---:|
+| OVR com correspondência (FC 26 + eFootball) | 9.437 (41,9%) | **9.687 (43,1%)** |
+| — via eFootball nesta rodada | — | **250 (229 com OVR alterado, 21 iguais)** |
+| Ainda sem correspondência nenhuma | 13.062 | **12.813** |
+| Ainda FD-v0.2 (método) | 13.626 | **13.397** |
+| Pendentes com OVR ≥ 75 | 683 | **683** (nenhum era do Brasileirão — todos tinham 73) |
+| Diferença eFootball-convertido − FD: média +0,78, mediana +1, mín −11, máx +9 | | |
+
+Calibrados por clube nesta rodada: Santos 31, Fluminense 28, Flamengo
+22, Bahia 22, Athletico Paranaense 21, Vasco 20, Corinthians 20, São
+Paulo 19, Chapecoense 18, Grêmio 16, Mirassol 15, Vitória 12,
+Atlético-MG 6. Remo 0 (elenco fictício).
+
+**Corinthians 2026/27: 33 jogadores, 21 com OVR novo ou confirmado
+nesta rodada** (17 com OVR alterado via eFootball + 4 já calibrados
+via FC). Novos OVRs: Memphis Depay 81, Hugo Souza 79, Rodrigo Garro
+79, Yuri Alberto 78, Allan 77, Gabriel 77, André Carrillo 75, Breno
+Bidon 75, Gustavo Henrique 75, Matheus Bidu 75, Matheuzinho 75,
+Raniele 75, André Ramalho 74, Hugo 74, Vitinho 74, Charles 71, Felipe
+Longo 69. Seguem FD-v0.2 (12): 8 sem correspondência (Luiz Gustavo,
+Kayke, Gui Negão, Dieguinho, André, João Vitor, Iago Machado,
+Matheus), 3 com linha eFootball de OVR igual a 73 (Alex Santana,
+Fabrizio Angileri, Pedro Raul) e 1 com linha FC de OVR igual a 73
+(Kaio César — o eFootball diria 74).
+
+**Divergências FC × eFootball (21, só auditoria — o valor FC foi
+mantido, nada sobrescrito).** O eFootball cobre o jogador no clube
+atual do FD; o FC veio do fallback (outro clube). As maiores (≥5):
+Román Gómez (Bahia) FC 64 × eFootball 74, Franco Rossi (Chapecoense)
+62 × 71, Dylan Borrero (Chapecoense) 64 × 73, João Pedro
+(Corinthians) 64 × 69, Rodrigo Castillo (Fluminense) 72 × 77. As
+outras: Gabriel Pereira 74 × 77, Alan Lescano 73 × 77, Kaio César
+73 × 74, Julián Millán 73 × 75, André Luis 73 × 75, Anthony Valencia
+67 × 71, Alejandro García 68 × 71, Alan Saldivia 72 × 74, Claudio
+Spinelli 70 × 73, Lucas Paquetá 80 × 81, Facundo Colidio 76 × 77,
+Marino Hinestroza 72 × 73, Jesse Lingard 74 × 75, Zakaria Labyad
+71 × 73, Pedro Milans 70 × 71, Christian Oliva 72 × 70 (único caso em
+que o eFootball é menor). Ver `calibration_report.json`
+(`efootball_divergences`). Se o Augusto preferir o eFootball nesses
+casos, é decisão dele — o código não troca sozinho.
+
+**Quirk pré-existente, sem ação:** a linha FC de Mathias Jørgensen
+(Blackburn, FC 66 = FD 66, sem alteração) não volta a casar desde a
+calibração 3: o FC 26 tem dois Mathias Jørgensen (Zanka, 1990, CB; e
+o do Bodø/Glimt, 2000, LW), e o fallback da calibração 3 passou a
+varrer todas as posições, então o nome deixou de ser único. O OVR é
+idêntico de qualquer jeito (66), então nada foi alterado.
+
+Ainda pendente: **12.813 versões sem correspondência**, quase todas de
+ligas ausentes do FC 26/27 e do eFootball usado aqui — J-League,
+Rússia, México, etc., mais os clubes brasileiros de snapshot obsoleto
+e o Remo. Clubes mais afetados: Johor Darul Ta'zim (58), Remo (45),
+Kashiwa Reysol (41), Vissel Kobe (38), Mamelodi Sundowns (36), Al
+Ahly (33), Gamba Osaka (33), JEF United Chiba (32), Machida Zelvia
+(32), RB Bragantino (31).
 
 ## Como reproduzir
 

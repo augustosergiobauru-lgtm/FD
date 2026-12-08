@@ -38,8 +38,10 @@ def audit(root, season):
             "history_people_unlinked":"SELECT count(*) FROM history.people WHERE catalog_id IS NULL",
         }.items()}
         calibrated=count("SELECT count(*) FROM ratings.version_calibration")
+        fc_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='FC26'")
+        ef_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='eFootball'")
         return {"season":season,"integrity":integrity,"totals":totals,"season_coverage":current,"quality":quality,
-                "release_ready":False,"note":f"Integrity is not factual completeness. Performance source unverified; {calibrated} of 22,499 season ratings are FC26-calibrated (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."}
+                "release_ready":False,"note":f"Integrity is not factual completeness. Performance source unverified; {fc_cal} FC26-calibrated and {ef_cal} eFootball-calibrated of 22,499 season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."}
     finally:
         db.close()
 
