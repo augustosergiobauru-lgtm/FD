@@ -727,7 +727,7 @@ func replace_sbc_card(challenge: String, indices: Array, slot: int, replacement:
 	var average := total/11.0
 	return {"indices":proposed,"average":average,"valid":average >= SBC_RULES[challenge].minimum}
 
-const SPECIAL_PACKS = {"historical":[3000,{"historical":100}],"hero":[5000,{"historical":70,"hero":30}],"icon":[8000,{"historical":55,"hero":35,"icon":10}]}
+const SPECIAL_PACKS = {"historical":[3000,{"historical":100}],"hero":[5000,{"historical":70,"hero":30}],"icon":[8000,{"historical":55,"hero":35,"icon":10}],"epic":[12000,{"historical":35,"hero":35,"icon":25,"epic":5}]}
 
 func open_special_pack(name: String) -> Array:
 	if not SPECIAL_PACKS.has(name) or state.get("coach","") == "": return []
@@ -755,3 +755,55 @@ func open_special_pack(name: String) -> Array:
 	next.coins -= int(pack[0])
 	next.owned.append_array(drawn)
 	return drawn if persist(next) else []
+
+func collection_rarity(card: Dictionary) -> String:
+	var kind := str(card.get("kind","")).to_lower()
+	if kind in ["historical","hero","icon","epic"]: return kind
+	var rating := int(card.ovr)
+	if rating < 65: return "bronze"
+	if rating < 75: return "silver"
+	if rating < 85: return "gold"
+	return "elite"
+
+func collection_cards(rarity: String = "", search: String = "", duplicates_only: bool = false, favorites_only: bool = false) -> Array:
+	var consumed: Dictionary = state.get("consumed_cards",{})
+	var counts: Dictionary = {}
+	var favorites: Array = state.get("favorites",[])
+	for i in range(state.get("owned",[]).size()):
+		if consumed.has(str(i)): continue
+		var id = state.owned[i]
+		counts[id] = int(counts.get(id,0))+1
+	var result: Array = []
+	for i in range(state.get("owned",[]).size()):
+		if consumed.has(str(i)): continue
+		var id = state.owned[i]
+		var card: Dictionary = cards[id].duplicate(true)
+		var tier := collection_rarity(card)
+		var favorite := false
+		for saved in favorites:
+			if int(saved) == i: favorite = true
+		if rarity != "" and tier != rarity: continue
+		if search != "" and not str(card.get("name","")).to_lower().contains(search.to_lower()): continue
+		if duplicates_only and counts[id] < 2: continue
+		if favorites_only and not favorite: continue
+		card["owned_index"] = i
+		card["rarity"] = tier
+		card["first_owner"] = true
+		card["favorite"] = favorite
+		card["copies"] = counts[id]
+		card["protected"] = sbc_protected(i)
+		result.append(card)
+	result.sort_custom(func(a,b):
+		if a.ovr != b.ovr: return a.ovr > b.ovr
+		return a.owned_index < b.owned_index)
+	return result
+
+func set_favorite(index: int, enabled: bool) -> bool:
+	if index < 0 or index >= state.get("owned",[]).size() or state.get("consumed_cards",{}).has(str(index)): return false
+	var next := state.duplicate(true)
+	var favorites: Array = []
+	for old in next.get("favorites",[]):
+		if int(old) != index: favorites.append(int(old))
+	if enabled: favorites.append(index)
+	next["favorites"] = favorites
+	return persist(next)
