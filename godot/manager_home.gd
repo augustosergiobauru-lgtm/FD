@@ -75,7 +75,7 @@ func show_page(page: String):
 			tile.custom_minimum_size = Vector2(220, 76)
 			tile.pressed.connect(show_page.bind(item))
 			grid.add_child(tile)
-	elif page in ["Elenco","Coleção","Packs"]:
+	elif page in ["Elenco","Coleção","Packs","Competições","Desafio diário"]:
 		show_manager_data(page)
 	else:
 		var status = Label.new()
@@ -94,6 +94,9 @@ func show_manager_data(page: String) -> void:
 		return
 	if str(runtime.state.get("coach","")).is_empty():
 		add_text("Aguardando treinador inicial aprovado.")
+		return
+	if page == "Competições" or page == "Desafio diário":
+		show_competition(page)
 		return
 	if page == "Packs":
 		if not notice.is_empty(): add_text(notice)
@@ -122,3 +125,95 @@ func buy_pack(kind: String) -> void:
 	var drawn: Array = runtime.open_pack(kind)
 	notice = "Pack indisponível; nenhuma moeda descontada." if drawn.is_empty() else "%d cartas adicionadas à coleção." % drawn.size()
 	show_page("Packs")
+
+# A deterministic list of clubs with eleven distinct positional players.
+func eligible_clubs() -> Array:
+	var clubs: Dictionary = {}
+	for card in runtime.cards.values():
+		if runtime.is_special_card(card): continue
+		var club = card.get("club")
+		if not club is String or club.is_empty() or club == "FD_USER": continue
+		if not clubs.has(club): clubs[club] = {}
+		var roles: Dictionary = clubs[club]
+		if not roles.has(card.position): roles[card.position] = {}
+		roles[card.position][card.person_id] = true
+	var result: Array = []
+	for club in clubs:
+		var valid := true
+		for role in ["GK","DF","MF","FW"]:
+			if clubs[club].get(role,{}).size() < runtime.ROLES.count(role): valid = false
+		if valid: result.append(club)
+	result.sort()
+	return result
+
+func action(label: String, callback: Callable, disabled: bool = false) -> void:
+	var button := Button.new()
+	button.text = label
+	button.disabled = disabled
+	button.pressed.connect(callback)
+	content.add_child(button)
+
+func show_competition(page: String) -> void:
+	if not notice.is_empty(): add_text(notice)
+	if page == "Desafio diário":
+		var day := Time.get_date_string_from_system()
+		var d: Dictionary = runtime.daily_definition(day)
+		var objectives := {"win":"Vencer","score_two":"Marcar dois gols","clean_sheet":"Não sofrer gols","win_by_two":"Vencer por dois gols"}
+		add_text(day + " · " + objectives.get(d.objective,"Desafio"))
+		add_text("Prêmio: " + str(d.reward))
+		var clubs := eligible_clubs()
+		var claimed: bool = runtime.state.get("daily_claims",{}).has(day)
+		if not clubs.is_empty():
+			action("Jogar desafio" if not claimed else "Prêmio recebido",play_daily.bind(clubs[day.hash() % clubs.size()]),claimed)
+		else: add_text("Nenhum adversário disponível.")
+		return
+	if not runtime.state.has("league"):
+		var clubs := eligible_clubs()
+		action("Iniciar campeonato",start_competition.bind(clubs.slice(0,19)),clubs.size()<19)
+		return
+	var f: Dictionary = runtime.next_league_fixture()
+	if not f.is_empty(): add_text("Rodada %d · %s x %s" % [int(f.round),f.home,f.away])
+	action("Disputar próxima rodada",play_round,false)
+	action("Concluir temporada",finish_competition,not f.is_empty())
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	content.add_child(scroll)
+	var rows := VBoxContainer.new()
+	scroll.add_child(rows)
+	for t in runtime.league_table():
+		var label := Label.new()
+		label.text = "%s | J %d | P %d | SG %d" % [t.club,int(t.played),int(t.points),int(t.gd)]
+		rows.add_child(label)
+
+func start_competition(clubs: Array) -> void:
+	notice = "Campeonato iniciado." if runtime.start_season(clubs) else "Não foi possível iniciar."
+	show_page("Competições")
+
+func play_round() -> void:
+	# Recover AI fixtures after interruption, before advancing to the next user fixture.
+	for r in range(1,39):
+		var pending := false
+		var user_done := false
+		for f in runtime.state.league.fixtures:
+			if int(f.round)!=r: continue
+			if f.home=="FD_USER" or f.away=="FD_USER": user_done = f.hg>=0
+			elif f.hg<0: pending = true
+		if pending and user_done and not runtime.simulate_league_round(r):
+			notice = "Rodada pendente; tente novamente."
+			show_page("Competições")
+			return
+	var f: Dictionary = runtime.next_league_fixture()
+	var result: Dictionary = runtime.play_league_fixture()
+	notice = "Partida indisponível; confira o elenco." if result.is_empty() else "%d x %d" % [int(result.goals_for),int(result.goals_against)]
+	if not result.is_empty() and not runtime.simulate_league_round(int(f.round)): notice += " · Rodada pendente."
+	show_page("Competições")
+
+func finish_competition() -> void:
+	var result: Dictionary = runtime.finish_season()
+	notice = "Temporada incompleta." if result.is_empty() else "Temporada concluída: %dº lugar" % int(result.rank)
+	show_page("Competições")
+
+func play_daily(club: String) -> void:
+	var result: Dictionary = runtime.daily_today(club)
+	notice = "Desafio indisponível." if result.is_empty() else "%d x %d · %s" % [int(result.goals_for),int(result.goals_against),"Concluído" if result.get("completed",false) else "Tente novamente"]
+	show_page("Desafio diário")
