@@ -27,6 +27,18 @@ Calibration round 2 (same script, 2026-12-08): club aliases + fallback.
   calibrated from these sources; only players found at other clubs via
   the fallback were calibrated. See CALIBRATION.md.
 
+Calibration round 3 (same script, 2026-12-08): position-compatible
+matching. The round-2 audit found the Olise case: Michael Olise (FD
+2026/27, Bayern, FW, OVR 75) never matched FC 26 because FC lists him
+as MF (RM) with OVR 86 — the (name, broad position) index key missed
+him. Wingers and wing-backs routinely sit on the MF/FW and DF/MF
+borders, so match_idx() now tries compatible broad positions
+(DF<->MF, MF<->FW; GK only GK) when the exact position finds no unique
+club-equal match, and match_fallback() now searches all positions
+(still requiring a UNIQUE full name plus nationality and birth-year
+agreement when known). OVR comes only from FC 26; position is never
+used to invent a rating, only to find the same person.
+
 - OVR: from FC 26 (Hugging Face Kishohar/footballIQ, ea_fc26_players.csv,
   overallRating). The 8 attributes are recomputed with the existing
   ratings.estimate_target(pos, ovr) formula, and versions.method records
@@ -230,7 +242,10 @@ def build_index(rows):
 def match_idx(fd, idx):
     """Unique match on (name, broad position) + compatible club (exact,
     canon or token-subset); nationality breaks ties. Returns None unless
-    exactly one candidate survives."""
+    exactly one candidate survives. Round 3: if the exact broad position
+    finds no unique club-equal match, compatible positions are tried
+    (DF<->MF, MF<->FW; GK only GK) — FC lists wingers as MF and FD as FW
+    (e.g. Olise), so position must not block finding the same person."""
     cand=[]
     for n in fd['names']:
         cand.extend(idx.get((n,fd['pos']),[]))
@@ -244,7 +259,27 @@ def match_idx(fd, idx):
     if len(cand)>1 and fd.get('nat'):
         nat=[r for r in cand if r['nat']==fd['nat']]
         if len(nat)==1: return nat[0]
+    # Round 3: compatible positions (same club, same person, other side
+    # of a winger/wing-back border).
+    compat=COMPAT_POSITIONS.get(fd['pos'],{fd['pos']})-{fd['pos']}
+    cand2=[]
+    for n in fd['names']:
+        for p in compat:
+            cand2.extend(idx.get((n,p),[]))
+    seen2={}
+    for r in cand2:
+        seen2[r['id']]=r
+    cand2=[r for r in seen2.values() if clubs_equal(fd['club'],r['club'])]
+    if len(cand2)==1: return cand2[0]
+    if len(cand2)>1 and fd.get('nat'):
+        nat=[r for r in cand2 if r['nat']==fd['nat']]
+        if len(nat)==1: return nat[0]
     return None
+
+# Broad positions that can describe the same player on either side of a
+# positional border (wing-backs DF/MF, wingers and attacking mids MF/FW).
+# GK never crosses: a goalkeeper is never an outfield match.
+COMPAT_POSITIONS={'GK':{'GK'},'DF':{'DF','MF'},'MF':{'DF','MF','FW'},'FW':{'MF','FW'}}
 
 def match(fd, rows):
     """Backwards-compatible slow path (kept for tests/scripts that call it
@@ -258,12 +293,16 @@ def match_fallback(fd, idx):
     known and whose birth year agrees when both are known (FD birth year
     comes from the Reep base, FC26 from its birthdate). Single-token names
     are never accepted here: 'Gabriel' at two clubs is not one person.
-    Returns (row, key) or (None, None)."""
+    Returns (row, key) or (None, None). Round 3: the name lookup now
+    spans all broad positions, not just the FD one — the fallback is
+    for a player at another club, and his FC primary position may sit
+    on the other side of a border (e.g. winger MF vs FW)."""
     if len(fd['names'])==1 and len(next(iter(fd['names'])).split())<2:
         return None, None
     cand=[]
     for n in fd['names']:
-        cand.extend(idx.get((n,fd['pos']),[]))
+        for p in ('GK','DF','MF','FW'):
+            cand.extend(idx.get((n,p),[]))
     cand=list({r['id']:r for r in cand}.values())
     if len(cand)!=1: return None, None
     r=cand[0]
@@ -271,7 +310,7 @@ def match_fallback(fd, idx):
     fd_year=fd.get('birth_year')
     fc_year=r.get('birth_year')
     if fd_year and fc_year and fd_year!=fc_year: return None, None
-    key='name+position+nationality+DOB (club differs)'
+    key='name+nationality+DOB (club/position differ)'
     return r, key
 
 def main():
@@ -332,6 +371,10 @@ def main():
         fd={'names':{norm_name(name)},'club':norm_club(title),'pos':pos,'nat':normalize_code(nat) if nat else None,'birth_year':fd_year}
         m26=match_idx(fd,idx26); m27=match_idx(fd,idx27)
         mkey='name+club+position'
+        if m26 and m26['pos']!=fd['pos']:
+            # Round 3: matched on a compatible position (e.g. Olise FD FW
+            # vs FC MF). Record it so the provenance is honest.
+            mkey='name+club+compatible_position'
         if not m26:
             fb,fbkey=match_fallback(fd,idx26)
             if fb:
