@@ -75,6 +75,14 @@ func show_page(page: String):
 	heading.add_theme_font_size_override("font_size", 26)
 	heading.add_theme_color_override("font_color", GOLD)
 	content.add_child(heading)
+	if not loaded:
+		add_text("Catálogo offline ou perfil indisponível. Nenhum progresso foi alterado.")
+		return
+	if str(runtime.state.get("coach","")).is_empty():
+		add_text("Crie seu elenco inicial com um treinador provisório.")
+		if not notice.is_empty(): add_text(notice)
+		action("Iniciar Manager",start_manager)
+		return
 	if page == "Partida ao vivo":
 		show_live_panel()
 	elif page == "Início" or page == "Meu clube":
@@ -97,6 +105,14 @@ func show_page(page: String):
 		status.text = "Tela em desenvolvimento — integração offline pendente."
 		content.add_child(status)
 
+
+func start_manager() -> void:
+	if not loaded or not str(runtime.state.get("coach","")).is_empty(): return
+	if runtime.starter("Treinador provisório"):
+		notice = ""
+	else:
+		notice = "Não foi possível criar ou salvar o elenco inicial."
+	show_page("Início")
 
 func add_text(value: String) -> void:
 	var label := Label.new()
