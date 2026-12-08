@@ -69,5 +69,17 @@ func run():
 	assert(pitch.ball_point().distance_to(pitch.actor_point("0",1))>0.001)
 	pitch._process(0.2)
 	assert(pitch.animation.is_empty())
+	for kind in ["corner","free_kick","penalty"]:
+		live.minute += 1
+		live.events.append({"event":kind,"minute":live.minute,"side":0,"player_id":"1","receiver_id":"2" if kind=="corner" else "1","goal":true})
+		live.events.append({"event":"goal","minute":live.minute,"side":0,"player_id":"2" if kind=="corner" else "1","set_piece":kind})
+		pitch.update_match(live)
+		assert(pitch.animation.piece==kind)
+		assert(pitch.goal_queue.is_empty())
+		assert(pitch.animation.positions["0:1"]==pitch.ball_point())
+		pitch._process(0.6)
+		if kind=="corner": assert(pitch.ball_height()>0)
+		pitch._process(0.7)
+		assert(pitch.animation.is_empty())
 	print("Goal visualization queue, assist, pause and deduplication passed")
 	quit(0)
