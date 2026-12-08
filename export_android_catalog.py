@@ -4,12 +4,15 @@ import json
 from pathlib import Path
 from real_catalog import RealCatalog
 
-def export(ratings, history, season, output):
+def export(ratings, history, season, output, performance=None):
     catalog = RealCatalog(ratings, history)
     try:
         cards = sorted(catalog.cards(season), key=lambda c: c['id'])
         if not cards:
             raise ValueError('empty season')
+        if performance:
+            from performance_ratings import apply
+            apply(cards, season, performance)
         payload = {'schema': 1, 'season': season, 'provisional': True, 'cards': cards}
         Path(output).write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         return len(cards)
@@ -20,4 +23,5 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser()
     for name in ('ratings', 'history', 'season', 'output'):
         p.add_argument(name)
+    p.add_argument('--performance')
     print(export(**vars(p.parse_args())))
