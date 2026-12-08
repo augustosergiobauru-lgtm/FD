@@ -1,5 +1,5 @@
 extends Control
-## Event visualization: illustrative trajectories for recorded goals, not tracking data.
+## Replay of simulated shot outcomes; no external tracking data.
 var players: Array = []
 var last_goal: Dictionary = {}
 var seen_events := 0
@@ -46,6 +46,15 @@ func update_match(live) -> void:
 	frozen = live.paused and not live.finished
 	for e in live.events.slice(seen_events):
 		if e.event == "goal": goal_queue.append(e.duplicate())
+		if e.event=="shot" and e.get("outcome","") in ["save","blocked","miss"] and goal_queue.size()<8:
+			var replay: Dictionary = e.duplicate()
+			replay["contact"] = e.get("target",Vector2(0.99 if int(e.side)==0 else 0.01,0.5))
+			goal_queue.append(replay)
+		if e.event in ["save","block"] and not goal_queue.is_empty():
+			var pending: Dictionary = goal_queue.back()
+			if pending.event=="shot" and pending.minute==e.minute and int(pending.side)!=int(e.side) and not pending.has("defender_id"):
+				pending["defender_id"] = str(e.player_id)
+				pending["contact"] = actor_point(str(e.player_id),int(e.side))
 		if new_motion and e.event == "pass":
 			rolling_pass = e.get("kind","short") == "short"
 			flight_height = {"short":0.0,"long":0.09,"cross":0.14}.get(e.get("kind","short"),0.0)
@@ -69,11 +78,20 @@ func next_goal() -> void:
 	last_goal.clear()
 	while not goal_queue.is_empty():
 		var e: Dictionary = goal_queue.pop_front()
-		var from := actor_point(str(e.get("player_id","")),int(e.side))
+		var from: Vector2 = e.get("from",actor_point(str(e.get("player_id","")),int(e.side)))
 		if from.x < 0: continue
 		var helper := actor_point(str(e.get("assist_id","")),int(e.side))
 		animation = {"start":from,"assist":helper,"end":Vector2(0.99 if int(e.side)==0 else 0.01,0.5)}
-		last_goal = e
+		if e.event=="shot":
+			var contact: Vector2 = e.get("contact",animation.end)
+			if contact.x<0: contact = animation.end
+			animation["end"] = contact
+			animation["outcome"] = e.outcome
+			animation["defender_id"] = e.get("defender_id","")
+			animation["defender_side"] = 1-int(e.side)
+			animation["exit"] = contact.lerp(from,0.4) if e.outcome in ["save","blocked"] else Vector2(contact.x,0.05 if from.y<0.5 else 0.95)
+		else:
+			last_goal = e
 		progress = 0.0
 		break
 
@@ -100,6 +118,9 @@ func ball_height() -> float:
 
 func ball_point() -> Vector2:
 	if animation.is_empty(): return displayed_ball
+	if animation.has("outcome"):
+		if progress<0.65: return animation.start.lerp(animation.end,progress/0.65)
+		return animation.end.lerp(animation.exit,(progress-0.65)/0.35)
 	if animation.assist.x >= 0 and progress < 0.4:
 		return animation.assist.lerp(animation.start,progress/0.4)
 	var t := (progress-0.4)/0.6 if animation.assist.x >= 0 else progress
@@ -120,7 +141,12 @@ func _draw():
 		if p.out: continue
 		var at: Vector2 = (pitch.position+displayed_players.get(str(p.side)+":"+str(p.id),p.point)*pitch.size).round()
 		var color := Color("#68aaff") if p.side==0 else Color("#f2c45c")
-		draw_rect(Rect2(at+Vector2(-4,-5),Vector2(8,9)),color)
+		if animation.get("defender_id","")==str(p.id) and animation.get("defender_side",-1)==p.side and progress>=0.45:
+			var reach := Vector2(0,signf(animation.start.y-p.point.y)*5)
+			draw_rect(Rect2(at+reach+Vector2(-7,-3),Vector2(14,6)),color)
+			draw_rect(Rect2(at+reach+Vector2(-9,-2),Vector2(3,4)),Color("#d3a17b"))
+		else:
+			draw_rect(Rect2(at+Vector2(-4,-5),Vector2(8,9)),color)
 		draw_rect(Rect2(at+Vector2(-2,-8),Vector2(4,3)),Color("#d3a17b"))
 		draw_rect(Rect2(at+Vector2(-4,4),Vector2(3,4)),Color("#151a22"))
 		draw_rect(Rect2(at+Vector2(1,4),Vector2(3,4)),Color("#151a22"))
