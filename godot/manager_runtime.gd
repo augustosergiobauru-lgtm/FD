@@ -78,6 +78,7 @@ func starter(coach: String) -> bool:
 		var bronze: Array = []
 		var silver: Array = []
 		for card in cards.values():
+			if is_special_card(card): continue
 			if card.position != role or people.has(card.person_id):
 				continue
 			if card.ovr <= 64:
@@ -107,6 +108,12 @@ func inventory() -> Array:
 
 const PACKS = {"bronze":[400,{"bronze":90,"silver":10}], "silver":[900,{"bronze":15,"silver":75,"gold":10}], "gold":[2000,{"silver":25,"gold":70,"elite":5}]}
 
+func is_special_card(card: Dictionary) -> bool:
+	return str(card.get("kind","")).to_lower() in ["historical","hero","icon","idol","epic"]
+
+func special_card_ready(card: Dictionary) -> bool:
+	return not is_special_card(card) or (card.get("approved",false) == true and not str(card.get("facecard","")).is_empty() and card.get("facecard") != null and not str(card.get("evidence","")).is_empty() and card.get("evidence") != null)
+
 func rarity(ovr: int) -> String:
 	if ovr <= 64: return "bronze"
 	if ovr <= 74: return "silver"
@@ -125,6 +132,7 @@ func open_pack(name: String, earned: bool = false) -> Array:
 	for tier in pack[1]:
 		pools[tier] = []
 	for card in cards.values():
+		if is_special_card(card): continue
 		var tier := rarity(int(card.ovr))
 		if pools.has(tier):
 			pools[tier].append(card.id)
@@ -256,6 +264,7 @@ func play_match(match_id: String, opponent_club: String, home: bool, rain: bool 
 	for role in ROLES:
 		var best: Dictionary = {}
 		for card in cards.values():
+			if is_special_card(card): continue
 			if card.club == opponent_club and card.position == role and not seen.has(card.person_id):
 				if best.is_empty() or card.ovr > best.ovr:
 					best = card
@@ -324,11 +333,13 @@ func daily_definition(day: String) -> Dictionary:
 		options.append({"kind":"coins","coins":amount})
 	for minimum in [75,80,83,85]:
 		for card in cards.values():
+			if is_special_card(card): continue
 			if card.ovr >= minimum:
 				options.append({"kind":"player","min_ovr":minimum})
 				break
 	var available: Dictionary = {}
 	for card in cards.values():
+		if is_special_card(card): continue
 		available[rarity(int(card.ovr))] = true
 	for name in PACKS:
 		var valid := true
@@ -359,6 +370,7 @@ func _daily_attempt(day: String, opponent: String) -> Dictionary:
 		"player":
 			var pool: Array = []
 			for card in cards.values():
+				if is_special_card(card): continue
 				if card.ovr >= reward.min_ovr: pool.append(card.id)
 			if pool.is_empty(): return {}
 			drawn.append(pool[rng.randi_range(0,pool.size()-1)])
@@ -367,6 +379,7 @@ func _daily_attempt(day: String, opponent: String) -> Dictionary:
 			var pools: Dictionary = {}
 			for tier in odds: pools[tier] = []
 			for card in cards.values():
+				if is_special_card(card): continue
 				var tier := rarity(int(card.ovr))
 				if pools.has(tier): pools[tier].append(card.id)
 			for tier in pools:
@@ -430,6 +443,7 @@ func start_season(clubs: Array) -> bool:
 	var seen: Dictionary = {"FD_USER":true}
 	var counts: Dictionary = {}
 	for card in cards.values():
+		if is_special_card(card): continue
 		var club = card.get("club")
 		if club == null: continue
 		if not counts.has(club): counts[club] = {}
@@ -517,6 +531,7 @@ func simulate_league_round(round_no: int) -> bool:
 	var next := state.duplicate(true)
 	var strengths: Dictionary = {}
 	for card in cards.values():
+		if is_special_card(card): continue
 		var club = card.get("club")
 		if club == null: continue
 		if not strengths.has(club): strengths[club] = []
@@ -574,7 +589,7 @@ func draft_catalog_ready() -> bool:
 	var role_people: Dictionary = {"GK":{},"DF":{},"MF":{},"FW":{}}
 	var captain_people: Dictionary = {}
 	for card in cards.values():
-		if card.get("kind","") in ["historical","hero","icon","idol","epic"] and not card.get("approved",false): continue
+		if not special_card_ready(card): continue
 		if int(card.ovr) < 75 or not role_people.has(card.position): continue
 		role_people[card.position][card.person_id] = true
 		if int(card.ovr) >= 85: captain_people[card.person_id] = true
@@ -636,7 +651,7 @@ func draft_options() -> Array:
 		for id in pool:
 			var card: Dictionary = cards[id]
 			if people.has(card.person_id): continue
-			if card.get("kind","") in ["historical","hero","icon","idol","epic"] and not card.get("approved",false): continue
+			if not special_card_ready(card): continue
 			var ovr := int(card.ovr)
 			if ovr >= 95: bands[0].append(id)
 			elif ovr >= 90: bands[1].append(id)
@@ -726,6 +741,7 @@ func submit_sbc(challenge: String, indices: Array) -> Dictionary:
 	if total/11.0 < rule.minimum: return {}
 	var pool: Array = []
 	for card in cards.values():
+		if is_special_card(card): continue
 		if card.ovr >= rule.reward: pool.append(card.id)
 	if pool.is_empty(): return {}
 	var reward = pool[rng.randi_range(0,pool.size()-1)]
@@ -839,7 +855,7 @@ func open_special_pack(name: String) -> Array:
 	for kind in odds: pools[kind] = []
 	for card in cards.values():
 		var kind := str(card.get("kind",""))
-		if pools.has(kind) and card.get("approved",false) == true and not str(card.get("facecard","")).is_empty() and not str(card.get("evidence","")).is_empty():
+		if pools.has(kind) and special_card_ready(card):
 			pools[kind].append(card.id)
 	for kind in pools:
 		if pools[kind].is_empty(): return []
@@ -1104,6 +1120,7 @@ func begin_live_match(match_id: String, club: String, home: bool, seed_value: in
 	for role in ROLES:
 		var best: Dictionary = {}
 		for card in cards.values():
+			if is_special_card(card): continue
 			if card.club == club and card.position == role and not seen.has(card.person_id):
 				if best.is_empty() or card.ovr > best.ovr: best = card
 		if best.is_empty(): return false
@@ -1323,6 +1340,7 @@ func draft_opponent() -> Dictionary:
 	if previous.has(str(round_no)): return previous[str(round_no)].duplicate(true)
 	var clubs: Dictionary = {}
 	for card in cards.values():
+		if is_special_card(card): continue
 		var club: String = str(card.get("club",""))
 		if club == "" or club == "<null>": continue
 		if not clubs.has(club): clubs[club] = []
@@ -1370,7 +1388,7 @@ func open_earned_special() -> Array:
 	if int(state.get("unopened_packs",{}).get("special",0)) < 1: return []
 	var pool: Array = []
 	for card in cards.values():
-		if int(card.ovr) >= 85 and (card.get("kind","") not in ["historical","hero","icon","idol","epic"] or (card.get("approved",false) and not str(card.get("facecard","")).is_empty() and not str(card.get("evidence","")).is_empty())):
+		if int(card.ovr) >= 85 and special_card_ready(card):
 			pool.append(card.id)
 	if pool.is_empty(): return []
 	var id = pool[rng.randi_range(0,pool.size()-1)]
