@@ -1,0 +1,9 @@
+{
+  "coach_profiles": [
+    {"person_id":"Q577384","club_id":"Q7156","season":"2024/25","formations":["4-2-3-1","4-3-3"],"philosophy":"Construção paciente e progressão entre linhas","source":"https://learning.coachesvoice.com/cv/hansi-flick-tactics-barcelona/","status":"documented_historical"},
+    {"person_id":"Q185572","club_id":"Q9617","season":"2025/26","formations":["4-3-3","4-2-3-1"],"philosophy":"Alternância de estruturas na construção, com avanço dos meias","source":"https://learning.coachesvoice.com/cv/arsenal-tactics-mikel-arteta-2025/","status":"documented_historical"}
+  ],
+  "player_styles": [
+    {"version_id":"71ff98d668209c2884fdc8aa","person_id":"Q63384759","club_id":"Q9617","season":"2025/26","style":"maestro","level":1,"source":"https://learning.coachesvoice.com/cv/arsenal-tactics-mikel-arteta-2025/","rationale":"Análise descreve passes rompendo linhas. Especialidade FD é interpretação de jogo.","status":"editorial_candidate"}
+  ]
+}
