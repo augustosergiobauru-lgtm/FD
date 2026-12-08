@@ -157,6 +157,7 @@ func set_lineup(indices: Array) -> bool:
 		if not indices[i] is int or indices[i] < 0 or indices[i] >= state.owned.size():
 			return false
 		var card: Dictionary = cards[state.owned[indices[i]]]
+		if state.get("consumed_cards",{}).has(str(indices[i])): return false
 		if people.has(card.person_id) or (i == 0 and card.position != "GK") or (i != 0 and card.position == "GK"):
 			return false
 		people[card.person_id] = true
@@ -634,3 +635,57 @@ func submit_sbc(challenge: String, indices: Array) -> Dictionary:
 	next["sbc_claims"] = next.get("sbc_claims",{})
 	next.sbc_claims[challenge] = reward
 	return {"card":reward,"min_ovr":rule.reward} if persist(next) else {}
+
+# Preview only: never consumes cards or claims a reward.
+func quick_sbc(challenge: String, protected_indices: Array = []) -> Dictionary:
+	if not SBC_RULES.has(challenge) or state.get("sbc_claims",{}).has(challenge): return {}
+	var blocked: Dictionary = {}
+	for p in lineup(): blocked[p.owned_index] = true
+	for index in protected_indices: blocked[int(index)] = true
+	for index in state.get("favorites",[]): blocked[int(index)] = true
+	var consumed: Dictionary = state.get("consumed_cards",{})
+	var counts: Dictionary = {}
+	for i in range(state.owned.size()):
+		if consumed.has(str(i)): continue
+		var person = cards[state.owned[i]].person_id
+		counts[person] = int(counts.get(person,0))+1
+	var pool: Array = []
+	for i in range(state.owned.size()):
+		if blocked.has(i) or consumed.has(str(i)): continue
+		var card: Dictionary = cards[state.owned[i]]
+		pool.append({"index":i,"person":card.person_id,"ovr":int(card.ovr),"duplicate":counts[card.person_id]>1})
+	pool.sort_custom(func(a,b):
+		if a.duplicate != b.duplicate: return a.duplicate
+		if a.ovr != b.ovr: return a.ovr < b.ovr
+		return a.index < b.index)
+	var picked: Array = []
+	var people: Dictionary = {}
+	var total := 0
+	for p in pool:
+		if people.has(p.person): continue
+		picked.append(p)
+		people[p.person] = true
+		total += p.ovr
+		if picked.size() == 11: break
+	if picked.size() != 11: return {}
+	var target: int = SBC_RULES[challenge].minimum*11
+	while total < target:
+		var best_gain := 0
+		var slot := -1
+		var replacement: Dictionary = {}
+		for i in range(11):
+			for p in pool:
+				if people.has(p.person) and p.person != picked[i].person: continue
+				var gain: int = p.ovr-picked[i].ovr
+				if gain > best_gain:
+					best_gain = gain
+					slot = i
+					replacement = p
+		if slot < 0: return {}
+		people.erase(picked[slot].person)
+		picked[slot] = replacement
+		people[replacement.person] = true
+		total += best_gain
+	var indices: Array = []
+	for p in picked: indices.append(p.index)
+	return {"indices":indices,"average":total/11.0,"reward_minimum":SBC_RULES[challenge].reward}
