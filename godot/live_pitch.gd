@@ -7,6 +7,7 @@ var goal_queue: Array = []
 var animation: Dictionary = {}
 var progress := 0.0
 var frozen := true
+var field_ball := Vector2(-1,-1)
 
 func _ready():
 	custom_minimum_size = Vector2(300,170)
@@ -15,6 +16,7 @@ func _ready():
 
 func update_match(live) -> void:
 	players.clear()
+	field_ball = live.spatial_ball if not live.spatial_positions.is_empty() else Vector2(-1,-1)
 	for side in range(2):
 		var team: Array = live.starters if side == 0 else live.opponent
 		for role in ["GK","DF","MF","FW"]:
@@ -22,7 +24,7 @@ func update_match(live) -> void:
 			for i in range(group.size()):
 				var p: Dictionary = group[i]
 				var x: float = {"GK":0.07,"DF":0.19,"MF":0.32,"FW":0.44}[role]
-				players.append({"point":Vector2(x if side==0 else 1.0-x,float(i+1)/float(group.size()+1)),"side":side,"out":p.get("sent_off",false),"injured":p.get("injured",false),"id":p.get("id","")})
+				players.append({"point":live.spatial_positions.get(str(side)+":"+str(p.id),Vector2(x if side==0 else 1.0-x,float(i+1)/float(group.size()+1))),"side":side,"out":p.get("sent_off",false),"injured":p.get("injured",false),"id":p.get("id","")})
 	frozen = live.paused and not live.finished
 	for e in live.events.slice(seen_events):
 		if e.event == "goal": goal_queue.append(e.duplicate())
@@ -55,7 +57,7 @@ func _process(delta: float) -> void:
 	queue_redraw()
 
 func ball_point() -> Vector2:
-	if animation.is_empty(): return Vector2(-1,-1)
+	if animation.is_empty(): return field_ball
 	if animation.assist.x >= 0 and progress < 0.4:
 		return animation.assist.lerp(animation.start,progress/0.4)
 	var t := (progress-0.4)/0.6 if animation.assist.x >= 0 else progress
