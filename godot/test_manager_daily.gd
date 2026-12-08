@@ -9,12 +9,17 @@ func _initialize():
 	ok = ok and not r.play_match("league","Q101859",true).is_empty()
 	var before: Dictionary = r.state.duplicate(true)
 	var kinds: Dictionary = {}
-	for i in range(1,29):
-		var day := "2026-12-%02d"%i
+	var player_available := false
+	for card in r.cards.values():
+		if not r.is_special_card(card) and card.ovr >= 75: player_available = true
+	for i in range(90):
+		var day := Time.get_date_string_from_unix_time(1796083200+i*86400)
 		var d: Dictionary = r.daily_definition(day)
 		kinds[d.reward.kind] = true
 		ok = ok and d == r.daily_definition(day)
-	ok = ok and kinds.size() == 3
+		if kinds.size() == (3 if player_available else 2): break
+	ok = ok and kinds.has("coins") and kinds.has("pack")
+	ok = ok and kinds.has("player") == player_available
 	var result: Dictionary = {}
 	for i in range(100):
 		result = r._daily_attempt("2026-12-07","Q101859")
