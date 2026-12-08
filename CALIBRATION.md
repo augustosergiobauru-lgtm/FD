@@ -190,12 +190,17 @@ Johor Darul Ta'zim (58), Santos (49), Remo (45), Kashiwa Reysol (41),
 Vissel Kobe (38), Mamelodi Sundowns (36), Grêmio (36), Vitória (34).
 Ver `calibration_report.json` (`pending_by_club`, `corinthians`).
 
-Nota sobre Harry Kane no catálogo offline: a base FC26 dele é 89, e o
-`award_2026.json` (vitória no Ballon d'Or 2026, verificada na imprensa
-em 26/10/2026) dá +14, levando o OVR do catálogo a 99. O teste
-`test_offline_catalog.py` esperava 91 (valor da base antiga 75) e foi
-atualizado para 99 com esse comentário; o de PlayStyles foi de 9.200
-para 14.651 (14.648 calibrados + 8 curados, 5 sobrepostos).
+Nota sobre Harry Kane no catálogo offline (corrigido 08/12/2026): a base
+FC26 dele é 89, e o `award_2026.json` (vitória no Ballon d'Or 2026,
+verificada na imprensa em 26/10/2026) dava +14, levando o OVR do
+catálogo a 99 — exagero confirmado pelo Augusto. O boost foi reduzido
+para +3 (rank 1), +2 (rank 2–3) e +1 (rank 4–10), mesma escala para o
+boost de temporada anterior, e o OVR final após qualquer boost de
+premiação passou a ser capado em 94 para todos os jogadores
+(`season_metadata.py: award_prior`). Depois da correção: Kane 94,
+Haaland 94, Mbappé 94, Yamal 82, Messi 87; nenhum OVR acima de 94 no
+catálogo. O teste `test_offline_catalog.py` foi atualizado de 99/98
+para 94/94 com esse comentário.
 
 ## Como reproduzir
 

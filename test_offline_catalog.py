@@ -44,12 +44,15 @@ class OfflineCatalogTest(unittest.TestCase):
             self.assertEqual(len(cards), self.report["offline_database"]["versions"])
             self.assertEqual(db.execute("SELECT rarity,count(*) FROM versions GROUP BY rarity ORDER BY rarity").fetchall(),
                              sorted(self.report['after']['rarity_pools'].items()))
-            self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q969725'").fetchone()[0],99)
+            self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q969725'").fetchone()[0],94)
             # Harry Kane (Q969725): FC26-calibrated base 89 (was FD simulation 75)
-            # plus the Ballon d'Or 2026 rank-1 boost (+14, verified: Kane won the
-            # 2026 Ballon d'Or on 2026-10-26, ahead of Mbappe and Yamal) and the
-            # pre-existing performance boost; the sum caps at 99. See CALIBRATION.md.
-            self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q28967995'").fetchone()[0],98)
+            # plus the performance boost and the Ballon d'Or 2026 rank-1 boost
+            # (verified: Kane won the 2026 Ballon d'Or on 2026-10-26, ahead of
+            # Mbappe and Yamal). The award boost is now +3 (not +14, which was
+            # sized for the old ~75 simulation base and pushed the calibrated
+            # card to 99) and the final OVR after any award boost is capped
+            # at 94 for every player. See CALIBRATION.md.
+            self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q28967995'").fetchone()[0],94)
             self.assertEqual(len(specials), self.report['offline_database']['special_cards'])
             self.assertEqual(dict(db.execute('SELECT kind,count(*) FROM special_cards GROUP BY kind')),
                              {'historical':2,'hero':1,'icon':6})

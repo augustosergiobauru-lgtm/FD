@@ -48,18 +48,30 @@ def award_prior(cards, ratings, season, as_of=None):
         if current and current['name']!=card['name']:
             raise ValueError('award identity mismatch')
         if (rank is None and current is None) or card["confidence"]!="prior_only": continue
-        old_boost=(11 if rank==1 else 9 if rank<=3 else 7 if rank<=10 else 3) if rank else 0
+        # Award boosts were sized when the base was the FD simulation (~75):
+        # +14 on top of an FC26-calibrated base (~89) plus the performance
+        # boost pushed Kane to 99. They are now small nudges (+3/+2/+1) and
+        # the final OVR after an award boost is capped at 94 for every
+        # player, so no single award can create a 95+ card.
+        old_boost=(3 if rank==1 else 2 if rank<=3 else 1 if rank<=10 else 0) if rank else 0
         new_rank=current['rank'] if current else None
-        new_boost=(14 if new_rank==1 else 12 if new_rank<=3 else 9) if new_rank else 0
+        new_boost=(3 if new_rank==1 else 2 if new_rank<=3 else 1) if new_rank else 0
         boost=max(old_boost,new_boost)
         for key in ATTR:
             if key=="goalkeeping" and card["position"]!="GK": continue
             card["attributes"][key]=clamp(card["attributes"][key]+boost)
         card["ovr"]=overall(card["position"],[card["attributes"][a] for a in ATTR])
+        if card["ovr"]>94:
+            # Pull every attribute back by the excess so the weighted OVR
+            # lands on the 94 cap (weights sum to 100).
+            excess=card["ovr"]-94
+            for key in ATTR:
+                card["attributes"][key]=clamp(card["attributes"][key]-excess)
+            card["ovr"]=overall(card["position"],[card["attributes"][a] for a in ATTR])
         card["award_estimate"]={"prior_season":prior,"prior_rank":rank,
             "prior_source":"https://www.uefa.com/uefachampionsleague/news/029e-1eeae3a29e5c-64e217276491-1000--2025-ballon-d-or-voting-results-official-rankings/" if rank and season=='2026/27' else "OpenFootballBase-Data",
             "award_year":2026 if current else None,"award_rank":new_rank,
             "award_source":source['source'] if current else None,
-            "boost":boost,"status":"FD_simulation_estimate"}
+            "boost":boost,"ovr_cap":94,"status":"FD_simulation_estimate"}
         changed+=1
     return changed
