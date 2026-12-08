@@ -14,6 +14,7 @@ var motion_progress := 1.0
 var motion_duration := 0.4
 var flight_height := 0.0
 var rolling_pass := false
+var dribble_actor := ""
 var displayed_players: Dictionary = {}
 var start_players: Dictionary = {}
 var motion_minute := -1
@@ -32,6 +33,7 @@ func update_match(live) -> void:
 		motion_duration = 0.4 / maxf(1.0,float(live.speed))
 		flight_height = 0.0
 		rolling_pass = false
+		dribble_actor = ""
 		motion_minute = live.minute
 	players.clear()
 	field_ball = live.spatial_ball if not live.spatial_positions.is_empty() else Vector2(-1,-1)
@@ -57,6 +59,8 @@ func update_match(live) -> void:
 			if pending.event=="shot" and pending.minute==e.minute and int(pending.side)!=int(e.side) and not pending.has("defender_id"):
 				pending["defender_id"] = str(e.player_id)
 				pending["contact"] = actor_point(str(e.player_id),int(e.side))
+		if new_motion and e.event=="dribble" and e.get("success",false) and e.minute==live.minute:
+			dribble_actor = str(e.side)+":"+str(e.player_id)
 		if new_motion and e.event == "pass":
 			rolling_pass = e.get("kind","short") == "short"
 			flight_height = {"short":0.0,"long":0.09,"cross":0.14}.get(e.get("kind","short"),0.0)
@@ -140,14 +144,28 @@ func _process(delta: float) -> void:
 	for p in players:
 		var key := str(p.side)+":"+str(p.id)
 		var from: Vector2 = start_players.get(key,p.point)
-		displayed_players[key] = from.lerp(p.point,motion_progress)
+		displayed_players[key] = movement_point(key,from,p.point,motion_progress)
 	displayed_ball = ball_start.lerp(field_ball,ball_travel_fraction(motion_progress))
+	if not dribble_actor.is_empty() and displayed_players.has(dribble_actor):
+		displayed_ball = displayed_players[dribble_actor]
 	if not animation.is_empty():
 		progress += delta / (1.2 if animation.has("piece") else 0.8)
 		if progress >= 1.0: next_goal()
 	queue_redraw()
 
 # Normalized rolling friction; aerial passes use constant horizontal velocity.
+func movement_point(key: String, origin: Vector2, target: Vector2, t: float) -> Vector2:
+	var point := origin.lerp(target,t)
+	if key==dribble_actor and origin.distance_to(target)>0.001:
+		var direction := (target-origin).normalized()
+		point += Vector2(-direction.y,direction.x)*sin(PI*t)*minf(0.025,origin.distance_to(target)*0.25)
+	return point.clamp(Vector2(0,0),Vector2(1,1))
+
+func stride_offset(key: String, target: Vector2) -> float:
+	var origin: Vector2 = start_players.get(key,target)
+	if origin.distance_to(target)<0.005 or motion_progress>=1.0: return 0.0
+	return roundf(2.0*sin(TAU*motion_progress*2.0))
+
 func ball_travel_fraction(t: float) -> float:
 	t = clampf(t,0,1)
 	return t*(1.6-0.6*t) if rolling_pass else t
@@ -211,8 +229,9 @@ func _draw():
 		else:
 			draw_rect(Rect2(at+Vector2(-4,-5),Vector2(8,9)),color)
 		draw_rect(Rect2(at+Vector2(-2,-8),Vector2(4,3)),Color("#d3a17b"))
-		draw_rect(Rect2(at+Vector2(-4,4),Vector2(3,4)),Color("#151a22"))
-		draw_rect(Rect2(at+Vector2(1,4),Vector2(3,4)),Color("#151a22"))
+		var stride := stride_offset(key,p.point)
+		draw_rect(Rect2(at+Vector2(-4,4+stride),Vector2(3,4)),Color("#151a22"))
+		draw_rect(Rect2(at+Vector2(1,4-stride),Vector2(3,4)),Color("#151a22"))
 		if p.injured: draw_rect(Rect2(at+Vector2(5,-7),Vector2(3,3)),Color.RED)
 		if not last_goal.is_empty() and p.id==last_goal.get("player_id") and p.side==int(last_goal.side):
 			draw_rect(Rect2(at-Vector2(7,11),Vector2(14,22)),Color.WHITE,false,1)
