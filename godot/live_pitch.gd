@@ -93,11 +93,17 @@ func next_goal() -> void:
 			if contact.x<0: contact = animation.end
 			animation["end"] = contact
 			animation["outcome"] = e.outcome
+			animation["kind"] = e.get("kind","")
+			animation["actor_id"] = str(e.player_id)
+			animation["actor_side"] = int(e.side)
 			animation["defender_id"] = e.get("defender_id","")
 			animation["defender_side"] = 1-int(e.side)
 			animation["exit"] = contact.lerp(from,0.4) if e.outcome in ["save","blocked"] else Vector2(contact.x,0.05 if from.y<0.5 else 0.95)
 		else:
 			last_goal = e
+			animation["kind"] = e.get("kind","")
+			animation["actor_id"] = str(e.player_id)
+			animation["actor_side"] = int(e.side)
 		progress = 0.0
 		break
 
@@ -169,6 +175,14 @@ func ball_point() -> Vector2:
 	var t := (progress-0.4)/0.6 if animation.assist.x >= 0 else progress
 	return animation.start.lerp(animation.end,clampf(t,0,1))
 
+func player_lift(id: String, side: int) -> float:
+	if animation.is_empty(): return 0.0
+	if animation.get("kind","")=="header" and animation.get("actor_id","")==id and animation.get("actor_side",-1)==side:
+		return roundf(6.0*sin(PI*clampf(progress/0.65,0,1)))
+	if not last_goal.is_empty() and int(last_goal.side)==side and progress>0.8:
+		return roundf(4.0*sin(PI*(progress-0.8)/0.2))
+	return 0.0
+
 func _draw():
 	var pitch := Rect2(Vector2(8,8),size-Vector2(16,16))
 	if pitch.size.x <= 0 or pitch.size.y <= 0: return
@@ -187,6 +201,8 @@ func _draw():
 		if animation.has("positions") and animation.positions.has(key):
 			point = point.lerp(animation.positions[key],clampf(progress/0.25,0,1))
 		var at: Vector2 = (pitch.position+point*pitch.size).round()
+		var lift := player_lift(str(p.id),int(p.side))
+		at.y -= lift
 		var color := Color("#68aaff") if p.side==0 else Color("#f2c45c")
 		if animation.get("defender_id","")==str(p.id) and animation.get("defender_side",-1)==p.side and progress>=0.45:
 			var reach := Vector2(0,signf(animation.start.y-p.point.y)*5)
