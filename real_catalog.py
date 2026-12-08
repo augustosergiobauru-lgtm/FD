@@ -2,17 +2,43 @@
 import sqlite3
 from pathlib import Path
 from match import FORMATIONS, Player, Team, Tactics
+# Explicit football-nationality synonyms, not citizenship guesses.
+NATION_ALIASES = {
+    'GER':'DEU','Germany':'DEU','Allemagne':'DEU','Vlag van Duitsland':'DEU',
+    'France':'FRA','Vlag van Frankrijk':'FRA','Drapeau de la France':'FRA',
+    'Brazil':'BRA','Brésil':'BRA','Argentina':'ARG','Argentine':'ARG',
+    'España':'ESP','Espagne':'ESP','Francia':'FRA','Vlag van Spanje':'ESP',
+    'Japan':'JPN','Japon':'JPN','Vlag van Japan':'JPN',
+    'Vlag van België':'BEL','Belgique':'BEL','Belgium':'BEL',
+    'NED':'NLD','Vlag van Nederland':'NLD','Pays-Bas':'NLD',
+    'POR':'PRT','Portugal':'PRT','CHI':'CHL','Chile':'CHL',
+    'URU':'URY','Uruguay':'URY','United States':'USA','États-Unis':'USA',
+    'England':'ENG','Angleterre':'ENG','DEN':'DNK','Danemark':'DNK','Denmark':'DNK',
+    'CRO':'HRV','Croatia':'HRV','GRE':'GRC','Greece':'GRC','SUI':'CHE','Suisse':'CHE',
+    'PAR':'PRY','Paraguay':'PRY','RSA':'ZAF','KSA':'SAU','ALG':'DZA',
+    'Sénégal':'SEN','Maroc':'MAR','Morocco':'MAR','Algérie':'DZA',
+    'Perú':'PER','Peru':'PER','Colombia':'COL','Egypt':'EGY','Qatar':'QAT',
+    'Serbia':'SRB','Romania':'ROU','Norway':'NOR','Poland':'POL',
+}
+def normalize_nation(value):
+    if not value or not value.strip(): return None
+    value = value.strip()
+    return NATION_ALIASES.get(value,value)
+
 ATTR={'pace','finishing','passing','dribbling','defending','physical','mentality','goalkeeping'}
 class RealCatalog:
     def __init__(self,ratings,history):
         self.db=sqlite3.connect(Path(ratings).resolve().as_uri()+'?mode=ro',uri=True)
+        self.db.create_function('fd_nation',1,normalize_nation,deterministic=True)
         self.db.execute('ATTACH DATABASE ? AS history',(Path(history).resolve().as_uri()+'?mode=ro',))
     def cards(self,season,club=None):
         sql="""WITH membership AS (
         SELECT person_id,club_id,season,
-        min(CASE WHEN competition LIKE '%-L%' THEN competition END) league,
-        CASE WHEN count(DISTINCT nationality)=1 THEN min(nationality) END nation
-        FROM history.squads WHERE season=? GROUP BY person_id,club_id,season)
+        CASE WHEN count(DISTINCT CASE WHEN c.level IN (1,2) AND c.country NOT IN ('AFR','ASI','EUR','SAM','WLD') THEN s.competition END)=1
+             THEN min(CASE WHEN c.level IN (1,2) AND c.country NOT IN ('AFR','ASI','EUR','SAM','WLD') THEN s.competition END) END league,
+        CASE WHEN count(DISTINCT fd_nation(nationality))=1 THEN min(fd_nation(nationality)) END nation
+        FROM history.squads s JOIN history.competitions c ON c.code=s.competition
+        WHERE season=? GROUP BY person_id,club_id,season)
         SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.confidence,p.name,
         m.league,m.nation,a.attribute,a.value
         FROM versions v JOIN history.people p ON p.id=v.person_id
