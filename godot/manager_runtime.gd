@@ -615,7 +615,7 @@ func submit_sbc(challenge: String, indices: Array) -> Dictionary:
 	var total := 0.0
 	for index in indices:
 		if not index is int or index < 0 or index >= state.owned.size(): return {}
-		if used.has(index) or protected.has(index) or consumed.has(str(index)): return {}
+		if used.has(index) or protected.has(index) or consumed.has(str(index)) or sbc_protected(index): return {}
 		var card: Dictionary = cards[state.owned[index]]
 		if people.has(card.person_id): return {}
 		people[card.person_id] = true
@@ -651,7 +651,7 @@ func quick_sbc(challenge: String, protected_indices: Array = []) -> Dictionary:
 		counts[person] = int(counts.get(person,0))+1
 	var pool: Array = []
 	for i in range(state.owned.size()):
-		if blocked.has(i) or consumed.has(str(i)): continue
+		if blocked.has(i) or consumed.has(str(i)) or sbc_protected(i): continue
 		var card: Dictionary = cards[state.owned[i]]
 		pool.append({"index":i,"person":card.person_id,"ovr":int(card.ovr),"duplicate":counts[card.person_id]>1})
 	pool.sort_custom(func(a,b):
@@ -689,3 +689,40 @@ func quick_sbc(challenge: String, protected_indices: Array = []) -> Dictionary:
 	var indices: Array = []
 	for p in picked: indices.append(p.index)
 	return {"indices":indices,"average":total/11.0,"reward_minimum":SBC_RULES[challenge].reward}
+
+func sbc_protected(index: int) -> bool:
+	if index < 0 or index >= state.get("owned",[]).size(): return true
+	for favorite in state.get("favorites",[]):
+		if int(favorite) == index: return true
+	for locked in state.get("locked_cards",[]):
+		if int(locked) == index: return true
+	var card: Dictionary = cards[state.owned[index]]
+	return str(card.get("kind",card.get("rarity",""))).to_lower() in ["historical","hero","icon","idol","epic"]
+
+func set_card_lock(index: int, locked: bool) -> bool:
+	if index < 0 or index >= state.get("owned",[]).size() or state.get("consumed_cards",{}).has(str(index)): return false
+	var next := state.duplicate(true)
+	var locks: Array = []
+	for old in next.get("locked_cards",[]):
+		if int(old) != index: locks.append(int(old))
+	if locked: locks.append(index)
+	next["locked_cards"] = locks
+	return persist(next)
+
+# Preview manual replacement without spending any cards.
+func replace_sbc_card(challenge: String, indices: Array, slot: int, replacement: int) -> Dictionary:
+	if not SBC_RULES.has(challenge) or indices.size() != 11 or slot < 0 or slot >= 11: return {}
+	var proposed := indices.duplicate()
+	proposed[slot] = replacement
+	var people: Dictionary = {}
+	var starters: Dictionary = {}
+	for p in lineup(): starters[p.owned_index] = true
+	var total := 0
+	for index in proposed:
+		if not index is int or sbc_protected(index) or starters.has(index) or state.get("consumed_cards",{}).has(str(index)): return {}
+		var card: Dictionary = cards[state.owned[index]]
+		if people.has(card.person_id): return {}
+		people[card.person_id] = true
+		total += int(card.ovr)
+	var average := total/11.0
+	return {"indices":proposed,"average":average,"valid":average >= SBC_RULES[challenge].minimum}
