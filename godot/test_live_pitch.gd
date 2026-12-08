@@ -37,5 +37,19 @@ func run():
 	assert(pitch.animation.is_empty())
 	pitch.update_match(live)
 	assert(pitch.animation.is_empty())
+	var key := "0:1"
+	var original: Vector2 = pitch.displayed_players[key]
+	live.minute += 1
+	live.spatial_positions[key] = original+Vector2(0.1,0)
+	live.spatial_ball = Vector2(0.8,0.5)
+	live.events.append({"event":"pass","kind":"cross","side":0})
+	pitch.update_match(live)
+	assert(pitch.flight_height > 0)
+	pitch._process(0.2)
+	assert(pitch.displayed_players[key].distance_to(original+Vector2(0.05,0))<0.001)
+	assert(pitch.motion_progress > 0 and pitch.motion_progress < 1)
+	pitch._process(0.2)
+	assert(pitch.displayed_players[key].distance_to(live.spatial_positions[key])<0.001)
+	assert(pitch.ball_point()==live.spatial_ball)
 	print("Goal visualization queue, assist, pause and deduplication passed")
 	quit(0)
