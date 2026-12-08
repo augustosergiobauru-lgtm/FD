@@ -1046,3 +1046,39 @@ func finish_live_match() -> Dictionary:
 		live_id = ""
 		live_initial = []
 	return saved
+
+func league_match_id(f: Dictionary) -> String:
+	return "season"+str(int(state.league.get("number",1)))+":round:"+str(int(f.round))
+
+func begin_live_league(seed_value: int, rain: bool = false) -> bool:
+	var f := next_league_fixture()
+	if f.is_empty(): return false
+	var home: bool = f.home == "FD_USER"
+	return begin_live_match(league_match_id(f),f.away if home else f.home,home,seed_value,rain)
+
+func finish_live_league() -> Dictionary:
+	var f := next_league_fixture()
+	if f.is_empty(): return {}
+	var id := league_match_id(f)
+	var saved: Dictionary = state.get("matches",{}).get(id,{})
+	if saved.is_empty():
+		if live_id != id: return {}
+		saved = finish_live_match()
+	if saved.is_empty(): return {}
+	var next := state.duplicate(true)
+	var home: bool = f.home == "FD_USER"
+	for fixture in next.league.fixtures:
+		if fixture.round == f.round and fixture.home == f.home and fixture.away == f.away:
+			fixture.hg = saved.goals_for if home else saved.goals_against
+			fixture.ag = saved.goals_against if home else saved.goals_for
+			break
+	if not persist(next): return {}
+	var completed := simulate_league_round(int(f.round))
+	return {"match":saved,"round":int(f.round),"opponents_completed":completed,"table":league_table()}
+
+func resume_pending_rounds() -> bool:
+	if not state.has("league"): return false
+	for f in state.league.fixtures.duplicate(true):
+		if f.hg >= 0 and (f.home == "FD_USER" or f.away == "FD_USER"):
+			if not simulate_league_round(int(f.round)): return false
+	return true
