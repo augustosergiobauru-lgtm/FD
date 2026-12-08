@@ -686,6 +686,45 @@ restantes), Vietnã (Hanoi 27, Viettel 26), Liga MX restante ~229,
 Segunda/Primeira Liga/K League/Saudita restantes (jogadores novos ou
 de clubes B).
 
+## Calibração 8 — resolução das divergências FC × eFootball/pesdb (2026-12-08)
+
+**Resultado: 24 divergências resolvidas — 8 trocadas, 16 mantidas no FC26.**
+O total calibrado não muda (11.791/22.499, 52,4%); mudam só as fontes:
+9.645 FC26 + 314 eFootball + 295 pesdb + 719 FC25 + 818 FC27.
+Script: `resolve_divergences.py` (idempotente; só aplica se a versão
+ainda estiver com a linha FC26 e o OVR FC esperado); testes em
+`test_divergence_resolutions.py` (3 testes); decisões registradas em
+`calibration_report.json` (`divergence_resolutions`, uma por caso, com
+justificativa). Testes: 77; auditoria com integridade ok e 0 erros de
+chave estrangeira.
+
+**Regra:** todos os 24 valores FC vinham do **fallback FC26** (outro
+clube, identidade verificada por nome+nacionalidade+DOB) — nenhum era
+casamento direto no clube. O valor eFootball/pesdb é da carta base no
+clube atual do FD. A conversão da rodada 4 é sem viés em pares do
+mesmo clube (n=56, MAE 1,50); o "viés −3,19" da rodada 5 nesses mesmos
+pares é a melhora real dos jogadores ao trocar para o clube atual, não
+erro de conversão. Por isso: **diferença ≥ 4 → vale o clube atual;
+diferença ≤ 3 → fica o FC26** (dentro do ruído/viés); Asano é exceção
+(base 67 abaixo da faixa de ajuste 71–85, e o FC26 75 é nota direta da
+EA — fica o FC26).
+
+**Trocadas (8):** Anthony Valencia (Flamengo 67→71), Rodrigo Castillo
+(Fluminense 72→77), Alan Lescano (Vasco 73→77 — o FC27 Rare dá 77
+independentemente, eaId 272350), João Pedro (Corinthians 64→69),
+Román Gómez (Bahia 64→**70, fonte FC27** — o FC27 Rare o tem NO Bahia,
+clube atual, nota 70, mesmo eaId 71400 da linha FC26; a nota mais nova
+e direta da EA vence tanto o FC26 64 quanto o eFootball convertido 74),
+Franco Rossi (Chapecoense 62→71), Miki Yamane (Urawa 72→77), Dylan
+Borrero (Chapecoense 64→73).
+
+**Mantidas no FC26 (16):** Hinestroza 72 (+1), Alejandro García 68
+(+3), Asano 75 (−8, exceção acima), Kaio César 73 (+1), Gabriel Pereira
+74 (+3), Saldivia 72 (+2), Millán 73 (+2), Labyad 71 (+2), Spinelli 70
+(+3), Paquetá 80 (+1), André Luis 73 (+2), Colidio 76 (+1), Oliva 72
+(eFootball −2, menor), Lingard 74 (+1), Milans 70 (+1), e Inamura 66
+(pesdb +3, dentro do ruído).
+
 ## Como reproduzir
 
 ```sh

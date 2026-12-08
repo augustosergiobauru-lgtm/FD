@@ -10806,5 +10806,232 @@
     "median": -4,
     "min": -23,
     "max": 16
-  }
+  },
+  "divergence_resolutions": [
+    {
+      "name": "Alan Lescano",
+      "club": "CR Vasco da Gama",
+      "position": "MF",
+      "from_ovr": 73,
+      "to_ovr": 77,
+      "source": "eFootball",
+      "justification": "FC26 fallback 73 at Argentinos Jrs; eFootball base 74 at Vasco converts to 77 — and FC27 Rare independently rates him 77 at Argentinos Jrs (eaId 272350, age-verified). Two newer sources agree.",
+      "decision": "switched"
+    },
+    {
+      "name": "Alan Saldivia",
+      "club": "CR Vasco da Gama",
+      "from_ovr": 72,
+      "to_ovr": 72,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +2: within noise; FC stays."
+    },
+    {
+      "name": "Alejandro García",
+      "club": "Club Athletico Paranaense",
+      "from_ovr": 68,
+      "to_ovr": 68,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +3: exactly the ~3 cross-context bias; FC stays."
+    },
+    {
+      "name": "André Luis",
+      "club": "Mirassol Futebol Clube",
+      "from_ovr": 73,
+      "to_ovr": 73,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +2: within noise; FC stays."
+    },
+    {
+      "name": "Anthony Valencia",
+      "club": "CR Flamengo",
+      "position": "FW",
+      "from_ovr": 67,
+      "to_ovr": 71,
+      "source": "eFootball",
+      "justification": "FC26 fallback 67 at Royal Antwerp (2024-25); eFootball base 70 at Flamengo (current club) converts to 71, gap +4 above the ~3 bias.",
+      "decision": "switched"
+    },
+    {
+      "name": "Christian Oliva",
+      "club": "Santos FC",
+      "from_ovr": 72,
+      "to_ovr": 72,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "eFootball is LOWER (-2); FC stays."
+    },
+    {
+      "name": "Claudio Spinelli",
+      "club": "CR Vasco da Gama",
+      "from_ovr": 70,
+      "to_ovr": 70,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +3: exactly the ~3 cross-context bias; FC stays."
+    },
+    {
+      "name": "Dylan Borrero",
+      "club": "Associação Chapecoense de Futebol",
+      "position": "FW",
+      "from_ovr": 64,
+      "to_ovr": 73,
+      "source": "eFootball",
+      "justification": "FC26 fallback 64 at América de Cali; eFootball base 71 at Chapecoense (current club) converts to 73, gap +9, base inside the fit range.",
+      "decision": "switched"
+    },
+    {
+      "name": "Facundo Colidio",
+      "club": "CR Vasco da Gama",
+      "from_ovr": 76,
+      "to_ovr": 76,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +1: within noise; FC stays."
+    },
+    {
+      "name": "Franco Rossi",
+      "club": "Associação Chapecoense de Futebol",
+      "position": "FW",
+      "from_ovr": 62,
+      "to_ovr": 71,
+      "source": "eFootball",
+      "justification": "FC26 fallback 62 at Cerro Largo (small club, 2024); eFootball base 70 at Chapecoense (current club) converts to 71, gap +9.",
+      "decision": "switched"
+    },
+    {
+      "name": "Gabriel Pereira",
+      "club": "CR Vasco da Gama",
+      "from_ovr": 74,
+      "to_ovr": 74,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +3: exactly the ~3 cross-context bias; FC (Copenhagen) stays."
+    },
+    {
+      "name": "Hayato Inamura",
+      "club": "FC Tokyo",
+      "from_ovr": 66,
+      "to_ovr": 66,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "pesdb gap +3: within noise; FC26 fallback 66 (Celtic) stays."
+    },
+    {
+      "name": "Jesse Lingard",
+      "club": "SC Corinthians Paulista",
+      "from_ovr": 74,
+      "to_ovr": 74,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +1: within noise; FC stays."
+    },
+    {
+      "name": "João Pedro",
+      "club": "SC Corinthians Paulista",
+      "position": "DF",
+      "from_ovr": 64,
+      "to_ovr": 69,
+      "source": "eFootball",
+      "justification": "FC26 fallback 64 at Radomiak Radom; eFootball base 68 at Corinthians (current club) converts to 69, gap +5. Base 68 is just below the fit range, but rounds 4-5 already apply the conversion there.",
+      "decision": "switched"
+    },
+    {
+      "name": "Julián Millán",
+      "club": "Fluminense FC",
+      "from_ovr": 73,
+      "to_ovr": 73,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +2: within noise; FC stays."
+    },
+    {
+      "name": "Kaio César",
+      "club": "SC Corinthians Paulista",
+      "from_ovr": 73,
+      "to_ovr": 73,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +1: within noise; FC stays."
+    },
+    {
+      "name": "Lucas Paquetá",
+      "club": "CR Flamengo",
+      "from_ovr": 80,
+      "to_ovr": 80,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +1: within noise; FC (West Ham) stays."
+    },
+    {
+      "name": "Marino Hinestroza",
+      "club": "CR Vasco da Gama",
+      "from_ovr": 72,
+      "to_ovr": 72,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +1: within noise; FC (primary source) stays."
+    },
+    {
+      "name": "Miki Yamane",
+      "club": "Urawa Red Diamonds",
+      "position": "DF",
+      "from_ovr": 72,
+      "to_ovr": 77,
+      "source": "eFootball",
+      "justification": "FC26 fallback 72 at LA Galaxy; eFootball base 74 at Urawa (current club) converts to 77, gap +5, base inside the fit range.",
+      "decision": "switched"
+    },
+    {
+      "name": "Pedro Milans",
+      "club": "SC Corinthians Paulista",
+      "from_ovr": 70,
+      "to_ovr": 70,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +1: within noise; FC stays."
+    },
+    {
+      "name": "Rodrigo Castillo",
+      "club": "Fluminense FC",
+      "position": "FW",
+      "from_ovr": 72,
+      "to_ovr": 77,
+      "source": "eFootball",
+      "justification": "FC26 fallback 72 at Lanús; eFootball base 74 at Fluminense (current club) converts to 77, gap +5, base inside the fit range 71-85.",
+      "decision": "switched"
+    },
+    {
+      "name": "Román Gómez",
+      "club": "Esporte Clube Bahia",
+      "position": "DF",
+      "from_ovr": 64,
+      "to_ovr": 70,
+      "source": "FC27",
+      "justification": "FC26 fallback 64 at Estudiantes; eFootball converts to 74 — but FC27 Rare has him AT Bahia (current club), OVR 70, age-verified, same EA id 71400. Newest direct EA rating at the current club wins over both.",
+      "decision": "switched"
+    },
+    {
+      "name": "Takuma Asano",
+      "club": "Sanfrecce Hiroshima",
+      "from_ovr": 75,
+      "to_ovr": 75,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "eFootball base 67 is below the conversion fit range (71-85) and FC26 75 is a direct EA rating at Mallorca; FC stays."
+    },
+    {
+      "name": "Zakaria Labyad",
+      "club": "SC Corinthians Paulista",
+      "from_ovr": 71,
+      "to_ovr": 71,
+      "source": "FC26",
+      "decision": "kept FC26",
+      "justification": "Gap +2: within noise; FC stays."
+    }
+  ],
+  "divergence_resolutions_applied": 8
 }
