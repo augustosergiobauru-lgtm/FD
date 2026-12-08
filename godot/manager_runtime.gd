@@ -591,9 +591,13 @@ func draft_options() -> Array:
 	if not d.offers.is_empty(): return d.offers.duplicate()
 	var people: Dictionary = {}
 	for id in d.picked: people[cards[id].person_id] = true
+	if d.has("captain"): people[cards[d.captain].person_id] = true
+	var captain_pending: bool = d.picked.is_empty() and not d.has("captain")
+	var slot: int = d.picked.size()
+	if d.has("captain") and slot >= int(d.captain_slot): slot += 1
 	var pool: Array = []
 	for card in cards.values():
-		if card.position == roles[d.picked.size()] and not people.has(card.person_id):
+		if (card.position in roles.slice(0,11) and int(card.ovr) >= 85 if captain_pending else card.position == roles[slot]) and not people.has(card.person_id):
 			pool.append(card.id)
 	var offers: Array = []
 	while not pool.is_empty() and offers.size() < 5:
@@ -630,7 +634,13 @@ func draft_options() -> Array:
 func draft_pick(id: String) -> bool:
 	if not state.has("draft") or not state.draft.offers.has(id): return false
 	var next := state.duplicate(true)
-	next.draft.picked.append(id)
+	if next.draft.picked.is_empty() and not next.draft.has("captain"):
+		next.draft["captain"] = id
+		next.draft["captain_slot"] = FORMATION_ROLES[next.draft.formation].find(cards[id].position)
+	else:
+		next.draft.picked.append(id)
+		if next.draft.picked.size() == 22 and next.draft.has("captain"):
+			next.draft.picked.insert(int(next.draft.captain_slot),next.draft.captain)
 	next.draft.offers = []
 	return persist(next)
 
