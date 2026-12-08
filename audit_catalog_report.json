@@ -1,0 +1,50 @@
+{
+  "season": "2026/27",
+  "integrity": {
+    "base": {
+      "check": "ok",
+      "foreign_key_errors": 0
+    },
+    "history": {
+      "check": "ok",
+      "foreign_key_errors": 0
+    },
+    "ratings": {
+      "check": "ok",
+      "foreign_key_errors": 0
+    },
+    "performance": {
+      "check": "ok",
+      "foreign_key_errors": 0
+    }
+  },
+  "totals": {
+    "player_identities": 401061,
+    "coach_identities": 43646,
+    "stadiums": 258,
+    "clubs": 3476,
+    "leagues": 480,
+    "season_versions": 271615,
+    "attributes": 2172920,
+    "coach_profiles": 4387,
+    "facecard_queue": 271615
+  },
+  "season_coverage": {
+    "cards": 22499,
+    "distinct_players": 22139,
+    "performance_rows_unverified": 5356,
+    "award_supported": 0,
+    "approved_playstyle_links": 0,
+    "missing_nationality": 580
+  },
+  "quality": {
+    "orphan_person_versions": 0,
+    "orphan_club_versions": 0,
+    "versions_without_eight_attributes": 0,
+    "coach_profiles_with_formation": 0,
+    "facecard_paths_present": 0,
+    "history_people_unlinked": 1247
+  },
+  "release_ready": false,
+  "note": "Integrity is not factual completeness. Performance source unverified; ratings provisional; facecards deferred."
+}
