@@ -15,6 +15,8 @@ var live_mode := ""
 var live_clock := 0.0
 var live_score: Label
 var live_feed: Label
+var live_tactical: Button
+var live_finish: Button
 var sbc_challenge := ""
 var sbc_preview: Dictionary = {}
 
@@ -415,7 +417,10 @@ func show_live_panel() -> void:
 		controls.add_child(button)
 	live_feed = Label.new()
 	content.add_child(live_feed)
+	action("Tática / Substituições",open_live_tactics)
+	live_tactical = content.get_child(content.get_child_count()-1)
 	action("Concluir partida",finish_live_ui)
+	live_finish = content.get_child(content.get_child_count()-1)
 	refresh_live()
 
 func toggle_live() -> void:
@@ -441,6 +446,8 @@ func _process(delta: float) -> void:
 func refresh_live() -> void:
 	var live = current_live()
 	if live == null: return
+	live_tactical.disabled = not live.paused or live.finished
+	live_finish.disabled = not live.finished
 	live_score.text = "%d'  |  %d x %d  |  %s" % [live.minute,live.score[0],live.score[1],"Fim" if live.finished else ("Pausa" if live.paused else "%dx" % live.speed)]
 	var lines: Array[String] = []
 	for e in live.events.slice(maxi(0,live.events.size()-5)):
@@ -461,3 +468,73 @@ func finish_live_ui() -> void:
 	live_mode = ""
 	live_clock = 0.0
 	show_page(destination)
+
+func open_live_tactics() -> void:
+	var live = current_live()
+	if live == null or not live.paused or live.finished: return
+	var dialog := AcceptDialog.new()
+	dialog.title = "Tática e substituições"
+	dialog.ok_button_text = "Voltar"
+	add_child(dialog)
+	var rows := VBoxContainer.new()
+	dialog.add_child(rows)
+	for key in ["pressing","tempo","mentality"]:
+		var row := HBoxContainer.new()
+		rows.add_child(row)
+		var label := Label.new()
+		label.text = {"pressing":"Pressão","tempo":"Ritmo","mentality":"Mentalidade"}[key]
+		label.custom_minimum_size.x = 100
+		row.add_child(label)
+		var slider := HSlider.new()
+		slider.min_value = 0
+		slider.max_value = 100
+		slider.step = 5
+		slider.custom_minimum_size.x = 190
+		slider.value = live.tactics.get(key,50)
+		slider.value_changed.connect(func(value): apply_live_tactic(key,int(value)))
+		row.add_child(slider)
+	var starter := OptionButton.new()
+	var reserve := OptionButton.new()
+	rows.add_child(starter)
+	rows.add_child(reserve)
+	var status := Label.new()
+	rows.add_child(status)
+	var swap := Button.new()
+	swap.text = "Substituir"
+	rows.add_child(swap)
+	var refill := func():
+		starter.clear()
+		reserve.clear()
+		for i in range(live.starters.size()):
+			var p: Dictionary = live.starters[i]
+			starter.add_item("%s · %s" % [p.position,p.get("name",p.id)],i)
+		for p in live.bench:
+			if not live.used.has(int(p.owned_index)) and not p.get("injured",false):
+				reserve.add_item("%s · %s" % [p.position,p.get("name",p.id)],int(p.owned_index))
+		swap.disabled = reserve.item_count == 0 or live.substitutions >= 5
+		status.text = "Substituições: %d/5" % live.substitutions
+	refill.call()
+	swap.pressed.connect(func():
+		if starter.selected < 0 or reserve.selected < 0: return
+		if apply_live_substitution(starter.get_selected_id(),reserve.get_selected_id()): refill.call()
+		else: status.text = "Substituição inválida."
+	)
+	dialog.confirmed.connect(dialog.queue_free)
+	dialog.canceled.connect(dialog.queue_free)
+	dialog.popup_centered()
+
+func apply_live_tactic(key: String, value: int) -> bool:
+	var live = current_live()
+	if live == null: return false
+	var changes := {}
+	changes[key] = value
+	var ok: bool = live.change_tactics(changes)
+	refresh_live()
+	return ok
+
+func apply_live_substitution(slot: int, index: int) -> bool:
+	var live = current_live()
+	if live == null: return false
+	var ok: bool = live.substitute(slot,index)
+	refresh_live()
+	return ok
