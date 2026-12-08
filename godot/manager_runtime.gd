@@ -205,7 +205,7 @@ func bonding() -> float:
 	return total/55.0
 
 # Internal settlement for completed matches. Do not expose as a user action.
-func settle_match(match_id: String, goals_for: int, goals_against: int, home: bool, conditions: Dictionary = {}, events: Array = []) -> Dictionary:
+func settle_match(match_id: String, goals_for: int, goals_against: int, home: bool, conditions: Dictionary = {}, events: Array = [], participants: Array = []) -> Dictionary:
 	var players := lineup()
 	if match_id.is_empty() or goals_for < 0 or goals_against < 0 or players.size() != 11:
 		return {}
@@ -225,9 +225,10 @@ func settle_match(match_id: String, goals_for: int, goals_against: int, home: bo
 	next["matches"] = existing.duplicate(true)
 	next.matches[match_id] = result
 	next["pair_games"] = next.get("pair_games",{})
-	for i in range(11):
-		for j in range(i+1,11):
-			var key := pair_key(players[i].owned_index,players[j].owned_index)
+	var played: Array = participants if not participants.is_empty() else players.map(func(p): return int(p.owned_index))
+	for i in range(played.size()):
+		for j in range(i+1,played.size()):
+			var key := pair_key(int(played[i]),int(played[j]))
 			next.pair_games[key] = mini(30,int(next.pair_games.get(key,0))+1)
 	next["occupancy"] = clampf(occupancy + float({"win":0.06,"draw":0.01,"loss":-0.05}[outcome]),0.15,1.0)
 	return result if persist(next) else {}
@@ -990,3 +991,58 @@ func match_team_sheet() -> Dictionary:
 		var index := int(state.match_roles[role])
 		if role in MATCH_ROLES and active.has(index): roles[role] = index
 	return {"starters":starters,"bench":substitutes,"roles":roles,"formation":state.get("formation","4-4-2"),"tactics":state.get("tactical_instructions",{}).duplicate(true)}
+
+var live_session = null
+var live_id: String = ""
+var live_home: bool = true
+var live_initial: Array = []
+
+func begin_live_match(match_id: String, club: String, home: bool, seed_value: int, rain: bool = false) -> bool:
+	if live_session != null or match_id.is_empty() or state.get("matches",{}).has(match_id): return false
+	var sheet := match_team_sheet()
+	if sheet.is_empty(): return false
+	var conditions: Dictionary = state.get("conditions",{})
+	for p in sheet.starters + sheet.bench:
+		var condition: Dictionary = conditions.get(str(p.owned_index),{"energy":100,"injured":false})
+		p["energy"] = condition.energy
+		p["injured"] = condition.injured
+	for p in sheet.starters:
+		if p.injured: return false
+	var rival: Array = []
+	var seen: Dictionary = {}
+	for role in ROLES:
+		var best: Dictionary = {}
+		for card in cards.values():
+			if card.club == club and card.position == role and not seen.has(card.person_id):
+				if best.is_empty() or card.ovr > best.ovr: best = card
+		if best.is_empty(): return false
+		seen[best.person_id] = true
+		rival.append(best)
+	var controller = preload("res://live_controls.gd").new()
+	if not controller.setup(sheet) or not controller.configure_opponent(rival,seed_value,home,rain): return false
+	live_session = controller
+	live_id = match_id
+	live_home = home
+	live_initial = sheet.starters.map(func(p): return int(p.owned_index))
+	return true
+
+func finish_live_match() -> Dictionary:
+	if live_session == null: return {}
+	var result: Dictionary = live_session.result()
+	if result.is_empty(): return {}
+	var conditions: Dictionary = state.get("conditions",{}).duplicate(true)
+	var participants := live_initial.duplicate()
+	for p in result.players:
+		var index := int(p.owned_index)
+		if not participants.has(index): participants.append(index)
+		conditions[str(index)] = {"energy":float(p.get("energy",100)),"injured":bool(p.get("injured",false))}
+	for event in result.events:
+		if event.event == "substitution":
+			var index := int(event["in"])
+			if not participants.has(index): participants.append(index)
+	var saved := settle_match(live_id,int(result.goals_for),int(result.goals_against),live_home,conditions,result.events,participants)
+	if not saved.is_empty():
+		live_session = null
+		live_id = ""
+		live_initial = []
+	return saved
