@@ -11,6 +11,10 @@ var runtime = preload("res://manager_runtime.gd").new()
 @export var save_path := "user://manager.json"
 var loaded := false
 var notice := ""
+var live_mode := ""
+var live_clock := 0.0
+var live_score: Label
+var live_feed: Label
 var sbc_challenge := ""
 var sbc_preview: Dictionary = {}
 
@@ -57,6 +61,7 @@ func _ready():
 	show_page("Início")
 
 func show_page(page: String):
+	if not live_mode.is_empty() and page != "Partida ao vivo": return
 	if page != "SBC": sbc_preview.clear()
 	balance.text = "Moedas: %d" % int(runtime.state.get("coins",0)) if loaded else "Moedas: —"
 	for child in content.get_children():
@@ -67,7 +72,9 @@ func show_page(page: String):
 	heading.add_theme_font_size_override("font_size", 26)
 	heading.add_theme_color_override("font_color", GOLD)
 	content.add_child(heading)
-	if page == "Início" or page == "Meu clube":
+	if page == "Partida ao vivo":
+		show_live_panel()
+	elif page == "Início" or page == "Meu clube":
 		var grid = GridContainer.new()
 		grid.columns = 2
 		content.add_child(grid)
@@ -187,7 +194,8 @@ func show_competition(page: String) -> void:
 		return
 	var f: Dictionary = runtime.next_league_fixture()
 	if not f.is_empty(): add_text("Rodada %d · %s x %s" % [int(f.round),f.home,f.away])
-	action("Disputar próxima rodada",play_round,false)
+	action("Assistir próxima rodada",start_live_league,f.is_empty())
+	action("Disputar próxima rodada",play_round,f.is_empty())
 	action("Concluir temporada",finish_competition,not f.is_empty())
 	var scroll := ScrollContainer.new()
 	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -279,6 +287,7 @@ func show_draft() -> void:
 		for id in coaches: action(str(runtime.asset_catalog[id].get("name",id)),draft_coach.bind(id))
 	else:
 		add_text("Vitórias: %d/4 · Química %d/33" % [int(d.wins),int(runtime.draft_chemistry_preview().get("total",0))])
+		action("Assistir próxima partida",start_live_draft)
 		action("Simular próxima partida",draft_play)
 
 func enter_draft(token: bool) -> void:
@@ -359,3 +368,96 @@ func confirm_sbc() -> void:
 	sbc_preview.clear()
 	notice = "Troca recusada; cartas preservadas." if reward.is_empty() else "Recompensa: "+card_label(reward.card)
 	show_page("SBC")
+
+func current_live():
+	return runtime.draft_live if live_mode == "Draft" else runtime.live_session
+
+func start_live_draft() -> void:
+	if runtime.begin_draft_match() == null:
+		notice = "Partida indisponível."
+		show_page("Draft")
+		return
+	live_mode = "Draft"
+	show_page("Partida ao vivo")
+
+func start_live_league() -> void:
+	if not runtime.resume_pending_rounds():
+		notice = "Rodada pendente."
+		show_page("Competições")
+		return
+	var f: Dictionary = runtime.next_league_fixture()
+	if not f.is_empty() and runtime.state.get("matches",{}).has(runtime.league_match_id(f)):
+		var recovered: Dictionary = runtime.finish_live_league()
+		notice = "Rodada recuperada." if not recovered.is_empty() else "Rodada pendente."
+		show_page("Competições")
+		return
+	if not runtime.begin_live_league(runtime.rng.randi()):
+		notice = "Partida indisponível; confira o elenco."
+		show_page("Competições")
+		return
+	live_mode = "Competições"
+	show_page("Partida ao vivo")
+
+func show_live_panel() -> void:
+	live_score = Label.new()
+	live_score.add_theme_font_size_override("font_size",32)
+	content.add_child(live_score)
+	var controls := HBoxContainer.new()
+	content.add_child(controls)
+	var toggle := Button.new()
+	toggle.text = "Play / Pausa"
+	toggle.pressed.connect(toggle_live)
+	controls.add_child(toggle)
+	for speed in [1,2,4,8]:
+		var button := Button.new()
+		button.text = "%dx" % speed
+		button.pressed.connect(set_live_speed.bind(speed))
+		controls.add_child(button)
+	live_feed = Label.new()
+	content.add_child(live_feed)
+	action("Concluir partida",finish_live_ui)
+	refresh_live()
+
+func toggle_live() -> void:
+	var live = current_live()
+	if live != null: live.set_paused(not live.paused)
+	refresh_live()
+
+func set_live_speed(speed: int) -> void:
+	var live = current_live()
+	if live != null: live.set_speed(speed)
+	refresh_live()
+
+func _process(delta: float) -> void:
+	if live_mode.is_empty(): return
+	var live = current_live()
+	if live == null or live.paused: return
+	live_clock += delta
+	if live_clock >= 0.5:
+		live_clock = 0.0
+		live.tick()
+		refresh_live()
+
+func refresh_live() -> void:
+	var live = current_live()
+	if live == null: return
+	live_score.text = "%d'  |  %d x %d  |  %s" % [live.minute,live.score[0],live.score[1],"Fim" if live.finished else ("Pausa" if live.paused else "%dx" % live.speed)]
+	var lines: Array[String] = []
+	for e in live.events.slice(maxi(0,live.events.size()-5)):
+		var card: Dictionary = runtime.cards.get(e.get("player_id",""),{})
+		lines.append("%d' · %s · %s" % [int(e.minute),str(e.event),card.get("name",e.get("player_id",""))])
+	live_feed.text = "\n".join(lines)
+
+func finish_live_ui() -> void:
+	var live = current_live()
+	if live == null or not live.finished: return
+	var destination := live_mode
+	var result: Dictionary = runtime.finish_draft_match() if destination == "Draft" else runtime.finish_live_league()
+	if result.is_empty():
+		live_feed.text = "Falha ao salvar; tente novamente."
+		return
+	var score: Dictionary = result if destination == "Draft" else result.match
+	notice = "%d x %d" % [int(score.goals_for),int(score.goals_against)]
+	live_mode = ""
+	live_clock = 0.0
+	show_page(destination)
