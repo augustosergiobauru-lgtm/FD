@@ -648,7 +648,7 @@ func draft_pick(id: String) -> bool:
 func settle_draft_round(round_no: int, won: bool) -> bool:
 	if not state.has("draft"): return false
 	var d: Dictionary = state.draft
-	if d.finished or d.picked.size() != 23 or round_no != int(d.wins)+1: return false
+	if d.finished or d.picked.size() != 23 or not d.has("coach") or round_no != int(d.wins)+1: return false
 	var next := state.duplicate(true)
 	if won: next.draft.wins = int(d.wins)+1
 	next.draft.finished = not won or next.draft.wins == 4
@@ -1192,3 +1192,31 @@ func season_player_stats(number: int) -> Array:
 		if a.goals != b.goals: return a.goals > b.goals
 		return a.owned_index < b.owned_index)
 	return rows
+
+func draft_coach_options() -> Array:
+	if not state.has("draft"): return []
+	var d: Dictionary = state.draft
+	if d.picked.size() != 23 or d.has("coach") or d.finished: return []
+	if d.has("coach_options"): return d.coach_options.duplicate()
+	var pool: Array = []
+	for item in asset_catalog.values():
+		if item.kind == "coach" and item.get("approved",false) and item.formation == d.formation:
+			pool.append(item.id)
+	if pool.size() < 5: return []
+	var offers: Array = []
+	while offers.size() < 5:
+		offers.append(pool.pop_at(rng.randi_range(0,pool.size()-1)))
+	var next := state.duplicate(true)
+	next.draft["coach_options"] = offers
+	return offers if persist(next) else []
+
+func draft_choose_coach(id: String) -> bool:
+	if not state.has("draft") or not asset_catalog.has(id): return false
+	var d: Dictionary = state.draft
+	if d.picked.size() != 23 or d.has("coach") or d.finished or not d.get("coach_options",[]).has(id): return false
+	var item: Dictionary = asset_catalog[id]
+	if item.kind != "coach" or not item.get("approved",false) or item.formation != d.formation: return false
+	var next := state.duplicate(true)
+	next.draft["coach"] = id
+	next.draft["tactics"] = item.tactics.duplicate(true)
+	return persist(next)
