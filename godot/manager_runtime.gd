@@ -807,3 +807,68 @@ func set_favorite(index: int, enabled: bool) -> bool:
 	if enabled: favorites.append(index)
 	next["favorites"] = favorites
 	return persist(next)
+
+const ASSET_PRICES = {"coach":1200,"stadium":1500,"kit":600}
+var asset_catalog: Dictionary = {}
+
+func load_asset_catalog(path: String) -> bool:
+	var file := FileAccess.open(path,FileAccess.READ)
+	if file == null: return false
+	var data = JSON.parse_string(file.get_as_text())
+	if not data is Array: return false
+	var validated: Dictionary = {}
+	for item in data:
+		if not item is Dictionary: return false
+		var kind := str(item.get("kind",""))
+		var id := str(item.get("id",""))
+		if not ASSET_PRICES.has(kind) or id.is_empty() or validated.has(id): return false
+		if item.get("approved",false) != true: continue
+		if str(item.get("reference","")).is_empty() or str(item.get("art","")).is_empty() or str(item.get("license","")).is_empty(): return false
+		if kind == "coach" and (str(item.get("formation","")).is_empty() or not item.get("tactics") is Dictionary): return false
+		if kind == "stadium" and int(item.get("capacity",0)) <= 0: return false
+		if kind == "kit" and str(item.get("variant","")) not in ["home","away","third","gk"]: return false
+		validated[id] = item
+	asset_catalog = validated
+	return true
+
+func open_asset_pack(kind: String) -> Dictionary:
+	if not ASSET_PRICES.has(kind) or state.get("coach","") == "" or state.coins < ASSET_PRICES[kind]: return {}
+	var owned: Array = state.get("owned_assets",[])
+	var pool: Array = []
+	for item in asset_catalog.values():
+		if item.kind == kind and not owned.has(item.id): pool.append(item)
+	if pool.is_empty(): return {}
+	var item: Dictionary = pool[rng.randi_range(0,pool.size()-1)]
+	var next := state.duplicate(true)
+	next["owned_assets"] = owned.duplicate()
+	next.owned_assets.append(item.id)
+	next.coins -= ASSET_PRICES[kind]
+	return item.duplicate(true) if persist(next) else {}
+
+func equip_asset(id: String, slot: String) -> bool:
+	if not asset_catalog.has(id) or not state.get("owned_assets",[]).has(id): return false
+	var item: Dictionary = asset_catalog[id]
+	if item.kind == "coach":
+		# Other formations require the dynamic lineup engine.
+		if slot != "coach" or item.formation != "4-4-2": return false
+	elif item.kind == "stadium":
+		if slot != "stadium": return false
+	elif item.kind == "kit":
+		if slot not in ["home","away","gk"]: return false
+		if (slot == "gk") != (item.variant == "gk"): return false
+	else: return false
+	var next := state.duplicate(true)
+	next["equipped_assets"] = next.get("equipped_assets",{})
+	for other in next.equipped_assets:
+		if other != slot and next.equipped_assets[other] == id: return false
+	next.equipped_assets[slot] = id
+	if slot == "coach": next.coach = id
+	return persist(next)
+
+func venue_info() -> Dictionary:
+	var id: String = state.get("equipped_assets",{}).get("stadium","")
+	if not asset_catalog.has(id): return {}
+	var item: Dictionary = asset_catalog[id].duplicate(true)
+	item["occupancy"] = float(state.get("occupancy",0.5))
+	item["fans"] = int(round(item.capacity*item.occupancy))
+	return item
