@@ -226,6 +226,7 @@ func settle_match(match_id: String, goals_for: int, goals_against: int, home: bo
 	next.matches[match_id] = result
 	next["pair_games"] = next.get("pair_games",{})
 	var played: Array = participants if not participants.is_empty() else players.map(func(p): return int(p.owned_index))
+	result["participants"] = played.duplicate()
 	for i in range(played.size()):
 		for j in range(i+1,played.size()):
 			var key := pair_key(int(played[i]),int(played[j]))
@@ -1115,3 +1116,29 @@ func update_round_conditions(id: String) -> bool:
 	next["round_condition_claims"] = next.get("round_condition_claims",{})
 	next.round_condition_claims[id] = true
 	return persist(next)
+
+func season_player_stats(number: int) -> Array:
+	var stats: Dictionary = {}
+	var prefix := "season"+str(number)+":round:"
+	for id in state.get("matches",{}):
+		if not str(id).begins_with(prefix): continue
+		var m: Dictionary = state.matches[id]
+		for raw in m.get("participants",[]):
+			var index := int(raw)
+			if index < 0 or index >= state.owned.size(): continue
+			if not stats.has(index):
+				var card: Dictionary = cards[state.owned[index]]
+				stats[index] = {"owned_index":index,"name":card.get("name",""),"card_id":card.id,"games":0,"goals":0,"yellow":0,"red":0}
+			stats[index].games += 1
+		for e in m.get("events",[]):
+			if int(e.get("side",-1)) != 0: continue
+			var index := int(e.get("owned_index",-1))
+			if not stats.has(index): continue
+			if e.event == "goal": stats[index].goals += 1
+			elif e.event == "yellow": stats[index].yellow += 1
+			elif e.event == "red": stats[index].red += 1
+	var rows: Array = stats.values()
+	rows.sort_custom(func(a,b):
+		if a.goals != b.goals: return a.goals > b.goals
+		return a.owned_index < b.owned_index)
+	return rows
