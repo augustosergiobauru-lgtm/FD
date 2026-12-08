@@ -47,6 +47,7 @@ func substitute(slot: int, owned_index: int) -> bool:
 	if (slot == 0) != (candidate.position == "GK"): return false
 	for p in starters:
 		if p.person_id == candidate.person_id: return false
+	if starters[slot].get("sent_off",false) or candidate.get("injured",false): return false
 	var outgoing: int = int(starters[slot].owned_index)
 	starters[slot] = candidate.duplicate(true)
 	used.append(owned_index)
@@ -86,16 +87,20 @@ func configure_opponent(team: Array, seed_value: int, is_home: bool, rain: bool)
 func team_strength(team: Array) -> float:
 	var total := 0.0
 	for p in team:
+		if p.get("sent_off",false): continue
 		var a: Dictionary = p.get("attributes",{})
 		var rating := float(p.get("ovr",50))
 		var key: String = {"GK":"goalkeeping","DF":"defending","MF":"passing","FW":"finishing"}.get(p.position,"mentality")
-		total += (rating*0.5+float(a.get(key,rating))*0.5)*(0.65+0.35*clampf(float(p.get("energy",100)),0,100)/100.0)
+		total += (0.65 if p.get("injured",false) else 1.0)*(rating*0.5+float(a.get(key,rating))*0.5)*(0.65+0.35*clampf(float(p.get("energy",100)),0,100)/100.0)
 	return maxf(total,1.0)
 
 func simulate_minute() -> bool:
 	if opponent.size() != 11 or not advance_minute(): return false
+	discipline_step(starters,0)
+	discipline_step(opponent,1)
 	var h := team_strength(starters)
 	var a := team_strength(opponent)
+	h *= captain_factor()
 	if home: h *= 1.03
 	else: a *= 1.03
 	var pressing := clampf(float(tactics.get("pressing",50)),0,100)
@@ -108,6 +113,7 @@ func simulate_minute() -> bool:
 		if random.randf() < clampf(chance,0.002,0.12):
 			score[side] += 1
 			events.append({"minute":minute,"event":"goal","side":side,"score":score.duplicate()})
+	set_piece_step()
 	for p in starters:
 		p["energy"] = maxf(0.0,float(p.get("energy",100))-(0.12+0.0015*pressing+0.0008*tempo))
 	for p in opponent:
@@ -124,3 +130,49 @@ func tick() -> int:
 func result() -> Dictionary:
 	if not finished or opponent.size() != 11: return {}
 	return {"goals_for":score[0],"goals_against":score[1],"events":events.duplicate(true),"players":starters.duplicate(true)}
+
+func discipline_step(team: Array, side: int) -> void:
+	for p in team:
+		if p.get("sent_off",false): continue
+		var id := str(p.get("id",""))
+		if random.randf() < 0.0015:
+			p["yellow"] = int(p.get("yellow",0))+1
+			var red: bool = p.yellow >= 2
+			p["sent_off"] = red
+			events.append({"minute":minute,"side":side,"event":"red" if red else "yellow","player_id":id})
+		if not p.get("injured",false) and random.randf() < 0.00025*(2.0-float(p.get("energy",100))/100.0):
+			p["injured"] = true
+			events.append({"minute":minute,"side":side,"event":"injury","player_id":id})
+
+func captain_factor() -> float:
+	for p in starters:
+		if int(p.get("owned_index",-1)) == int(roles.get("captain",-2)) and not p.get("sent_off",false):
+			return 1.0+0.02*clampf(float(p.get("attributes",{}).get("mentality",50))/100.0,0,1)
+	return 1.0
+
+func set_piece_step() -> void:
+	for side in range(2):
+		if random.randf() >= 0.055: continue
+		var roll := random.randf()
+		var kind := "penalty" if roll < 0.035 else ("free_kick" if roll < 0.35 else "corner")
+		var team: Array = starters if side == 0 else opponent
+		var taker: Dictionary = {}
+		var best := -1.0
+		var key := "passing" if kind == "corner" else "finishing"
+		for p in team:
+			if p.get("sent_off",false) or p.get("injured",false) or p.position == "GK": continue
+			var skill := float(p.get("attributes",{}).get(key,p.get("ovr",50)))
+			if side == 0 and int(p.get("owned_index",-1)) == int(roles.get(kind,-2)):
+				taker = p
+				break
+			if skill > best:
+				best = skill
+				taker = p
+		if taker.is_empty(): continue
+		var quality := clampf(float(taker.get("attributes",{}).get(key,taker.get("ovr",50)))/100.0,0,1)
+		var chance := 0.45+0.4*quality if kind == "penalty" else (0.025+0.09*quality)
+		var goal := random.randf() < chance
+		events.append({"minute":minute,"side":side,"event":kind,"player_id":str(taker.get("id","")),"goal":goal})
+		if goal:
+			score[side] += 1
+			events.append({"minute":minute,"side":side,"event":"goal","score":score.duplicate()})
