@@ -60,6 +60,7 @@ python enrich.py
 python ratings.py
 python playstyles.py
 python performance_evidence.py fd_ratings.sqlite raw/ofb fd_performance.sqlite
+python calibrate_ratings.py
 python catalog_release.py --output /tmp/fd-release --as-of 2026-12-08
 python -m unittest discover -v
 godot --headless --path godot --script res://test_real_catalog.gd -- /tmp/fd-release/manager_catalog.json
@@ -67,10 +68,18 @@ godot --headless --path godot --script res://test_special_eligibility.gd
 ```
 
 `fd_manager.sqlite` guarda 22.499 versões comuns, 179.992 atributos,
-9 especiais com 72 atributos, 8 atribuições de estilo, origem de cada elenco,
+9 especiais com 72 atributos, 9.200 atribuições de estilo (9.194 calibradas
+via FC 26/27 + 8 revisadas, 2 sobrepostas), origem de cada elenco,
 fontes, odds e disponibilidade dos 6 packs. `manager_catalog.json` é o
 arquivo lido pelo Godot. `coverage.json` registra as contagens e a integridade
 SQLite. Nenhuma consulta externa acontece durante o jogo.
+
+## Calibração (passos 2 e 3)
+
+Ver `CALIBRATION.md`: 580 → 100 nacionalidades faltantes, 1.247 → 1.126
+pessoas do histórico sem link, 3.258 OVRs calibrados com FC 26 e 9.194
+PlayStyles trazidos do FC 27 (FC 26 como fallback), sempre com
+correspondência segura e sem substituir a base FD.
 
 Referências de estrutura: [FUTBIN FC 27](https://www.futbin.com/27/players),
 [notas oficiais EA FC 27](https://www.ea.com/games/ea-sports-fc/ratings).
