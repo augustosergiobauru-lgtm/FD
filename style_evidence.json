@@ -1,0 +1,14 @@
+{
+  "status": "editorial_FD_mapping_from_public_EA_FC27_attribute",
+  "source": "https://www.ea.com/games/ea-sports-fc/ratings",
+  "entries": [
+    {"person_id":"Q21621995","name":"Kylian Mbappé","club":"Q8682","position":"FW","style":"sprint","level":1,"observed":"PAC 96"},
+    {"person_id":"Q20851003","name":"Ousmane Dembélé","club":"Q483020","position":"FW","style":"dribbler","level":1,"observed":"DRI 93"},
+    {"person_id":"Q113704154","name":"Lamine Yamal","club":"Q7156","position":"FW","style":"dribbler","level":1,"observed":"DRI 93"},
+    {"person_id":"Q969725","name":"Harry Kane","club":"Q15789","position":"FW","style":"clinical","level":1,"observed":"SHO 94"},
+    {"person_id":"Q28967995","name":"Erling Haaland","club":"Q50602","position":"FW","style":"clinical","level":1,"observed":"SHO 92"},
+    {"person_id":"Q4979316","name":"Bruno Fernandes","club":"Q18656","position":"MF","style":"maestro","level":1,"observed":"PAS 92"},
+    {"person_id":"Q20047360","name":"Joelinton","club":"Q18716","position":"MF","style":"strength","level":1,"observed":"PHY 90"},
+    {"person_id":"Q87767569","name":"Willian Pacho","club":"Q483020","position":"DF","style":"wall","level":1,"observed":"DEF 90"}
+  ]
+}

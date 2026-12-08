@@ -1,0 +1,17 @@
+{
+  "year": 2026,
+  "award": "Men's Ballon d'Or",
+  "source": "https://www.uefa.com/uefachampionsleague/news/02aa-21ec47378e70-b29defb43769-1000--harry-kane-wins-2026-mens-ballon-d-or/",
+  "ranking": [
+    {"rank": 1, "person_id": "Q969725", "name": "Harry Kane"},
+    {"rank": 2, "person_id": "Q21621995", "name": "Kylian Mbappé"},
+    {"rank": 3, "person_id": "Q113704154", "name": "Lamine Yamal"},
+    {"rank": 4, "person_id": "Q101251126", "name": "Rodri"},
+    {"rank": 5, "person_id": "Q615", "name": "Lionel Messi"},
+    {"rank": 6, "person_id": "Q61780902", "name": "Khvicha Kvaratskhelia"},
+    {"rank": 7, "person_id": "Q20851003", "name": "Ousmane Dembélé"},
+    {"rank": 8, "person_id": "Q28967995", "name": "Erling Haaland"},
+    {"rank": 9, "person_id": "Q62050484", "name": "Michael Olise"},
+    {"rank": 10, "person_id": "Q18637930", "name": "Fabián"}
+  ]
+}

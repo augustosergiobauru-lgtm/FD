@@ -14,6 +14,13 @@ class Ratings(unittest.TestCase):
     def test_boundaries(self):
         self.assertEqual([rarity(x) for x in (64,65,75,85)],['bronze','silver','gold','elite'])
         self.assertEqual([stars(x) for x in (50,60,68,76,84)],[1,2,3,4,5])
+    def test_domestic_league_codes_and_balanced_positions(self):
+        for pos in WEIGHTS:
+            self.assertEqual(estimate(pos,1,None,'ENG-PL')[0],75)
+            self.assertEqual(estimate(pos,1,None,'DEU-BL')[0],75)
+            self.assertEqual(estimate(pos,1,None,'BRA-SA')[0],73)
+            self.assertEqual(estimate(pos,2,None,'ENG-CH')[0],66)
+            self.assertEqual(estimate(pos,1,None,'LUX-L1')[0],64)
     def test_database(self):
         with sqlite3.connect(ROOT/'fd_ratings.sqlite') as d:
             self.assertEqual(d.execute('PRAGMA integrity_check').fetchone()[0],'ok')

@@ -10,7 +10,7 @@ def init(db):
       evidence TEXT NOT NULL, facecard TEXT,
       approved INTEGER NOT NULL DEFAULT 0 CHECK(approved IN (0,1)),
       UNIQUE(person_id,era,kind),
-      CHECK(approved=0 OR (facecard IS NOT NULL AND length(trim(facecard))>0))
+      CHECK(approved=0 OR length(trim(evidence))>0)
     )""")
     db.commit()
 

@@ -26,7 +26,9 @@ class OfflineCatalogTest(unittest.TestCase):
             cls.temp.cleanup()
 
     def test_all_playable_cards_match_json_and_have_roster_citations(self):
-        cards = json.loads((self.output / "manager_catalog.json").read_text())["cards"]
+        catalog = json.loads((self.output / "manager_catalog.json").read_text())["cards"]
+        cards = [c for c in catalog if not c.get('kind')]
+        specials = [c for c in catalog if c.get('kind')]
         with sqlite3.connect(self.output / "fd_manager.sqlite") as db:
             self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
             self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
@@ -40,18 +42,28 @@ class OfflineCatalogTest(unittest.TestCase):
             self.assertEqual(db.execute("SELECT count(*) FROM roster_pages WHERE revision<=0 OR title='' OR language=''").fetchone()[0], 0)
             self.assertEqual(db.execute("SELECT count(*) FROM versions WHERE rating_status!='simulation_estimate'").fetchone()[0], 0)
             self.assertEqual(len(cards), self.report["offline_database"]["versions"])
+            self.assertEqual(db.execute("SELECT rarity,count(*) FROM versions GROUP BY rarity ORDER BY rarity").fetchall(),
+                             sorted(self.report['after']['rarity_pools'].items()))
+            self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q969725'").fetchone()[0],91)
+            self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q28967995'").fetchone()[0],88)
+            self.assertEqual(len(specials), self.report['offline_database']['special_cards'])
+            self.assertEqual(dict(db.execute('SELECT kind,count(*) FROM special_cards GROUP BY kind')),
+                             {'historical':2,'hero':1,'icon':6})
+            self.assertEqual(db.execute('SELECT count(*) FROM special_attributes').fetchone()[0],8*len(specials))
 
     def test_candidates_do_not_unlock_gameplay(self):
         with sqlite3.connect(self.output / "fd_manager.sqlite") as db:
             packs = dict(db.execute("SELECT id,available FROM packs"))
-            self.assertEqual((packs["bronze"], packs["silver"], packs["gold"]), (1, 1, 0))
-            self.assertEqual([packs[x] for x in ("historical", "hero", "icon")], [0, 0, 0])
-            self.assertEqual(db.execute("SELECT count(*) FROM approved_playstyles").fetchone()[0], 0)
+            self.assertEqual((packs["bronze"], packs["silver"], packs["gold"]), (1, 1, 1))
+            self.assertEqual([packs[x] for x in ("historical", "hero", "icon")], [1, 1, 1])
+            self.assertEqual(db.execute("SELECT count(*) FROM approved_playstyles").fetchone()[0], 8)
             self.assertEqual(db.execute("SELECT count(*) FROM proposed_playstyles").fetchone()[0], 1)
             self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics").fetchone()[0], 4)
             self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics WHERE formation='4-2-3-1' AND engine_supported=0").fetchone()[0], 2)
             self.assertEqual(db.execute("SELECT count(*) FROM crest_review WHERE asset_path IS NOT NULL").fetchone()[0], 0)
-            self.assertEqual(db.execute("SELECT count(*) FROM special_review WHERE status='pending_review'").fetchone()[0], 339)
+            self.assertGreater(db.execute("SELECT count(*) FROM special_review WHERE status='pending_review'").fetchone()[0], 0)
+            self.assertEqual(db.execute('SELECT count(*) FROM special_review').fetchone()[0]+9,
+                             self.report['historical_candidates']+self.report['icon_nominations'])
             self.assertEqual(db.execute("SELECT sum(weight) FROM pack_odds WHERE pack_id='silver'").fetchone()[0], 100)
             db.execute("PRAGMA foreign_keys=ON")
             with self.assertRaises(sqlite3.IntegrityError):

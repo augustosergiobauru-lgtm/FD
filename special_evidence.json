@@ -1,0 +1,16 @@
+{
+  "rating_method": "FD original editorial game-balance estimates; no EA or FUTBIN ratings copied",
+  "icons": [
+    {"person_id":"Q12897","name":"Pelé","birth_date":"1940-10-23","era":"1970","position":"FW","nation":"BRA","target_ovr":96,"styles":{"clinical":2},"source":"https://www.fifa.com/en/articles/santos-academy-pele-pepe-clodoaldo-neymar-rodrygo-best-graduates"},
+    {"person_id":"Q17515","name":"Diego Maradona","birth_date":"1960-10-30","era":"1986","position":"MF","nation":"ARG","target_ovr":95,"styles":{"dribbler":2},"source":"https://publications.fifa.com/en/annual-report-2020/obituaries-20/"},
+    {"person_id":"Q180642","name":"Garrincha","birth_date":"1933-10-28","era":"1962","position":"FW","nation":"BRA","target_ovr":92,"styles":{"dribbler":2},"source":"https://www.fifa.com/en/articles/botafogo-club-profile-history-players-qualified"},
+    {"person_id":"Q178649","name":"Romário","birth_date":"1966-01-29","era":"1994","position":"FW","nation":"BRA","target_ovr":92,"styles":{"clinical":2},"source":"https://www.fifa.com/pt/tournaments/mens/worldcup/canadamexicousa2026/articles/video-todos-gols-romario-na-copa-do-mundo"},
+    {"person_id":"Q47526","name":"Zico","catalog_name":"Arthur Antunes Coimbra","birth_date":"1953-03-03","era":"1981","position":"MF","nation":"BRA","target_ovr":91,"styles":{"specialist":2},"source":"https://www.fifa.com/en/tournaments/mens/club-world-cup/usa-2025/articles/zico-flamengo-determination-love-passion"},
+    {"person_id":"Q17163","name":"Johan Cruyff","birth_date":"1947-04-25","era":"1974","position":"FW","nation":"NLD","target_ovr":94,"styles":{"vision":2},"source":"https://www.fifa.com/en/archive/johan-cruyff"}
+  ],
+  "seasons": [
+    {"person_id":"Q102027","name":"Fabio Cannavaro","club":"Q1422","season":"2005/06","award_rank":1,"kind":"historical","source":"https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"},
+    {"person_id":"Q20851003","name":"Ousmane Dembélé","club":"Q483020","season":"2024/25","award_rank":1,"kind":"historical","source":"https://www.uefa.com/uefachampionsleague/news/029e-1eeae3a29e5c-64e217276491-1000--2025-ballon-d-or-voting-results-official-rankings/"},
+    {"person_id":"Q1354960","name":"Mohamed Salah","club":"Q1130849","season":"2024/25","award_rank":4,"kind":"hero","source":"https://www.uefa.com/uefachampionsleague/news/029e-1eeae3a29e5c-64e217276491-1000--2025-ballon-d-or-voting-results-official-rankings/"}
+  ]
+}

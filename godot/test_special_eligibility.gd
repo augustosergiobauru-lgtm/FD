@@ -5,7 +5,7 @@ func _initialize():
 	m.state = {"coach":"test","coins":10000,"owned":[]}
 	for i in range(20):
 		var id := str(i)
-		m.cards[id] = {"id":id,"person_id":id,"position":"FW","ovr":95,"kind":"historical","approved":true,"facecard":null,"evidence":"test"}
+		m.cards[id] = {"id":id,"person_id":id,"position":"FW","ovr":95,"kind":"historical","approved":false,"facecard":null,"evidence":"test"}
 	if m.special_card_ready(m.cards["0"]) or m.draft_catalog_ready() or not m.open_special_pack("historical").is_empty() or not m.open_pack("gold").is_empty():
 		quit(1)
 		return
@@ -14,7 +14,7 @@ func _initialize():
 		if d.reward.kind != "coins":
 			quit(2)
 			return
-	m.cards["0"].facecard = "approved-test-art"
+	m.cards["0"].approved = true
 	if not m.special_card_ready(m.cards["0"]) or m.open_special_pack("historical") != ["0"] or m.state.coins != 7000:
 		quit(3)
 		return

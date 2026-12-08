@@ -19,13 +19,17 @@ func _initialize():
 	if not m.persist(next):
 		quit(5)
 		return
-	if m.start_draft() or m.start_draft(true) or m.state.coins!=5000 or m.state.draft_tokens!=1 or m.open_pack("gold").size()!=0:
+	if m.open_pack("gold").size()!=3 or m.state.coins!=3000 or m.state.draft_tokens!=1:
 		quit(6)
 		return
+	var special: Array = m.open_special_pack("historical")
+	if special.size()!=1 or not m.cards[special[0]].approved or m.state.coins!=0:
+		quit(8)
+		return
 	var reopened = preload("res://manager_runtime.gd").new()
-	if not reopened.initialize(args[0],path) or reopened.inventory().size()!=14 or reopened.state.coins!=5000:
+	if not reopened.initialize(args[0],path) or reopened.inventory().size()!=18 or reopened.state.coins!=0:
 		quit(7)
 		return
-	print("Real catalog audit passed: ",m.cards.size()," cards; unavailable Draft and gold purchases rejected")
+	print("Real catalog audit passed: ",m.cards.size()," cards; Gold and Época packs opened offline")
 	DirAccess.remove_absolute(path)
 	quit(0)

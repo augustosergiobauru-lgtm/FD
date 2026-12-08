@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "as_of": "2026-12-08",
-  "comparison": "raw adapter vs enriched export (existing optional enrichment made reproducible)",
+  "comparison": "balanced base adapter vs attributed performance, awards and curated styles",
   "before": {
     "cards": 22499,
     "distinct_players": 22139,
@@ -53,8 +53,9 @@
       "percent": 85.35
     },
     "rarity_pools": {
-      "bronze": 5932,
-      "silver": 16567
+      "bronze": 7427,
+      "gold": 2620,
+      "silver": 12452
     },
     "regular_packs": {
       "bronze": {
@@ -74,7 +75,7 @@
           "silver": 75,
           "gold": 10
         },
-        "available": false
+        "available": true
       },
       "gold": {
         "price": 2000,
@@ -118,19 +119,19 @@
       "percent": 65.07
     },
     "performance_estimate": {
-      "count": 1928,
+      "count": 2786,
       "total": 22499,
-      "percent": 8.57
+      "percent": 12.38
     },
     "award_estimate": {
-      "count": 30,
+      "count": 31,
       "total": 22499,
-      "percent": 0.13
+      "percent": 0.14
     },
     "approved_styles": {
-      "count": 0,
+      "count": 8,
       "total": 22499,
-      "percent": 0.0
+      "percent": 0.04
     },
     "clubs": 1174,
     "competitions": 90,
@@ -140,9 +141,10 @@
       "percent": 85.35
     },
     "rarity_pools": {
-      "bronze": 6162,
-      "gold": 28,
-      "silver": 16309
+      "bronze": 7204,
+      "elite": 10,
+      "gold": 2979,
+      "silver": 12306
     },
     "regular_packs": {
       "bronze": {
@@ -172,7 +174,7 @@
           "gold": 70,
           "elite": 5
         },
-        "available": false
+        "available": true
       }
     },
     "special_pack_definitions": 3
@@ -181,11 +183,16 @@
   "scoring_review_candidates": 19,
   "crest_review_entries": 1264,
   "approved_crests": 0,
-  "historical_candidates": 333,
+  "historical_candidates": 197,
   "icon_nominations": 6,
-  "approved_special_cards": 0,
+  "approved_special_cards": 9,
+  "approved_special_by_kind": {
+    "hero": 1,
+    "historical": 2,
+    "icon": 6
+  },
   "release_ready": false,
-  "note": "Provisional game ratings; no approved crest or special-card assets in this export.",
+  "note": "FD gameplay estimates, not EA/FUTBIN ratings. Nine curated specials use source citations and text placeholders; crests remain pending.",
   "offline_database": {
     "file": "fd_manager.sqlite",
     "players": 22139,
@@ -199,13 +206,16 @@
     "base_clubs": 3476,
     "base_leagues": 480,
     "playstyle_definitions": 40,
-    "approved_playstyles": 0,
+    "approved_playstyles": 8,
+    "special_cards": 9,
+    "special_attributes": 72,
+    "special_playstyles": 6,
     "documented_historical_tactics": 4,
     "proposed_playstyles": 1,
     "packs": 6,
-    "available_packs": 2,
+    "available_packs": 6,
     "crest_candidates": 1266,
-    "special_candidates": 339,
+    "special_candidates": 194,
     "integrity": "ok",
     "foreign_key_errors": 0
   }

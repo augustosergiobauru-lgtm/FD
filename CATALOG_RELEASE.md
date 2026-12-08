@@ -1,37 +1,78 @@
-# FD — exportação reproduzível offline
-Em ambiente Python 3.12, instalar duckdb==1.4.3 e Pillow (testes de imagens).
-Em uma pasta limpa, executar:
-```
+# FD — catálogo offline 2026/27 (revisão de 8/12/2026)
+
+## Correção do OVR
+
+O gerador antigo só reconhecia códigos de liga contendo `-L`, deixando de fora
+`ENG-PL`, `DEU-BL`, `BRA-SA`, `ESP-LL`, `ITA-SA` e muitos outros. Kane e Haaland,
+por exemplo, eram avaliados como jogadores sem competição doméstica. Agora a
+competição é selecionada pelo nível doméstico `1` ou `2`, excluindo copas.
+
+As bandas `top`, `strong`, `other_first` e segunda divisão em `ratings.py` são
+**decisões editoriais de balanceamento FD**; não são notas oficiais nem dados
+copiados do FUTBIN/EA. Todos os oito atributos são simulações por posição. Uma
+amostra de participações no mesmo clube pode acrescentar no máximo três pontos,
+marcados como `unverified_source`. O prêmio Bola de Ouro só melhora a versão
+correspondente ou uma carta recente com sinal datado: ranking 2025 da UEFA e
+top 10 de 2026 em `award_2026.json`. A origem e o ajuste ficam em `award_estimate`.
+
+| Cartas normais | Antes | Agora | Mudança |
+| --- | ---: | ---: | ---: |
+| Bronze | 6.162 | 7.204 | +1.042 |
+| Prata | 16.309 | 12.306 | −4.003 |
+| Ouro | 28 | 2.979 | +2.951 |
+| Elite | 0 | 10 | +10 |
+| Total | 22.499 | 22.499 | 0 |
+
+Os 40 PlayStyles são mecânicas originais do FD. Oito atribuições da temporada
+foram revisadas por QID, clube, posição e atributo público da EA, registrando a
+inferência editorial em `style_provenance`. São estilos FD, **não** uma alegação
+de que a EA atribuiu o mesmo PlayStyle. Não se fabricaram atribuições para os
+outros jogadores.
+
+## Época, Herói e Ícone
+
+As nove cartas aprovadas estão em `special_evidence.json`: dois vencedores da
+Bola de Ouro em suas temporadas (Época), Salah 2024/25 (Herói), e Pelé,
+Maradona, Garrincha, Romário, Zico e Cruyff (Ícones). Fontes FIFA/UEFA
+identificam pessoa e marco de carreira; OVR/atributos/estilos são estimativas
+originais de jogo, com método separado. Zico tem vínculo explícito entre nome
+conhecido e nome do catálogo. As cartas restantes seguem na fila de revisão.
+Facecards continuam adiados: o pack usa texto e dados, sem exigir imagem.
+
+| Pack | Antes | Agora |
+| --- | --- | --- |
+| Bronze / Prata | disponíveis | disponíveis |
+| Ouro | indisponível | disponível |
+| Época / Herói / Ícone | indisponíveis | disponíveis |
+
+Os packs têm apenas moedas virtuais, sem rede e sem custo. As probabilidades
+anteriores permanecem as mesmas. O modo Treinador e o layout não foram alterados.
+Escudos seguem com zero aprovados; o banco ainda não representa um APK final.
+
+## Reconstrução
+
+Em Python 3.12, instalar `duckdb==1.4.3` e Pillow (testes de imagem):
+
+```sh
 python fetch.py
 python build.py
 python enrich.py
 python ratings.py
 python playstyles.py
 python performance_evidence.py fd_ratings.sqlite raw/ofb fd_performance.sqlite
-python audit_catalog.py
 python catalog_release.py --output /tmp/fd-release --as-of 2026-12-08
 python -m unittest discover -v
+godot --headless --path godot --script res://test_real_catalog.gd -- /tmp/fd-release/manager_catalog.json
+godot --headless --path godot --script res://test_special_eligibility.gd
 ```
-O exportador reúne adaptações existentes que antes exigiam opções manuais. A comparação
-é entre o adaptador básico e o export enriquecido, não entre duas populações novas.
-A saída contém catálogo offline, fila de escudos, revisão individual de treinadores e
-jogadores, revisão histórica e cobertura por campo.
-Também gera `fd_manager.sqlite`: banco local indexado da temporada com jogadores,
-oito atributos por carta, clubes, competições, estádios, 40 definições de PlayStyles,
-probabilidades e disponibilidade de packs, fontes dos elencos (página e revisão),
-treinadores e filas separadas de escudos e cartas especiais. `manager_catalog.json`
-continua sendo o arquivo lido pelo Godot; o SQLite é uma exportação auditável e
-independente de rede. `coverage.json` registra as contagens verificadas do SQLite.
-As formações de Flick (2024/25) e Arteta (2025/26) entram como evidência histórica
-por clube e temporada. `4-2-3-1` aparece com `engine_supported=0`, pois o motor
-atual não implementa essa formação. A proposta de PlayStyle para Zubimendi também
-fica apenas em `proposed_playstyles`. Nenhum desses registros ativa automaticamente
-uma tática de treinador ou um PlayStyle na temporada atual.
-Clubes, ligas e estádios do catálogo geral estão em tabelas de referência separadas:
-não é seguro associá-los a elencos recentes por nome sem confirmação de identidade.
-Notas e atributos são estimativas de simulação; estatísticas de desempenho permanecem
-marcadas como fonte não verificada. Não há aprovação automática de escudos, estilos,
-táticas ou cartas especiais. As probabilidades são as já existentes, sem alteração
-artificial de OVR para desbloquear packs. Facecards e modo Treinador não foram alterados.
-As bases SQLite e o JSON volumoso permanecem artefatos gerados localmente, não dependências
-de internet no Android. O export ainda não é um pacote APK de produção.
+
+`fd_manager.sqlite` guarda 22.499 versões comuns, 179.992 atributos,
+9 especiais com 72 atributos, 8 atribuições de estilo, origem de cada elenco,
+fontes, odds e disponibilidade dos 6 packs. `manager_catalog.json` é o
+arquivo lido pelo Godot. `coverage.json` registra as contagens e a integridade
+SQLite. Nenhuma consulta externa acontece durante o jogo.
+
+Referências de estrutura: [FUTBIN FC 27](https://www.futbin.com/27/players),
+[notas oficiais EA FC 27](https://www.ea.com/games/ea-sports-fc/ratings).
+Os [termos do FUTBIN](https://www.futbin.com/tos) exigem autorização escrita
+para scraping/mineração; não foi feita importação em massa daquele catálogo.

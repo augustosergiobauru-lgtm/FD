@@ -112,7 +112,7 @@ func is_special_card(card: Dictionary) -> bool:
 	return str(card.get("kind","")).to_lower() in ["historical","hero","icon","idol","epic"]
 
 func special_card_ready(card: Dictionary) -> bool:
-	return not is_special_card(card) or (card.get("approved",false) == true and not str(card.get("facecard","")).is_empty() and card.get("facecard") != null and not str(card.get("evidence","")).is_empty() and card.get("evidence") != null)
+	return not is_special_card(card) or (card.get("approved",false) == true and card.get("evidence") != null and not str(card.get("evidence","")).is_empty())
 
 func rarity(ovr: int) -> String:
 	if ovr <= 64: return "bronze"

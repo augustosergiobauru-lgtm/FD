@@ -67,6 +67,19 @@ CREATE TABLE playstyles(id TEXT PRIMARY KEY, category TEXT NOT NULL, label TEXT 
 CREATE TABLE approved_playstyles(version_id TEXT NOT NULL REFERENCES versions(id),
   style_id TEXT NOT NULL REFERENCES playstyles(id), level INTEGER NOT NULL CHECK(level BETWEEN 1 AND 3),
   evidence TEXT NOT NULL, PRIMARY KEY(version_id,style_id));
+CREATE TABLE special_cards(id TEXT PRIMARY KEY, person_id TEXT NOT NULL, name TEXT NOT NULL,
+  kind TEXT NOT NULL CHECK(kind IN ('icon','hero','historical')),
+  era TEXT NOT NULL, club_id TEXT REFERENCES clubs(id), position TEXT NOT NULL,
+  overall INTEGER NOT NULL CHECK(overall BETWEEN 85 AND 99),
+  nation TEXT, source_version_id TEXT, evidence_url TEXT NOT NULL,
+  rating_status TEXT NOT NULL CHECK(rating_status='simulation_estimate'),
+  facecard TEXT);
+CREATE TABLE special_attributes(card_id TEXT NOT NULL REFERENCES special_cards(id),
+  name TEXT NOT NULL, value INTEGER NOT NULL CHECK(value BETWEEN 1 AND 99),
+  PRIMARY KEY(card_id,name));
+CREATE TABLE special_playstyles(card_id TEXT NOT NULL REFERENCES special_cards(id),
+  style_id TEXT NOT NULL REFERENCES playstyles(id), level INTEGER NOT NULL CHECK(level BETWEEN 1 AND 3),
+  PRIMARY KEY(card_id,style_id));
 CREATE TABLE proposed_playstyles(source_version_id TEXT NOT NULL, person_id TEXT NOT NULL,
   club_id TEXT NOT NULL REFERENCES clubs(id), season TEXT NOT NULL,
   style_id TEXT NOT NULL REFERENCES playstyles(id), level INTEGER NOT NULL CHECK(level BETWEEN 1 AND 3),
@@ -99,7 +112,7 @@ CREATE INDEX roster_source ON roster_pages(language,title,revision);
 """
 
 
-def build(output, root, season, as_of, cards, metadata, reviews, crests, historical):
+def build(output, root, season, as_of, cards, metadata, reviews, crests, historical, specials):
     """Create a release database atomically; reject missing source joins and broken odds."""
     output, root = Path(output), Path(root)
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -119,10 +132,10 @@ def build(output, root, season, as_of, cards, metadata, reviews, crests, histori
         source_rows.append(("ofb", ofb["source"], ofb["license"], ofb["sha256"]))
         db.executemany("INSERT INTO sources VALUES (?,?,?,?)", source_rows)
         db.executemany("INSERT INTO metadata VALUES (?,?)", [
-            ("schema", "1"), ("season", season), ("as_of", as_of),
+            ("schema", "2"), ("season", season), ("as_of", as_of),
             ("ratings", "provisional FD simulation; not measured player ability"),
             ("rosters", "attributed historical snapshots; active status unverified"),
-            ("artwork", "no pending crest or facecard is playable")])
+            ("artwork", "verified text-only special cards may play without facecards; crests pending")])
         db.execute("INSERT INTO source_clubs SELECT id,name,country,'clubs' FROM base.clubs")
         db.execute("INSERT INTO source_leagues SELECT id,name,country,code,'leagues' FROM base.leagues")
         db.execute("INSERT INTO stadiums SELECT id,name,country,city,capacity,'clubs' FROM base.stadiums")
@@ -186,9 +199,19 @@ def build(output, root, season, as_of, cards, metadata, reviews, crests, histori
             db.execute("INSERT INTO proposed_playstyles VALUES (?,?,?,?,?,?,?,?,?)", (
                 item["version_id"], item["person_id"], item["club_id"], item["season"],
                 item["style"], item["level"], item["source"], item["rationale"], item["status"]))
-        db.execute("""INSERT INTO approved_playstyles
-            SELECT p.version_id,p.style_id,p.level,p.evidence FROM ratings.version_playstyles p
-            JOIN versions v ON v.id=p.version_id WHERE p.approved=1""")
+        db.executemany("INSERT INTO approved_playstyles VALUES (?,?,?,?)", [
+            (c['id'],style,level,json.dumps(c['style_provenance'][style]))
+            for c in cards for style,level in c['styles'].items()])
+        for c in specials:
+            if not c['approved'] or not c['evidence'].startswith('https://') or len(c['attributes'])!=8:
+                raise ValueError('special approval missing evidence')
+            db.execute("INSERT INTO special_cards VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)", (
+                c['id'],c['person_id'],c['name'],c['kind'],c['era'],c['club'],c['position'],
+                c['ovr'],c['nation'],c.get('source_version_id'),c['evidence'],c['rating_status'],c['facecard']))
+            db.executemany("INSERT INTO special_attributes VALUES (?,?,?)", [
+                (c['id'],key,value) for key,value in c['attributes'].items()])
+            db.executemany("INSERT INTO special_playstyles VALUES (?,?,?)", [
+                (c['id'],key,level) for key,level in c['styles'].items()])
         pools = Counter(rarity(c["ovr"]) for c in cards)
         thresholds = {"bronze": (1, 64), "silver": (65, 74), "gold": (75, 84), "elite": (85, 99)}
         for name, (price, count, odds) in PACKS.items():
@@ -201,8 +224,11 @@ def build(output, root, season, as_of, cards, metadata, reviews, crests, histori
                 (name, kind, weight, *thresholds[kind]) for kind, weight in odds.items()])
         for name, (price, odds) in SPECIAL_PACKS.items():
             if sum(odds.values()) != 100: raise ValueError("special pack odds do not sum to 100")
+            special_pool=Counter(c['kind'] for c in specials)
+            missing=[kind for kind in odds if not special_pool[kind]]
             db.execute("INSERT INTO packs VALUES (?,?,?,?,?,?)", (
-                name, price, 1, "special", 0, "no approved special cards"))
+                name, price, 1, "special", int(not missing),
+                'missing pool: '+', '.join(missing) if missing else None))
             db.executemany("INSERT INTO pack_odds VALUES (?,?,?,NULL,NULL)", [
                 (name, kind, weight) for kind, weight in odds.items()])
         db.executemany("""INSERT INTO crest_review(kind,entity_id,from_year,rights_status)
@@ -216,11 +242,13 @@ def build(output, root, season, as_of, cards, metadata, reviews, crests, histori
                 rights_status=excluded.rights_status""", (
                 item["kind"], item["id"], item.get("from_year") or 0,
                 item.get("to_year"), item["source"], item["status"]))
+        approved_versions={c.get('source_version_id') for c in specials}
+        approved_people={c['person_id'] for c in specials if c['kind']=='icon'}
         db.executemany("INSERT INTO special_review VALUES (?,?,?,?,?)", [
             (item["id"], "historical", item["person_id"], "pending_review", json.dumps(item, ensure_ascii=False))
-            for item in historical["cards"]] + [
+            for item in historical["cards"] if item['source_version_id'] not in approved_versions] + [
             ("icon:" + item["person_id"], "icon", item["person_id"], "pending_review", json.dumps(item, ensure_ascii=False))
-            for item in historical["nominations"]])
+            for item in historical["nominations"] if item['person_id'] not in approved_people])
         db.executemany("INSERT INTO candidate_review VALUES (?,?,?)", [
             ("coach", f'{c["person_id"]}:{c["club_id"]}:{c["start_date"]}', json.dumps(c, ensure_ascii=False))
             for c in reviews["coach_candidates"]] + [
@@ -234,6 +262,8 @@ def build(output, root, season, as_of, cards, metadata, reviews, crests, histori
             "clubs": "clubs", "competitions": "competitions", "stadiums": "stadiums",
             "base_clubs": "source_clubs", "base_leagues": "source_leagues",
             "playstyle_definitions": "playstyles", "approved_playstyles": "approved_playstyles",
+            "special_cards": "special_cards", "special_attributes": "special_attributes",
+            "special_playstyles": "special_playstyles",
             "documented_historical_tactics": "historical_tactics",
             "proposed_playstyles": "proposed_playstyles",
             "packs": "packs", "available_packs": "packs WHERE available=1",
