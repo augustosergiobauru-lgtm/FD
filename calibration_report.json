@@ -1,0 +1,11666 @@
+{
+  "fc26_rows": 16228,
+  "fc27_rows": 9962,
+  "versions_total": 22499,
+  "ovr_matched": 3451,
+  "ovr_changed": 3258,
+  "ovr_unchanged": 193,
+  "ovr_ambiguous": 0,
+  "ovr_unmatched": 19048,
+  "styles_from_fc27": 3339,
+  "styles_from_fc26_fallback": 1732,
+  "styles_inserted": 9194,
+  "styles_skipped_unmapped": {
+    "Long Throw": 167,
+    "Footwork": 350,
+    "Far Throw": 261,
+    "Pinged Pass": 387,
+    "Slide Tackle": 268,
+    "Enforcer": 134
+  },
+  "styles_skipped_position": 383,
+  "styles_versions": 3717,
+  "pending_ovr_75plus": [
+    [
+      "Q100144350",
+      "Nicolas Jackson",
+      "Aston Villa F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q100144493",
+      "Miguel Rodríguez",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q100271093",
+      "Mario Mitaj",
+      "Genoa CFC",
+      "DF",
+      75
+    ],
+    [
+      "Q100271491",
+      "Lukáš Horníček",
+      "Newcastle United F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q100287932",
+      "Imad Rondić",
+      "1. FC Köln",
+      "FW",
+      75
+    ],
+    [
+      "Q100300095",
+      "Ilias Akhomach",
+      "Villarreal CF",
+      "FW",
+      75
+    ],
+    [
+      "Q100529585",
+      "Sergio Carreira",
+      "Celta de Vigo",
+      "DF",
+      75
+    ],
+    [
+      "Q100736961",
+      "Ismaël Doukouré",
+      "Racing Club de Strasbourg Alsace",
+      "DF",
+      75
+    ],
+    [
+      "Q100792937",
+      "Josué Casimir",
+      "AJ Auxerre",
+      "FW",
+      75
+    ],
+    [
+      "Q100792975",
+      "Wilfried Gnonto",
+      "ACF Fiorentina",
+      "FW",
+      75
+    ],
+    [
+      "Q100951617",
+      "Jeffrey de Lange",
+      "Olympique de Marseille",
+      "GK",
+      75
+    ],
+    [
+      "Q100999415",
+      "Abdallah Sima",
+      "RC Lens",
+      "FW",
+      75
+    ],
+    [
+      "Q101067809",
+      "Ange-Yoan Bonny",
+      "Inter Milan",
+      "FW",
+      75
+    ],
+    [
+      "Q101073910",
+      "Francho Serrano",
+      "Getafe CF",
+      "MF",
+      75
+    ],
+    [
+      "Q101095985",
+      "David Møller Wolfe",
+      "Hamburger SV",
+      "DF",
+      75
+    ],
+    [
+      "Q101156112",
+      "Ramon Terrats",
+      "Getafe CF",
+      "MF",
+      75
+    ],
+    [
+      "Q101246957",
+      "Omri Gandelman",
+      "US Lecce",
+      "MF",
+      75
+    ],
+    [
+      "Q101310788",
+      "Anis Mehmeti",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q101420267",
+      "Iván Azón",
+      "Getafe CF",
+      "FW",
+      75
+    ],
+    [
+      "Q102068288",
+      "Eric Martel",
+      "FSV Mainz 05",
+      "MF",
+      75
+    ],
+    [
+      "Q102155408",
+      "Giacomo Quagliata",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q102179091",
+      "Fedde Leysen",
+      "U.S. Sassuolo Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q102292155",
+      "Óscar Mingueza",
+      "Crystal Palace F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q103312425",
+      "João Gomes",
+      "Aston Villa F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q103417114",
+      "Jaidon Anthony",
+      "Brentford F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q103838851",
+      "Facundo Garcés",
+      "Deportivo Alavés",
+      "DF",
+      75
+    ],
+    [
+      "Q103845834",
+      "Kevin Schade",
+      "Brentford F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q103979811",
+      "Yasin Ayari",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q104035264",
+      "Ansgar Knauff",
+      "Eintracht Frankfurt",
+      "FW",
+      75
+    ],
+    [
+      "Q104215027",
+      "Elye Wahi",
+      "OGC Nice",
+      "FW",
+      75
+    ],
+    [
+      "Q104414736",
+      "Nico Williams",
+      "Athletic Bilbao",
+      "FW",
+      75
+    ],
+    [
+      "Q104439000",
+      "Arnau Martínez",
+      "Valencia CF",
+      "DF",
+      75
+    ],
+    [
+      "Q104602629",
+      "Kian Fitz-Jim",
+      "Torino F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q104602884",
+      "Juan Iglesias",
+      "Sevilla FC",
+      "DF",
+      75
+    ],
+    [
+      "Q104630389",
+      "Tim Breithaupt",
+      "FC Augsburg",
+      "MF",
+      75
+    ],
+    [
+      "Q104696207",
+      "Marvin Pieringer",
+      "SC Paderborn 07",
+      "FW",
+      75
+    ],
+    [
+      "Q104708933",
+      "Haitam",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q104717349",
+      "Tiago Morais",
+      "Lille OSC",
+      "FW",
+      75
+    ],
+    [
+      "Q104733764",
+      "Kaine Kesler",
+      "Coventry City F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q104759578",
+      "Alfon",
+      "Sevilla FC",
+      "FW",
+      75
+    ],
+    [
+      "Q104762954",
+      "Elliot Anderson",
+      "Manchester City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q104764328",
+      "Hayden Hackney",
+      "Everton F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q104870781",
+      "Giannis Konstantelias",
+      "Borussia Dortmund",
+      "MF",
+      75
+    ],
+    [
+      "Q104877690",
+      "Pape Matar Sarr",
+      "Juventus FC",
+      "MF",
+      75
+    ],
+    [
+      "Q104889354",
+      "José Salinas",
+      "Málaga CF",
+      "DF",
+      75
+    ],
+    [
+      "Q105047331",
+      "Noah Mbamba",
+      "FC Lorient",
+      "MF",
+      75
+    ],
+    [
+      "Q105127935",
+      "Isak Hien",
+      "Atalanta BC",
+      "DF",
+      75
+    ],
+    [
+      "Q105227202",
+      "Diego Villares",
+      "Deportivo de La Coruña",
+      "MF",
+      75
+    ],
+    [
+      "Q105268643",
+      "Romano Floriani Mussolini",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q105425298",
+      "Sékou Mara",
+      "Racing Club de Strasbourg Alsace",
+      "FW",
+      75
+    ],
+    [
+      "Q105477902",
+      "Josh Wilson-Esbrand",
+      "Manchester City F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q105482087",
+      "Sorba Thomas",
+      "Hull City A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q10556350",
+      "Mariano",
+      "Deportivo Alavés",
+      "FW",
+      75
+    ],
+    [
+      "Q105585138",
+      "Mamady Diambou",
+      "Stade Brestois 29",
+      "MF",
+      75
+    ],
+    [
+      "Q105591986",
+      "Elias Havel",
+      "Genoa CFC",
+      "FW",
+      75
+    ],
+    [
+      "Q105681392",
+      "Alejandro Balde",
+      "FC Barcelona",
+      "DF",
+      75
+    ],
+    [
+      "Q105754161",
+      "Sander Tangvik",
+      "Hamburger SV",
+      "GK",
+      75
+    ],
+    [
+      "Q105789835",
+      "Femi Azeez",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q105812639",
+      "Abdul Fatawu",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q105955048",
+      "Richie Sagrado",
+      "Venezia F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q105955387",
+      "Lucas Stassin",
+      "Sevilla FC",
+      "FW",
+      75
+    ],
+    [
+      "Q105955422",
+      "Samuel Mbangula",
+      "Bologna FC 1909",
+      "FW",
+      75
+    ],
+    [
+      "Q105956269",
+      "Iliman Ndiaye",
+      "Manchester City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q106030853",
+      "Rafik Belghali",
+      "Torino F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q106091717",
+      "Dário Essugo",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q106171073",
+      "Andrey Santos",
+      "Manchester United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q106308522",
+      "Mateo Pellegrino",
+      "ACF Fiorentina",
+      "FW",
+      75
+    ],
+    [
+      "Q106457287",
+      "Lassine Sinayoko",
+      "Paris FC",
+      "FW",
+      75
+    ],
+    [
+      "Q106542058",
+      "Daniel Bîrligea",
+      "Frosinone Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q106620882",
+      "Tarik Muharemović",
+      "Leeds United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q106621865",
+      "Matthis Abline",
+      "AS Monaco FC",
+      "FW",
+      75
+    ],
+    [
+      "Q106625792",
+      "Nico González",
+      "Newcastle United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q106637226",
+      "Julen Agirrezabala",
+      "Racing de Santander",
+      "GK",
+      75
+    ],
+    [
+      "Q106644525",
+      "Nico Serrano",
+      "Athletic Bilbao",
+      "FW",
+      75
+    ],
+    [
+      "Q106766809",
+      "Daniel Jebbison",
+      "AFC Bournemouth",
+      "FW",
+      75
+    ],
+    [
+      "Q106768944",
+      "Nicolás Valentini",
+      "Deportivo Alavés",
+      "DF",
+      75
+    ],
+    [
+      "Q106776925",
+      "Andy Diouf",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q106778770",
+      "Obed Vargas",
+      "Atlético Madrid",
+      "MF",
+      75
+    ],
+    [
+      "Q106805131",
+      "Anthony Elanga",
+      "Newcastle United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q106823739",
+      "Wisdom Amey",
+      "Frosinone Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q106860340",
+      "Amir Richardson",
+      "Le Havre AC",
+      "MF",
+      75
+    ],
+    [
+      "Q106860345",
+      "Arouna Sangante",
+      "Sevilla FC",
+      "DF",
+      75
+    ],
+    [
+      "Q106860450",
+      "Saba Sazonov",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q106867353",
+      "Hugo Sotelo",
+      "Levante UD",
+      "MF",
+      75
+    ],
+    [
+      "Q106878319",
+      "Álvaro Núñez",
+      "Celta de Vigo",
+      "DF",
+      75
+    ],
+    [
+      "Q106916429",
+      "Jaden Philogene",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q106930365",
+      "Julen Lobete",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q106930407",
+      "Beñat Turrientes",
+      "Real Sociedad",
+      "MF",
+      75
+    ],
+    [
+      "Q106948093",
+      "Nahuel Noll",
+      "SC Paderborn 07",
+      "GK",
+      75
+    ],
+    [
+      "Q106980731",
+      "David Romero",
+      "Parma FC",
+      "FW",
+      75
+    ],
+    [
+      "Q107035459",
+      "Jon Ander Olasagasti",
+      "Levante UD",
+      "MF",
+      75
+    ],
+    [
+      "Q107035469",
+      "Luca Sirch",
+      "SV Elversberg",
+      "DF",
+      75
+    ],
+    [
+      "Q107075915",
+      "Matías Soulé",
+      "AS Roma",
+      "FW",
+      75
+    ],
+    [
+      "Q107094087",
+      "Nathan Ngoy",
+      "Lille OSC",
+      "DF",
+      75
+    ],
+    [
+      "Q107285723",
+      "Mohamed Amoura",
+      "OGC Nice",
+      "FW",
+      75
+    ],
+    [
+      "Q107294602",
+      "Mohamed Belloumi",
+      "Hull City A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q107297831",
+      "Hugo Rincón",
+      "Athletic Bilbao",
+      "DF",
+      75
+    ],
+    [
+      "Q107316392",
+      "Brandon Austin",
+      "Tottenham Hotspur F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q107357509",
+      "Antonio Nusa",
+      "RB Leipzig",
+      "FW",
+      75
+    ],
+    [
+      "Q107362893",
+      "Kieron Bowie",
+      "U.S. Sassuolo Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q107365",
+      "Manuel Neuer",
+      "FC Bayern Munich",
+      "GK",
+      75
+    ],
+    [
+      "Q107542811",
+      "Valentín Barco",
+      "Chelsea F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q107585778",
+      "José Manuel Copete",
+      "Valencia CF",
+      "DF",
+      75
+    ],
+    [
+      "Q107693749",
+      "Arnau Comas",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q107723576",
+      "Noah Atubolu",
+      "Eintracht Frankfurt",
+      "GK",
+      75
+    ],
+    [
+      "Q107739292",
+      "Thomas Kristensen",
+      "Atalanta BC",
+      "DF",
+      75
+    ],
+    [
+      "Q107745867",
+      "Neil El Aynaoui",
+      "RB Leipzig",
+      "MF",
+      75
+    ],
+    [
+      "Q107930811",
+      "Tino Livramento",
+      "Newcastle United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q107985602",
+      "Raphael Onyedika",
+      "Eintracht Frankfurt",
+      "MF",
+      75
+    ],
+    [
+      "Q107985608",
+      "James Trafford",
+      "Leeds United F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q108000402",
+      "Dango Ouattara",
+      "Brentford F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q108000822",
+      "Maxime Estève",
+      "RB Leipzig",
+      "DF",
+      75
+    ],
+    [
+      "Q108024285",
+      "Oussama El Azzouzi",
+      "Bologna FC 1909",
+      "MF",
+      75
+    ],
+    [
+      "Q108039382",
+      "Kenneth Schmidt",
+      "SC Freiburg",
+      "DF",
+      75
+    ],
+    [
+      "Q108077699",
+      "Kiliann Sildillia",
+      "SC Freiburg",
+      "DF",
+      75
+    ],
+    [
+      "Q108106700",
+      "Mathys Tel",
+      "Tottenham Hotspur F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q108108918",
+      "Alberto Moleiro",
+      "Villarreal CF",
+      "MF",
+      75
+    ],
+    [
+      "Q108114747",
+      "Santiago Castro",
+      "AS Roma",
+      "FW",
+      75
+    ],
+    [
+      "Q108120357",
+      "Roberto Fernández",
+      "RCD Espanyol",
+      "FW",
+      75
+    ],
+    [
+      "Q108156269",
+      "Zakaria El Ouahdi",
+      "Hamburger SV",
+      "DF",
+      75
+    ],
+    [
+      "Q108187024",
+      "Mamadou Sarr",
+      "Real Sociedad",
+      "DF",
+      75
+    ],
+    [
+      "Q108187044",
+      "Justin Bengui",
+      "Olympique Lyonnais",
+      "GK",
+      75
+    ],
+    [
+      "Q108188237",
+      "Tommaso Baldanzi",
+      "Genoa CFC",
+      "MF",
+      75
+    ],
+    [
+      "Q108198513",
+      "Martín Satriano",
+      "Getafe CF",
+      "FW",
+      75
+    ],
+    [
+      "Q108200391",
+      "Koni De Winter",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q108215572",
+      "Gaetano Oristanio",
+      "Torino F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q108312337",
+      "Matteo Cancellieri",
+      "SS Lazio",
+      "FW",
+      75
+    ],
+    [
+      "Q108369184",
+      "Mario Soriano",
+      "Deportivo de La Coruña",
+      "MF",
+      75
+    ],
+    [
+      "Q108542081",
+      "Hákon Arnar Haraldsson",
+      "Lille OSC",
+      "MF",
+      75
+    ],
+    [
+      "Q108638951",
+      "Antoine Mille",
+      "Troyes AC",
+      "MF",
+      75
+    ],
+    [
+      "Q108639388",
+      "Amine El Ouazzani",
+      "Angers SCO",
+      "FW",
+      75
+    ],
+    [
+      "Q108649628",
+      "Yoan Koré",
+      "Paris FC",
+      "DF",
+      75
+    ],
+    [
+      "Q108653498",
+      "James McAtee",
+      "Nottingham Forest F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q108653507",
+      "Tyler Morton",
+      "Olympique Lyonnais",
+      "MF",
+      75
+    ],
+    [
+      "Q108665573",
+      "CJ Egan-Riley",
+      "Olympique de Marseille",
+      "DF",
+      75
+    ],
+    [
+      "Q108669013",
+      "Riccardo Ciervo",
+      "Cagliari Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q108703725",
+      "Loum Tchaouna",
+      "Coventry City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q108776426",
+      "Filip Jörgensen",
+      "Racing Club de Strasbourg Alsace",
+      "GK",
+      75
+    ],
+    [
+      "Q108783669",
+      "Tijjani Noslin",
+      "SS Lazio",
+      "FW",
+      75
+    ],
+    [
+      "Q108816588",
+      "Noel Törnqvist",
+      "A.C. Monza",
+      "GK",
+      75
+    ],
+    [
+      "Q108855242",
+      "Isak Jensen",
+      "FC Lorient",
+      "FW",
+      75
+    ],
+    [
+      "Q108910786",
+      "Maghnes Akliouche",
+      "Paris Saint-Germain F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q109184766",
+      "Giorgio Scalvini",
+      "Atalanta BC",
+      "DF",
+      75
+    ],
+    [
+      "Q109250855",
+      "Hugo Álvarez",
+      "Celta de Vigo",
+      "FW",
+      75
+    ],
+    [
+      "Q109255453",
+      "Mario Gila",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q109282703",
+      "Rubén Sánchez",
+      "Elche CF",
+      "DF",
+      75
+    ],
+    [
+      "Q109301509",
+      "Nilson Angulo",
+      "Sunderland A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q109327842",
+      "Abde Ezzalzouli",
+      "Real Betis",
+      "FW",
+      75
+    ],
+    [
+      "Q109353071",
+      "Raúl Torrente",
+      "Le Mans FC",
+      "DF",
+      75
+    ],
+    [
+      "Q109462442",
+      "Amar Abdirahman Ahmed",
+      "US Lecce",
+      "FW",
+      75
+    ],
+    [
+      "Q109605287",
+      "Konstantinos Koulierakis",
+      "AS Roma",
+      "DF",
+      75
+    ],
+    [
+      "Q109659531",
+      "Roony Bardghji",
+      "FC Barcelona",
+      "FW",
+      75
+    ],
+    [
+      "Q109661032",
+      "Ibrahima Baldé",
+      "FC Lorient",
+      "FW",
+      75
+    ],
+    [
+      "Q109719273",
+      "Flávio Nazinho",
+      "AS Monaco FC",
+      "DF",
+      75
+    ],
+    [
+      "Q109742684",
+      "Elias Jelert",
+      "Le Havre AC",
+      "DF",
+      75
+    ],
+    [
+      "Q109853508",
+      "Bryan Zaragoza",
+      "RCD Espanyol",
+      "FW",
+      75
+    ],
+    [
+      "Q109886169",
+      "Yeremay",
+      "Deportivo de La Coruña",
+      "FW",
+      75
+    ],
+    [
+      "Q109986890",
+      "Yacine Titraoui",
+      "RC Lens",
+      "MF",
+      75
+    ],
+    [
+      "Q110043588",
+      "Fabio Chiarodia",
+      "Borussia Mönchengladbach",
+      "DF",
+      75
+    ],
+    [
+      "Q110062672",
+      "Benjamín Domínguez",
+      "U.S. Sassuolo Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q110070377",
+      "Ferran Jutglà",
+      "Celta de Vigo",
+      "FW",
+      75
+    ],
+    [
+      "Q110086287",
+      "Kasey McAteer",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q110114075",
+      "Kevin Carlos",
+      "Cagliari Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q110137666",
+      "Filippo Terracciano",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q1101455",
+      "Neal Maupay",
+      "Olympique de Marseille",
+      "FW",
+      75
+    ],
+    [
+      "Q110157458",
+      "Petar Ratkov",
+      "Levante UD",
+      "FW",
+      75
+    ],
+    [
+      "Q110164175",
+      "Juanlu",
+      "AFC Bournemouth",
+      "DF",
+      75
+    ],
+    [
+      "Q110186586",
+      "Eliezer Mayenda",
+      "Stade Rennais F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q110192429",
+      "Giorgi Guliashvili",
+      "Racing de Santander",
+      "FW",
+      75
+    ],
+    [
+      "Q110220404",
+      "Marc Pubill",
+      "Atlético Madrid",
+      "DF",
+      75
+    ],
+    [
+      "Q110234646",
+      "Leo Román",
+      "Deportivo de La Coruña",
+      "GK",
+      75
+    ],
+    [
+      "Q110243714",
+      "Martin Adeline",
+      "Hamburger SV",
+      "MF",
+      75
+    ],
+    [
+      "Q110292960",
+      "Luismi Cruz",
+      "Deportivo de La Coruña",
+      "FW",
+      75
+    ],
+    [
+      "Q110320890",
+      "Jonathan Rowe",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q110385369",
+      "Junior Kadile",
+      "RC Lens",
+      "FW",
+      75
+    ],
+    [
+      "Q110395360",
+      "Johaneko Louis-Jean",
+      "Athletic Bilbao",
+      "DF",
+      75
+    ],
+    [
+      "Q110403334",
+      "Zento Uno",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q110458872",
+      "Cristhian Mosquera",
+      "Arsenal F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q110466658",
+      "Oscar Bobb",
+      "Fulham F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q110487162",
+      "Lewis Hall",
+      "Newcastle United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q110494907",
+      "Anouar El Azzouzi",
+      "Frosinone Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q11059683",
+      "Pierre-Emile Højbjerg",
+      "Olympique de Marseille",
+      "MF",
+      75
+    ],
+    [
+      "Q110607238",
+      "Diego Coppola",
+      "Paris FC",
+      "DF",
+      75
+    ],
+    [
+      "Q110611871",
+      "Gabriel Vidović",
+      "SC Paderborn 07",
+      "FW",
+      75
+    ],
+    [
+      "Q110616805",
+      "Diego Moreira",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q110624351",
+      "Jacopo Fazzini",
+      "Cagliari Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q110654763",
+      "Brooke Norton-Cuffy",
+      "Hull City A.F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q110714297",
+      "James Abankwah",
+      "Udinese Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q110739094",
+      "Ben Gannon-Doak",
+      "AFC Bournemouth",
+      "FW",
+      75
+    ],
+    [
+      "Q110805295",
+      "Darío Osorio",
+      "Crystal Palace F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q110832821",
+      "Giuseppe Aurelio",
+      "Cagliari Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q110890452",
+      "Dariusz Stalmach",
+      "SV Werder Bremen",
+      "MF",
+      75
+    ],
+    [
+      "Q110995393",
+      "Ethan Mbappé",
+      "Lille OSC",
+      "MF",
+      75
+    ],
+    [
+      "Q111024966",
+      "Mathieu Patouillet",
+      "Stade Brestois 29",
+      "GK",
+      75
+    ],
+    [
+      "Q111027477",
+      "Tim Iroegbunam",
+      "Hull City A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q111070073",
+      "Facundo Bernal",
+      "Real Betis",
+      "MF",
+      75
+    ],
+    [
+      "Q111128401",
+      "Oumar Ngom",
+      "US Lecce",
+      "MF",
+      75
+    ],
+    [
+      "Q111173636",
+      "Rodrigo Ribeiro",
+      "FC Augsburg",
+      "FW",
+      75
+    ],
+    [
+      "Q111188721",
+      "Ryūnosuke Satō",
+      "Valencia CF",
+      "MF",
+      75
+    ],
+    [
+      "Q111220958",
+      "José Ángel Carmona",
+      "Sevilla FC",
+      "DF",
+      75
+    ],
+    [
+      "Q111253813",
+      "Lucas Noubi",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q111280241",
+      "Warren Zaïre-Emery",
+      "Paris Saint-Germain F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q111308591",
+      "Tom Bischof",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q111308976",
+      "Jeanuël Belocian",
+      "Racing de Santander",
+      "DF",
+      75
+    ],
+    [
+      "Q111345962",
+      "Franco Carboni",
+      "Parma FC",
+      "DF",
+      75
+    ],
+    [
+      "Q111366053",
+      "Alejandro Garnacho",
+      "Aston Villa F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q111420673",
+      "Dermane Karim",
+      "Troyes AC",
+      "MF",
+      75
+    ],
+    [
+      "Q111464601",
+      "William Osula",
+      "Newcastle United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q111476586",
+      "Jelle Van Neck",
+      "Olympique de Marseille",
+      "GK",
+      75
+    ],
+    [
+      "Q111584129",
+      "Ernest Nuamah",
+      "Olympique Lyonnais",
+      "FW",
+      75
+    ],
+    [
+      "Q111586862",
+      "Hugo Larsson",
+      "Fulham F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q111604014",
+      "Alex Freeman",
+      "Villarreal CF",
+      "DF",
+      75
+    ],
+    [
+      "Q111627959",
+      "Jamie Gittens",
+      "Chelsea F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q111756912",
+      "Juan Carlos Arana",
+      "Racing de Santander",
+      "FW",
+      75
+    ],
+    [
+      "Q111765559",
+      "Íñigo Sainz-Maza",
+      "Racing de Santander",
+      "MF",
+      75
+    ],
+    [
+      "Q111805882",
+      "Aurèle Amenda",
+      "Coventry City F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q111819079",
+      "Álvaro Mantilla",
+      "Racing de Santander",
+      "DF",
+      75
+    ],
+    [
+      "Q111944826",
+      "Giovane",
+      "SSC Napoli",
+      "FW",
+      75
+    ],
+    [
+      "Q111955261",
+      "Enzo Leopold",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q111962649",
+      "António Silva",
+      "AFC Bournemouth",
+      "DF",
+      75
+    ],
+    [
+      "Q112074138",
+      "Alejandro Primo",
+      "Levante UD",
+      "GK",
+      75
+    ],
+    [
+      "Q112112991",
+      "Julien Duranville",
+      "Olympique Lyonnais",
+      "FW",
+      75
+    ],
+    [
+      "Q112130343",
+      "Luca Koleosho",
+      "Paris FC",
+      "FW",
+      75
+    ],
+    [
+      "Q112159292",
+      "Beñat Gerenabarrena",
+      "Athletic Bilbao",
+      "MF",
+      75
+    ],
+    [
+      "Q112170256",
+      "Désiré Doué",
+      "Paris Saint-Germain F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q112182604",
+      "Arthur",
+      "SV Werder Bremen",
+      "DF",
+      75
+    ],
+    [
+      "Q112194550",
+      "Zoumana Diallo",
+      "OGC Nice",
+      "FW",
+      75
+    ],
+    [
+      "Q112214607",
+      "Shea Charles",
+      "Fulham F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q112237324",
+      "Pablo Ibáñez",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q112265111",
+      "Adrià Altimira",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q112304308",
+      "Rahim Alhassane",
+      "Bologna FC 1909",
+      "DF",
+      75
+    ],
+    [
+      "Q112503285",
+      "Vítězslav Jaroš",
+      "Liverpool F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q112570858",
+      "Noël Aséko Nkili",
+      "Eintracht Frankfurt",
+      "MF",
+      75
+    ],
+    [
+      "Q112604843",
+      "Lucas Beraldo",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q112731441",
+      "Başar Önal",
+      "Lille OSC",
+      "FW",
+      75
+    ],
+    [
+      "Q112791108",
+      "Luke Chambers",
+      "Liverpool F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q112805598",
+      "Abde Rebbach",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q112970825",
+      "Adam Daghim",
+      "TSG 1899 Hoffenheim",
+      "FW",
+      75
+    ],
+    [
+      "Q112988067",
+      "Promise David",
+      "Brighton & Hove Albion F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q113028093",
+      "Facundo Buonanotte",
+      "Elche CF",
+      "FW",
+      75
+    ],
+    [
+      "Q113133054",
+      "Malick Fofana",
+      "Sunderland A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q113154245",
+      "Jonathan Dubasin",
+      "CA Osasuna",
+      "MF",
+      75
+    ],
+    [
+      "Q113170833",
+      "Bartosz Mrozek",
+      "Udinese Calcio",
+      "GK",
+      75
+    ],
+    [
+      "Q113184832",
+      "Kenan Yıldız",
+      "Juventus FC",
+      "FW",
+      75
+    ],
+    [
+      "Q113367951",
+      "Jay Enem",
+      "Bologna FC 1909",
+      "FW",
+      75
+    ],
+    [
+      "Q113376200",
+      "Sadik Fofana",
+      "US Lecce",
+      "MF",
+      75
+    ],
+    [
+      "Q113400106",
+      "Jon Aramburu",
+      "Real Sociedad",
+      "DF",
+      75
+    ],
+    [
+      "Q113414679",
+      "Saba Goglichidze",
+      "A.C. Monza",
+      "DF",
+      75
+    ],
+    [
+      "Q113427641",
+      "Alexsandro Ribeiro",
+      "Lille OSC",
+      "DF",
+      75
+    ],
+    [
+      "Q113464781",
+      "Wilson Odobert",
+      "Tottenham Hotspur F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q113467730",
+      "Óscar Zambrano",
+      "Hull City A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q113469390",
+      "Enzo Tchato",
+      "Frosinone Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q113472432",
+      "Carlos Baleba",
+      "Manchester United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q113506899",
+      "Edan Diop",
+      "AS Monaco FC",
+      "MF",
+      75
+    ],
+    [
+      "Q113506942",
+      "Eliesse Ben Seghir",
+      "Bayer 04 Leverkusen",
+      "FW",
+      75
+    ],
+    [
+      "Q113510254",
+      "Chemsdine Talbi",
+      "Sunderland A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q113515002",
+      "Mike Penders",
+      "Chelsea F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q113515004",
+      "Mika Godts",
+      "Paris Saint-Germain F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q113551733",
+      "João Neves",
+      "Paris Saint-Germain F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q113557117",
+      "Jayden Addai",
+      "Como 1907",
+      "FW",
+      75
+    ],
+    [
+      "Q113572844",
+      "Quilindschy Hartman",
+      "RCD Espanyol",
+      "DF",
+      75
+    ],
+    [
+      "Q113574233",
+      "Jones El-Abdellaoui",
+      "Celta de Vigo",
+      "FW",
+      75
+    ],
+    [
+      "Q113580461",
+      "Junior Mwanga",
+      "Le Havre AC",
+      "MF",
+      75
+    ],
+    [
+      "Q113586419",
+      "Martial Godo",
+      "Racing Club de Strasbourg Alsace",
+      "FW",
+      75
+    ],
+    [
+      "Q113641274",
+      "Joseph Nonge",
+      "Stade Brestois 29",
+      "MF",
+      75
+    ],
+    [
+      "Q113648535",
+      "Diego López",
+      "Valencia CF",
+      "FW",
+      75
+    ],
+    [
+      "Q113651023",
+      "Pathé Mboup",
+      "Stade Brestois 29",
+      "FW",
+      75
+    ],
+    [
+      "Q113653321",
+      "Carlos Romero",
+      "Villarreal CF",
+      "DF",
+      75
+    ],
+    [
+      "Q113688253",
+      "Álvaro Djaló",
+      "Athletic Bilbao",
+      "FW",
+      75
+    ],
+    [
+      "Q113690540",
+      "Fran Pérez",
+      "Rayo Vallecano",
+      "FW",
+      75
+    ],
+    [
+      "Q113704154",
+      "Lamine Yamal",
+      "FC Barcelona",
+      "FW",
+      75
+    ],
+    [
+      "Q113787260",
+      "Oliver Provstgaard",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q113955589",
+      "Tiago Santos",
+      "Lille OSC",
+      "DF",
+      75
+    ],
+    [
+      "Q113997600",
+      "Giovanni Fabbian",
+      "Parma FC",
+      "MF",
+      75
+    ],
+    [
+      "Q113997693",
+      "Matteo Prati",
+      "Racing de Santander",
+      "MF",
+      75
+    ],
+    [
+      "Q114003471",
+      "Abiel Osorio",
+      "Elche CF",
+      "FW",
+      75
+    ],
+    [
+      "Q114027518",
+      "Ethan Nwaneri",
+      "Borussia Dortmund",
+      "MF",
+      75
+    ],
+    [
+      "Q114035712",
+      "Tim Oermann",
+      "Bayer 04 Leverkusen",
+      "DF",
+      75
+    ],
+    [
+      "Q114049405",
+      "Mouhamed Diop",
+      "Troyes AC",
+      "MF",
+      75
+    ],
+    [
+      "Q114060576",
+      "Carlos Dotor",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q114060630",
+      "Facundo González",
+      "Racing de Santander",
+      "DF",
+      75
+    ],
+    [
+      "Q114075863",
+      "Kaito Mizuta",
+      "Le Havre AC",
+      "MF",
+      75
+    ],
+    [
+      "Q114085673",
+      "Marc Casadó",
+      "Deportivo de La Coruña",
+      "MF",
+      75
+    ],
+    [
+      "Q114136986",
+      "Jorge Herrando",
+      "CA Osasuna",
+      "DF",
+      75
+    ],
+    [
+      "Q114222941",
+      "Rafa Marín",
+      "SSC Napoli",
+      "DF",
+      75
+    ],
+    [
+      "Q114288689",
+      "Arijon Ibrahimović",
+      "FC Augsburg",
+      "MF",
+      75
+    ],
+    [
+      "Q114356315",
+      "Santiago Hidalgo",
+      "Toulouse FC",
+      "FW",
+      75
+    ],
+    [
+      "Q114405335",
+      "Deivid Washington",
+      "Racing Club de Strasbourg Alsace",
+      "FW",
+      75
+    ],
+    [
+      "Q114406918",
+      "Calvin Brackelmann",
+      "FC Augsburg",
+      "DF",
+      75
+    ],
+    [
+      "Q114627806",
+      "Unai Egiluz",
+      "Athletic Bilbao",
+      "DF",
+      75
+    ],
+    [
+      "Q114628070",
+      "Alejandro Rego",
+      "Athletic Bilbao",
+      "MF",
+      75
+    ],
+    [
+      "Q114736627",
+      "Keisuke Goto",
+      "SC Freiburg",
+      "FW",
+      75
+    ],
+    [
+      "Q114825196",
+      "Dennis Seimen",
+      "VfB Stuttgart",
+      "GK",
+      75
+    ],
+    [
+      "Q114826394",
+      "Archie Gray",
+      "Tottenham Hotspur F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q114840161",
+      "Yanis Massolin",
+      "Cagliari Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q114841915",
+      "Amine Sbaï",
+      "Angers SCO",
+      "FW",
+      75
+    ],
+    [
+      "Q114868096",
+      "Dzenan Pejcinovic",
+      "VfB Stuttgart",
+      "FW",
+      75
+    ],
+    [
+      "Q114870703",
+      "Mateus Fernandes",
+      "Tottenham Hotspur F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q114901851",
+      "Álvaro Rodríguez",
+      "AFC Bournemouth",
+      "FW",
+      75
+    ],
+    [
+      "Q115053509",
+      "Ibrahim Sulemana",
+      "U.S. Sassuolo Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q115103823",
+      "Zeno Van Den Bosch",
+      "1. FC Union Berlin",
+      "DF",
+      75
+    ],
+    [
+      "Q115110251",
+      "Aleksandar Stanković",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q115145113",
+      "Harvey Davies",
+      "Liverpool F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q115162374",
+      "Luka Vušković",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q115181709",
+      "Robbie Ure",
+      "Sevilla FC",
+      "FW",
+      75
+    ],
+    [
+      "Q115186979",
+      "Unai Gómez",
+      "Udinese Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q115190702",
+      "Laurin Ulrich",
+      "SC Paderborn 07",
+      "MF",
+      75
+    ],
+    [
+      "Q115332579",
+      "Estêvão",
+      "Chelsea F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q115371638",
+      "Lucas Bergvall",
+      "Tottenham Hotspur F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q115399505",
+      "Yankuba Minteh",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q115466263",
+      "Pablo Pagis",
+      "Paris FC",
+      "FW",
+      75
+    ],
+    [
+      "Q115476753",
+      "Lucas Cepeda",
+      "Elche CF",
+      "FW",
+      75
+    ],
+    [
+      "Q115492364",
+      "Mateo Joseph",
+      "Leeds United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q115677993",
+      "Dembo Sylla",
+      "FC Lorient",
+      "DF",
+      75
+    ],
+    [
+      "Q115751484",
+      "Nicolò Savona",
+      "Nottingham Forest F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q115806025",
+      "Álex Jiménez",
+      "ACF Fiorentina",
+      "DF",
+      75
+    ],
+    [
+      "Q115814681",
+      "Rory Wilson",
+      "Aston Villa F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q115925662",
+      "Rémy Labeau",
+      "AJ Auxerre",
+      "FW",
+      75
+    ],
+    [
+      "Q115937785",
+      "Kaiki Bruno",
+      "Como 1907",
+      "DF",
+      75
+    ],
+    [
+      "Q115937989",
+      "Rayan",
+      "AFC Bournemouth",
+      "FW",
+      75
+    ],
+    [
+      "Q115973966",
+      "Tyler Dibling",
+      "Everton F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q115973968",
+      "Stefanos Tzimas",
+      "Brighton & Hove Albion F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q115978703",
+      "Diego Gómez",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q1160026",
+      "Daniel Batz",
+      "Borussia Mönchengladbach",
+      "GK",
+      75
+    ],
+    [
+      "Q116052667",
+      "Jean-Mattéo Bahoya",
+      "Leeds United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q116053269",
+      "Nobel Mendy",
+      "Hull City A.F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q116151074",
+      "Ngal'ayel Mukau",
+      "Lille OSC",
+      "MF",
+      75
+    ],
+    [
+      "Q116193470",
+      "Ville Koski",
+      "Deportivo Alavés",
+      "DF",
+      75
+    ],
+    [
+      "Q116194607",
+      "Vasilije Adžić",
+      "U.S. Sassuolo Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q116213056",
+      "Roy Revivo",
+      "Elche CF",
+      "DF",
+      75
+    ],
+    [
+      "Q116254169",
+      "Pierre Ekwah",
+      "AJ Auxerre",
+      "MF",
+      75
+    ],
+    [
+      "Q116265572",
+      "Andrés García",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q116294228",
+      "Justin Diehl",
+      "VfB Stuttgart",
+      "FW",
+      75
+    ],
+    [
+      "Q116432094",
+      "Brajan Gruda",
+      "RB Leipzig",
+      "MF",
+      75
+    ],
+    [
+      "Q116464263",
+      "Sindre Walle Egeli",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q116481497",
+      "Pelayo Fernández",
+      "Rayo Vallecano",
+      "DF",
+      75
+    ],
+    [
+      "Q116605365",
+      "Guéla Doué",
+      "Bayer 04 Leverkusen",
+      "DF",
+      75
+    ],
+    [
+      "Q116725515",
+      "Cole Campbell",
+      "SV Elversberg",
+      "MF",
+      75
+    ],
+    [
+      "Q116752839",
+      "Jonas Urbig",
+      "FC Bayern Munich",
+      "GK",
+      75
+    ],
+    [
+      "Q116753805",
+      "Ousmane Diomande",
+      "Nottingham Forest F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q116760254",
+      "Dani Barcia",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q116766165",
+      "David Herold",
+      "Borussia Mönchengladbach",
+      "DF",
+      75
+    ],
+    [
+      "Q116788482",
+      "Ebenezer Akinsanmiro",
+      "A.C. Monza",
+      "MF",
+      75
+    ],
+    [
+      "Q116790173",
+      "Sebastián Boselli",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q116821409",
+      "Willy Kambwala",
+      "Como 1907",
+      "DF",
+      75
+    ],
+    [
+      "Q116838606",
+      "Bamo Meïté",
+      "Olympique de Marseille",
+      "DF",
+      75
+    ],
+    [
+      "Q116849701",
+      "Arnau Ortiz",
+      "Atlético Madrid",
+      "MF",
+      75
+    ],
+    [
+      "Q116908746",
+      "Nathan Saliba",
+      "Villarreal CF",
+      "MF",
+      75
+    ],
+    [
+      "Q116950427",
+      "Pape Demba Diop",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q116972162",
+      "Reda Belahyane",
+      "SS Lazio",
+      "MF",
+      75
+    ],
+    [
+      "Q117000107",
+      "Paul Okon-Engstler",
+      "1. FC Köln",
+      "MF",
+      75
+    ],
+    [
+      "Q117041294",
+      "Matias Fernandez-Pardo",
+      "Newcastle United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q117052841",
+      "Alejandro Iturbe",
+      "Elche CF",
+      "GK",
+      75
+    ],
+    [
+      "Q117089936",
+      "Emersonn",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q117187715",
+      "Souleymane Faye",
+      "FC Lorient",
+      "FW",
+      75
+    ],
+    [
+      "Q117207006",
+      "Shea Lacey",
+      "Manchester United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q117208045",
+      "Arthur Atta",
+      "ACF Fiorentina",
+      "MF",
+      75
+    ],
+    [
+      "Q117211881",
+      "Arthur Piedfort",
+      "AJ Auxerre",
+      "MF",
+      75
+    ],
+    [
+      "Q117263625",
+      "Francesco Camarda",
+      "AC Milan",
+      "FW",
+      75
+    ],
+    [
+      "Q117266388",
+      "David Mokwa",
+      "SV Elversberg",
+      "FW",
+      75
+    ],
+    [
+      "Q117277515",
+      "Kim Ji-soo",
+      "Brentford F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q117288501",
+      "Adam Aznou",
+      "Málaga CF",
+      "DF",
+      75
+    ],
+    [
+      "Q117312887",
+      "Fermín López",
+      "FC Barcelona",
+      "MF",
+      75
+    ],
+    [
+      "Q117350353",
+      "Ibrahim Osman",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q117353207",
+      "Hugo Picard",
+      "Troyes AC",
+      "MF",
+      75
+    ],
+    [
+      "Q117360254",
+      "Charalampos Kostoulas",
+      "Brighton & Hove Albion F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q1173879",
+      "David Button",
+      "Ipswich Town F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q117661592",
+      "César Palacios",
+      "Fulham F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q117706310",
+      "Maxi Oyedele",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q117789805",
+      "Elliot Stroud",
+      "Hull City A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q117830854",
+      "Niko Sigur",
+      "Toulouse FC",
+      "MF",
+      75
+    ],
+    [
+      "Q117847874",
+      "Adrián Niño",
+      "Málaga CF",
+      "FW",
+      75
+    ],
+    [
+      "Q117866426",
+      "Timur Tutierov",
+      "Sunderland A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q118108336",
+      "Lukas Ullrich",
+      "Borussia Mönchengladbach",
+      "DF",
+      75
+    ],
+    [
+      "Q118136957",
+      "Álex Calatrava",
+      "RCD Espanyol",
+      "MF",
+      75
+    ],
+    [
+      "Q118151312",
+      "Hugo Bolin",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q118177624",
+      "Joaquín Panichelli",
+      "Racing Club de Strasbourg Alsace",
+      "FW",
+      75
+    ],
+    [
+      "Q118206666",
+      "Anan Khalaili",
+      "Crystal Palace F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q118220069",
+      "Murillo",
+      "Nottingham Forest F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q118347581",
+      "David Puczka",
+      "Genoa CFC",
+      "DF",
+      75
+    ],
+    [
+      "Q118358829",
+      "Mateo Del Blanco",
+      "Racing Club de Strasbourg Alsace",
+      "DF",
+      75
+    ],
+    [
+      "Q118441569",
+      "Joane Gadou",
+      "Borussia Dortmund",
+      "DF",
+      75
+    ],
+    [
+      "Q118442011",
+      "Ismail Bouneb",
+      "Le Havre AC",
+      "MF",
+      75
+    ],
+    [
+      "Q118465124",
+      "Noah Darvich",
+      "SV Elversberg",
+      "MF",
+      75
+    ],
+    [
+      "Q118472572",
+      "Marc Guiu",
+      "RB Leipzig",
+      "FW",
+      75
+    ],
+    [
+      "Q118515513",
+      "Leo Sauer",
+      "VfB Stuttgart",
+      "FW",
+      75
+    ],
+    [
+      "Q118571544",
+      "Justin Oboavwoduo",
+      "Juventus FC",
+      "FW",
+      75
+    ],
+    [
+      "Q118571844",
+      "Myles Lewis-Skelly",
+      "Arsenal F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q118608206",
+      "Hamza Koutoune",
+      "OGC Nice",
+      "DF",
+      75
+    ],
+    [
+      "Q118611120",
+      "Tidiam Gomis",
+      "RB Leipzig",
+      "FW",
+      75
+    ],
+    [
+      "Q118611564",
+      "Jarzinho Malanga",
+      "VfB Stuttgart",
+      "FW",
+      75
+    ],
+    [
+      "Q118645205",
+      "David Mella",
+      "Deportivo de La Coruña",
+      "FW",
+      75
+    ],
+    [
+      "Q118645253",
+      "Nico O'Reilly",
+      "Manchester City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q118680746",
+      "Simon Ebonog",
+      "Le Havre AC",
+      "MF",
+      75
+    ],
+    [
+      "Q118696035",
+      "Élysée Logbo",
+      "Le Havre AC",
+      "FW",
+      75
+    ],
+    [
+      "Q118724922",
+      "Jayden Danns",
+      "Liverpool F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q118725657",
+      "Lewis Koumas",
+      "Liverpool F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q118767830",
+      "James McConnell",
+      "Liverpool F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q118780753",
+      "Lewis Miley",
+      "Newcastle United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q118791841",
+      "Jack Hinshelwood",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q118799181",
+      "Can Uzun",
+      "Eintracht Frankfurt",
+      "FW",
+      75
+    ],
+    [
+      "Q118840153",
+      "Lucas Høgsberg",
+      "Racing Club de Strasbourg Alsace",
+      "DF",
+      75
+    ],
+    [
+      "Q118869601",
+      "Gonzalo García",
+      "Fulham F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q118869958",
+      "Sam Amo-Ameyaw",
+      "Racing Club de Strasbourg Alsace",
+      "FW",
+      75
+    ],
+    [
+      "Q118874365",
+      "David Odogu",
+      "Toulouse FC",
+      "DF",
+      75
+    ],
+    [
+      "Q118876190",
+      "Héctor Fort",
+      "Real Sociedad",
+      "DF",
+      75
+    ],
+    [
+      "Q118877333",
+      "Yvann Titi",
+      "Troyes AC",
+      "DF",
+      75
+    ],
+    [
+      "Q118877549",
+      "Paul Argney",
+      "Le Havre AC",
+      "GK",
+      75
+    ],
+    [
+      "Q118882666",
+      "Daouda Traoré",
+      "Le Mans FC",
+      "MF",
+      75
+    ],
+    [
+      "Q118884221",
+      "Joan Tincres",
+      "Le Havre AC",
+      "FW",
+      75
+    ],
+    [
+      "Q118900557",
+      "Mathys Niflore",
+      "Toulouse FC",
+      "GK",
+      75
+    ],
+    [
+      "Q118903035",
+      "Dani Requena",
+      "Levante UD",
+      "MF",
+      75
+    ],
+    [
+      "Q118918027",
+      "Rafa",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q118957173",
+      "Benjamin Fredrick",
+      "Brentford F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q119237165",
+      "Francesco Pio Esposito",
+      "Inter Milan",
+      "FW",
+      75
+    ],
+    [
+      "Q119377811",
+      "Sebastiano Desplanches",
+      "Frosinone Calcio",
+      "GK",
+      75
+    ],
+    [
+      "Q119454675",
+      "Manuel Ángel",
+      "Fulham F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q119700600",
+      "Mikey Moore",
+      "1. FC Köln",
+      "MF",
+      75
+    ],
+    [
+      "Q119855051",
+      "Tochukwu Nnadi",
+      "Olympique de Marseille",
+      "MF",
+      75
+    ],
+    [
+      "Q119960944",
+      "Hamza Igamane",
+      "Lille OSC",
+      "FW",
+      75
+    ],
+    [
+      "Q119971486",
+      "Harry Amass",
+      "Manchester United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q119997086",
+      "Jens Hjertø-Dahl",
+      "Hull City A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q120277811",
+      "Vitor Reis",
+      "Manchester City F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q120389429",
+      "Redouane Halhal",
+      "Venezia F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q120491938",
+      "Luis Hasa",
+      "Frosinone Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q120509822",
+      "Assane Diao",
+      "Como 1907",
+      "FW",
+      75
+    ],
+    [
+      "Q120647639",
+      "Lorenzo Amatucci",
+      "Deportivo de La Coruña",
+      "MF",
+      75
+    ],
+    [
+      "Q120681423",
+      "Gabriel Moscardo",
+      "RCD Espanyol",
+      "MF",
+      75
+    ],
+    [
+      "Q120763210",
+      "Mio Backhaus",
+      "SC Freiburg",
+      "GK",
+      75
+    ],
+    [
+      "Q120835128",
+      "Ayanda Sishuba",
+      "Stade Rennais F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q120866977",
+      "Omari Kellyman",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q120907522",
+      "Petar Sučić",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q121032001",
+      "Omari Forson",
+      "A.C. Monza",
+      "FW",
+      75
+    ],
+    [
+      "Q121032499",
+      "Romaine Mundle",
+      "Sunderland A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q121068701",
+      "Aleksandar Pavlović",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q121086658",
+      "Lazar Jovanović",
+      "Udinese Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q121093987",
+      "Kandet Diawara",
+      "Troyes AC",
+      "FW",
+      75
+    ],
+    [
+      "Q121243464",
+      "Livan Burcu",
+      "1. FC Union Berlin",
+      "FW",
+      75
+    ],
+    [
+      "Q121271905",
+      "Albion Rrahmani",
+      "Venezia F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q121422699",
+      "Konstantinos Karetsas",
+      "Borussia Dortmund",
+      "MF",
+      75
+    ],
+    [
+      "Q121422889",
+      "Víctor Muñoz",
+      "Liverpool F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q121423143",
+      "Afonso Moreira",
+      "Bayer 04 Leverkusen",
+      "FW",
+      75
+    ],
+    [
+      "Q121509768",
+      "Omar Fayed",
+      "Frosinone Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q121535913",
+      "Franjo Ivanović",
+      "RC Lens",
+      "FW",
+      75
+    ],
+    [
+      "Q121549185",
+      "Adrian Przyborek",
+      "SS Lazio",
+      "MF",
+      75
+    ],
+    [
+      "Q121602801",
+      "Kaye Furo",
+      "Brentford F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q121610335",
+      "Hugo González",
+      "Celta de Vigo",
+      "FW",
+      75
+    ],
+    [
+      "Q121746385",
+      "Mats Rots",
+      "TSG 1899 Hoffenheim",
+      "DF",
+      75
+    ],
+    [
+      "Q121818389",
+      "Mattia Liberali",
+      "Como 1907",
+      "MF",
+      75
+    ],
+    [
+      "Q121878164",
+      "Vincent Manuba",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q121879390",
+      "Arthur Avom",
+      "FC Lorient",
+      "MF",
+      75
+    ],
+    [
+      "Q122037096",
+      "Juan David Arizala",
+      "Udinese Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q122114003",
+      "Jan Ziółkowski",
+      "A.C. Monza",
+      "DF",
+      75
+    ],
+    [
+      "Q122188589",
+      "Youssef Enríquez",
+      "Deportivo Alavés",
+      "DF",
+      75
+    ],
+    [
+      "Q122260202",
+      "Andrija Maksimović",
+      "RB Leipzig",
+      "MF",
+      75
+    ],
+    [
+      "Q122351097",
+      "Nathaniel Brown",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q122417337",
+      "Asier Osambela",
+      "CA Osasuna",
+      "MF",
+      75
+    ],
+    [
+      "Q122583363",
+      "Raúl Asencio",
+      "Real Madrid CF",
+      "DF",
+      75
+    ],
+    [
+      "Q122618590",
+      "Conrad Harder",
+      "Racing Club de Strasbourg Alsace",
+      "FW",
+      75
+    ],
+    [
+      "Q122724434",
+      "Fran González",
+      "Sevilla FC",
+      "GK",
+      75
+    ],
+    [
+      "Q122733082",
+      "Rodrigo Mora",
+      "AS Roma",
+      "MF",
+      75
+    ],
+    [
+      "Q122789756",
+      "Davide Bartesaghi",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q122809324",
+      "Bilal Nadir",
+      "Hamburger SV",
+      "MF",
+      75
+    ],
+    [
+      "Q122839844",
+      "Kayne van Oevelen",
+      "Valencia CF",
+      "GK",
+      75
+    ],
+    [
+      "Q122910207",
+      "Rodrigo Mendoza",
+      "Atlético Madrid",
+      "MF",
+      75
+    ],
+    [
+      "Q122971833",
+      "Ayyoub Bouaddi",
+      "Manchester City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q122979479",
+      "Pietro Comuzzo",
+      "Torino F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q123002942",
+      "Tyrique George",
+      "Everton F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q123090257",
+      "Zavier Gozo",
+      "Crystal Palace F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q123149162",
+      "Jannik Schuster",
+      "Brentford F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q123150301",
+      "Veljko Milosavljević",
+      "AFC Bournemouth",
+      "DF",
+      75
+    ],
+    [
+      "Q123176679",
+      "Seydou Fini",
+      "Frosinone Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q123227962",
+      "Aarón Anselmino",
+      "Chelsea F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q123240891",
+      "Otto Ruoppi",
+      "FSV Mainz 05",
+      "MF",
+      75
+    ],
+    [
+      "Q123289726",
+      "Franco Mastantuono",
+      "ACF Fiorentina",
+      "FW",
+      75
+    ],
+    [
+      "Q123312727",
+      "Maguette Gueye",
+      "Racing de Santander",
+      "MF",
+      75
+    ],
+    [
+      "Q123349896",
+      "Adam Boayar",
+      "Elche CF",
+      "MF",
+      75
+    ],
+    [
+      "Q123353604",
+      "Olaf Gorter",
+      "US Lecce",
+      "MF",
+      75
+    ],
+    [
+      "Q123383036",
+      "Jair Cunha",
+      "Nottingham Forest F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q123409527",
+      "Bambasé Conté",
+      "TSG 1899 Hoffenheim",
+      "MF",
+      75
+    ],
+    [
+      "Q123458677",
+      "Mathis Amougou",
+      "Toulouse FC",
+      "MF",
+      75
+    ],
+    [
+      "Q123479947",
+      "El Hadji Malick Diouf",
+      "Brentford F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q123499230",
+      "Geovany Quenda",
+      "Chelsea F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q123537307",
+      "Fabio Gruber",
+      "FSV Mainz 05",
+      "DF",
+      75
+    ],
+    [
+      "Q123554514",
+      "Braiden Graham",
+      "Everton F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q123575101",
+      "Ukko Happonen",
+      "Bologna FC 1909",
+      "GK",
+      75
+    ],
+    [
+      "Q123594157",
+      "Aboubakar Nagida",
+      "Stade Rennais F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q123651623",
+      "Deniz Zeitler",
+      "SC Paderborn 07",
+      "FW",
+      75
+    ],
+    [
+      "Q123680744",
+      "Mauro Echegoyen",
+      "CA Osasuna",
+      "MF",
+      75
+    ],
+    [
+      "Q123698330",
+      "Mikel Jauregizar",
+      "Athletic Bilbao",
+      "MF",
+      75
+    ],
+    [
+      "Q123701208",
+      "Buba Sangaré",
+      "Elche CF",
+      "DF",
+      75
+    ],
+    [
+      "Q123709305",
+      "Oso",
+      "Racing Club de Strasbourg Alsace",
+      "DF",
+      75
+    ],
+    [
+      "Q123735549",
+      "Matías Moreno",
+      "Venezia F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q123738735",
+      "Asier Hierro",
+      "Athletic Bilbao",
+      "FW",
+      75
+    ],
+    [
+      "Q123825008",
+      "Peio Canales",
+      "Athletic Bilbao",
+      "MF",
+      75
+    ],
+    [
+      "Q123825412",
+      "Marco Palestra",
+      "Chelsea F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q123906707",
+      "Sadibou Sané",
+      "AS Monaco FC",
+      "MF",
+      75
+    ],
+    [
+      "Q123999664",
+      "Jano ter Horst",
+      "SC Paderborn 07",
+      "DF",
+      75
+    ],
+    [
+      "Q124150768",
+      "Maurice Krattenmacher",
+      "SV Elversberg",
+      "MF",
+      75
+    ],
+    [
+      "Q124173285",
+      "Srđan Kuzmić",
+      "FC Lorient",
+      "DF",
+      75
+    ],
+    [
+      "Q124175192",
+      "Senny Mayulu",
+      "Paris Saint-Germain F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q124219755",
+      "Sidiki Cherif",
+      "Coventry City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q124256126",
+      "Isaac Romero",
+      "Sevilla FC",
+      "FW",
+      75
+    ],
+    [
+      "Q124258214",
+      "Sima Suso",
+      "FC Augsburg",
+      "MF",
+      75
+    ],
+    [
+      "Q124260632",
+      "Ilyas Ansah",
+      "Hull City A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q124283398",
+      "Jérémy Jacquet",
+      "Liverpool F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q124288297",
+      "Xanet Olaiz",
+      "Deportivo Alavés",
+      "DF",
+      75
+    ],
+    [
+      "Q124302982",
+      "Selu Diallo",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q124377511",
+      "Miguel Román",
+      "Celta de Vigo",
+      "MF",
+      75
+    ],
+    [
+      "Q124416502",
+      "Nathan De Cat",
+      "TSG 1899 Hoffenheim",
+      "MF",
+      75
+    ],
+    [
+      "Q124432224",
+      "Karl Etta Eyong",
+      "Levante UD",
+      "FW",
+      75
+    ],
+    [
+      "Q124466970",
+      "Jeyland Mitchell",
+      "Racing Club de Strasbourg Alsace",
+      "DF",
+      75
+    ],
+    [
+      "Q124478403",
+      "Mohamed Ouédraogo",
+      "Olympique Lyonnais",
+      "DF",
+      75
+    ],
+    [
+      "Q124526287",
+      "Eivind Helland",
+      "Bologna FC 1909",
+      "DF",
+      75
+    ],
+    [
+      "Q124636010",
+      "Carlos Espí",
+      "Real Madrid CF",
+      "FW",
+      75
+    ],
+    [
+      "Q124647398",
+      "Antonín Kinský",
+      "Tottenham Hotspur F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q124659098",
+      "Iñigo Arguibide",
+      "CA Osasuna",
+      "DF",
+      75
+    ],
+    [
+      "Q124666675",
+      "Lamine Fanne",
+      "Venezia F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q124734116",
+      "Benjamin Brantlind",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q124734146",
+      "Malick Yalcouyé",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q124737310",
+      "Teun Gijselhart",
+      "Deportivo de La Coruña",
+      "MF",
+      75
+    ],
+    [
+      "Q124757622",
+      "Noel Futkeu",
+      "SV Elversberg",
+      "FW",
+      75
+    ],
+    [
+      "Q124788846",
+      "Jonathan Asp Jensen",
+      "Deportivo de La Coruña",
+      "MF",
+      75
+    ],
+    [
+      "Q124880786",
+      "Alphadjo Cissè",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q124911780",
+      "Rayane Belaid",
+      "Rayo Vallecano",
+      "MF",
+      75
+    ],
+    [
+      "Q124980282",
+      "Noah Nartey",
+      "Olympique Lyonnais",
+      "MF",
+      75
+    ],
+    [
+      "Q125044295",
+      "Keita Kosugi",
+      "Eintracht Frankfurt",
+      "DF",
+      75
+    ],
+    [
+      "Q125131571",
+      "Christantus Uche",
+      "Getafe CF",
+      "FW",
+      75
+    ],
+    [
+      "Q125179502",
+      "Gustavo Nunes",
+      "Brentford F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q125179618",
+      "Paco Esteban",
+      "US Lecce",
+      "FW",
+      75
+    ],
+    [
+      "Q125271014",
+      "Thiago Fernández",
+      "Levante UD",
+      "FW",
+      75
+    ],
+    [
+      "Q125376751",
+      "Johan Manzambi",
+      "Aston Villa F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q125476516",
+      "Justin Lerma",
+      "Borussia Dortmund",
+      "MF",
+      75
+    ],
+    [
+      "Q125520705",
+      "Keyliane Abdallah",
+      "Olympique de Marseille",
+      "FW",
+      75
+    ],
+    [
+      "Q125549770",
+      "Said El Mala",
+      "1. FC Köln",
+      "FW",
+      75
+    ],
+    [
+      "Q125564706",
+      "Jorge Cabello",
+      "Levante UD",
+      "DF",
+      75
+    ],
+    [
+      "Q125570083",
+      "Alex Tóth",
+      "AFC Bournemouth",
+      "MF",
+      75
+    ],
+    [
+      "Q125676489",
+      "Aidan Dausch",
+      "Coventry City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q125775267",
+      "Merwan Ifnaoui",
+      "Troyes AC",
+      "MF",
+      75
+    ],
+    [
+      "Q125805788",
+      "Bazoumana Touré",
+      "Newcastle United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q125822693",
+      "Jesse Bisiwu",
+      "FC Barcelona",
+      "FW",
+      75
+    ],
+    [
+      "Q125918322",
+      "Fletcher Boyd",
+      "Aston Villa F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q125930120",
+      "Rafel Bauzà",
+      "RCD Espanyol",
+      "MF",
+      75
+    ],
+    [
+      "Q125940002",
+      "Noah Edjouma",
+      "Stade Brestois 29",
+      "FW",
+      75
+    ],
+    [
+      "Q126031006",
+      "Christos Mouzakitis",
+      "Hull City A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q126284601",
+      "Patrick Beach",
+      "Troyes AC",
+      "GK",
+      75
+    ],
+    [
+      "Q126290460",
+      "Alessandro Di Nunzio",
+      "AS Roma",
+      "MF",
+      75
+    ],
+    [
+      "Q126325871",
+      "Alessandro Longoni",
+      "Paris Saint-Germain F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q126361159",
+      "Adrián Rodríguez",
+      "Deportivo Alavés",
+      "GK",
+      75
+    ],
+    [
+      "Q126365043",
+      "Rachid Kouda",
+      "Parma FC",
+      "MF",
+      75
+    ],
+    [
+      "Q126436400",
+      "Gessime Yassine",
+      "Racing Club de Strasbourg Alsace",
+      "FW",
+      75
+    ],
+    [
+      "Q126506865",
+      "Christ Makosso",
+      "AJ Auxerre",
+      "DF",
+      75
+    ],
+    [
+      "Q126595833",
+      "Paco Cortés",
+      "Levante UD",
+      "FW",
+      75
+    ],
+    [
+      "Q126811692",
+      "Abdoul Koné",
+      "RB Leipzig",
+      "DF",
+      75
+    ],
+    [
+      "Q126926011",
+      "Guido Della Rovere",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q127257240",
+      "Alysson",
+      "Aston Villa F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q127260116",
+      "Thomas Jørgensen",
+      "Toulouse FC",
+      "MF",
+      75
+    ],
+    [
+      "Q127375659",
+      "Reigan Heskey",
+      "1. FC Köln",
+      "FW",
+      75
+    ],
+    [
+      "Q127427234",
+      "Issiaga Camara",
+      "OGC Nice",
+      "MF",
+      75
+    ],
+    [
+      "Q127452",
+      "Dani Carvajal",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q127502846",
+      "Nosa Edward Obaretin",
+      "FC Lorient",
+      "DF",
+      75
+    ],
+    [
+      "Q127706432",
+      "Raphael Kofler",
+      "Cagliari Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q127789124",
+      "Lassine Diarra",
+      "Olympique Lyonnais",
+      "GK",
+      75
+    ],
+    [
+      "Q127868977",
+      "Grégoire Świderski",
+      "Deportivo Alavés",
+      "GK",
+      75
+    ],
+    [
+      "Q127914",
+      "Sead Kolašinac",
+      "Atalanta BC",
+      "DF",
+      75
+    ],
+    [
+      "Q127932393",
+      "Chema Andrés",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q128123377",
+      "Julio Díaz",
+      "Sevilla FC",
+      "DF",
+      75
+    ],
+    [
+      "Q128338292",
+      "Fabio Baldé",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q128393885",
+      "Julian Pauli",
+      "1. FC Köln",
+      "DF",
+      75
+    ],
+    [
+      "Q128430948",
+      "Elijah Scott",
+      "US Lecce",
+      "DF",
+      75
+    ],
+    [
+      "Q128809546",
+      "Jesús Rodríguez",
+      "Como 1907",
+      "FW",
+      75
+    ],
+    [
+      "Q128895710",
+      "Jeff Ekhator",
+      "Juventus FC",
+      "FW",
+      75
+    ],
+    [
+      "Q129084705",
+      "Mason Cotcher",
+      "Aston Villa F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q129088593",
+      "Ibrahim Mbaye",
+      "Aston Villa F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q129167404",
+      "Ali Dembélé",
+      "US Lecce",
+      "DF",
+      75
+    ],
+    [
+      "Q129176441",
+      "Joseph Kalulu",
+      "Angers SCO",
+      "DF",
+      75
+    ],
+    [
+      "Q129259885",
+      "Michel Junior Diaz",
+      "Troyes AC",
+      "DF",
+      75
+    ],
+    [
+      "Q129333957",
+      "Matía Barzic",
+      "Elche CF",
+      "DF",
+      75
+    ],
+    [
+      "Q129631946",
+      "Jack Fletcher",
+      "Manchester United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q129702132",
+      "Harrison Armstrong",
+      "Everton F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q129796620",
+      "Honest Ahanor",
+      "Crystal Palace F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q12984",
+      "Stephan El Shaarawy",
+      "Genoa CFC",
+      "FW",
+      75
+    ],
+    [
+      "Q129887028",
+      "Sean Steur",
+      "Newcastle United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q130218534",
+      "Alejandro Gomes Rodríguez",
+      "Olympique Lyonnais",
+      "FW",
+      75
+    ],
+    [
+      "Q130223651",
+      "Chuki",
+      "SV Werder Bremen",
+      "MF",
+      75
+    ],
+    [
+      "Q130234291",
+      "Tyrese Noubissie",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q130235399",
+      "Javi Hernández",
+      "RCD Espanyol",
+      "FW",
+      75
+    ],
+    [
+      "Q130260178",
+      "Ousmane Diallo",
+      "Parma FC",
+      "FW",
+      75
+    ],
+    [
+      "Q130279495",
+      "James Wright",
+      "Aston Villa F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q130295509",
+      "Costantino Favasuli",
+      "SSC Napoli",
+      "DF",
+      75
+    ],
+    [
+      "Q130301496",
+      "Yassir Zabiri",
+      "Racing de Santander",
+      "FW",
+      75
+    ],
+    [
+      "Q130315786",
+      "Zachary Athekame",
+      "Olympique Lyonnais",
+      "DF",
+      75
+    ],
+    [
+      "Q130316017",
+      "Mathis Albert",
+      "Borussia Dortmund",
+      "FW",
+      75
+    ],
+    [
+      "Q130316144",
+      "Lorenzo Torriani",
+      "AC Milan",
+      "GK",
+      75
+    ],
+    [
+      "Q130316575",
+      "Samuele Inacio",
+      "Borussia Dortmund",
+      "FW",
+      75
+    ],
+    [
+      "Q130337999",
+      "Caleb Yirenkyi",
+      "Coventry City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q130360009",
+      "Kaden Braithwaite",
+      "Manchester City F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q130360244",
+      "Travis Patterson",
+      "Aston Villa F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q130361236",
+      "Alieu Njie",
+      "ACF Fiorentina",
+      "FW",
+      75
+    ],
+    [
+      "Q130416078",
+      "Filipe Bordon",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q130442747",
+      "Max Dowman",
+      "Arsenal F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q130453642",
+      "Tiago Gabriel",
+      "US Lecce",
+      "DF",
+      75
+    ],
+    [
+      "Q130457678",
+      "Juma Bah",
+      "FC Augsburg",
+      "DF",
+      75
+    ],
+    [
+      "Q130491681",
+      "Sōta Nakamura",
+      "Le Havre AC",
+      "FW",
+      75
+    ],
+    [
+      "Q130545519",
+      "Lorenzo Bernasconi",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q130545732",
+      "Adam Bakoune",
+      "A.C. Monza",
+      "MF",
+      75
+    ],
+    [
+      "Q130545737",
+      "Alessio Furlanetto",
+      "SS Lazio",
+      "GK",
+      75
+    ],
+    [
+      "Q130545741",
+      "Eddy Kouadio",
+      "A.C. Monza",
+      "DF",
+      75
+    ],
+    [
+      "Q13057",
+      "Mathieu Gorgelin",
+      "RC Lens",
+      "GK",
+      75
+    ],
+    [
+      "Q130603446",
+      "Adrian Lahdo",
+      "Como 1907",
+      "MF",
+      75
+    ],
+    [
+      "Q130617648",
+      "Rockson Yeboah",
+      "CA Osasuna",
+      "DF",
+      75
+    ],
+    [
+      "Q130635481",
+      "Mamadou Diop",
+      "AJ Auxerre",
+      "GK",
+      75
+    ],
+    [
+      "Q130729966",
+      "Francis Onyeka",
+      "SV Elversberg",
+      "MF",
+      75
+    ],
+    [
+      "Q130740691",
+      "Jahmai Simpson-Pusey",
+      "1. FC Köln",
+      "DF",
+      75
+    ],
+    [
+      "Q130741313",
+      "Kerim Alajbegović",
+      "Juventus FC",
+      "MF",
+      75
+    ],
+    [
+      "Q130776450",
+      "Lennart Karl",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q13101126",
+      "Raffaele Di Gennaro",
+      "Inter Milan",
+      "GK",
+      75
+    ],
+    [
+      "Q131090282",
+      "Otto Stange",
+      "Hamburger SV",
+      "FW",
+      75
+    ],
+    [
+      "Q131295855",
+      "Mikel Rodríguez",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q131308358",
+      "Axel Tape",
+      "Levante UD",
+      "MF",
+      75
+    ],
+    [
+      "Q131309598",
+      "Job Ochieng",
+      "Real Sociedad",
+      "FW",
+      75
+    ],
+    [
+      "Q131319730",
+      "Ángel Fortuño",
+      "RCD Espanyol",
+      "GK",
+      75
+    ],
+    [
+      "Q131322446",
+      "Darryl Bakola",
+      "U.S. Sassuolo Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q131366878",
+      "Abdoul Ouattara",
+      "Ipswich Town F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q131395989",
+      "Aitor Mañas",
+      "Deportivo Alavés",
+      "FW",
+      75
+    ],
+    [
+      "Q131401860",
+      "Faik Sakar",
+      "FC Augsburg",
+      "FW",
+      75
+    ],
+    [
+      "Q131466230",
+      "Rio Ngumoha",
+      "Liverpool F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q131518757",
+      "Joshua King",
+      "Fulham F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q131538274",
+      "Jorge Salinas",
+      "Racing de Santander",
+      "DF",
+      75
+    ],
+    [
+      "Q131558544",
+      "Miłosz Piekutowski",
+      "Racing Club de Strasbourg Alsace",
+      "GK",
+      75
+    ],
+    [
+      "Q131593074",
+      "Ben Winterburn",
+      "AFC Bournemouth",
+      "MF",
+      75
+    ],
+    [
+      "Q131638263",
+      "Djylian N'Guessan",
+      "Stade Brestois 29",
+      "FW",
+      75
+    ],
+    [
+      "Q131693296",
+      "Robinho Júnior",
+      "Genoa CFC",
+      "FW",
+      75
+    ],
+    [
+      "Q131703449",
+      "Elias Bakatukanda",
+      "1. FC Köln",
+      "DF",
+      75
+    ],
+    [
+      "Q131796025",
+      "Lorenzo Venturino",
+      "Genoa CFC",
+      "FW",
+      75
+    ],
+    [
+      "Q131826846",
+      "Robinio Vaz",
+      "Hull City A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q131905115",
+      "Pablo García",
+      "Racing de Santander",
+      "FW",
+      75
+    ],
+    [
+      "Q131905664",
+      "Giorgio De Marzi",
+      "AS Roma",
+      "GK",
+      75
+    ],
+    [
+      "Q131953355",
+      "Ebu Bekir Is",
+      "Eintracht Frankfurt",
+      "MF",
+      75
+    ],
+    [
+      "Q131983290",
+      "Sean Dulic",
+      "TSG 1899 Hoffenheim",
+      "DF",
+      75
+    ],
+    [
+      "Q131987115",
+      "Hennes Behrens",
+      "FC Augsburg",
+      "DF",
+      75
+    ],
+    [
+      "Q132126910",
+      "Rafik Messali",
+      "Toulouse FC",
+      "MF",
+      75
+    ],
+    [
+      "Q132130306",
+      "Patrick Zabi",
+      "Paris FC",
+      "MF",
+      75
+    ],
+    [
+      "Q132307478",
+      "Allan",
+      "Manchester City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q132413182",
+      "Suleman Sani",
+      "RB Leipzig",
+      "FW",
+      75
+    ],
+    [
+      "Q132719377",
+      "Modou Kéba Cissé",
+      "Aston Villa F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q133105064",
+      "Lucas Herrington",
+      "Hull City A.F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q133139161",
+      "Rayan Fofana",
+      "Le Havre AC",
+      "FW",
+      75
+    ],
+    [
+      "Q133189496",
+      "Antonio Arena",
+      "AS Roma",
+      "FW",
+      75
+    ],
+    [
+      "Q133248014",
+      "Ewen Jaouen",
+      "Newcastle United F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q133273246",
+      "Genesis Antwi",
+      "Racing Club de Strasbourg Alsace",
+      "DF",
+      75
+    ],
+    [
+      "Q133310422",
+      "Abdoulaye Faye",
+      "Celta de Vigo",
+      "DF",
+      75
+    ],
+    [
+      "Q133455007",
+      "Lucá Williams-Barnett",
+      "Tottenham Hotspur F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q133462797",
+      "Brian Madjo",
+      "Aston Villa F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q133698867",
+      "Yan Diomande",
+      "Real Madrid CF",
+      "FW",
+      75
+    ],
+    [
+      "Q133701998",
+      "Iker Monreal",
+      "Athletic Bilbao",
+      "DF",
+      75
+    ],
+    [
+      "Q133801098",
+      "Viery",
+      "ACF Fiorentina",
+      "DF",
+      75
+    ],
+    [
+      "Q133801107",
+      "Kornel Lisman",
+      "Venezia F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q133808438",
+      "Cyriaque Irié",
+      "SC Freiburg",
+      "FW",
+      75
+    ],
+    [
+      "Q133818258",
+      "Víctor Valdepeñas",
+      "ACF Fiorentina",
+      "DF",
+      75
+    ],
+    [
+      "Q133842579",
+      "Rudy Matondo",
+      "Paris FC",
+      "MF",
+      75
+    ],
+    [
+      "Q133849194",
+      "Uchenna Ogundu",
+      "FC Augsburg",
+      "FW",
+      75
+    ],
+    [
+      "Q133866377",
+      "Jay Robinson",
+      "A.C. Monza",
+      "FW",
+      75
+    ],
+    [
+      "Q134017281",
+      "Jaydan Kamason",
+      "Manchester United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q134048353",
+      "Elyes Saïdi",
+      "AJ Auxerre",
+      "MF",
+      75
+    ],
+    [
+      "Q134055641",
+      "Alisson Santos",
+      "SSC Napoli",
+      "FW",
+      75
+    ],
+    [
+      "Q134080600",
+      "Dermot Mee",
+      "Manchester United F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q134086937",
+      "Kauã Prates",
+      "Borussia Dortmund",
+      "DF",
+      75
+    ],
+    [
+      "Q134269334",
+      "Enzo Genton",
+      "FC Lorient",
+      "DF",
+      75
+    ],
+    [
+      "Q134271451",
+      "Love Arrhov",
+      "Eintracht Frankfurt",
+      "MF",
+      75
+    ],
+    [
+      "Q134285398",
+      "Roger Hinojo",
+      "RCD Espanyol",
+      "DF",
+      75
+    ],
+    [
+      "Q134311556",
+      "Noham Kamara",
+      "Olympique Lyonnais",
+      "DF",
+      75
+    ],
+    [
+      "Q134346787",
+      "Alessandro Romano",
+      "Cagliari Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q134385752",
+      "Simon Eriksson",
+      "Racing de Santander",
+      "GK",
+      75
+    ],
+    [
+      "Q134393459",
+      "Omar Sissoko",
+      "Paris FC",
+      "FW",
+      75
+    ],
+    [
+      "Q134442870",
+      "Stefan Smarkalev",
+      "SV Werder Bremen",
+      "GK",
+      75
+    ],
+    [
+      "Q134462732",
+      "Cassiano Kiala",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q134487191",
+      "Christ-Owen Kouassi",
+      "US Lecce",
+      "DF",
+      75
+    ],
+    [
+      "Q134499516",
+      "Julián Vignolo",
+      "Toulouse FC",
+      "FW",
+      75
+    ],
+    [
+      "Q134513932",
+      "Hamza Abdelkarim",
+      "FC Barcelona",
+      "FW",
+      75
+    ],
+    [
+      "Q134532110",
+      "Mathis Saka",
+      "Toulouse FC",
+      "MF",
+      75
+    ],
+    [
+      "Q134543047",
+      "Mathys Detourbet",
+      "AS Monaco FC",
+      "FW",
+      75
+    ],
+    [
+      "Q134544926",
+      "Elías Legendre",
+      "Stade Rennais F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q134546606",
+      "Luca Reggiani",
+      "Borussia Dortmund",
+      "DF",
+      75
+    ],
+    [
+      "Q134547817",
+      "Stephen Mfuni",
+      "Coventry City F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q134570389",
+      "Ilyas Azizi",
+      "Toulouse FC",
+      "FW",
+      75
+    ],
+    [
+      "Q134608562",
+      "Rémi Himbert",
+      "Olympique Lyonnais",
+      "FW",
+      75
+    ],
+    [
+      "Q134608946",
+      "Elikya Legros",
+      "AJ Auxerre",
+      "DF",
+      75
+    ],
+    [
+      "Q134608954",
+      "David Boly",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q134608962",
+      "Christ Batola",
+      "Troyes AC",
+      "FW",
+      75
+    ],
+    [
+      "Q134612058",
+      "Gil Neves",
+      "1. FC Köln",
+      "MF",
+      75
+    ],
+    [
+      "Q134614667",
+      "Djibril Coulibaly",
+      "OGC Nice",
+      "MF",
+      75
+    ],
+    [
+      "Q13467456",
+      "Chuba Akpom",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q134697354",
+      "Pedro Felipe",
+      "Racing de Santander",
+      "DF",
+      75
+    ],
+    [
+      "Q134713602",
+      "David Santos Daiber",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q134722733",
+      "Enzo dos Santos",
+      "Borussia Dortmund",
+      "MF",
+      75
+    ],
+    [
+      "Q134895329",
+      "Lucas Maronnier",
+      "Troyes AC",
+      "DF",
+      75
+    ],
+    [
+      "Q134926727",
+      "Leon Klanac",
+      "FC Bayern Munich",
+      "GK",
+      75
+    ],
+    [
+      "Q134954030",
+      "Salvi Esquivel",
+      "Atlético Madrid",
+      "GK",
+      75
+    ],
+    [
+      "Q134993647",
+      "Gonçalo Oliveira",
+      "Stade Rennais F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q134995930",
+      "Ángel Pérez",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q135087775",
+      "Giovani Versini",
+      "Stade Brestois 29",
+      "FW",
+      75
+    ],
+    [
+      "Q135089855",
+      "Marcos Fernández",
+      "RCD Espanyol",
+      "FW",
+      75
+    ],
+    [
+      "Q135206724",
+      "Davinchi",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q135222025",
+      "Bright Ede",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q135336407",
+      "Antonio Vergara",
+      "SSC Napoli",
+      "MF",
+      75
+    ],
+    [
+      "Q135395465",
+      "Alexsandro Amorim",
+      "Genoa CFC",
+      "MF",
+      75
+    ],
+    [
+      "Q135395605",
+      "Gustavo Varela",
+      "A.C. Monza",
+      "FW",
+      75
+    ],
+    [
+      "Q135401352",
+      "Marius Louër",
+      "Angers SCO",
+      "DF",
+      75
+    ],
+    [
+      "Q135401590",
+      "Gabin Bernardeau",
+      "FC Lorient",
+      "MF",
+      75
+    ],
+    [
+      "Q135401599",
+      "Rayan Bamba",
+      "Le Mans FC",
+      "DF",
+      75
+    ],
+    [
+      "Q135401604",
+      "Anthony Bermont",
+      "Angers SCO",
+      "FW",
+      75
+    ],
+    [
+      "Q135402289",
+      "Niccolò Fortini",
+      "Torino F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q135402391",
+      "Riyad Idrissi",
+      "Cagliari Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q135440599",
+      "Manga Foe Ondoa",
+      "A.C. Monza",
+      "MF",
+      75
+    ],
+    [
+      "Q135447710",
+      "Loun Srdanović",
+      "Lille OSC",
+      "DF",
+      75
+    ],
+    [
+      "Q135479094",
+      "Mikel Amondarain",
+      "Bologna FC 1909",
+      "MF",
+      75
+    ],
+    [
+      "Q135482672",
+      "Dro Fernández",
+      "Paris Saint-Germain F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q135491767",
+      "Zadok Yohanna",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q135514874",
+      "Khalis Merah",
+      "Olympique Lyonnais",
+      "MF",
+      75
+    ],
+    [
+      "Q135528882",
+      "Christian Comotto",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q135583601",
+      "Ifeanyi Ndukwe",
+      "Levante UD",
+      "DF",
+      75
+    ],
+    [
+      "Q135615356",
+      "Marli Salmon",
+      "Arsenal F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q135616172",
+      "Samir El Mourabet",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q135654220",
+      "Jacobo Ortega",
+      "Racing Club de Strasbourg Alsace",
+      "FW",
+      75
+    ],
+    [
+      "Q135670640",
+      "Jonathan Do Marcolino",
+      "Stade Rennais F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q135678341",
+      "Cajetan Lenz",
+      "TSG 1899 Hoffenheim",
+      "MF",
+      75
+    ],
+    [
+      "Q135682148",
+      "Thiago Pitarch",
+      "Real Madrid CF",
+      "MF",
+      75
+    ],
+    [
+      "Q135686049",
+      "Kennet Eichhorn",
+      "Bayer 04 Leverkusen",
+      "MF",
+      75
+    ],
+    [
+      "Q135703925",
+      "Luka Đurić",
+      "SC Paderborn 07",
+      "MF",
+      75
+    ],
+    [
+      "Q135728711",
+      "Maycon Cardozo",
+      "FC Bayern Munich",
+      "FW",
+      75
+    ],
+    [
+      "Q135811091",
+      "Oskar Wójcik",
+      "SV Werder Bremen",
+      "DF",
+      75
+    ],
+    [
+      "Q135854952",
+      "Thomás de Martis",
+      "Parma FC",
+      "FW",
+      75
+    ],
+    [
+      "Q135855436",
+      "Dayann Methalie",
+      "Sunderland A.F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q135875446",
+      "Luis Engelns",
+      "TSG 1899 Hoffenheim",
+      "MF",
+      75
+    ],
+    [
+      "Q135879349",
+      "Wael Mohya",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q135881280",
+      "Souleymane Sagnan",
+      "RC Lens",
+      "DF",
+      75
+    ],
+    [
+      "Q135882558",
+      "Stephan Zagadou",
+      "Le Havre AC",
+      "DF",
+      75
+    ],
+    [
+      "Q135882622",
+      "Daren Mosengo",
+      "Le Havre AC",
+      "MF",
+      75
+    ],
+    [
+      "Q135891358",
+      "Aladji Bamba",
+      "Newcastle United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q135911299",
+      "Simone Cinquegrano",
+      "U.S. Sassuolo Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q135913910",
+      "Nyamekye Awortwie-Grant",
+      "SC Paderborn 07",
+      "DF",
+      75
+    ],
+    [
+      "Q135935620",
+      "Alexis Vossah",
+      "Toulouse FC",
+      "MF",
+      75
+    ],
+    [
+      "Q135968088",
+      "Karim Coulibaly",
+      "Racing Club de Strasbourg Alsace",
+      "DF",
+      75
+    ],
+    [
+      "Q136002153",
+      "Raphaël Le Guen",
+      "Stade Brestois 29",
+      "DF",
+      75
+    ],
+    [
+      "Q136038808",
+      "Christ Inao Oulaï",
+      "ACF Fiorentina",
+      "MF",
+      75
+    ],
+    [
+      "Q136118192",
+      "Diego Mascardi",
+      "Torino F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q136129942",
+      "Matteo Dagasso",
+      "Venezia F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q136204055",
+      "Soriba Diaoune",
+      "Lille OSC",
+      "FW",
+      75
+    ],
+    [
+      "Q136221128",
+      "Xavi Espart",
+      "FC Barcelona",
+      "DF",
+      75
+    ],
+    [
+      "Q136290249",
+      "Ángel Recio",
+      "Málaga CF",
+      "DF",
+      75
+    ],
+    [
+      "Q136309589",
+      "Seny Koumbassa",
+      "Toulouse FC",
+      "DF",
+      75
+    ],
+    [
+      "Q136309672",
+      "Tidiane Devernois",
+      "AJ Auxerre",
+      "MF",
+      75
+    ],
+    [
+      "Q136309674",
+      "Ryan Rodin",
+      "AJ Auxerre",
+      "FW",
+      75
+    ],
+    [
+      "Q136318830",
+      "Relja Obrić",
+      "Atalanta BC",
+      "DF",
+      75
+    ],
+    [
+      "Q136338210",
+      "Jamaldeen Jimoh-Aloba",
+      "Aston Villa F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q13634114",
+      "José Giménez",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q136384878",
+      "Yanik Spalt",
+      "VfB Stuttgart",
+      "MF",
+      75
+    ],
+    [
+      "Q136387531",
+      "Pape Cabral",
+      "AS Monaco FC",
+      "MF",
+      75
+    ],
+    [
+      "Q136388359",
+      "Quentin Ndjantou",
+      "Paris Saint-Germain F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q136388604",
+      "Younes Ebnoutalib",
+      "Eintracht Frankfurt",
+      "FW",
+      75
+    ],
+    [
+      "Q136497613",
+      "Sion Oppong",
+      "Toulouse FC",
+      "FW",
+      75
+    ],
+    [
+      "Q136500038",
+      "Kilian Belazzoug",
+      "Stade Rennais F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q136525746",
+      "Juan Riquelme Angulo",
+      "Sunderland A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q136540101",
+      "Alynho Haïdara",
+      "FSV Mainz 05",
+      "FW",
+      75
+    ],
+    [
+      "Q136557514",
+      "Rafita",
+      "Málaga CF",
+      "DF",
+      75
+    ],
+    [
+      "Q136654507",
+      "Maxima Goffi",
+      "Lille OSC",
+      "DF",
+      75
+    ],
+    [
+      "Q136654968",
+      "Joseph Liteta",
+      "Cagliari Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q136668030",
+      "Ryan McAidoo",
+      "Manchester City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q136678208",
+      "Mahdi Nicoll-Jazuli",
+      "Chelsea F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q136709731",
+      "Tadjidine Mmadi",
+      "Olympique de Marseille",
+      "FW",
+      75
+    ],
+    [
+      "Q136718467",
+      "Selton Sánchez",
+      "Athletic Bilbao",
+      "MF",
+      75
+    ],
+    [
+      "Q136747725",
+      "Harouna Djibirin",
+      "Angers SCO",
+      "FW",
+      75
+    ],
+    [
+      "Q136756913",
+      "Ale Gomes",
+      "Venezia F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q136951307",
+      "Sergio Martínez",
+      "Real Madrid CF",
+      "MF",
+      75
+    ],
+    [
+      "Q137049200",
+      "Marvin Dills",
+      "Eintracht Frankfurt",
+      "MF",
+      75
+    ],
+    [
+      "Q137111456",
+      "Kacper Potulski",
+      "FSV Mainz 05",
+      "DF",
+      75
+    ],
+    [
+      "Q137171056",
+      "Enzo Koffi",
+      "Le Havre AC",
+      "FW",
+      75
+    ],
+    [
+      "Q137179503",
+      "Valeri Vladimirov",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q137187368",
+      "Abdoulaye Camara",
+      "Udinese Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q137204751",
+      "Samba Konaté",
+      "RB Leipzig",
+      "FW",
+      75
+    ],
+    [
+      "Q137343216",
+      "Tynan Thompson",
+      "Manchester United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q137369319",
+      "Martin James",
+      "1. FC Köln",
+      "GK",
+      75
+    ],
+    [
+      "Q137384640",
+      "Tyler Fletcher",
+      "Manchester United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q137393350",
+      "Miguel Sierra",
+      "Sevilla FC",
+      "FW",
+      75
+    ],
+    [
+      "Q137395975",
+      "Mussa Kaba",
+      "Borussia Dortmund",
+      "MF",
+      75
+    ],
+    [
+      "Q137425109",
+      "Noé Carrillo",
+      "Deportivo de La Coruña",
+      "MF",
+      75
+    ],
+    [
+      "Q137432242",
+      "Bil Nsongo",
+      "Deportivo de La Coruña",
+      "FW",
+      75
+    ],
+    [
+      "Q137435622",
+      "Filip Pavić",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q137473617",
+      "Tim Binder",
+      "FC Bayern Munich",
+      "FW",
+      75
+    ],
+    [
+      "Q137507166",
+      "Montrell Culbreath",
+      "Bayer 04 Leverkusen",
+      "MF",
+      75
+    ],
+    [
+      "Q137509520",
+      "Jannis Bärtl",
+      "FC Bayern Munich",
+      "GK",
+      75
+    ],
+    [
+      "Q137570377",
+      "George Hemmings",
+      "Aston Villa F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q137690915",
+      "Carlos Maciá",
+      "Villarreal CF",
+      "MF",
+      75
+    ],
+    [
+      "Q137698750",
+      "Matteo Lavelli",
+      "Inter Milan",
+      "FW",
+      75
+    ],
+    [
+      "Q137705019",
+      "Ayoube Amaimouni-Echghouyab",
+      "Eintracht Frankfurt",
+      "FW",
+      75
+    ],
+    [
+      "Q137716242",
+      "Leonard Prescott",
+      "FC Bayern Munich",
+      "GK",
+      75
+    ],
+    [
+      "Q137733792",
+      "Bara Ndiaye",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q137767362",
+      "Yael Trepy",
+      "Cagliari Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q137796970",
+      "Jocelin Ta Bi",
+      "Sunderland A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q137906799",
+      "Edoardo Motta",
+      "SS Lazio",
+      "GK",
+      75
+    ],
+    [
+      "Q137925729",
+      "Alassane Diatta",
+      "Villarreal CF",
+      "MF",
+      75
+    ],
+    [
+      "Q137926919",
+      "Brad-Hamilton Mantsounga",
+      "OGC Nice",
+      "DF",
+      75
+    ],
+    [
+      "Q137970374",
+      "Diogo Sousa",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q137970448",
+      "Otávio",
+      "Eintracht Frankfurt",
+      "DF",
+      75
+    ],
+    [
+      "Q137970998",
+      "Kenny Quetant",
+      "SV Werder Bremen",
+      "FW",
+      75
+    ],
+    [
+      "Q137972427",
+      "Kaïl Boudache",
+      "Olympique Lyonnais",
+      "FW",
+      75
+    ],
+    [
+      "Q137999711",
+      "Nesta Elphege",
+      "Parma FC",
+      "FW",
+      75
+    ],
+    [
+      "Q138007069",
+      "Louis Lemke",
+      "Hamburger SV",
+      "DF",
+      75
+    ],
+    [
+      "Q138009498",
+      "Lucas Bretelle",
+      "Le Mans FC",
+      "MF",
+      75
+    ],
+    [
+      "Q138241560",
+      "Enzo Vagner",
+      "Le Mans FC",
+      "FW",
+      75
+    ],
+    [
+      "Q138328477",
+      "Ethan Meichtry",
+      "Genoa CFC",
+      "MF",
+      75
+    ],
+    [
+      "Q138428379",
+      "Henrick Do Marcolino",
+      "Stade Rennais F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q138474291",
+      "Samuel Nibombé",
+      "AS Monaco FC",
+      "DF",
+      75
+    ],
+    [
+      "Q13865408",
+      "Joshua Kimmich",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q138752701",
+      "Erblin Osmani",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q139073564",
+      "Javi Morcillo",
+      "Elche CF",
+      "MF",
+      75
+    ],
+    [
+      "Q139185338",
+      "Linus Güther",
+      "1. FC Union Berlin",
+      "MF",
+      75
+    ],
+    [
+      "Q1392235",
+      "Anthony Lopes",
+      "Angers SCO",
+      "GK",
+      75
+    ],
+    [
+      "Q139244033",
+      "Samuel Wiafe",
+      "Genoa CFC",
+      "MF",
+      75
+    ],
+    [
+      "Q139254453",
+      "Paul Mendy",
+      "Cagliari Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q139464119",
+      "Naïme Saïd Mchindra",
+      "Toulouse FC",
+      "GK",
+      75
+    ],
+    [
+      "Q139562854",
+      "Bastian Assomo",
+      "FC Bayern Munich",
+      "FW",
+      75
+    ],
+    [
+      "Q139666472",
+      "Iker Luque",
+      "Racing de Santander",
+      "FW",
+      75
+    ],
+    [
+      "Q139714508",
+      "Mezian Mesloub",
+      "RC Lens",
+      "FW",
+      75
+    ],
+    [
+      "Q139749196",
+      "Nouhoum Kamissoko",
+      "Olympique de Marseille",
+      "MF",
+      75
+    ],
+    [
+      "Q139762960",
+      "Niko Iličević",
+      "Eintracht Frankfurt",
+      "MF",
+      75
+    ],
+    [
+      "Q139785191",
+      "Dani Martínez",
+      "Atlético Madrid",
+      "DF",
+      75
+    ],
+    [
+      "Q139790713",
+      "Dimitri Lucea",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q139819278",
+      "Jean-Baptiste Bosey",
+      "Racing Club de Strasbourg Alsace",
+      "FW",
+      75
+    ],
+    [
+      "Q139821120",
+      "Anis Ouzenadji",
+      "Troyes AC",
+      "DF",
+      75
+    ],
+    [
+      "Q139829416",
+      "Sankhoun Diawara",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q139839188",
+      "Ilane Touré",
+      "AS Monaco FC",
+      "DF",
+      75
+    ],
+    [
+      "Q139845276",
+      "Adam Ayari",
+      "Paris Saint-Germain F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q139856170",
+      "João Almeida",
+      "Le Mans FC",
+      "DF",
+      75
+    ],
+    [
+      "Q139889492",
+      "Floyd Samba",
+      "Manchester City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q139892525",
+      "Jorge Domínguez",
+      "Atlético Madrid",
+      "DF",
+      75
+    ],
+    [
+      "Q139923266",
+      "Leonardo Colombo",
+      "A.C. Monza",
+      "MF",
+      75
+    ],
+    [
+      "Q139990258",
+      "Ruben Müller",
+      "SC Paderborn 07",
+      "DF",
+      75
+    ],
+    [
+      "Q140046722",
+      "Giovanni Daffara",
+      "Parma FC",
+      "GK",
+      75
+    ],
+    [
+      "Q140048541",
+      "Simone Lontani",
+      "Parma FC",
+      "FW",
+      75
+    ],
+    [
+      "Q140065551",
+      "Federico Croci",
+      "ACF Fiorentina",
+      "FW",
+      75
+    ],
+    [
+      "Q140088977",
+      "Sékou Fofana",
+      "AJ Auxerre",
+      "DF",
+      75
+    ],
+    [
+      "Q140265080",
+      "Augusto Owusu",
+      "Juventus FC",
+      "MF",
+      75
+    ],
+    [
+      "Q140305393",
+      "Hermann Malonga",
+      "Racing Club de Strasbourg Alsace",
+      "DF",
+      75
+    ],
+    [
+      "Q140435636",
+      "Malik Pimpong",
+      "Eintracht Frankfurt",
+      "FW",
+      75
+    ],
+    [
+      "Q140460486",
+      "Jean Ives Valou",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q140466945",
+      "Jan Leszczyński",
+      "Borussia Mönchengladbach",
+      "DF",
+      75
+    ],
+    [
+      "Q140550716",
+      "Tim Schnitzer",
+      "FC Augsburg",
+      "MF",
+      75
+    ],
+    [
+      "Q140559114",
+      "Raif Adam",
+      "SV Elversberg",
+      "MF",
+      75
+    ],
+    [
+      "Q140591794",
+      "Adil Bourabaa",
+      "Le Mans FC",
+      "FW",
+      75
+    ],
+    [
+      "Q140596530",
+      "Isaac Cossier",
+      "Lille OSC",
+      "DF",
+      75
+    ],
+    [
+      "Q140633136",
+      "Mamadou Koné",
+      "FC Lorient",
+      "FW",
+      75
+    ],
+    [
+      "Q140633147",
+      "Mamoudou Cissokho",
+      "AJ Auxerre",
+      "FW",
+      75
+    ],
+    [
+      "Q140633732",
+      "Maël Gernigon",
+      "Angers SCO",
+      "DF",
+      75
+    ],
+    [
+      "Q140685654",
+      "Albert Millgramm",
+      "SC Paderborn 07",
+      "FW",
+      75
+    ],
+    [
+      "Q140696853",
+      "Niklas Mohr",
+      "SC Paderborn 07",
+      "DF",
+      75
+    ],
+    [
+      "Q140775528",
+      "Reggie Watson",
+      "Chelsea F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q140820429",
+      "Bruno Galassi",
+      "SS Lazio",
+      "MF",
+      75
+    ],
+    [
+      "Q140855145",
+      "Mekhi Gray",
+      "1. FC Union Berlin",
+      "FW",
+      75
+    ],
+    [
+      "Q140855166",
+      "Paul Erevbenagie",
+      "SV Werder Bremen",
+      "FW",
+      75
+    ],
+    [
+      "Q140855622",
+      "Christ Tapé",
+      "Toulouse FC",
+      "DF",
+      75
+    ],
+    [
+      "Q140855625",
+      "Ismaïl Diallo",
+      "Toulouse FC",
+      "DF",
+      75
+    ],
+    [
+      "Q140855718",
+      "Dominik Drobnič",
+      "Parma FC",
+      "DF",
+      75
+    ],
+    [
+      "Q140986989",
+      "Jules Ahoka",
+      "Sunderland A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q141158470",
+      "Mathis Mout",
+      "A.C. Monza",
+      "MF",
+      75
+    ],
+    [
+      "Q141169429",
+      "Emanuele Lulli",
+      "AS Roma",
+      "DF",
+      75
+    ],
+    [
+      "Q141169620",
+      "Mathis Lainé",
+      "Stade Brestois 29",
+      "FW",
+      75
+    ],
+    [
+      "Q141175719",
+      "Gnangoro Bouare",
+      "Rayo Vallecano",
+      "MF",
+      75
+    ],
+    [
+      "Q141217815",
+      "Jeremiaha Maluze",
+      "Eintracht Frankfurt",
+      "DF",
+      75
+    ],
+    [
+      "Q141254934",
+      "Djibril Ouziad",
+      "Le Havre AC",
+      "DF",
+      75
+    ],
+    [
+      "Q141271144",
+      "Alessio Pozzi",
+      "Venezia F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q141321232",
+      "Mathieu Nguefack",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q141321234",
+      "Fritz Fleck",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q141321235",
+      "Iaia Manco Danfa",
+      "Borussia Mönchengladbach",
+      "FW",
+      75
+    ],
+    [
+      "Q141321312",
+      "Xavier Mandza",
+      "OGC Nice",
+      "MF",
+      75
+    ],
+    [
+      "Q141403452",
+      "Safouane Benzahra",
+      "AS Monaco FC",
+      "FW",
+      75
+    ],
+    [
+      "Q141441283",
+      "Anis Soubeir",
+      "AS Monaco FC",
+      "MF",
+      75
+    ],
+    [
+      "Q141478491",
+      "Younes Ibrahim",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q141494241",
+      "Javison Idele",
+      "Atalanta BC",
+      "DF",
+      75
+    ],
+    [
+      "Q141582821",
+      "Chibuzo Nwoko",
+      "Fulham F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q141677758",
+      "Riccardo Cassano",
+      "Como 1907",
+      "MF",
+      75
+    ],
+    [
+      "Q141915563",
+      "Felix Scott",
+      "Sunderland A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q141915569",
+      "Tom Proctor",
+      "Sunderland A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q141950721",
+      "Olutayo Subuloye",
+      "Chelsea F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q141961229",
+      "Moussa Diarra",
+      "RC Lens",
+      "FW",
+      75
+    ],
+    [
+      "Q141961230",
+      "Idrissa Soukouna",
+      "Troyes AC",
+      "MF",
+      75
+    ],
+    [
+      "Q141961231",
+      "Yacouba Koné",
+      "Troyes AC",
+      "FW",
+      75
+    ],
+    [
+      "Q142022022",
+      "Matteo Papaccioli",
+      "Como 1907",
+      "MF",
+      75
+    ],
+    [
+      "Q142063304",
+      "Dan Armer",
+      "Manchester United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q142146945",
+      "Oumar Konaté",
+      "AS Monaco FC",
+      "FW",
+      75
+    ],
+    [
+      "Q14327453",
+      "Youri Tielemans",
+      "Manchester United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q14625183",
+      "Mario Pašalić",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q14637461",
+      "Enes Ünal",
+      "Getafe CF",
+      "FW",
+      75
+    ],
+    [
+      "Q14640027",
+      "Jonathan Tah",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q150268",
+      "David de Gea",
+      "ACF Fiorentina",
+      "GK",
+      75
+    ],
+    [
+      "Q15065431",
+      "Aleksandr Golovin",
+      "AS Monaco FC",
+      "MF",
+      75
+    ],
+    [
+      "Q15081905",
+      "Thomas Lemar",
+      "Elche CF",
+      "MF",
+      75
+    ],
+    [
+      "Q15146137",
+      "Franck Honorat",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q151838",
+      "Axel Witsel",
+      "OGC Nice",
+      "MF",
+      75
+    ],
+    [
+      "Q15220993",
+      "Federico Bernardeschi",
+      "Bologna FC 1909",
+      "FW",
+      75
+    ],
+    [
+      "Q15221199",
+      "Adama Traoré",
+      "Deportivo de La Coruña",
+      "FW",
+      75
+    ],
+    [
+      "Q153786",
+      "Edin Džeko",
+      "FC Schalke 04",
+      "FW",
+      75
+    ],
+    [
+      "Q15396247",
+      "José Luis Gayà",
+      "Valencia CF",
+      "DF",
+      75
+    ],
+    [
+      "Q15406583",
+      "Corentin Tolisso",
+      "Olympique Lyonnais",
+      "MF",
+      75
+    ],
+    [
+      "Q15410320",
+      "Nabil Bentaleb",
+      "Lille OSC",
+      "MF",
+      75
+    ],
+    [
+      "Q15427728",
+      "Ayoze Pérez",
+      "Villarreal CF",
+      "FW",
+      75
+    ],
+    [
+      "Q15503377",
+      "Paul Nardi",
+      "AJ Auxerre",
+      "GK",
+      75
+    ],
+    [
+      "Q15521306",
+      "Bernardo Silva",
+      "Real Madrid CF",
+      "MF",
+      75
+    ],
+    [
+      "Q15522866",
+      "Germán Parreño",
+      "Deportivo de La Coruña",
+      "GK",
+      75
+    ],
+    [
+      "Q15622117",
+      "Jacob Murphy",
+      "Newcastle United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q15627096",
+      "Tim Kleindienst",
+      "Borussia Mönchengladbach",
+      "FW",
+      75
+    ],
+    [
+      "Q15627798",
+      "Laurent Abergel",
+      "OGC Nice",
+      "FW",
+      75
+    ],
+    [
+      "Q15644548",
+      "Robin Gosens",
+      "FC Schalke 04",
+      "DF",
+      75
+    ],
+    [
+      "Q15696580",
+      "Diego Rico",
+      "CA Osasuna",
+      "DF",
+      75
+    ],
+    [
+      "Q15830968",
+      "Diego Carlos",
+      "Parma FC",
+      "DF",
+      75
+    ],
+    [
+      "Q1587689",
+      "Mathew Ryan",
+      "Levante UD",
+      "GK",
+      75
+    ],
+    [
+      "Q15900645",
+      "Moses Simon",
+      "Paris FC",
+      "FW",
+      75
+    ],
+    [
+      "Q15901932",
+      "Kenan Karaman",
+      "FC Schalke 04",
+      "FW",
+      75
+    ],
+    [
+      "Q15915040",
+      "Andrew Robertson",
+      "Tottenham Hotspur F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q15951287",
+      "Danilo Cataldi",
+      "SS Lazio",
+      "MF",
+      75
+    ],
+    [
+      "Q15964494",
+      "Roberto Gagliardini",
+      "Cagliari Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q15999945",
+      "Nick Pope",
+      "Newcastle United F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q16069260",
+      "Sheraldo Becker",
+      "FSV Mainz 05",
+      "FW",
+      75
+    ],
+    [
+      "Q16174734",
+      "Lee Kang-in",
+      "Atlético Madrid",
+      "MF",
+      75
+    ],
+    [
+      "Q16229852",
+      "Alan Browne",
+      "Sunderland A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q16233406",
+      "Adrien Monfray",
+      "Troyes AC",
+      "DF",
+      75
+    ],
+    [
+      "Q16234741",
+      "Lee Jae-sung",
+      "FSV Mainz 05",
+      "MF",
+      75
+    ],
+    [
+      "Q16234793",
+      "Adam Marušić",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q16236380",
+      "Yvon Mvogo",
+      "FC Lorient",
+      "GK",
+      75
+    ],
+    [
+      "Q16297897",
+      "Lucas Boyé",
+      "Deportivo Alavés",
+      "FW",
+      75
+    ],
+    [
+      "Q16300824",
+      "Jefferson Lerma",
+      "Crystal Palace F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q16554916",
+      "Ezequiel Ponce",
+      "Elche CF",
+      "FW",
+      75
+    ],
+    [
+      "Q166317",
+      "Paulo Dybala",
+      "AS Roma",
+      "FW",
+      75
+    ],
+    [
+      "Q16830322",
+      "Alexander Schwolow",
+      "FSV Mainz 05",
+      "GK",
+      75
+    ],
+    [
+      "Q16972254",
+      "Dani Ceballos",
+      "Real Betis",
+      "MF",
+      75
+    ],
+    [
+      "Q17124764",
+      "Michael Zetterer",
+      "Leeds United F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q17274709",
+      "Mike Maignan",
+      "AC Milan",
+      "GK",
+      75
+    ],
+    [
+      "Q1730695",
+      "Karl Darlow",
+      "Manchester United F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q1740225",
+      "Kevin Müller",
+      "FC Schalke 04",
+      "GK",
+      75
+    ],
+    [
+      "Q17410409",
+      "Emil Audero",
+      "Rayo Vallecano",
+      "GK",
+      75
+    ],
+    [
+      "Q1748315",
+      "Kike",
+      "RCD Espanyol",
+      "FW",
+      75
+    ],
+    [
+      "Q17517177",
+      "James Maddison",
+      "Tottenham Hotspur F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q17579981",
+      "Ulisses Garcia",
+      "Olympique de Marseille",
+      "DF",
+      75
+    ],
+    [
+      "Q17602824",
+      "Kevin Diks",
+      "Borussia Mönchengladbach",
+      "DF",
+      75
+    ],
+    [
+      "Q17612806",
+      "Duje Ćaleta-Car",
+      "U.S. Sassuolo Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q18022026",
+      "Álex Berenguer",
+      "Athletic Bilbao",
+      "FW",
+      75
+    ],
+    [
+      "Q18031864",
+      "Marvin Friedrich",
+      "1. FC Union Berlin",
+      "DF",
+      75
+    ],
+    [
+      "Q18044401",
+      "Franck Kessié",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q18128628",
+      "Matt Targett",
+      "Hull City A.F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q18142105",
+      "Paddy McNair",
+      "Hull City A.F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q18207229",
+      "Dominik Livaković",
+      "FC Barcelona",
+      "GK",
+      75
+    ],
+    [
+      "Q18224850",
+      "Guido Rodríguez",
+      "Valencia CF",
+      "MF",
+      75
+    ],
+    [
+      "Q18336397",
+      "Dominic Solanke",
+      "Tottenham Hotspur F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q18387424",
+      "Christian Walton",
+      "Ipswich Town F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q18402294",
+      "Rolando Mandragora",
+      "Torino F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q18426157",
+      "Kingsley Ehizibue",
+      "Genoa CFC",
+      "DF",
+      75
+    ],
+    [
+      "Q18551518",
+      "Hwang Hee-chan",
+      "FC Schalke 04",
+      "FW",
+      75
+    ],
+    [
+      "Q18589243",
+      "Mërgim Vojvoda",
+      "Udinese Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q18600395",
+      "Ivan Provedel",
+      "Inter Milan",
+      "GK",
+      75
+    ],
+    [
+      "Q18608497",
+      "Iñaki Williams",
+      "Athletic Bilbao",
+      "FW",
+      75
+    ],
+    [
+      "Q18614641",
+      "Ainsley Maitland-Niles",
+      "Everton F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q18616995",
+      "Ruben Loftus-Cheek",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q18627270",
+      "Kieran Dowell",
+      "Hull City A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q18637339",
+      "Nico Elvedi",
+      "Leeds United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q18637707",
+      "Clinton Mata",
+      "Olympique Lyonnais",
+      "DF",
+      75
+    ],
+    [
+      "Q18637804",
+      "Moussa Niakhaté",
+      "Olympique Lyonnais",
+      "DF",
+      75
+    ],
+    [
+      "Q18637930",
+      "Fabián",
+      "Paris Saint-Germain F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q18638184",
+      "Harry Winks",
+      "Cagliari Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q18670270",
+      "Konrad Laimer",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q18719399",
+      "Mohamed Fares",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q18817134",
+      "Rodrigo Bentancur",
+      "Tottenham Hotspur F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q188457",
+      "Danny Welbeck",
+      "Chelsea F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q18924954",
+      "Lucas Hernandez",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q18938815",
+      "Adrien Thomasson",
+      "Stade Rennais F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q18962",
+      "Adrien Rabiot",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q1911",
+      "Olivier Giroud",
+      "Lille OSC",
+      "FW",
+      75
+    ],
+    [
+      "Q1914940",
+      "Patric",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q19345715",
+      "Exequiel Palacios",
+      "Ipswich Town F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q19356677",
+      "Darnell Furlong",
+      "Ipswich Town F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q19422",
+      "Sergio Canales",
+      "Racing de Santander",
+      "MF",
+      75
+    ],
+    [
+      "Q19509544",
+      "Fede Valverde",
+      "Real Madrid CF",
+      "MF",
+      75
+    ],
+    [
+      "Q19509874",
+      "Calvin Verdonk",
+      "Lille OSC",
+      "DF",
+      75
+    ],
+    [
+      "Q19594166",
+      "Saša Lukić",
+      "Ipswich Town F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q19599124",
+      "Benjamin Pavard",
+      "Inter Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q196219",
+      "Henrikh Mkhitaryan",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q19708656",
+      "Gabriel Jesus",
+      "FC Barcelona",
+      "FW",
+      75
+    ],
+    [
+      "Q19831784",
+      "Luca Waldschmidt",
+      "1. FC Köln",
+      "FW",
+      75
+    ],
+    [
+      "Q19871936",
+      "Alfonso Pedraza",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q19882816",
+      "Denzel Dumfries",
+      "Real Madrid CF",
+      "DF",
+      75
+    ],
+    [
+      "Q19903718",
+      "Marcus Thuram",
+      "Inter Milan",
+      "FW",
+      75
+    ],
+    [
+      "Q19948076",
+      "Álvaro Odriozola",
+      "Real Sociedad",
+      "DF",
+      75
+    ],
+    [
+      "Q19968607",
+      "Olivier Boscagli",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q19973701",
+      "Robert Skov",
+      "1. FC Union Berlin",
+      "MF",
+      75
+    ],
+    [
+      "Q20016464",
+      "Isi Palazón",
+      "Rayo Vallecano",
+      "FW",
+      75
+    ],
+    [
+      "Q20038711",
+      "Kō Itakura",
+      "Borussia Mönchengladbach",
+      "DF",
+      75
+    ],
+    [
+      "Q20047360",
+      "Joelinton",
+      "Newcastle United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q20066885",
+      "Artem Dovbyk",
+      "Bologna FC 1909",
+      "FW",
+      75
+    ],
+    [
+      "Q20090225",
+      "Nicolò Barella",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q20100549",
+      "Aleix Febas",
+      "Celta de Vigo",
+      "MF",
+      75
+    ],
+    [
+      "Q20190657",
+      "Xaver Schlager",
+      "Nottingham Forest F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q20204829",
+      "Federico Dimarco",
+      "Inter Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q2025900",
+      "John Stones",
+      "Inter Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q2036160",
+      "Thomas Meunier",
+      "Sunderland A.F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q20436216",
+      "Grischa Prömel",
+      "VfB Stuttgart",
+      "MF",
+      75
+    ],
+    [
+      "Q20492429",
+      "Yeray Álvarez",
+      "Athletic Bilbao",
+      "DF",
+      75
+    ],
+    [
+      "Q20492762",
+      "Asier Villalibre",
+      "Racing de Santander",
+      "FW",
+      75
+    ],
+    [
+      "Q20630956",
+      "Ritsu Dōan",
+      "Eintracht Frankfurt",
+      "FW",
+      75
+    ],
+    [
+      "Q20641306",
+      "Nicolas Pépé",
+      "Villarreal CF",
+      "FW",
+      75
+    ],
+    [
+      "Q20641475",
+      "Alen Sherri",
+      "Cagliari Calcio",
+      "GK",
+      75
+    ],
+    [
+      "Q20641500",
+      "Ellyes Skhiri",
+      "1. FC Köln",
+      "MF",
+      75
+    ],
+    [
+      "Q20666609",
+      "Alec Georgen",
+      "FC Lorient",
+      "DF",
+      75
+    ],
+    [
+      "Q20666686",
+      "Jonathan Ikoné",
+      "Paris FC",
+      "FW",
+      75
+    ],
+    [
+      "Q20683269",
+      "Antonio Sivera",
+      "Deportivo Alavés",
+      "GK",
+      75
+    ],
+    [
+      "Q20688718",
+      "Angeliño",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q20723878",
+      "Dayot Upamecano",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q20730338",
+      "Ola Aina",
+      "Nottingham Forest F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q20743348",
+      "Marius Funk",
+      "VfB Stuttgart",
+      "GK",
+      75
+    ],
+    [
+      "Q20745286",
+      "Alexander Schlager",
+      "SV Werder Bremen",
+      "GK",
+      75
+    ],
+    [
+      "Q20752635",
+      "Florian Grillitsch",
+      "Frosinone Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q20806743",
+      "Richarlison",
+      "Tottenham Hotspur F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q20810726",
+      "Patson Daka",
+      "Hamburger SV",
+      "FW",
+      75
+    ],
+    [
+      "Q20851003",
+      "Ousmane Dembélé",
+      "Paris Saint-Germain F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q2092171",
+      "Denis Suárez",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q20925240",
+      "Jérémie Boga",
+      "Juventus FC",
+      "FW",
+      75
+    ],
+    [
+      "Q20932574",
+      "Taiwo Awoniyi",
+      "Coventry City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q20977918",
+      "Sergi Canós",
+      "Valencia CF",
+      "FW",
+      75
+    ],
+    [
+      "Q20994068",
+      "Pervis Estupiñán",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q20994118",
+      "Rodrigo Hernández",
+      "FC Barcelona",
+      "MF",
+      75
+    ],
+    [
+      "Q21039587",
+      "André-Frank Zambo Anguissa",
+      "SSC Napoli",
+      "MF",
+      75
+    ],
+    [
+      "Q21055339",
+      "Lorenzo Montipò",
+      "Venezia F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q21063639",
+      "Toma Bašić",
+      "Venezia F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q21091691",
+      "Alex Iwobi",
+      "Fulham F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q21130285",
+      "Marcos Llorente",
+      "Atlético Madrid",
+      "MF",
+      75
+    ],
+    [
+      "Q21146090",
+      "Tim Skarke",
+      "1. FC Union Berlin",
+      "MF",
+      75
+    ],
+    [
+      "Q21171299",
+      "Albert Guðmundsson",
+      "SS Lazio",
+      "FW",
+      75
+    ],
+    [
+      "Q21195147",
+      "Mikel Oyarzabal",
+      "Real Sociedad",
+      "FW",
+      75
+    ],
+    [
+      "Q21286402",
+      "Takehiro Tomiyasu",
+      "Crystal Palace F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q21484126",
+      "Lautaro Martínez",
+      "Inter Milan",
+      "FW",
+      75
+    ],
+    [
+      "Q21484766",
+      "Ademola Lookman",
+      "Atlético Madrid",
+      "FW",
+      75
+    ],
+    [
+      "Q21546191",
+      "Carles Aleñá",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q21573188",
+      "Jhon Lucumí",
+      "Juventus FC",
+      "DF",
+      75
+    ],
+    [
+      "Q21584345",
+      "Romain Del Castillo",
+      "CA Osasuna",
+      "FW",
+      75
+    ],
+    [
+      "Q21584736",
+      "Umar Sadiq",
+      "Valencia CF",
+      "FW",
+      75
+    ],
+    [
+      "Q21620666",
+      "Tosin Adarabioyo",
+      "Tottenham Hotspur F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q21621029",
+      "Ben Chilwell",
+      "Crystal Palace F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q21621180",
+      "Issa Diop",
+      "Ipswich Town F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q21693199",
+      "Christopher Nkunku",
+      "RB Leipzig",
+      "FW",
+      75
+    ],
+    [
+      "Q21860037",
+      "Isac Lidberg",
+      "Borussia Mönchengladbach",
+      "FW",
+      75
+    ],
+    [
+      "Q22001795",
+      "Arnaut Danjuma",
+      "Valencia CF",
+      "FW",
+      75
+    ],
+    [
+      "Q22004047",
+      "Habib Diallo",
+      "Le Mans FC",
+      "FW",
+      75
+    ],
+    [
+      "Q22004701",
+      "Gorka Guruzeta",
+      "Athletic Bilbao",
+      "FW",
+      75
+    ],
+    [
+      "Q22005877",
+      "Kostas Tsimikas",
+      "Liverpool F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q22082505",
+      "Marc Cucurella",
+      "Real Madrid CF",
+      "DF",
+      75
+    ],
+    [
+      "Q22082590",
+      "Nahuel Molina",
+      "AS Roma",
+      "DF",
+      75
+    ],
+    [
+      "Q22162727",
+      "Gautier Lloris",
+      "Stade Brestois 29",
+      "DF",
+      75
+    ],
+    [
+      "Q22237703",
+      "Gianluca Scamacca",
+      "Atalanta BC",
+      "FW",
+      75
+    ],
+    [
+      "Q22279773",
+      "Christian Pulisic",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q22694710",
+      "Pablo Maffeo",
+      "Valencia CF",
+      "DF",
+      75
+    ],
+    [
+      "Q22951255",
+      "Marcus Rashford",
+      "Manchester United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q22951388",
+      "Maximilian Wöber",
+      "FC Schalke 04",
+      "DF",
+      75
+    ],
+    [
+      "Q22958979",
+      "Aliou Dieng",
+      "Valencia CF",
+      "MF",
+      75
+    ],
+    [
+      "Q22965497",
+      "Cedric Itten",
+      "SV Werder Bremen",
+      "FW",
+      75
+    ],
+    [
+      "Q23047466",
+      "Idrissa Touré",
+      "A.C. Monza",
+      "MF",
+      75
+    ],
+    [
+      "Q23290106",
+      "Phillip Tietz",
+      "FSV Mainz 05",
+      "FW",
+      75
+    ],
+    [
+      "Q23413053",
+      "Marcos Senesi",
+      "Tottenham Hotspur F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q23540953",
+      "Alphonso Davies",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q23707676",
+      "Vincent Sierro",
+      "Parma FC",
+      "MF",
+      75
+    ],
+    [
+      "Q23762797",
+      "Gaëtan Perrin",
+      "Lille OSC",
+      "MF",
+      75
+    ],
+    [
+      "Q23817858",
+      "Danilho Doekhi",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q23887767",
+      "Axel Disasi",
+      "Crystal Palace F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q23887939",
+      "Nikola Milenković",
+      "Nottingham Forest F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q23893097",
+      "Lucas Perri",
+      "Torino F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q23907908",
+      "Igor Zubeldia",
+      "Real Sociedad",
+      "DF",
+      75
+    ],
+    [
+      "Q24050378",
+      "Tammy Abraham",
+      "Aston Villa F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q24052364",
+      "Eray Cömert",
+      "Torino F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q24068577",
+      "Fikayo Tomori",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q24084301",
+      "Donyell Malen",
+      "AS Roma",
+      "FW",
+      75
+    ],
+    [
+      "Q24254392",
+      "Dominik Greif",
+      "Olympique Lyonnais",
+      "GK",
+      75
+    ],
+    [
+      "Q24258613",
+      "Carlos Benavídez",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q24451748",
+      "Reinildo Mandava",
+      "Sunderland A.F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q24451806",
+      "Dany Mota",
+      "A.C. Monza",
+      "FW",
+      75
+    ],
+    [
+      "Q24577799",
+      "Bakery Jatta",
+      "Hamburger SV",
+      "MF",
+      75
+    ],
+    [
+      "Q24701050",
+      "Jesper Karlsson",
+      "Bologna FC 1909",
+      "FW",
+      75
+    ],
+    [
+      "Q2475780",
+      "Benjamin André",
+      "Lille OSC",
+      "MF",
+      75
+    ],
+    [
+      "Q2476368",
+      "Harry Wilson",
+      "Leeds United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q250265",
+      "Zacharie Boucher",
+      "Troyes AC",
+      "GK",
+      75
+    ],
+    [
+      "Q25409292",
+      "Eljif Elmas",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q25475867",
+      "Eneko Jauregi",
+      "Málaga CF",
+      "FW",
+      75
+    ],
+    [
+      "Q25935553",
+      "Sebastian Szymański",
+      "Stade Rennais F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q25939340",
+      "Gideon Mensah",
+      "1. FC Köln",
+      "DF",
+      75
+    ],
+    [
+      "Q26034345",
+      "Amine Harit",
+      "Olympique de Marseille",
+      "MF",
+      75
+    ],
+    [
+      "Q26220864",
+      "Amadou Haidara",
+      "RC Lens",
+      "MF",
+      75
+    ],
+    [
+      "Q26250324",
+      "Ethan Ampadu",
+      "Leeds United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q26251603",
+      "Jens Odgaard",
+      "Bologna FC 1909",
+      "FW",
+      75
+    ],
+    [
+      "Q26262081",
+      "Rémy Descamps",
+      "Olympique Lyonnais",
+      "GK",
+      75
+    ],
+    [
+      "Q26704452",
+      "André Almeida",
+      "Racing de Santander",
+      "MF",
+      75
+    ],
+    [
+      "Q26704703",
+      "Federico Chiesa",
+      "Liverpool F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q26719541",
+      "Ferdi Kadıoğlu",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q26838752",
+      "Orel Mangala",
+      "Getafe CF",
+      "MF",
+      75
+    ],
+    [
+      "Q26857965",
+      "Ionuț Radu",
+      "Celta de Vigo",
+      "GK",
+      75
+    ],
+    [
+      "Q26924424",
+      "Florentino Luís",
+      "Ipswich Town F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q26924482",
+      "Ismaïla Sarr",
+      "Crystal Palace F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q26932598",
+      "Achraf Hakimi",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q26934107",
+      "Justin Kluivert",
+      "AFC Bournemouth",
+      "FW",
+      75
+    ],
+    [
+      "Q26973015",
+      "Brahim",
+      "Real Madrid CF",
+      "FW",
+      75
+    ],
+    [
+      "Q27015963",
+      "Gauthier Hein",
+      "OGC Nice",
+      "FW",
+      75
+    ],
+    [
+      "Q27019988",
+      "Axel Tuanzebe",
+      "AJ Auxerre",
+      "DF",
+      75
+    ],
+    [
+      "Q27037962",
+      "Cucho Hernández",
+      "Real Betis",
+      "FW",
+      75
+    ],
+    [
+      "Q27049316",
+      "Arnaud Nordin",
+      "Stade Rennais F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q27062813",
+      "Emmanuel Latte Lath",
+      "1. FC Union Berlin",
+      "FW",
+      75
+    ],
+    [
+      "Q27063854",
+      "Ezri Konsa",
+      "Arsenal F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q27063921",
+      "Josh Maja",
+      "Le Havre AC",
+      "FW",
+      75
+    ],
+    [
+      "Q27067753",
+      "Takefusa Kubo",
+      "Real Sociedad",
+      "FW",
+      75
+    ],
+    [
+      "Q27107030",
+      "Aarón Martín",
+      "Racing de Santander",
+      "DF",
+      75
+    ],
+    [
+      "Q27107103",
+      "Ohis Felix Uduokhai",
+      "1. FC Union Berlin",
+      "DF",
+      75
+    ],
+    [
+      "Q27107132",
+      "Ephron Mason-Clark",
+      "Coventry City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q273715",
+      "Jordan Henderson",
+      "Chelsea F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q27469951",
+      "Michel Aebischer",
+      "1. FC Union Berlin",
+      "MF",
+      75
+    ],
+    [
+      "Q27518278",
+      "Joey Veerman",
+      "Borussia Dortmund",
+      "MF",
+      75
+    ],
+    [
+      "Q27651401",
+      "Florian Neuhaus",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q27662868",
+      "Javi Galán",
+      "Celta de Vigo",
+      "DF",
+      75
+    ],
+    [
+      "Q27671487",
+      "Gauthier Gallon",
+      "Le Havre AC",
+      "GK",
+      75
+    ],
+    [
+      "Q27832286",
+      "Abdülkadir Ömür",
+      "Hull City A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q27832634",
+      "Ibrahim Sangaré",
+      "Nottingham Forest F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q27839155",
+      "Ben White",
+      "Arsenal F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q27881421",
+      "Riccardo Orsolini",
+      "Bologna FC 1909",
+      "FW",
+      75
+    ],
+    [
+      "Q27889974",
+      "Moise Kean",
+      "Como 1907",
+      "FW",
+      75
+    ],
+    [
+      "Q27899245",
+      "Álvaro Fernández",
+      "Deportivo de La Coruña",
+      "GK",
+      75
+    ],
+    [
+      "Q27908084",
+      "Azor Matusiwa",
+      "Ipswich Town F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q27909473",
+      "Mousa Al-Tamari",
+      "Stade Rennais F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q27915090",
+      "Jack Taylor",
+      "Ipswich Town F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q27974879",
+      "Harvey Barnes",
+      "Newcastle United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q27981508",
+      "Andrea Pinamonti",
+      "SS Lazio",
+      "FW",
+      75
+    ],
+    [
+      "Q27990906",
+      "Daizen Maeda",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q27990922",
+      "Ayumu Seko",
+      "Le Havre AC",
+      "DF",
+      75
+    ],
+    [
+      "Q27995477",
+      "Gustavo Hamer",
+      "Coventry City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q27995699",
+      "Djibril Sow",
+      "Genoa CFC",
+      "MF",
+      75
+    ],
+    [
+      "Q28051511",
+      "Pietro Pellegri",
+      "Torino F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q28056787",
+      "Facundo Medina",
+      "Bayer 04 Leverkusen",
+      "DF",
+      75
+    ],
+    [
+      "Q28058687",
+      "Cristian Romero",
+      "Atlético Madrid",
+      "DF",
+      75
+    ],
+    [
+      "Q28065104",
+      "Omar Marmoush",
+      "Tottenham Hotspur F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q28099191",
+      "Nikola Krstović",
+      "Atalanta BC",
+      "FW",
+      75
+    ],
+    [
+      "Q28101965",
+      "Yoane Wissa",
+      "Newcastle United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q28147578",
+      "Morgan Gibbs-White",
+      "Nottingham Forest F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q28363823",
+      "Douglas Luiz",
+      "Juventus FC",
+      "MF",
+      75
+    ],
+    [
+      "Q28377792",
+      "Patrick Cutrone",
+      "A.C. Monza",
+      "FW",
+      75
+    ],
+    [
+      "Q28531111",
+      "Luis Díaz",
+      "FC Bayern Munich",
+      "FW",
+      75
+    ],
+    [
+      "Q28561068",
+      "Alessandro Bastoni",
+      "Inter Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q285684",
+      "Marten de Roon",
+      "AS Roma",
+      "MF",
+      75
+    ],
+    [
+      "Q28699707",
+      "Kim Min-jae",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q2876432",
+      "Aïssa Mandi",
+      "Levante UD",
+      "DF",
+      75
+    ],
+    [
+      "Q28794002",
+      "Ryan Yates",
+      "Nottingham Forest F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q28801927",
+      "Cody Gakpo",
+      "Liverpool F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q28861547",
+      "Raphinha",
+      "FC Barcelona",
+      "FW",
+      75
+    ],
+    [
+      "Q28868192",
+      "Kevin Danso",
+      "Sunderland A.F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q28872567",
+      "Nayef Aguerd",
+      "Olympique de Marseille",
+      "DF",
+      75
+    ],
+    [
+      "Q28933132",
+      "Jørgen Strand Larsen",
+      "Crystal Palace F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q28962661",
+      "Romain Perraud",
+      "Lille OSC",
+      "DF",
+      75
+    ],
+    [
+      "Q28966437",
+      "Jon Guridi",
+      "Sevilla FC",
+      "MF",
+      75
+    ],
+    [
+      "Q28968068",
+      "Mattia Zaccagni",
+      "SS Lazio",
+      "FW",
+      75
+    ],
+    [
+      "Q28973866",
+      "Vinícius Júnior",
+      "Real Madrid CF",
+      "FW",
+      75
+    ],
+    [
+      "Q28974273",
+      "Nicolò Zaniolo",
+      "Udinese Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q29001672",
+      "Matteo Grandi",
+      "Venezia F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q29081863",
+      "Ivan Ilić",
+      "US Lecce",
+      "MF",
+      75
+    ],
+    [
+      "Q2923698",
+      "Branco van den Boomen",
+      "Angers SCO",
+      "MF",
+      75
+    ],
+    [
+      "Q29419531",
+      "Nicolás Domínguez",
+      "Nottingham Forest F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q29558961",
+      "Manuel Lazzari",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q29643005",
+      "Ahmed Touba",
+      "Le Havre AC",
+      "DF",
+      75
+    ],
+    [
+      "Q29901014",
+      "Derek Cornelius",
+      "Olympique de Marseille",
+      "DF",
+      75
+    ],
+    [
+      "Q29988852",
+      "Angel Gomes",
+      "Olympique de Marseille",
+      "MF",
+      75
+    ],
+    [
+      "Q30006877",
+      "Florent Muslija",
+      "SC Freiburg",
+      "MF",
+      75
+    ],
+    [
+      "Q30036972",
+      "Pedro Neto",
+      "Chelsea F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q30045780",
+      "Amine Gouiri",
+      "Olympique de Marseille",
+      "FW",
+      75
+    ],
+    [
+      "Q30080273",
+      "Romano Schmid",
+      "Frosinone Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q30103130",
+      "Enzo Ebosse",
+      "Udinese Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q30111941",
+      "Berke Özer",
+      "Lille OSC",
+      "GK",
+      75
+    ],
+    [
+      "Q30301454",
+      "Ibrahima Konaté",
+      "Real Madrid CF",
+      "DF",
+      75
+    ],
+    [
+      "Q30330390",
+      "Leo Skiri Østigård",
+      "Genoa CFC",
+      "DF",
+      75
+    ],
+    [
+      "Q30346565",
+      "Antonio Blanco",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q30474499",
+      "M'Bala Nzola",
+      "Cagliari Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q30729096",
+      "Phil Foden",
+      "Manchester City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q3077818",
+      "Pedro Bigas",
+      "Elche CF",
+      "DF",
+      75
+    ],
+    [
+      "Q30933054",
+      "Hiroki Itō",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q313089",
+      "Jack Butland",
+      "Hull City A.F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q31355135",
+      "Luka Lochoshvili",
+      "1. FC Köln",
+      "DF",
+      75
+    ],
+    [
+      "Q31762810",
+      "Marco Bleve",
+      "US Lecce",
+      "GK",
+      75
+    ],
+    [
+      "Q3180002",
+      "Jonny",
+      "Deportivo Alavés",
+      "DF",
+      75
+    ],
+    [
+      "Q31871265",
+      "Timothy Weah",
+      "Olympique de Marseille",
+      "DF",
+      75
+    ],
+    [
+      "Q31981",
+      "David Alaba",
+      "Udinese Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q32236556",
+      "Kike Barja",
+      "CA Osasuna",
+      "FW",
+      75
+    ],
+    [
+      "Q326159",
+      "Niclas Füllkrug",
+      "SV Werder Bremen",
+      "FW",
+      75
+    ],
+    [
+      "Q3275904",
+      "Emiliano Martínez",
+      "Chelsea F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q327842",
+      "Manuel Gulde",
+      "SC Freiburg",
+      "DF",
+      75
+    ],
+    [
+      "Q3303586",
+      "Mbwana Samatta",
+      "Le Havre AC",
+      "FW",
+      75
+    ],
+    [
+      "Q33129919",
+      "Cédric Kipré",
+      "Ipswich Town F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q33131174",
+      "Dejan Ljubicic",
+      "FC Schalke 04",
+      "MF",
+      75
+    ],
+    [
+      "Q3467456",
+      "Djené",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q348813",
+      "Fraser Forster",
+      "AFC Bournemouth",
+      "GK",
+      75
+    ],
+    [
+      "Q35314083",
+      "Aron Dønnum",
+      "Toulouse FC",
+      "FW",
+      75
+    ],
+    [
+      "Q3559838",
+      "Vincent Sasso",
+      "Le Havre AC",
+      "DF",
+      75
+    ],
+    [
+      "Q357507",
+      "Péter Gulácsi",
+      "Villarreal CF",
+      "GK",
+      75
+    ],
+    [
+      "Q35829599",
+      "Matt O'Riley",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q35831063",
+      "Matheus Cunha",
+      "Manchester United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q36318897",
+      "Justin Bijlow",
+      "Genoa CFC",
+      "GK",
+      75
+    ],
+    [
+      "Q36346274",
+      "Jeong Woo-yeong",
+      "1. FC Union Berlin",
+      "MF",
+      75
+    ],
+    [
+      "Q36371294",
+      "Matvey Safonov",
+      "Paris Saint-Germain F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q36641637",
+      "Giorgi Chakvetadze",
+      "Udinese Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q36696865",
+      "Trevoh Chalobah",
+      "Como 1907",
+      "DF",
+      75
+    ],
+    [
+      "Q36696872",
+      "Josh Dasilva",
+      "Brentford F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q36999329",
+      "Ethan Pinnock",
+      "Coventry City F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q37282560",
+      "Marash Kumbulla",
+      "Rayo Vallecano",
+      "DF",
+      75
+    ],
+    [
+      "Q37305729",
+      "Lion Lauberbach",
+      "Venezia F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q37506695",
+      "Unai Núñez",
+      "RCD Espanyol",
+      "DF",
+      75
+    ],
+    [
+      "Q37518060",
+      "Tete Morente",
+      "Elche CF",
+      "FW",
+      75
+    ],
+    [
+      "Q37777275",
+      "Nahuel Tenaglia",
+      "Deportivo Alavés",
+      "DF",
+      75
+    ],
+    [
+      "Q37850911",
+      "Chidera Ejuke",
+      "Sevilla FC",
+      "FW",
+      75
+    ],
+    [
+      "Q37893002",
+      "Matteo Gabbia",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q38053896",
+      "Rubén Vargas",
+      "Sevilla FC",
+      "FW",
+      75
+    ],
+    [
+      "Q38218627",
+      "Diogo Leite",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q3855340",
+      "Aymeric Laporte",
+      "Athletic Bilbao",
+      "DF",
+      75
+    ],
+    [
+      "Q38681499",
+      "Fernando Calero",
+      "Málaga CF",
+      "DF",
+      75
+    ],
+    [
+      "Q38681528",
+      "Miguel Loureiro",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q38693097",
+      "Gleison Bremer",
+      "Juventus FC",
+      "DF",
+      75
+    ],
+    [
+      "Q3876530",
+      "Nicolas Tagliafico",
+      "Olympique Lyonnais",
+      "DF",
+      75
+    ],
+    [
+      "Q39082971",
+      "Jeff Chabot",
+      "VfB Stuttgart",
+      "DF",
+      75
+    ],
+    [
+      "Q39117170",
+      "Daiki Hashioka",
+      "Borussia Mönchengladbach",
+      "DF",
+      75
+    ],
+    [
+      "Q39189395",
+      "Juan Berrocal",
+      "Málaga CF",
+      "DF",
+      75
+    ],
+    [
+      "Q39230",
+      "Marquinhos",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q40235468",
+      "Paul Akouokou",
+      "Olympique Lyonnais",
+      "MF",
+      75
+    ],
+    [
+      "Q40352866",
+      "Michaël Cuisance",
+      "RC Lens",
+      "MF",
+      75
+    ],
+    [
+      "Q40451970",
+      "Zian Flemming",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q40471152",
+      "Joe Willock",
+      "Newcastle United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q40848615",
+      "Willem Geubbels",
+      "US Lecce",
+      "FW",
+      75
+    ],
+    [
+      "Q40958022",
+      "Andoni Gorosabel",
+      "RCD Espanyol",
+      "DF",
+      75
+    ],
+    [
+      "Q4125587",
+      "Victor Lindelöf",
+      "Aston Villa F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q41353848",
+      "Arnaud Bodart",
+      "Lille OSC",
+      "GK",
+      75
+    ],
+    [
+      "Q41447930",
+      "Stefan Posch",
+      "FSV Mainz 05",
+      "DF",
+      75
+    ],
+    [
+      "Q41487752",
+      "Robin Hack",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q41779982",
+      "Ludovit Reis",
+      "SV Werder Bremen",
+      "MF",
+      75
+    ],
+    [
+      "Q41787061",
+      "Lucas Buadés",
+      "Le Mans FC",
+      "DF",
+      75
+    ],
+    [
+      "Q4201935",
+      "Pietro Terracciano",
+      "AC Milan",
+      "GK",
+      75
+    ],
+    [
+      "Q42269390",
+      "Tosin Aiyegun",
+      "FC Lorient",
+      "FW",
+      75
+    ],
+    [
+      "Q42303279",
+      "Alessio Castro-Montes",
+      "1. FC Köln",
+      "DF",
+      75
+    ],
+    [
+      "Q42303600",
+      "Edon Zhegrova",
+      "Juventus FC",
+      "FW",
+      75
+    ],
+    [
+      "Q42317168",
+      "Michele Di Gregorio",
+      "AFC Bournemouth",
+      "GK",
+      75
+    ],
+    [
+      "Q42332999",
+      "Dani Raba",
+      "Valencia CF",
+      "FW",
+      75
+    ],
+    [
+      "Q42383726",
+      "Ander Guevara",
+      "Deportivo Alavés",
+      "MF",
+      75
+    ],
+    [
+      "Q42393774",
+      "Jens Cajuste",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q42396622",
+      "Callum Hudson-Odoi",
+      "Nottingham Forest F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q42913004",
+      "Kjell Scherpen",
+      "Ipswich Town F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q43381082",
+      "Nicolás González",
+      "Juventus FC",
+      "MF",
+      75
+    ],
+    [
+      "Q43402334",
+      "Sandro Tonali",
+      "Tottenham Hotspur F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q43559571",
+      "Hamed Junior Traorè",
+      "Genoa CFC",
+      "FW",
+      75
+    ],
+    [
+      "Q43769705",
+      "Yann Aurel Bisseck",
+      "Inter Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q43886448",
+      "Pasquale Mazzocchi",
+      "Venezia F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q44080929",
+      "Pedro Porro",
+      "Tottenham Hotspur F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q44083681",
+      "Guglielmo Vicario",
+      "Juventus FC",
+      "GK",
+      75
+    ],
+    [
+      "Q44297797",
+      "Ferran Torres",
+      "Paris Saint-Germain F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q44395063",
+      "Kaoru Mitoma",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q44737396",
+      "Marc Guehi",
+      "Manchester City F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q44737408",
+      "Conor Gallagher",
+      "Tottenham Hotspur F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q44788",
+      "Matteo Darmian",
+      "Bologna FC 1909",
+      "DF",
+      75
+    ],
+    [
+      "Q44977",
+      "Pierre-Emerick Aubameyang",
+      "Deportivo de La Coruña",
+      "FW",
+      75
+    ],
+    [
+      "Q45179405",
+      "Anthony Gordon",
+      "FC Barcelona",
+      "FW",
+      75
+    ],
+    [
+      "Q454910",
+      "Juan Jesus",
+      "Venezia F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q45819496",
+      "Keito Nakamura",
+      "Olympique Lyonnais",
+      "FW",
+      75
+    ],
+    [
+      "Q46126025",
+      "Bote Baku",
+      "RB Leipzig",
+      "DF",
+      75
+    ],
+    [
+      "Q46351665",
+      "Thijs Dallinga",
+      "1. FC Köln",
+      "FW",
+      75
+    ],
+    [
+      "Q46748781",
+      "Aitor Ruibal",
+      "Real Betis",
+      "FW",
+      75
+    ],
+    [
+      "Q47088449",
+      "Christos Mandas",
+      "SS Lazio",
+      "GK",
+      75
+    ],
+    [
+      "Q47464997",
+      "Alemão",
+      "Rayo Vallecano",
+      "FW",
+      75
+    ],
+    [
+      "Q47477260",
+      "Luis Milla",
+      "Como 1907",
+      "MF",
+      75
+    ],
+    [
+      "Q47582288",
+      "Shūto Machino",
+      "Borussia Mönchengladbach",
+      "FW",
+      75
+    ],
+    [
+      "Q483837",
+      "Luka Modrić",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q49030166",
+      "Nicolas Lemaître",
+      "Stade Rennais F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q49166190",
+      "Alexis Saelemaekers",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q49562140",
+      "Pablo Martínez",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q50137347",
+      "Aaron Wan-Bissaka",
+      "Aston Villa F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q5022998",
+      "Callum Wilson",
+      "Brentford F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q50233588",
+      "Leonardo Balerdi",
+      "AS Roma",
+      "DF",
+      75
+    ],
+    [
+      "Q502898",
+      "Andrej Kramarić",
+      "TSG 1899 Hoffenheim",
+      "FW",
+      75
+    ],
+    [
+      "Q50505421",
+      "Louis Mafouta",
+      "Le Mans FC",
+      "FW",
+      75
+    ],
+    [
+      "Q50628268",
+      "Zeki Çelik",
+      "Juventus FC",
+      "DF",
+      75
+    ],
+    [
+      "Q50822050",
+      "Nicolas Kühn",
+      "Borussia Mönchengladbach",
+      "FW",
+      75
+    ],
+    [
+      "Q509489",
+      "Pascal Groß",
+      "Brighton & Hove Albion F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q509809",
+      "Jason Steele",
+      "Brighton & Hove Albion F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q510401",
+      "Martin Dúbravka",
+      "Tottenham Hotspur F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q5109980",
+      "Christian Nørgaard",
+      "Everton F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q51128205",
+      "Oliver Christensen",
+      "ACF Fiorentina",
+      "GK",
+      75
+    ],
+    [
+      "Q51339710",
+      "Vakoun Bayo",
+      "Udinese Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q51855361",
+      "Moussa Diaby",
+      "Bayer 04 Leverkusen",
+      "FW",
+      75
+    ],
+    [
+      "Q520721",
+      "Leon Goretzka",
+      "Aston Villa F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q5213217",
+      "Dan Burn",
+      "Newcastle United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q5216541",
+      "Dan Bentley",
+      "Coventry City F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q5241591",
+      "Davide Zappacosta",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q52990659",
+      "Antoine Semenyo",
+      "Manchester City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q53450103",
+      "Alessio Cacciamani",
+      "Torino F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q53652291",
+      "Dwight McNeil",
+      "Crystal Palace F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q5370912",
+      "Emerson Palmieri",
+      "Olympique de Marseille",
+      "DF",
+      75
+    ],
+    [
+      "Q53855488",
+      "Mujaid Sadick",
+      "Rayo Vallecano",
+      "DF",
+      75
+    ],
+    [
+      "Q53855510",
+      "Juan Cruz",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q53996595",
+      "Quinten Timber",
+      "Crystal Palace F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q54656757",
+      "Iñigo Vicente",
+      "Racing de Santander",
+      "MF",
+      75
+    ],
+    [
+      "Q54861644",
+      "Joe Scally",
+      "Borussia Mönchengladbach",
+      "DF",
+      75
+    ],
+    [
+      "Q55108591",
+      "Giorgi Ts'it'aishvili",
+      "Rayo Vallecano",
+      "MF",
+      75
+    ],
+    [
+      "Q5511325",
+      "Fábio Cardoso",
+      "Sevilla FC",
+      "DF",
+      75
+    ],
+    [
+      "Q55357101",
+      "Anastasios Douvikas",
+      "Como 1907",
+      "FW",
+      75
+    ],
+    [
+      "Q55366763",
+      "Davide Frattesi",
+      "SS Lazio",
+      "MF",
+      75
+    ],
+    [
+      "Q5550103",
+      "Gerard",
+      "Villarreal CF",
+      "FW",
+      75
+    ],
+    [
+      "Q55640535",
+      "Alejandro Catena",
+      "CA Osasuna",
+      "DF",
+      75
+    ],
+    [
+      "Q55640545",
+      "Gonzalo Villar",
+      "Elche CF",
+      "MF",
+      75
+    ],
+    [
+      "Q55713818",
+      "Aleksa Terzić",
+      "Frosinone Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q55761514",
+      "Morten Hjulmand",
+      "Atlético Madrid",
+      "MF",
+      75
+    ],
+    [
+      "Q55806994",
+      "Sebastiaan Bornauw",
+      "Hamburger SV",
+      "DF",
+      75
+    ],
+    [
+      "Q55813157",
+      "Michael Svoboda",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q55820199",
+      "Faris Moumbagna",
+      "Olympique de Marseille",
+      "FW",
+      75
+    ],
+    [
+      "Q55846973",
+      "Felix Bacher",
+      "Olympique Lyonnais",
+      "DF",
+      75
+    ],
+    [
+      "Q55865078",
+      "Melvin Bard",
+      "Leeds United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q56033749",
+      "Sofiane Diop",
+      "OGC Nice",
+      "MF",
+      75
+    ],
+    [
+      "Q56043276",
+      "Robert Sánchez",
+      "Como 1907",
+      "GK",
+      75
+    ],
+    [
+      "Q56085180",
+      "Jonathan David",
+      "Atlético Madrid",
+      "FW",
+      75
+    ],
+    [
+      "Q56183407",
+      "Loïs Openda",
+      "Olympique Lyonnais",
+      "FW",
+      75
+    ],
+    [
+      "Q56183905",
+      "Sven Botman",
+      "Newcastle United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q56198582",
+      "Javi Puado",
+      "RCD Espanyol",
+      "FW",
+      75
+    ],
+    [
+      "Q56222532",
+      "Djed Spence",
+      "Inter Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q56223006",
+      "Carlos Augusto",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q56223387",
+      "Luis Rioja",
+      "Valencia CF",
+      "FW",
+      75
+    ],
+    [
+      "Q56223972",
+      "Jean-Clair Todibo",
+      "RC Lens",
+      "DF",
+      75
+    ],
+    [
+      "Q56249966",
+      "Illan Meslier",
+      "Arsenal F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q56254739",
+      "Hidemasa Morita",
+      "Hull City A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q56282611",
+      "Youssouf Fofana",
+      "Sevilla FC",
+      "MF",
+      75
+    ],
+    [
+      "Q56289593",
+      "Pedro Gonçalves",
+      "ACF Fiorentina",
+      "FW",
+      75
+    ],
+    [
+      "Q56289677",
+      "Billal Brahimi",
+      "Le Mans FC",
+      "FW",
+      75
+    ],
+    [
+      "Q56292818",
+      "Frank Onyeka",
+      "Coventry City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q56331751",
+      "Dara O'Shea",
+      "Ipswich Town F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q56332606",
+      "Ronald Araújo",
+      "Liverpool F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q56424307",
+      "Karim Adeyemi",
+      "FC Barcelona",
+      "FW",
+      75
+    ],
+    [
+      "Q56441182",
+      "Kamil Grabara",
+      "Juventus FC",
+      "GK",
+      75
+    ],
+    [
+      "Q56539556",
+      "Sandro Kulenović",
+      "Torino F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q56599951",
+      "Andrés Martín",
+      "Racing de Santander",
+      "FW",
+      75
+    ],
+    [
+      "Q56600183",
+      "Abdel Abqar",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q56604038",
+      "Víctor García",
+      "Levante UD",
+      "DF",
+      75
+    ],
+    [
+      "Q56641599",
+      "Max Aarons",
+      "AFC Bournemouth",
+      "DF",
+      75
+    ],
+    [
+      "Q56678276",
+      "Silas",
+      "FSV Mainz 05",
+      "FW",
+      75
+    ],
+    [
+      "Q56702403",
+      "Hillel Konaté",
+      "Troyes AC",
+      "GK",
+      75
+    ],
+    [
+      "Q56703599",
+      "Daniel Muñoz",
+      "Nottingham Forest F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q56752774",
+      "Harvey Elliott",
+      "Valencia CF",
+      "FW",
+      75
+    ],
+    [
+      "Q56754409",
+      "Luca Pellegrini",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q56761319",
+      "Grady Diangana",
+      "Elche CF",
+      "MF",
+      75
+    ],
+    [
+      "Q56877051",
+      "Mohammed Kudus",
+      "Tottenham Hotspur F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q57017297",
+      "Samuel Chukwueze",
+      "AC Milan",
+      "FW",
+      75
+    ],
+    [
+      "Q57017552",
+      "Tom Baack",
+      "SC Paderborn 07",
+      "MF",
+      75
+    ],
+    [
+      "Q57078908",
+      "Jack Clarke",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q57315517",
+      "Milutin Osmajić",
+      "Genoa CFC",
+      "FW",
+      75
+    ],
+    [
+      "Q57398922",
+      "Moritz Nicolas",
+      "Borussia Mönchengladbach",
+      "GK",
+      75
+    ],
+    [
+      "Q57415806",
+      "Altay Bayındır",
+      "Celta de Vigo",
+      "GK",
+      75
+    ],
+    [
+      "Q57457070",
+      "Justin de Haas",
+      "Valencia CF",
+      "DF",
+      75
+    ],
+    [
+      "Q57457130",
+      "Kenneth Taylor",
+      "SS Lazio",
+      "MF",
+      75
+    ],
+    [
+      "Q57579312",
+      "Philipp Sander",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q57603663",
+      "Boulaye Dia",
+      "Stade Rennais F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q57704058",
+      "Benoît Badiashile",
+      "SSC Napoli",
+      "DF",
+      75
+    ],
+    [
+      "Q58011140",
+      "Sebastián Cáceres",
+      "Celta de Vigo",
+      "DF",
+      75
+    ],
+    [
+      "Q58100368",
+      "Pablo Ramón",
+      "Racing de Santander",
+      "DF",
+      75
+    ],
+    [
+      "Q58170823",
+      "Junior Adamu",
+      "FC Schalke 04",
+      "FW",
+      75
+    ],
+    [
+      "Q58174760",
+      "Riccardo Sottil",
+      "ACF Fiorentina",
+      "FW",
+      75
+    ],
+    [
+      "Q58174944",
+      "Adrià Pedrosa",
+      "Rayo Vallecano",
+      "DF",
+      75
+    ],
+    [
+      "Q58215762",
+      "Simon Sohm",
+      "Venezia F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q58303150",
+      "Himad Abdelli",
+      "Olympique de Marseille",
+      "MF",
+      75
+    ],
+    [
+      "Q58303861",
+      "Hans Nicolussi Caviglia",
+      "Parma FC",
+      "MF",
+      75
+    ],
+    [
+      "Q58323172",
+      "Bruno Guimarães",
+      "Arsenal F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q58494476",
+      "Mykhailo Mudryk",
+      "Tottenham Hotspur F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q58767078",
+      "Mats Wieffer",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q5879014",
+      "Gerónimo Rulli",
+      "Manchester City F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q59150057",
+      "Éderson",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q59306442",
+      "Thierry Correia",
+      "Venezia F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q5932872",
+      "Johan Mojica",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q59352209",
+      "Cyril Ngonge",
+      "A.C. Monza",
+      "FW",
+      75
+    ],
+    [
+      "Q59490",
+      "Serge Gnabry",
+      "FC Bayern Munich",
+      "FW",
+      75
+    ],
+    [
+      "Q59655998",
+      "Randal Kolo",
+      "Juventus FC",
+      "FW",
+      75
+    ],
+    [
+      "Q5981954",
+      "Lucas Vázquez",
+      "Bayer 04 Leverkusen",
+      "DF",
+      75
+    ],
+    [
+      "Q59823403",
+      "Ander Barrenetxea",
+      "Real Sociedad",
+      "FW",
+      75
+    ],
+    [
+      "Q59913917",
+      "Curtis Jones",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q59914100",
+      "Raoul Bellanova",
+      "Atalanta BC",
+      "DF",
+      75
+    ],
+    [
+      "Q59914139",
+      "Dejan Kulusevski",
+      "Tottenham Hotspur F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q59914389",
+      "Simone Ghidotti",
+      "Parma FC",
+      "GK",
+      75
+    ],
+    [
+      "Q59914562",
+      "Giacomo Raspadori",
+      "Atalanta BC",
+      "FW",
+      75
+    ],
+    [
+      "Q59914804",
+      "Ndary Adopo",
+      "Cagliari Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q59914882",
+      "Joaquín Muñoz",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q60050053",
+      "Robert Navarro",
+      "Athletic Bilbao",
+      "FW",
+      75
+    ],
+    [
+      "Q60050109",
+      "Alexandre Phliponeau",
+      "Troyes AC",
+      "MF",
+      75
+    ],
+    [
+      "Q60194671",
+      "Leif Davis",
+      "Ipswich Town F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q60286885",
+      "Romain Faivre",
+      "AJ Auxerre",
+      "FW",
+      75
+    ],
+    [
+      "Q60286976",
+      "Maxence Lacroix",
+      "Chelsea F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q60340",
+      "Sven Ulreich",
+      "FC Bayern Munich",
+      "GK",
+      75
+    ],
+    [
+      "Q60607725",
+      "Gianluca Gaetano",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q60621615",
+      "Gonçalo Ramos",
+      "AC Milan",
+      "FW",
+      75
+    ],
+    [
+      "Q60667184",
+      "Iván Martín",
+      "Racing de Santander",
+      "MF",
+      75
+    ],
+    [
+      "Q60676442",
+      "João Mário",
+      "ACF Fiorentina",
+      "DF",
+      75
+    ],
+    [
+      "Q60676459",
+      "Nuno Tavares",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q60733809",
+      "Alex Palmer",
+      "Ipswich Town F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q60734883",
+      "Alessio Zerbin",
+      "Frosinone Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q60791524",
+      "Pavel Šulc",
+      "Olympique Lyonnais",
+      "MF",
+      75
+    ],
+    [
+      "Q60791975",
+      "Bartol Franjić",
+      "Venezia F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q60842077",
+      "Orlando Gill",
+      "Lille OSC",
+      "GK",
+      75
+    ],
+    [
+      "Q60990665",
+      "Rihito Yamamoto",
+      "SC Freiburg",
+      "MF",
+      75
+    ],
+    [
+      "Q61439485",
+      "Dan Ndoye",
+      "Nottingham Forest F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q61598452",
+      "Morgan Rogers",
+      "Chelsea F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q61749038",
+      "Mamadou Moustapha Mbow",
+      "Paris FC",
+      "DF",
+      75
+    ],
+    [
+      "Q61780902",
+      "Khvicha Kvaratskhelia",
+      "Paris Saint-Germain F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q61869848",
+      "Marco Grüll",
+      "SV Werder Bremen",
+      "FW",
+      75
+    ],
+    [
+      "Q61899299",
+      "Strahinja Pavlović",
+      "AC Milan",
+      "DF",
+      75
+    ],
+    [
+      "Q61968862",
+      "Victor Boniface",
+      "Bayer 04 Leverkusen",
+      "FW",
+      75
+    ],
+    [
+      "Q61978222",
+      "Daniel Bragança",
+      "Torino F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q62006510",
+      "Alexander Prass",
+      "TSG 1899 Hoffenheim",
+      "MF",
+      75
+    ],
+    [
+      "Q62050484",
+      "Michael Olise",
+      "FC Bayern Munich",
+      "FW",
+      75
+    ],
+    [
+      "Q62056421",
+      "Konan N’Dri",
+      "US Lecce",
+      "FW",
+      75
+    ],
+    [
+      "Q62059870",
+      "Akor Adams",
+      "Venezia F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q62076054",
+      "Sebastiano Esposito",
+      "U.S. Sassuolo Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q62085112",
+      "Tatsuhiro Sakamoto",
+      "Coventry City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q62085431",
+      "Ayase Ueda",
+      "Lille OSC",
+      "FW",
+      75
+    ],
+    [
+      "Q62209358",
+      "Joe Gelhardt",
+      "Hull City A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q62269289",
+      "Keane Lewis-Potter",
+      "Brentford F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q62467948",
+      "Jim Allevinah",
+      "Angers SCO",
+      "FW",
+      75
+    ],
+    [
+      "Q625018",
+      "Ximo Navarro",
+      "Deportivo de La Coruña",
+      "DF",
+      75
+    ],
+    [
+      "Q62617279",
+      "Egil Selvik",
+      "Stade Brestois 29",
+      "GK",
+      75
+    ],
+    [
+      "Q62653604",
+      "Bryan Reynolds",
+      "Stade Rennais F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q62657",
+      "Neto",
+      "Juventus FC",
+      "GK",
+      75
+    ],
+    [
+      "Q6298063",
+      "João Cancelo",
+      "FC Barcelona",
+      "DF",
+      75
+    ],
+    [
+      "Q63111660",
+      "Santiago Pierotti",
+      "US Lecce",
+      "FW",
+      75
+    ],
+    [
+      "Q63117980",
+      "Marco Brescianini",
+      "ACF Fiorentina",
+      "MF",
+      75
+    ],
+    [
+      "Q63118755",
+      "Paolo Gozzi",
+      "Troyes AC",
+      "DF",
+      75
+    ],
+    [
+      "Q63170433",
+      "Alexandre Lauray",
+      "Le Mans FC",
+      "DF",
+      75
+    ],
+    [
+      "Q63228677",
+      "Jacob Ramsey",
+      "Newcastle United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q63244084",
+      "Roberto Piccoli",
+      "Bologna FC 1909",
+      "FW",
+      75
+    ],
+    [
+      "Q63364037",
+      "Armel Bella-Kotchap",
+      "Venezia F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q63368196",
+      "Daniel Vivian",
+      "Athletic Bilbao",
+      "DF",
+      75
+    ],
+    [
+      "Q63384393",
+      "Josep Martínez",
+      "Inter Milan",
+      "GK",
+      75
+    ],
+    [
+      "Q63384759",
+      "Martín Zubimendi",
+      "Arsenal F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q63636233",
+      "Adil Aouchiche",
+      "FC Schalke 04",
+      "MF",
+      75
+    ],
+    [
+      "Q63699748",
+      "Sacha Boey",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q63968167",
+      "Torbjørn Heggem",
+      "Bologna FC 1909",
+      "DF",
+      75
+    ],
+    [
+      "Q64006699",
+      "Jesús Areso",
+      "Athletic Bilbao",
+      "DF",
+      75
+    ],
+    [
+      "Q64009388",
+      "Odilon Kossounou",
+      "Atalanta BC",
+      "DF",
+      75
+    ],
+    [
+      "Q64009787",
+      "Felix Mambimbi",
+      "Le Havre AC",
+      "FW",
+      75
+    ],
+    [
+      "Q64009852",
+      "Tanner Tessmann",
+      "Olympique Lyonnais",
+      "MF",
+      75
+    ],
+    [
+      "Q64029237",
+      "Kouadio Koné",
+      "AS Roma",
+      "MF",
+      75
+    ],
+    [
+      "Q64031854",
+      "Yukhym Konoplya",
+      "Borussia Mönchengladbach",
+      "DF",
+      75
+    ],
+    [
+      "Q64031898",
+      "Nicola Zalewski",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q64032799",
+      "Zakaria Eddahchouri",
+      "Deportivo de La Coruña",
+      "FW",
+      75
+    ],
+    [
+      "Q64167368",
+      "Michał Skóraś",
+      "RC Lens",
+      "MF",
+      75
+    ],
+    [
+      "Q64167417",
+      "Marco Carnesecchi",
+      "Atalanta BC",
+      "GK",
+      75
+    ],
+    [
+      "Q64224732",
+      "Franz Stolz",
+      "Genoa CFC",
+      "GK",
+      75
+    ],
+    [
+      "Q64433049",
+      "Moussa N'Diaye",
+      "SV Werder Bremen",
+      "DF",
+      75
+    ],
+    [
+      "Q64433241",
+      "Formose Mendy",
+      "FC Lorient",
+      "DF",
+      75
+    ],
+    [
+      "Q644989",
+      "Nemanja Gudelj",
+      "Getafe CF",
+      "MF",
+      75
+    ],
+    [
+      "Q64524162",
+      "Maik Nawrocki",
+      "RC Lens",
+      "DF",
+      75
+    ],
+    [
+      "Q64736321",
+      "Rayan Cherki",
+      "Manchester City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q64746308",
+      "Nathan Ngoumou",
+      "OGC Nice",
+      "MF",
+      75
+    ],
+    [
+      "Q64929968",
+      "Tomáš Bobček",
+      "Frosinone Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q65030995",
+      "Igor Jesus",
+      "Nottingham Forest F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q65159565",
+      "Jorge de Frutos",
+      "Rayo Vallecano",
+      "FW",
+      75
+    ],
+    [
+      "Q65230266",
+      "Maurits Kjærgaard",
+      "Lille OSC",
+      "MF",
+      75
+    ],
+    [
+      "Q65261290",
+      "Terem Moffi",
+      "Hamburger SV",
+      "FW",
+      75
+    ],
+    [
+      "Q65297",
+      "Timothy Chandler",
+      "Eintracht Frankfurt",
+      "DF",
+      75
+    ],
+    [
+      "Q6536506",
+      "Lewis Dunk",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q65548497",
+      "Igor Paixão",
+      "Olympique de Marseille",
+      "FW",
+      75
+    ],
+    [
+      "Q65553869",
+      "Michael Folorunsho",
+      "A.C. Monza",
+      "MF",
+      75
+    ],
+    [
+      "Q65675678",
+      "Lameck Banda",
+      "US Lecce",
+      "FW",
+      75
+    ],
+    [
+      "Q65683252",
+      "Oliver Batista Meier",
+      "SC Paderborn 07",
+      "MF",
+      75
+    ],
+    [
+      "Q65921425",
+      "Yasser Larouci",
+      "Le Mans FC",
+      "DF",
+      75
+    ],
+    [
+      "Q65925174",
+      "Xavi Simons",
+      "Tottenham Hotspur F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q65948590",
+      "David Affengruber",
+      "Fulham F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q65948595",
+      "Amar Dedić",
+      "Newcastle United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q65948837",
+      "Patrick Wimmer",
+      "TSG 1899 Hoffenheim",
+      "MF",
+      75
+    ],
+    [
+      "Q65950201",
+      "Josip Stanišić",
+      "FC Bayern Munich",
+      "DF",
+      75
+    ],
+    [
+      "Q65951999",
+      "Éric Ebimbe",
+      "FC Schalke 04",
+      "DF",
+      75
+    ],
+    [
+      "Q65964628",
+      "Jamie Leweling",
+      "VfB Stuttgart",
+      "FW",
+      75
+    ],
+    [
+      "Q66058411",
+      "Félix Correia",
+      "Sevilla FC",
+      "FW",
+      75
+    ],
+    [
+      "Q66095792",
+      "Lilian Brassier",
+      "Eintracht Frankfurt",
+      "DF",
+      75
+    ],
+    [
+      "Q66107406",
+      "Yann Gboho",
+      "Toulouse FC",
+      "FW",
+      75
+    ],
+    [
+      "Q66107406",
+      "Yann Gboho",
+      "Coventry City F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q66108160",
+      "Brennan Johnson",
+      "Everton F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q66327641",
+      "Bryan Okoh",
+      "AJ Auxerre",
+      "DF",
+      75
+    ],
+    [
+      "Q66363735",
+      "Beto",
+      "ACF Fiorentina",
+      "FW",
+      75
+    ],
+    [
+      "Q66382861",
+      "Andrea Ghion",
+      "U.S. Sassuolo Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q66432295",
+      "Timothé Nkada",
+      "Troyes AC",
+      "FW",
+      75
+    ],
+    [
+      "Q66433337",
+      "Mads Bidstrup",
+      "Olympique Lyonnais",
+      "MF",
+      75
+    ],
+    [
+      "Q66433945",
+      "Ilija Gruev",
+      "Leeds United F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q66466886",
+      "Oihan Sancet",
+      "Athletic Bilbao",
+      "MF",
+      75
+    ],
+    [
+      "Q66499365",
+      "Iker Losada",
+      "Real Betis",
+      "FW",
+      75
+    ],
+    [
+      "Q66528894",
+      "Jon Moncayola",
+      "CA Osasuna",
+      "MF",
+      75
+    ],
+    [
+      "Q66528969",
+      "Ramón",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q66586702",
+      "Amine Adli",
+      "AFC Bournemouth",
+      "MF",
+      75
+    ],
+    [
+      "Q66606360",
+      "Riki Rodríguez",
+      "Deportivo de La Coruña",
+      "MF",
+      75
+    ],
+    [
+      "Q666506",
+      "Ricardo Rodriguez",
+      "Torino F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q66651898",
+      "Abner Vinícius",
+      "Olympique Lyonnais",
+      "DF",
+      75
+    ],
+    [
+      "Q66685109",
+      "Jacob Greaves",
+      "Ipswich Town F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q66685965",
+      "John Victor",
+      "Nottingham Forest F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q66725015",
+      "Yannik Engelhardt",
+      "SC Freiburg",
+      "MF",
+      75
+    ],
+    [
+      "Q66737676",
+      "Djibril Sidibé",
+      "Le Mans FC",
+      "DF",
+      75
+    ],
+    [
+      "Q66743376",
+      "Ansu Fati",
+      "AS Monaco FC",
+      "FW",
+      75
+    ],
+    [
+      "Q66779547",
+      "Cameron Archer",
+      "AJ Auxerre",
+      "FW",
+      75
+    ],
+    [
+      "Q66818509",
+      "Vitinha",
+      "Paris Saint-Germain F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q66828825",
+      "Jan Paul van Hecke",
+      "Tottenham Hotspur F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q67070943",
+      "Tanguy Kouassi",
+      "Lille OSC",
+      "DF",
+      75
+    ],
+    [
+      "Q67085348",
+      "Rodrigo Riquelme",
+      "Real Betis",
+      "FW",
+      75
+    ],
+    [
+      "Q67157835",
+      "Rayan Philippe",
+      "SC Paderborn 07",
+      "FW",
+      75
+    ],
+    [
+      "Q67228775",
+      "Konstantinos Tzolakis",
+      "Hull City A.F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q67243168",
+      "Troy Parrott",
+      "Real Betis",
+      "FW",
+      75
+    ],
+    [
+      "Q673691",
+      "Fabian Schär",
+      "Newcastle United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q67402231",
+      "Simone Panada",
+      "Venezia F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q67498669",
+      "Zion Suzuki",
+      "Aston Villa F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q67539138",
+      "Ignace Van Der Brempt",
+      "U.S. Sassuolo Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q6757719",
+      "Marco Sportiello",
+      "Atalanta BC",
+      "GK",
+      75
+    ],
+    [
+      "Q6767750",
+      "Mark Gillespie",
+      "Newcastle United F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q6789691",
+      "Matteo Pisseri",
+      "Frosinone Calcio",
+      "GK",
+      75
+    ],
+    [
+      "Q6792066",
+      "Matz Sels",
+      "Nottingham Forest F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q68485418",
+      "Taylor Harwood-Bellis",
+      "Aston Villa F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q68607008",
+      "Charles De Ketelaere",
+      "Atalanta BC",
+      "FW",
+      75
+    ],
+    [
+      "Q68650133",
+      "Evan Ferguson",
+      "Brighton & Hove Albion F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q69408385",
+      "Nadir Zortea",
+      "Bologna FC 1909",
+      "DF",
+      75
+    ],
+    [
+      "Q69691627",
+      "Junior Messias",
+      "Genoa CFC",
+      "FW",
+      75
+    ],
+    [
+      "Q69812902",
+      "Micky van de Ven",
+      "Tottenham Hotspur F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q699094",
+      "Michael Gregoritsch",
+      "SC Freiburg",
+      "FW",
+      75
+    ],
+    [
+      "Q699094",
+      "Michael Gregoritsch",
+      "FC Augsburg",
+      "FW",
+      75
+    ],
+    [
+      "Q69991564",
+      "Samuele Ricci",
+      "Como 1907",
+      "MF",
+      75
+    ],
+    [
+      "Q70007561",
+      "Gustav Isaksen",
+      "SS Lazio",
+      "FW",
+      75
+    ],
+    [
+      "Q70068408",
+      "Arnaud Kalimuendo",
+      "Nottingham Forest F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q70276774",
+      "Steven Benda",
+      "Nottingham Forest F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q70755514",
+      "Þórir Jóhann Helgason",
+      "Venezia F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q70780296",
+      "Kastriot Imeri",
+      "1. FC Union Berlin",
+      "MF",
+      75
+    ],
+    [
+      "Q714116",
+      "Thorgan Hazard",
+      "RC Lens",
+      "FW",
+      75
+    ],
+    [
+      "Q71734964",
+      "Kevin Lomónaco",
+      "Elche CF",
+      "DF",
+      75
+    ],
+    [
+      "Q71735627",
+      "Exequiel Zeballos",
+      "A.C. Monza",
+      "FW",
+      75
+    ],
+    [
+      "Q7197034",
+      "Piotr Zieliński",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q720139",
+      "Tobias Sippel",
+      "Borussia Mönchengladbach",
+      "GK",
+      75
+    ],
+    [
+      "Q724147",
+      "Geoffrey Kondogbia",
+      "Olympique de Marseille",
+      "MF",
+      75
+    ],
+    [
+      "Q72603655",
+      "Amad",
+      "Manchester United F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q72648",
+      "Lucas Digne",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q72921909",
+      "Neco Williams",
+      "Nottingham Forest F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q7312714",
+      "Renaud Ripart",
+      "Troyes AC",
+      "FW",
+      75
+    ],
+    [
+      "Q73400559",
+      "Mario Vušković",
+      "Hamburger SV",
+      "DF",
+      75
+    ],
+    [
+      "Q73456589",
+      "Issa Soumaré",
+      "Stade Rennais F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q73825355",
+      "Destiny Udogie",
+      "Tottenham Hotspur F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q74047936",
+      "Timothée Pembélé",
+      "Le Havre AC",
+      "DF",
+      75
+    ],
+    [
+      "Q74050891",
+      "Naouirou Ahamada",
+      "AJ Auxerre",
+      "MF",
+      75
+    ],
+    [
+      "Q74051767",
+      "Georginio Rutter",
+      "Brighton & Hove Albion F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q74105143",
+      "Nicolò Rovella",
+      "SS Lazio",
+      "MF",
+      75
+    ],
+    [
+      "Q74222613",
+      "Melker Ellborg",
+      "Sunderland A.F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q74548",
+      "Chris Wood",
+      "Nottingham Forest F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q75019636",
+      "Giovanni Reyna",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q75057147",
+      "Yan Couto",
+      "Como 1907",
+      "DF",
+      75
+    ],
+    [
+      "Q763465",
+      "Hakan Çalhanoğlu",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q77670479",
+      "Satoshi Tanaka",
+      "FC Schalke 04",
+      "MF",
+      75
+    ],
+    [
+      "Q78218410",
+      "Pascal Struijk",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q7822898",
+      "Antonio Martínez",
+      "Deportivo Alavés",
+      "FW",
+      75
+    ],
+    [
+      "Q78494289",
+      "Jan Thielmann",
+      "1. FC Köln",
+      "FW",
+      75
+    ],
+    [
+      "Q78637933",
+      "Jacen Russell-Rowe",
+      "Toulouse FC",
+      "FW",
+      75
+    ],
+    [
+      "Q795017",
+      "Alessio Romagnoli",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q79800632",
+      "Ransford-Yeboah Königsdörffer",
+      "FSV Mainz 05",
+      "FW",
+      75
+    ],
+    [
+      "Q80314837",
+      "Maximilian Beier",
+      "Borussia Dortmund",
+      "MF",
+      75
+    ],
+    [
+      "Q80968148",
+      "Germán Valera",
+      "Elche CF",
+      "MF",
+      75
+    ],
+    [
+      "Q81003636",
+      "Ricardo Mangas",
+      "A.C. Monza",
+      "DF",
+      75
+    ],
+    [
+      "Q83264648",
+      "Nathan Patterson",
+      "Torino F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q83685262",
+      "Manu Hernando",
+      "Racing de Santander",
+      "DF",
+      75
+    ],
+    [
+      "Q83750159",
+      "Equi Fernández",
+      "Bayer 04 Leverkusen",
+      "MF",
+      75
+    ],
+    [
+      "Q83779164",
+      "Ruben Kluivert",
+      "Olympique Lyonnais",
+      "DF",
+      75
+    ],
+    [
+      "Q84158344",
+      "Nick Woltemade",
+      "Juventus FC",
+      "FW",
+      75
+    ],
+    [
+      "Q84247209",
+      "Daniel Maldini",
+      "Cagliari Calcio",
+      "MF",
+      75
+    ],
+    [
+      "Q84522640",
+      "El Bilal Touré",
+      "Parma FC",
+      "FW",
+      75
+    ],
+    [
+      "Q84582073",
+      "Rassoul Ndiaye",
+      "Le Havre AC",
+      "MF",
+      75
+    ],
+    [
+      "Q85038325",
+      "Costinha",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q85713553",
+      "Miguel Gutiérrez",
+      "Bayer 04 Leverkusen",
+      "DF",
+      75
+    ],
+    [
+      "Q85760768",
+      "Fer Niño",
+      "Elche CF",
+      "FW",
+      75
+    ],
+    [
+      "Q85782624",
+      "Luis Henrique",
+      "Inter Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q85872272",
+      "Julio Enciso",
+      "Ipswich Town F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q85928265",
+      "Maxim De Cuyper",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q86041826",
+      "Lionel Mpasi",
+      "Le Havre AC",
+      "GK",
+      75
+    ],
+    [
+      "Q86072107",
+      "Youri Regeer",
+      "SV Werder Bremen",
+      "MF",
+      75
+    ],
+    [
+      "Q86269576",
+      "Kamaldeen Sulemana",
+      "Atalanta BC",
+      "FW",
+      75
+    ],
+    [
+      "Q86523",
+      "Kevin Stöger",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q86740704",
+      "Yannik Keitel",
+      "FC Augsburg",
+      "MF",
+      75
+    ],
+    [
+      "Q86835512",
+      "Radu Drăgușin",
+      "ACF Fiorentina",
+      "DF",
+      75
+    ],
+    [
+      "Q869214",
+      "Ørjan Nyland",
+      "RB Leipzig",
+      "GK",
+      75
+    ],
+    [
+      "Q87268125",
+      "Malick Thiaw",
+      "Newcastle United F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q87447048",
+      "Marcelino Núñez",
+      "Ipswich Town F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q87767569",
+      "Willian Pacho",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q91964356",
+      "Alieu Fadera",
+      "Cagliari Calcio",
+      "FW",
+      75
+    ],
+    [
+      "Q921324",
+      "Álex Grimaldo",
+      "Atlético Madrid",
+      "DF",
+      75
+    ],
+    [
+      "Q92550871",
+      "Zaid Romero",
+      "Getafe CF",
+      "DF",
+      75
+    ],
+    [
+      "Q93555",
+      "Ben Davies",
+      "Tottenham Hotspur F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q94685046",
+      "Vanja Drkušić",
+      "RCD Espanyol",
+      "DF",
+      75
+    ],
+    [
+      "Q94723966",
+      "Lazar Samardžić",
+      "Atalanta BC",
+      "MF",
+      75
+    ],
+    [
+      "Q95382799",
+      "Jérémy Le Douaron",
+      "Troyes AC",
+      "FW",
+      75
+    ],
+    [
+      "Q96040600",
+      "Pep Chavarría",
+      "Chelsea F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q96072055",
+      "Jamal Musiala",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q96105248",
+      "Enzo Fernández",
+      "Manchester City F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q96182871",
+      "Chrīstos Tzolīs",
+      "Arsenal F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q96396963",
+      "Nuno Mendes",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q96464733",
+      "Nathan Tella",
+      "Bayer 04 Leverkusen",
+      "FW",
+      75
+    ],
+    [
+      "Q96480192",
+      "Sebastian Nanasi",
+      "Racing Club de Strasbourg Alsace",
+      "MF",
+      75
+    ],
+    [
+      "Q96678379",
+      "Luca Netz",
+      "Nottingham Forest F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q96679651",
+      "Osame Sahraoui",
+      "Lille OSC",
+      "FW",
+      75
+    ],
+    [
+      "Q96757612",
+      "Jon Pacheco",
+      "Real Sociedad",
+      "DF",
+      75
+    ],
+    [
+      "Q969725",
+      "Harry Kane",
+      "FC Bayern Munich",
+      "FW",
+      75
+    ],
+    [
+      "Q97205258",
+      "Seol Young-woo",
+      "FC Augsburg",
+      "DF",
+      75
+    ],
+    [
+      "Q97303836",
+      "Giorgi Kochorashvili",
+      "Sevilla FC",
+      "MF",
+      75
+    ],
+    [
+      "Q97346997",
+      "Usman Simbakoli",
+      "Angers SCO",
+      "FW",
+      75
+    ],
+    [
+      "Q97348626",
+      "Teddy Boulhendi",
+      "OGC Nice",
+      "GK",
+      75
+    ],
+    [
+      "Q97349304",
+      "Lucas Gourna-Douath",
+      "Hull City A.F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q97365426",
+      "Matteo Ruggeri",
+      "Aston Villa F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q97570439",
+      "Rafael Obrador",
+      "U.S. Sassuolo Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q97573236",
+      "Raúl Moro",
+      "CA Osasuna",
+      "FW",
+      75
+    ],
+    [
+      "Q97597286",
+      "Ismaël Boura",
+      "Troyes AC",
+      "DF",
+      75
+    ],
+    [
+      "Q97630957",
+      "Yehor Yarmolyuk",
+      "Brentford F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q97724521",
+      "Arthur Theate",
+      "Bologna FC 1909",
+      "DF",
+      75
+    ],
+    [
+      "Q98092491",
+      "Álvaro Fidalgo",
+      "Real Betis",
+      "MF",
+      75
+    ],
+    [
+      "Q98102459",
+      "Lucas Chevalier",
+      "Paris Saint-Germain F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q98168915",
+      "Jan Olschowsky",
+      "Borussia Mönchengladbach",
+      "GK",
+      75
+    ],
+    [
+      "Q98169045",
+      "Eren Dinkçi",
+      "SV Werder Bremen",
+      "MF",
+      75
+    ],
+    [
+      "Q98248124",
+      "Rocco Reitz",
+      "RB Leipzig",
+      "MF",
+      75
+    ],
+    [
+      "Q982975",
+      "Kevin Akpoguma",
+      "Frosinone Calcio",
+      "DF",
+      75
+    ],
+    [
+      "Q98479427",
+      "Albert Grønbæk",
+      "Hamburger SV",
+      "FW",
+      75
+    ],
+    [
+      "Q98546080",
+      "Ameen Al-Dakhil",
+      "VfB Stuttgart",
+      "DF",
+      75
+    ],
+    [
+      "Q98561102",
+      "Jaouen Hadjam",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q98592909",
+      "Josip Šutalo",
+      "SS Lazio",
+      "DF",
+      75
+    ],
+    [
+      "Q98593672",
+      "Evann Guessand",
+      "Crystal Palace F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q98615559",
+      "Iron Gomis",
+      "Troyes AC",
+      "MF",
+      75
+    ],
+    [
+      "Q98682558",
+      "Bart Verbruggen",
+      "Brighton & Hove Albion F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q98754851",
+      "Tyrhys Dolan",
+      "RCD Espanyol",
+      "FW",
+      75
+    ],
+    [
+      "Q98777530",
+      "Mohamed-Ali Cho",
+      "Hull City A.F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q98784065",
+      "Ismael Saibari",
+      "FC Bayern Munich",
+      "MF",
+      75
+    ],
+    [
+      "Q98815258",
+      "Cody Drameh",
+      "Genoa CFC",
+      "DF",
+      75
+    ],
+    [
+      "Q98815421",
+      "Daniel Cárdenas",
+      "Rayo Vallecano",
+      "GK",
+      75
+    ],
+    [
+      "Q98816361",
+      "Ardon Jashari",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q98829565",
+      "Jens Castrop",
+      "Borussia Mönchengladbach",
+      "MF",
+      75
+    ],
+    [
+      "Q98872225",
+      "Fran García",
+      "Real Betis",
+      "DF",
+      75
+    ],
+    [
+      "Q98925668",
+      "Tom McGill",
+      "Brighton & Hove Albion F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q98937031",
+      "Niels Nkounkou",
+      "OGC Nice",
+      "DF",
+      75
+    ],
+    [
+      "Q98959093",
+      "Fisayo Dele-Bashiru",
+      "SS Lazio",
+      "MF",
+      75
+    ],
+    [
+      "Q98970365",
+      "Teddy Sharman-Lowe",
+      "Chelsea F.C.",
+      "GK",
+      75
+    ],
+    [
+      "Q99296828",
+      "Mamadou Sangaré",
+      "Brentford F.C.",
+      "MF",
+      75
+    ],
+    [
+      "Q99304097",
+      "David Larrubia",
+      "Málaga CF",
+      "MF",
+      75
+    ],
+    [
+      "Q99304192",
+      "Yunus Musah",
+      "AC Milan",
+      "MF",
+      75
+    ],
+    [
+      "Q99345848",
+      "Casper Tengstedt",
+      "Toulouse FC",
+      "FW",
+      75
+    ],
+    [
+      "Q99352518",
+      "Emanuel Emegha",
+      "Chelsea F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q99360090",
+      "Illia Zabarnyi",
+      "Paris Saint-Germain F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q99396781",
+      "Charlie Cresswell",
+      "Stade Rennais F.C.",
+      "DF",
+      75
+    ],
+    [
+      "Q99430844",
+      "Hugo Novoa",
+      "Deportivo Alavés",
+      "DF",
+      75
+    ],
+    [
+      "Q99432331",
+      "Alexandru Borbei",
+      "US Lecce",
+      "GK",
+      75
+    ],
+    [
+      "Q99485151",
+      "Couhaib Driouech",
+      "Celta de Vigo",
+      "FW",
+      75
+    ],
+    [
+      "Q99485542",
+      "Sávio",
+      "Tottenham Hotspur F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q99508995",
+      "Diego Conde",
+      "Real Betis",
+      "GK",
+      75
+    ],
+    [
+      "Q99584177",
+      "Liam Delap",
+      "Nottingham Forest F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q99617367",
+      "Francisco Conceição",
+      "Juventus FC",
+      "FW",
+      75
+    ],
+    [
+      "Q99659218",
+      "Flavien Enzo Boyomo",
+      "CA Osasuna",
+      "DF",
+      75
+    ],
+    [
+      "Q99670930",
+      "Bradley Barcola",
+      "Liverpool F.C.",
+      "FW",
+      75
+    ],
+    [
+      "Q99672568",
+      "Dilane Bakwa",
+      "Lille OSC",
+      "FW",
+      75
+    ],
+    [
+      "Q99674396",
+      "Joël Monteiro",
+      "US Lecce",
+      "FW",
+      75
+    ],
+    [
+      "Q99675666",
+      "Jofre Carreras",
+      "RCD Espanyol",
+      "FW",
+      75
+    ],
+    [
+      "Q99836889",
+      "Nicolò Cambiaghi",
+      "Bologna FC 1909",
+      "FW",
+      75
+    ]
+  ],
+  "ambiguous_names": [],
+  "ovr_delta_fc26_minus_fd": {
+    "mean": -2.48,
+    "median": -2,
+    "min": -25,
+    "max": 16
+  }
+}

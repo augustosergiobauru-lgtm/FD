@@ -1,0 +1,784 @@
+{
+ "total": 100,
+ "by_reason": {
+  "no_evidence": 70,
+  "conflict_hist_vs_base": 16,
+  "conflicting_other_seasons": 14
+ },
+ "people": [
+  {
+   "person_id": "Q104884130",
+   "name": "Lachlan Rose",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q105397728",
+   "name": "Daniel Castro",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q110807199",
+   "name": "José Tiznado",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q110930318",
+   "name": "Jimmy Evans",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q113006235",
+   "name": "Matías Olguín",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q113313571",
+   "name": "Bastián Ubal",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q114222057",
+   "name": "Ibai Sanz",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q115273831",
+   "name": "Jorge Espejo",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q115594623",
+   "name": "Patricio Boolsen",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q116158156",
+   "name": "Ryan Carr",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q116979391",
+   "name": "Renato Huerta",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q119856846",
+   "name": "Saman Touranian",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q120698312",
+   "name": "Álvaro Marín",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q123308334",
+   "name": "Henry Fieldson",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q123467183",
+   "name": "Egoitz Muñoz",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q127377744",
+   "name": "Jalmaro Calvin",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q130304859",
+   "name": "Ismeal Kabia",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q131408944",
+   "name": "Carlos Morales",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q131433692",
+   "name": "Harol Salgado",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q131583623",
+   "name": "Louis Jackson",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q132531864",
+   "name": "Iker Ropero",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q132583352",
+   "name": "Malik Dijksteel",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q133464759",
+   "name": "Hjalte Bidstrup",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q135249892",
+   "name": "Eseosa Sule",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q135441639",
+   "name": "Sami Jalal",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q136108839",
+   "name": "Findlay Marshall",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q136359069",
+   "name": "Diego Sanhueza",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q137190681",
+   "name": "Adam Kleis-Kristoffersen",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q137290515",
+   "name": "Sebastián Valencia",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q137395963",
+   "name": "Fernando Dinamarca",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q137570380",
+   "name": "Jacob Devaney",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q137613859",
+   "name": "Marcelo Flores",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q137659574",
+   "name": "Nicolás Palma",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q137927542",
+   "name": "Fraser Taylor",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q138302739",
+   "name": "Diego Monreal",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q138428379",
+   "name": "Henrick Do Marcolino",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q138659878",
+   "name": "Juan Perea",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q138798094",
+   "name": "Nicolás L'Huillier",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q139253830",
+   "name": "Cabral Carter",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q139300926",
+   "name": "Bryan Ogaz",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q139624510",
+   "name": "Francisco Pozzo",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q139759863",
+   "name": "Vicente Álvarez",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q140046822",
+   "name": "Ayoub Mouloua",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q140073519",
+   "name": "David Kusso",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q140312872",
+   "name": "Ian Rasso",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q140607859",
+   "name": "Mohamed Iyadh Riahi",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q140644866",
+   "name": "Ognyan Vladimirov",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q140703264",
+   "name": "Philip Keller",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q140724598",
+   "name": "Gonzalo Figueroa",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141058309",
+   "name": "Nicolás Ferreyra",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141306669",
+   "name": "Víctor Sánchez",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141416343",
+   "name": "Stivan Stoyanchov",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141494209",
+   "name": "Eric Valencia",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141494238",
+   "name": "Luis Gustavino",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141494243",
+   "name": "Estiven Villalba",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141494246",
+   "name": "Joaquín Bogarín",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141495934",
+   "name": "Mateo Burdisso",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141495946",
+   "name": "Amín Molinas",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141495994",
+   "name": "Robiño Quiñónez",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q141496148",
+   "name": "Gustavo Aguilar",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q26251698",
+   "name": "Jonah Ayunga",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q29263986",
+   "name": "Dan Happe",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q60842098",
+   "name": "Lucas Sanabria",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q64176629",
+   "name": "Chris Mochrie",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q64743916",
+   "name": "Habib Far Abbasi",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q65030391",
+   "name": "Ramón Martínez",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q70411691",
+   "name": "Matías Espinoza",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q83814267",
+   "name": "Hugo Martínez",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q87531402",
+   "name": "Peter Urminský",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q99292026",
+   "name": "Jake Young",
+   "reason": "no_evidence",
+   "other_seasons": [],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q106669328",
+   "name": "Roald Mitchell",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "USA"
+   ],
+   "reep_base": "TTO"
+  },
+  {
+   "person_id": "Q106766052",
+   "name": "Brooklyn Ezeh",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "DEU"
+   ],
+   "reep_base": "NGA"
+  },
+  {
+   "person_id": "Q107579729",
+   "name": "Lasso Coulibaly",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "CIV"
+   ],
+   "reep_base": "GHA"
+  },
+  {
+   "person_id": "Q112329906",
+   "name": "Théo Zidane",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "FRA"
+   ],
+   "reep_base": "DZA"
+  },
+  {
+   "person_id": "Q112570858",
+   "name": "Noël Aséko Nkili",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "DEU"
+   ],
+   "reep_base": "GNQ"
+  },
+  {
+   "person_id": "Q113604834",
+   "name": "Killian Phillips",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "IRL"
+   ],
+   "reep_base": "USA"
+  },
+  {
+   "person_id": "Q113644456",
+   "name": "Samuel Gidi",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "GHA"
+   ],
+   "reep_base": "SVK"
+  },
+  {
+   "person_id": "Q118134512",
+   "name": "Kevin Ciubotaru",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "ROU"
+   ],
+   "reep_base": "ITA"
+  },
+  {
+   "person_id": "Q123002371",
+   "name": "Dario Naamo",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "EGY"
+   ],
+   "reep_base": "FIN"
+  },
+  {
+   "person_id": "Q27107074",
+   "name": "Jeremy Ebobisse",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "USA"
+   ],
+   "reep_base": "FRA"
+  },
+  {
+   "person_id": "Q27909473",
+   "name": "Mousa Al-Tamari",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "JOR"
+   ],
+   "reep_base": "FRA"
+  },
+  {
+   "person_id": "Q30389082",
+   "name": "Youssef Maziz",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "FRA"
+   ],
+   "reep_base": "MAR"
+  },
+  {
+   "person_id": "Q47067600",
+   "name": "Richard Schunke",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "ECU"
+   ],
+   "reep_base": "ARG"
+  },
+  {
+   "person_id": "Q5484517",
+   "name": "Franco Bechtholdt",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "CHL"
+   ],
+   "reep_base": "ARG"
+  },
+  {
+   "person_id": "Q64524162",
+   "name": "Maik Nawrocki",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "POL"
+   ],
+   "reep_base": "DEU"
+  },
+  {
+   "person_id": "Q7859955",
+   "name": "Tyler Boyd",
+   "reason": "conflict_hist_vs_base",
+   "other_seasons": [
+    "USA"
+   ],
+   "reep_base": "NZL"
+  },
+  {
+   "person_id": "Q106778770",
+   "name": "Obed Vargas",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "MEX",
+    "USA"
+   ],
+   "reep_base": "MEX"
+  },
+  {
+   "person_id": "Q110189456",
+   "name": "Théo De Percin",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "FRA",
+    "MTQ"
+   ],
+   "reep_base": "FRA"
+  },
+  {
+   "person_id": "Q115803591",
+   "name": "Elias Saad",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "DEU",
+    "TUN"
+   ],
+   "reep_base": "TUN"
+  },
+  {
+   "person_id": "Q118903122",
+   "name": "Favian Loyola",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "CHL",
+    "USA"
+   ],
+   "reep_base": "USA"
+  },
+  {
+   "person_id": "Q126211413",
+   "name": "Georgi Minoungou",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "BFA",
+    "CIV"
+   ],
+   "reep_base": "CIV"
+  },
+  {
+   "person_id": "Q20727331",
+   "name": "Cristián Gutiérrez",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "CAN",
+    "CHL"
+   ],
+   "reep_base": "CAN"
+  },
+  {
+   "person_id": "Q28027213",
+   "name": "Connor Ronan",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "ENG",
+    "IRL"
+   ],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q35009041",
+   "name": "Stephen Eustáquio",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "CAN",
+    "PRT"
+   ],
+   "reep_base": "PRT"
+  },
+  {
+   "person_id": "Q50225387",
+   "name": "Agustín Manzur",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "ARG",
+    "PSE"
+   ],
+   "reep_base": "ARG"
+  },
+  {
+   "person_id": "Q6042016",
+   "name": "Nicola Pérez",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "ARE",
+    "URY"
+   ],
+   "reep_base": "URY"
+  },
+  {
+   "person_id": "Q62019307",
+   "name": "Timothy Tillman",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "DEU",
+    "USA"
+   ],
+   "reep_base": "DEU"
+  },
+  {
+   "person_id": "Q6276860",
+   "name": "Jordan Obita",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "ENG",
+    "UGA"
+   ],
+   "reep_base": null
+  },
+  {
+   "person_id": "Q86422506",
+   "name": "Jonathan Bell",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "JAM",
+    "USA"
+   ],
+   "reep_base": "JAM"
+  },
+  {
+   "person_id": "Q99350640",
+   "name": "Nikolas Agrafiotis",
+   "reason": "conflicting_other_seasons",
+   "other_seasons": [
+    "NLD",
+    "SRB"
+   ],
+   "reep_base": "NLD"
+  }
+ ]
+}
