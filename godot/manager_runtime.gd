@@ -42,6 +42,7 @@ func initialize(catalog_path: String, path: String) -> bool:
 				var index = previous.lineup[i]
 				if not index is float or index != floor(index) or index < 0 or index >= previous.owned.size():
 					return false
+				if previous.get("consumed_cards",{}).has(str(int(index))): return false
 				var card: Dictionary = cards[previous.owned[int(index)]]
 				if people.has(card.person_id) or (i == 0) != (card.position == "GK"):
 					return false
@@ -97,8 +98,11 @@ func starter(coach: String) -> bool:
 
 func inventory() -> Array:
 	var result: Array = []
-	for id in state.get("owned",[]):
-		result.append(cards[id].duplicate(true))
+	for i in range(state.get("owned",[]).size()):
+		if state.get("consumed_cards",{}).has(str(i)): continue
+		var card: Dictionary = cards[state.owned[i]].duplicate(true)
+		card["owned_index"] = i
+		result.append(card)
 	return result
 
 const PACKS = {"bronze":[400,{"bronze":90,"silver":10}], "silver":[900,{"bronze":15,"silver":75,"gold":10}], "gold":[2000,{"silver":25,"gold":70,"elite":5}]}
