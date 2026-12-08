@@ -374,17 +374,34 @@ func update_spatial_positions() -> void:
 	else: spatial_ball=spatial_positions.get(str(possession_side)+":"+carrier_id,spatial_ball)
 
 func separate_players() -> void:
-	var keys := spatial_positions.keys()
-	for i in range(keys.size()):
-		for j in range(i+1,keys.size()):
-			var a: Vector2 = spatial_positions[keys[i]]
-			var b: Vector2 = spatial_positions[keys[j]]
-			var d := b-a
-			if d.length()>=0.018: continue
-			var normal := d.normalized() if d.length()>0.00001 else Vector2(0,1)
-			var correction := normal*(0.018-d.length())*0.5
-			spatial_positions[keys[i]] = (a-correction).clamp(Vector2(0.04,0.06),Vector2(0.96,0.94))
-			spatial_positions[keys[j]] = (b+correction).clamp(Vector2(0.04,0.06),Vector2(0.96,0.94))
+	var weights := {}
+	var excluded := {}
+	for side in range(2):
+		var team: Array = starters if side==0 else opponent
+		for p in team:
+			var key := str(side)+":"+str(p.id)
+			if p.get("sent_off",false):
+				excluded[key] = true
+			else:
+				weights[key] = 0.75+skill(p,"physical")/100.0
+	var keys := spatial_positions.keys().filter(func(key): return not excluded.has(key))
+	# Bounded iterative contact solver, with stronger players displaced less.
+	for iteration in range(4):
+		var touched := false
+		for i in range(keys.size()):
+			for j in range(i+1,keys.size()):
+				var a: Vector2 = spatial_positions[keys[i]]
+				var b: Vector2 = spatial_positions[keys[j]]
+				var d := b-a
+				if d.length()>=0.018: continue
+				touched = true
+				var normal := d.normalized() if d.length()>0.00001 else Vector2(0,1)
+				var correction := normal*(0.018-d.length())
+				var wa: float = weights.get(keys[i],1.0)
+				var wb: float = weights.get(keys[j],1.0)
+				spatial_positions[keys[i]] = (a-correction*wb/(wa+wb)).clamp(Vector2(0.04,0.06),Vector2(0.96,0.94))
+				spatial_positions[keys[j]] = (b+correction*wa/(wa+wb)).clamp(Vector2(0.04,0.06),Vector2(0.96,0.94))
+		if not touched: break
 
 
 func classify_pass(origin: Vector2,destination: Vector2) -> String:
