@@ -268,35 +268,51 @@ func spatial_step(chances: Array) -> void:
 	var destination: Vector2 = spatial_positions.get(str(possession_side)+":"+str(receiver.id),origin)
 	var pass_kind := classify_pass(origin,destination)
 	var style_id: String = {"short":"short_pass","long":"switch","cross":"cross"}[pass_kind]
-	var defender: Dictionary = defenders[random.randi_range(0,defenders.size()-1)]
+	var defender: Dictionary = defenders[0]
+	var nearest := 2.0
+	for candidate in defenders:
+		var point: Vector2 = spatial_positions.get(str(1-possession_side)+":"+str(candidate.id),Vector2(0.5,0.5))
+		var distance := origin.distance_to(point)
+		if distance < nearest:
+			nearest = distance
+			defender = candidate
+	var action := choose_action(carrier,origin,possession_side,nearest)
+	if action=="dribble":
+		var probability := trait_odds(clampf(0.55+(skill(carrier,"dribbling")+skill(carrier,"pace")+skill(carrier,"physical")-3*skill(defender,"defending"))/300.0,0.15,0.9),carrier,"dribbler")
+		var successful := random.randf()<probability
+		events.append({"minute":minute,"event":"dribble","side":possession_side,"player_id":carrier.id,"success":successful})
+		if successful:
+			carrier_id = str(carrier.id)
+			advance_run = minf(0.22,advance_run+0.06)
+		else:
+			possession_side = 1-possession_side
+			carrier_id = str(defender.id)
+			advance_run = 0.0
+			events.append({"minute":minute,"event":"tackle","side":possession_side,"player_id":defender.id})
+		update_spatial_positions()
+		return
+	if action=="shoot":
+		resolve_open_shot(carrier,rival,shot_kind(carrier,origin,possession_side),"",-1)
+		update_spatial_positions()
+		return
 	var pass_prob := trait_odds(clampf(0.65+(skill(carrier,"passing")-skill(defender,"defending"))/200.0,0.2,0.95),carrier,style_id)
 	var duel_kind := "tackle" if pass_kind=="short" else "intercept"
 	var tackle_prob := trait_odds(1.0-pass_prob,defender,duel_kind)
 	if random.randf()<tackle_prob:
 		possession_side = 1-possession_side
 		carrier_id = str(defender.id)
+		advance_run = 0.0
 		events.append({"minute":minute,"event":duel_kind,"side":possession_side,"player_id":carrier_id})
 	else:
 		carrier_id = str(receiver.id)
+		advance_run *= 0.5
 		if receiver.id!=carrier.id:
 			events.append({"minute":minute,"event":"pass","side":possession_side,"player_id":carrier.id,"receiver_id":receiver.id,"kind":pass_kind})
-		var chance := clampf(float(chances[possession_side])*6.0,0.01,0.65)
+		var chance := clampf(float(chances[possession_side])*4.0*shot_appetite(receiver),0.01,0.40)
 		if weather_rain: chance *= 0.9
 		if random.randf()<chance:
-			var shooter: Dictionary = receiver
-			if shooter.position=="GK": shooter = select_attacker(team)
-			if not shooter.is_empty():
-				var keeper: Dictionary = rival[0]
-				var conversion := trait_odds(clampf(0.32+(skill(shooter,"finishing")-skill(keeper,"goalkeeping"))/200.0,0.08,0.65),shooter,"clinical")
-				conversion = 1.0-trait_odds(1.0-conversion,keeper,"reflex")
-				var goal := random.randf()<conversion
-				var outcome := "goal" if goal else ("save" if random.randf()<clampf(0.4+skill(keeper,"goalkeeping")/200.0,0.4,0.9) else "miss")
-				events.append({"minute":minute,"event":"shot","side":possession_side,"player_id":shooter.id,"outcome":outcome})
-				if goal:
-					score[possession_side]+=1
-					events.append({"minute":minute,"event":"goal","side":possession_side,"score":score.duplicate(),"player_id":shooter.id,"owned_index":shooter.get("owned_index",-1),"assist_id":carrier.id if carrier.id!=shooter.id else "","assist_index":carrier.get("owned_index",-1) if carrier.id!=shooter.id else -1})
-				possession_side = 1-possession_side
-				carrier_id = ""
+			var kind := "header" if pass_kind=="cross" and skill(receiver,"physical")>=65 else shot_kind(receiver,destination,possession_side)
+			resolve_open_shot(receiver,rival,kind,str(carrier.id) if carrier.id!=receiver.id else "",int(carrier.get("owned_index",-1)) if carrier.id!=receiver.id else -1)
 	update_spatial_positions()
 
 func update_spatial_positions() -> void:
@@ -310,6 +326,7 @@ func update_spatial_positions() -> void:
 				var x: float = {"GK":0.07,"DF":0.19,"MF":0.32,"FW":0.44}[role]
 				if role!="GK":
 					x += (0.10 if possession_side==side else -0.025)
+					if possession_side==side and str(p.id)==carrier_id: x += advance_run
 					if side==0: x += (float(tactics.get("mentality",50))-50)/500.0
 				var y := float(i+1)/float(group.size()+1)
 				var pt := Vector2(clampf(x if side==0 else 1.0-x,0.04,0.96),y)
@@ -322,3 +339,53 @@ func classify_pass(origin: Vector2,destination: Vector2) -> String:
 	if absf(origin.y-destination.y)>0.4 and absf(origin.x-destination.x)>0.08: return "cross"
 	if origin.distance_to(destination)>0.28: return "long"
 	return "short"
+
+
+var advance_run := 0.0
+
+func style_level(p: Dictionary, id: String) -> float:
+	return float(clampi(int(p.get("styles",{}).get(id,0)),0,3))
+
+func shot_appetite(p: Dictionary) -> float:
+	return clampf(0.45+skill(p,"finishing")/100.0+0.16*style_level(p,"clinical")+0.10*style_level(p,"distance"),0.5,1.9)
+
+func action_weights(p: Dictionary, origin: Vector2, side: int, pressure: float) -> Dictionary:
+	var progress_x := origin.x if side==0 else 1.0-origin.x
+	var shot := 0.0
+	if progress_x>=0.64:
+		shot = 0.12*shot_appetite(p)*(0.6+skill(p,"mentality")/100.0)
+	elif progress_x>=0.50 and style_level(p,"distance")>0:
+		shot = 0.07*shot_appetite(p)
+	var dribble := clampf((skill(p,"dribbling")-35)/180.0+0.10*style_level(p,"dribbler"),0.03,0.65)
+	dribble *= 0.75 if pressure<0.1 else 1.0
+	var pass_weight := 0.35+skill(p,"passing")/125.0+0.08*style_level(p,"maestro")
+	return {"shoot":shot,"dribble":dribble,"pass":pass_weight}
+
+func choose_action(p: Dictionary, origin: Vector2, side: int, pressure: float) -> String:
+	var weights := action_weights(p,origin,side,pressure)
+	var roll: float = random.randf()*(weights.shoot+weights.dribble+weights.pass)
+	if roll<weights.shoot: return "shoot"
+	if roll<weights.shoot+weights.dribble: return "dribble"
+	return "pass"
+
+func shot_kind(p: Dictionary, origin: Vector2, side: int) -> String:
+	var progress_x := origin.x if side==0 else 1.0-origin.x
+	return "long" if progress_x<0.78 else "close"
+
+func resolve_open_shot(shooter: Dictionary, rival: Array, kind: String, assist_id: String, assist_index: int) -> void:
+	var keeper: Dictionary = rival[0]
+	var base := 0.32 if kind=="close" else (0.16 if kind=="long" else 0.24)
+	var style_id: String = {"close":"clinical","long":"distance","header":"header"}[kind]
+	var ability := skill(shooter,"finishing")
+	if kind=="header": ability = (ability+skill(shooter,"physical"))/2.0
+	var conversion := trait_odds(clampf(base+(ability-skill(keeper,"goalkeeping"))/200.0,0.03,0.65),shooter,style_id)
+	conversion = 1.0-trait_odds(1.0-conversion,keeper,"reach" if kind=="long" else "reflex")
+	var goal := random.randf()<conversion
+	var outcome := "goal" if goal else ("save" if random.randf()<clampf(0.4+skill(keeper,"goalkeeping")/200.0,0.4,0.9) else "miss")
+	events.append({"minute":minute,"event":"shot","side":possession_side,"player_id":shooter.id,"kind":kind,"outcome":outcome})
+	if goal:
+		score[possession_side]+=1
+		events.append({"minute":minute,"event":"goal","side":possession_side,"score":score.duplicate(),"player_id":shooter.id,"owned_index":shooter.get("owned_index",-1),"assist_id":assist_id,"assist_index":assist_index})
+	possession_side = 1-possession_side
+	carrier_id = ""
+	advance_run = 0.0
