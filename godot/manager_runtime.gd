@@ -655,12 +655,21 @@ func settle_draft_round(round_no: int, won: bool) -> bool:
 	return persist(next)
 
 func claim_draft() -> int:
-	if not state.has("draft") or not state.draft.finished: return 0
-	var reward: int = [200,500,1000,2000,4000][int(state.draft.wins)]
+	return int(claim_draft_rewards().get("coins",0))
+
+func claim_draft_rewards() -> Dictionary:
+	if not state.has("draft") or not state.draft.finished: return {}
+	var wins: int = int(state.draft.wins)
+	if wins < 0 or wins > 4: return {}
+	var reward: int = [200,500,1000,2000,4000][wins]
+	var prizes: Array = [["bronze"],["silver"],["gold"],["gold","gold"],["gold","special"]][wins]
 	var next := state.duplicate(true)
 	next.coins += reward
+	next["unopened_packs"] = next.get("unopened_packs",{})
+	for prize in prizes:
+		next.unopened_packs[prize] = int(next.unopened_packs.get(prize,0))+1
 	next.erase("draft")
-	return reward if persist(next) else 0
+	return {"coins":reward,"packs":prizes} if persist(next) else {}
 
 # Consumed inventory slots remain reserved so existing indices never shift.
 const SBC_RULES = {"silver_exchange":{"minimum":65,"reward":75},"gold_exchange":{"minimum":75,"reward":80},"elite_exchange":{"minimum":80,"reward":85}}
