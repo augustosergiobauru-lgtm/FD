@@ -1,7 +1,7 @@
 config_version=5
 [application]
 config/name="FD"
-run/main_scene="res://match_view.tscn"
+run/main_scene="res://manager_home.tscn"
 [display]
 window/size/viewport_width=960
 window/size/viewport_height=540
@@ -10,3 +10,4 @@ window/stretch/mode="canvas_items"
 renderer/rendering_method="gl_compatibility"
 textures/default_filters/use_nearest_mipmap_filter=false
 textures/canvas_textures/default_texture_filter=0
+
