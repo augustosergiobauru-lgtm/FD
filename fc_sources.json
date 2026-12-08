@@ -14,7 +14,7 @@
     "file": "raw/fc27_players_database.csv",
     "sha256": "c472b9b3b9362cc6928ae3e9351b9a84418d396c49734017e03adb231e062ebe",
     "rows": 9962,
-    "used_for": "PlayStyles only (playstyles_plus/playstyles_base); FC 26 is the fallback"
+    "used_for": "PlayStyles only (playstyles_plus/playstyles_base); FC 26 is the fallback. Round 7: rarity 'Rare' rows are also used for OVR (see calibrate_ratings.py load_fc27_rare; validated on 4,206 FC26 overlaps: FC27-FC26 mean +0.88, median 0, MAE 1.83; OVR used directly, no shift). Special items (Base Icon/Hero, TOTW, Future Stars, POTM, OTW) are never used for OVR."
   },
   "efootball": {
     "dataset": "eFootball (Konami) standard base cards, via efootballdb.com team pages",

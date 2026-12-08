@@ -42,8 +42,9 @@ def audit(root, season):
         ef_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='eFootball'")
         pb_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='pesdb'")
         f25_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='FC25'")
+        f27_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='FC27'")
         return {"season":season,"integrity":integrity,"totals":totals,"season_coverage":current,"quality":quality,
-                "release_ready":False,"note":f"Integrity is not factual completeness. Performance source unverified; {fc_cal} FC26-calibrated, {ef_cal} eFootball-calibrated, {pb_cal} pesdb-calibrated and {f25_cal} FC25-calibrated of 22,499 season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."}
+                "release_ready":False,"note":f"Integrity is not factual completeness. Performance source unverified; {fc_cal} FC26-calibrated, {ef_cal} eFootball-calibrated, {pb_cal} pesdb-calibrated, {f25_cal} FC25-calibrated and {f27_cal} FC27-calibrated of 22,499 season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."}
     finally:
         db.close()
 

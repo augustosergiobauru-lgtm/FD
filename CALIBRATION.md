@@ -616,8 +616,8 @@ Hong Yun-sang via fallback com DOB verificado). Nenhum teste anterior
 fixava esse comportamento.
 
 **Ainda pendente: 11.506 versões.** Maiores blocos: Liga MX 394 (o FC25
-não tem Liga MX; falta coletar pesdb/efootballdb por clube), Rússia
-(Zenit, Spartak, CSKA, Dinamo, Rostov, Lokomotiv, Akron, Krylia,
+não tem Liga MX; **resolvido na calibração 7, abaixo, via FC27**),
+Rússia (Zenit, Spartak, CSKA, Dinamo, Rostov, Lokomotiv, Akron, Krylia,
 Baltika, Orenburg, Dynamo Makhachkala — ~300; fora do FC25 e do
 eFootball atual), J-League restante 287, Brasileirão restante ~300
 (Remo 45 fictício no eFootball; Palmeiras/Cruzeiro/Bragantino/Botafogo/
@@ -628,6 +628,63 @@ Finlândia (KuPS 28), Eslováquia (Slovan 26), Sérvia (Red Star 26),
 Vietnã (Hanoi 27, Viettel 26), Coreia restante e Segunda/Primeira
 Liga restantes (jogadores que entraram depois de nov/2024 ou de
 clubes B).
+
+## Calibração 7 — FC27 base (Rare) para OVR, Liga MX (2026-12-08)
+
+**Resultado: 817 versões casadas (753 com OVR alterado), 20
+reclassificações para a fonte melhor (19 FC25→FC27 e 1 FC26→FC27 —
+Mathias Jørgensen, Blackburn, o caso da calibração 4: o fallback FC26
+tinha casado o Bodø/Glimt errado com OVR 66 inalterado; o FC27 casa
+no clube, 68, com idade verificada).** Totais acumulados (2026/27,
+22.499 versões): 9.653 FC26 + 307 eFootball + 295 pesdb + 719 FC25 +
+817 FC27 = **11.791 (52,4%)**. Ainda FD-v0.2: 11.409; sem
+correspondência: 10.708. Pendentes com OVR ≥ 75: 594 → **523**.
+PlayStyles aprovados: 17.086 (inalterados). Nenhum valor anterior foi
+sobrescrito exceto as 20 reclassificações acima; nenhuma carta especial,
+facecard, README, formação ou pack foi tocado. Testes: 74 (70 + 4 novos
+em `test_calibrate_fc27.py`); auditoria com integridade ok e 0 erros de
+chave estrangeira.
+
+**Fonte: o arquivo FC27 do Kaggle, já em `raw/`, agora também para OVR.**
+Ele já era usado só para PlayStyles; contém Liga MX e outros clubes
+ausentes do arquivo FC26 (Tigres 18, Cruz Azul 18, América 35). Só as
+linhas `rarity='Rare'` (9.384, cartas base) entram para OVR — os itens
+especiais (Base Icon 136, Base Hero 88, TOTW 138, Future Stars 60,
+POTM, Ones to Watch...) têm OVR inflado e nunca são usados. **Validação
+de escala** em 4.206 sobreposições verificadas por identidade com o
+FC26: FC27−FC26 média +0,88, mediana 0, MAE 1,83, 75,2% dentro de 2 —
+por isso o OVR é usado **direto, sem deslocamento**, teto 94. O
+casamento é por clube (nome+clube+posição compatível) e depois fallback
+por nome, ambos com **trava de idade** (idades FC27 de out/2026: ano de
+nascimento FD ∈ {2026−idade−1, 2026−idade}); a trava existe porque os
+maiores desvios da validação (+34, +29...) são colisões de nome com
+outra pessoa. Diferença FC27−FD nesta rodada: ver
+`calibration_report.json` (`ovr_delta_fc27_minus_fd`). Por clube
+(casados): Cruz Azul 15, Guadalajara 15, América 14, Toluca 14, Tigres
+13, León 12, Pumas 12, Monterrey 12, Juárez 10, Ludogorets 10, Santa
+Fe 9, Panathinaikos 9, Tijuana 9, Pachuca 8, Atlético San Luis 8,
+Vicenza 8, Atlas 8, River Plate 7, Omonia 7, Buriram 7, Hearts 6, ADO
+Den Haag 6, Peñarol 6, NEC 6, O'Higgins 6, Ascoli 5, Santos Laguna 5,
+Qarabağ 5, Cusco 5, Independiente Medellín 5, Botafogo 4, e outros.
+
+**Liga MX depois da rodada 7:** de 394 pendentes, 165 casados via FC27;
+restam ~229, quase todos jogadores que entraram nos clubes depois de
+out/2026, de clubes B/Expansión (Atlante) ou sem linha Rare no FC27
+(Atlético San Luis tinha 0 linhas no arquivo). O CMTracker FC26
+(atualização de 05/03/2026, ex.: Tigres com 33 jogadores e OVRs
+iguais aos do FC27 ±1) e as páginas oficiais EA FC27 existem como
+fonte de desempate, mas não foram necessários como fonte principal.
+
+**Ainda pendente: 10.708 versões.** Maiores blocos: Rússia ~300,
+J-League restante 287, Brasileirão restante ~300 (Remo 45, Palmeiras/
+Cruzeiro/Bragantino/Botafogo/Internacional/Coritiba parciais),
+Malásia (Johor 58), Tailândia (Port 29, Ratchaburi 27, Buriram 20
+restantes), África do Sul (Mamelodi 36, Orlando Pirates 26), Egito
+(Al Ahly 33), Chile (O'Higgins 22 restantes, Huachipato 26),
+Finlândia (KuPS 28), Eslováquia (Slovan 26), Sérvia (Red Star 16
+restantes), Vietnã (Hanoi 27, Viettel 26), Liga MX restante ~229,
+Segunda/Primeira Liga/K League/Saudita restantes (jogadores novos ou
+de clubes B).
 
 ## Como reproduzir
 
