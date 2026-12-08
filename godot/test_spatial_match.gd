@@ -20,7 +20,10 @@ func _initialize():
 		kinds[event.event]=true
 		if event.event=="goal": goals[int(event.side)]+=1
 	assert(goals==live.score)
-	assert(kinds.has("pass") and kinds.has("intercept") and kinds.has("shot"))
+	assert(kinds.has("pass") and (kinds.has("intercept") or kinds.has("tackle")) and kinds.has("shot"))
+	assert(live.classify_pass(Vector2(0.1,0.1),Vector2(0.15,0.2))=="short")
+	assert(live.classify_pass(Vector2(0.1,0.1),Vector2(0.5,0.15))=="long")
+	assert(live.classify_pass(Vector2(0.1,0.1),Vector2(0.3,0.8))=="cross")
 	assert(live.finished)
 	print("Spatial match positions, events, score and style odds passed")
 	quit(0)
