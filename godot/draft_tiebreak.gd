@@ -41,6 +41,7 @@ func resolve(home: Array, away: Array, hg: int, ag: int, seed_value: int) -> Dic
 		for side in range(2):
 			for p in teams[side]:
 				if p.get("position","") == "GK": keepers[side] = p
+		var decided: bool = false
 		for round_no in range(1000):
 			for side in range(2):
 				var p: Dictionary = teams[side][round_no % count]
@@ -48,10 +49,11 @@ func resolve(home: Array, away: Array, hg: int, ag: int, seed_value: int) -> Dic
 				if goal: score[side] += 1
 				kicks.append({"side":side,"player":p.get("id",""),"goal":goal})
 				if round_no < 5:
-					var remaining: int = 4-round_no
-					var other_remaining: int = remaining+(1 if side==0 else 0)
-					if score[side]>score[1-side]+other_remaining or score[1-side]>score[side]+remaining: break
-			if round_no >= 4 and score[0]!=score[1]: break
-			if round_no < 4 and absi(score[0]-score[1])>4-round_no: break
+					var home_left: int = 4-round_no
+					var away_left: int = 4-round_no+(1 if side==0 else 0)
+					decided = score[0]>score[1]+away_left or score[1]>score[0]+home_left
+					if decided: break
+			if decided or (round_no >= 4 and score[0]!=score[1]): break
 		if score[0]==score[1]: return {}
 	return {"goals_for":hg,"goals_against":ag,"penalties":score,"events":events,"kicks":kicks,"winner":0 if hg>ag or (hg==ag and score[0]>score[1]) else 1}
+
