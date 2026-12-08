@@ -1,0 +1,142 @@
+# Calibração FD — passos 2 e 3 (branch `calibracao-passo-2-3`)
+
+Base FD (OpenFootball/Reep) **não foi substituída**. Os passos abaixo só
+completam e calibram o que já existia, com evidência. Nada foi inventado:
+o que não tinha evidência segura ficou nulo/pendente e está listado em
+`nationality_pending.json` e `history_unlinked_pending.json`.
+
+## Passo 2a — nacionalidades faltantes: 580 → 100
+
+`enrich.py` passou a preencher a nacionalidade de um `squads` sem valor
+somente quando há evidência no próprio repo:
+
+- `other_season`: a pessoa tem exatamente **um** código normalizado
+  distinto em outras temporadas, e a base Reep, quando presente, concorda;
+- `reep_base`: nenhuma outra temporada tem nacionalidade, e a base Reep
+  dá um único código sem ambiguidade.
+
+A normalização está em `nation_codes.py` (códigos FIFA onde existem,
+senão ISO alpha-3; `United Kingdom`/GBR é ambíguo — ENG/SCO/WAL/NIR —
+e nunca vira código). Valores existentes **não** foram reescritos; a
+origem fica em `squads.nationality_source` (`ofb` / `other_season` /
+`reep_base`).
+
+Resultado (auditoria `2026/27`): **480 versões resolvidas, 100 pendentes.**
+
+| Origem | Linhas de elenco preenchidas (todas as temporadas) |
+|---|---|
+| other_season | 4.100 |
+| reep_base | 717 |
+
+Pendentes (100 pessoas, ver `nationality_pending.json`):
+
+| Motivo | Pessoas |
+|---|---|
+| sem evidência em nenhuma fonte | 70 |
+| conflito: outra temporada x base Reep | 16 |
+| conflito: várias nacionalidades em outras temporadas | 14 |
+
+Os conflitos são, em geral, jogadores com dupla nacionalidade
+(ex.: Obed Vargas MEX/USA, Elias Saad DEU/TUN) — não dá para adivinhar.
+
+## Passo 2b — pessoas do histórico sem link: 1.247 → 1.126
+
+`enrich.py` passou a ligar somente os pares de
+`history_link_evidence.json`, verificados de novo a cada build
+(nome, `birth_date` da base Reep, `wikidata` da base nulo). A regra é
+estrita: nome + posição + nacionalidade **não bastam** — 37 candidatos
+com esses três iguais tinham datas de nascimento diferentes e são
+pessoas diferentes (ex.: Laurent Pichon, Daniel Graf, Martin Fischer).
+O link fica em `people.catalog_id` com `people.link_source='dob_verified'`
+(`test_history.py` só aceita esse caso além do QID exato).
+
+Resultado: **121 ligados, 1.126 pendentes.**
+
+Pendentes (ver `history_unlinked_pending.json`):
+
+| Motivo | Pessoas |
+|---|---|
+| nenhum nome igual na base | 714 |
+| nome igual, mas posição/nacionalidade não corroboram | 258 |
+| nome ambíguo (várias pessoas com o mesmo nome) | 85 |
+| data de nascimento diferente (pessoa diferente) | 37 |
+| data de nascimento desconhecida de um dos lados | 31 |
+| QID duplicado no Wikidata, precisa de revisão manual | 1 |
+
+O caso de QID duplicado é Anastasios Chatzigiovanis (Q140224155 x
+Q28474392, mesma data de nascimento 1997-05-31): **não** foi ligado,
+pois ligá-lo quebraria `test_links`. Precisa de merge no Wikidata,
+não de mudança de código.
+
+## Passo 3 — calibração com FC 26 (OVR) e FC 27 (PlayStyles)
+
+Script `calibrate_ratings.py`, fontes pinadas em `fc_sources.json`
+(URL + sha256; os CSVs ficam em `raw/`, fora do git):
+
+- **FC 26** — Hugging Face `Kishohar/footballIQ`, `ea_fc26_players.csv`,
+  16.228 jogadores: só ajusta o **OVR**.
+- **FC 27** — Kaggle `dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats`,
+  9.962 jogadores: traz **PlayStyles**; FC 26 é o fallback.
+
+Correspondência segura: nome normalizado + clube normalizado + posição
+ampla (GK/DF/MF/FW), com nacionalidade como desempate; precisa ser
+**única**. Sem correspondência única, a versão fica como está.
+Cartas especiais (`method != FD-v0.2`) nunca são tocadas. O OVR
+calibrado usa a fórmula existente `ratings.estimate_target(pos, ovr)`
+e fica registrado em `versions.method='FC26-calibrated'` e na tabela
+`version_calibration` (origem, id FC, OVR FC, OVR FD anterior e novo).
+PlayStyles usam só equivalências semânticas claras EA → FD
+(`EA_TO_FD` no script; nível 3 para PlayStyle+, 2 para base),
+respeitando posição (estilos de goleiro só para GK) e com evidência
+gravada em `version_playstyles.evidence`. `RealCatalog.cards()` passou
+a carregar essa evidência como `style_provenance`, para o catálogo
+offline continuar funcionando.
+
+Resultado (temporada 2026/27, 22.499 versões):
+
+| | |
+|---|---|
+| OVR com correspondência única FC 26 | 3.451 (15,3%) |
+| OVR alterado | 3.258 |
+| OVR igual ao da simulação FD | 193 |
+| OVR sem correspondência | 19.048 |
+| Diferença FC26 − FD: média −2,48, mediana −2, mín −25, máx +16 | |
+| Versões com PlayStyles novos | 3.717 |
+| Linhas de PlayStyle aprovadas | 9.194 |
+| — via FC 27 | 3.339 versões |
+| — via FC 26 (fallback) | 1.732 versões |
+| Estilos sem equivalente FD (não adivinhados) | Pinged Pass, Slide Tackle, Far Throw, Long Throw, Footwork, Enforcer |
+| Estilos pulados por incompatibilidade de posição | 383 |
+
+Pendentes de calibração: 19.048 versões sem correspondência segura —
+esperado, pois FC 26/27 cobrem só as principais ligas e o FD tem
+1.174 clubes. Entre as versões com OVR ≥ 75 (o teto da simulação FD),
+1.662 seguem sem correspondência (ver `calibration_report.json`,
+`pending_ovr_75plus`). Nenhuma versão ficou ambígua (0).
+
+## Auditoria depois dos passos 2 + 3
+
+`python audit_catalog.py --season 2026/27` (ver `audit_catalog_report.json`):
+
+- `missing_nationality`: 580 → **100**
+- `history_people_unlinked`: 1.247 → **1.126**
+- `approved_playstyle_links`: 0 → **9.194**
+- integridade ok em todas as bases, 0 erros de chave estrangeira
+- `release_ready`: **false** (facecards adiados, fonte de performance
+  não verificada, notas restantes são estimativas FD)
+
+## Como reproduzir
+
+```sh
+python fetch.py && python build.py && python -m unittest -v test_build
+python enrich.py && python ratings.py && python playstyles.py
+python performance_evidence.py fd_ratings.sqlite raw/ofb fd_performance.sqlite
+python calibrate_ratings.py
+python catalog_release.py --output /tmp/fd-release --as-of 2026-12-08
+python -m unittest discover -v
+python audit_catalog.py --season 2026/27
+```
+
+Os arquivos FC 26/27 precisam estar em `raw/fc26_players.csv` e
+`raw/fc27_players_database.csv` (ver `fc_sources.json` para URLs e
+sha256). `calibrate_ratings.py` não baixa nada.

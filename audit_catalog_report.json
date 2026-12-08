@@ -34,8 +34,8 @@
     "distinct_players": 22139,
     "performance_rows_unverified": 5356,
     "award_supported": 0,
-    "approved_playstyle_links": 0,
-    "missing_nationality": 580
+    "approved_playstyle_links": 9194,
+    "missing_nationality": 100
   },
   "quality": {
     "orphan_person_versions": 0,
@@ -43,8 +43,8 @@
     "versions_without_eight_attributes": 0,
     "coach_profiles_with_formation": 0,
     "facecard_paths_present": 0,
-    "history_people_unlinked": 1247
+    "history_people_unlinked": 1126
   },
   "release_ready": false,
-  "note": "Integrity is not factual completeness. Performance source unverified; ratings provisional; facecards deferred."
+  "note": "Integrity is not factual completeness. Performance source unverified; 3,258 of 22,499 season ratings are FC26-calibrated (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."
 }

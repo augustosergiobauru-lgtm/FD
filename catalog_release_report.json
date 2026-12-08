@@ -6,9 +6,9 @@
     "cards": 22499,
     "distinct_players": 22139,
     "nationality": {
-      "count": 22149,
+      "count": 22419,
       "total": 22499,
-      "percent": 98.44
+      "percent": 99.64
     },
     "league": {
       "count": 22499,
@@ -41,9 +41,9 @@
       "percent": 0.0
     },
     "approved_styles": {
-      "count": 0,
+      "count": 3717,
       "total": 22499,
-      "percent": 0.0
+      "percent": 16.52
     },
     "clubs": 1174,
     "competitions": 90,
@@ -53,9 +53,10 @@
       "percent": 85.35
     },
     "rarity_pools": {
-      "bronze": 7427,
-      "gold": 2620,
-      "silver": 12452
+      "bronze": 7875,
+      "elite": 43,
+      "gold": 2243,
+      "silver": 12338
     },
     "regular_packs": {
       "bronze": {
@@ -85,7 +86,7 @@
           "gold": 70,
           "elite": 5
         },
-        "available": false
+        "available": true
       }
     },
     "special_pack_definitions": 3
@@ -94,9 +95,9 @@
     "cards": 22499,
     "distinct_players": 22139,
     "nationality": {
-      "count": 22149,
+      "count": 22419,
       "total": 22499,
-      "percent": 98.44
+      "percent": 99.64
     },
     "league": {
       "count": 22499,
@@ -129,9 +130,9 @@
       "percent": 0.14
     },
     "approved_styles": {
-      "count": 8,
+      "count": 3722,
       "total": 22499,
-      "percent": 0.04
+      "percent": 16.54
     },
     "clubs": 1174,
     "competitions": 90,
@@ -141,10 +142,10 @@
       "percent": 85.35
     },
     "rarity_pools": {
-      "bronze": 7204,
-      "elite": 10,
-      "gold": 2979,
-      "silver": 12306
+      "bronze": 7664,
+      "elite": 79,
+      "gold": 2531,
+      "silver": 12225
     },
     "regular_packs": {
       "bronze": {
@@ -207,7 +208,7 @@
     "base_clubs": 3476,
     "base_leagues": 480,
     "playstyle_definitions": 40,
-    "approved_playstyles": 8,
+    "approved_playstyles": 9200,
     "special_cards": 9,
     "special_attributes": 72,
     "special_playstyles": 6,
