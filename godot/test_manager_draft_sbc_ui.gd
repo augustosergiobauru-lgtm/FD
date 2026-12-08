@@ -53,7 +53,14 @@ func run():
 		assert(click(home,home.card_label(offers[0])))
 	assert(home.runtime.state.draft.picked.size()==23)
 	assert(click(home,home.runtime.state.draft.coach_options[0]))
-	assert(click(home,"Simular"))
+	assert(click(home,"Assistir"))
+	assert(home.live_mode=="Draft")
+	home.set_live_speed(8)
+	home.toggle_live()
+	for i in range(12): home._process(0.5)
+	assert(home.current_live().finished)
+	home.finish_live_ui()
+	assert(home.live_mode=="")
 	assert(home.runtime.state.draft.finished or home.runtime.state.draft.wins==1)
 	for i in range(3):
 		if home.runtime.state.draft.finished: break
