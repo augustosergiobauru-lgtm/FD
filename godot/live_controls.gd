@@ -49,6 +49,7 @@ func substitute(slot: int, owned_index: int) -> bool:
 		if p.person_id == candidate.person_id: return false
 	if starters[slot].get("sent_off",false) or candidate.get("injured",false): return false
 	var outgoing: int = int(starters[slot].owned_index)
+	departed.append(starters[slot].duplicate(true))
 	starters[slot] = candidate.duplicate(true)
 	used.append(owned_index)
 	substitutions += 1
@@ -129,7 +130,7 @@ func tick() -> int:
 
 func result() -> Dictionary:
 	if not finished or opponent.size() != 11: return {}
-	return {"goals_for":score[0],"goals_against":score[1],"events":events.duplicate(true),"players":starters.duplicate(true)}
+	return {"goals_for":score[0],"goals_against":score[1],"events":events.duplicate(true),"players":starters.duplicate(true)+departed.duplicate(true)}
 
 func discipline_step(team: Array, side: int) -> void:
 	for p in team:
@@ -176,3 +177,5 @@ func set_piece_step() -> void:
 		if goal:
 			score[side] += 1
 			events.append({"minute":minute,"side":side,"event":"goal","score":score.duplicate()})
+
+var departed: Array = []
