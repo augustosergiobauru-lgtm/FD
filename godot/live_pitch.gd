@@ -13,6 +13,7 @@ var ball_start := Vector2(-1,-1)
 var motion_progress := 1.0
 var motion_duration := 0.4
 var flight_height := 0.0
+var rolling_pass := false
 var displayed_players: Dictionary = {}
 var start_players: Dictionary = {}
 var motion_minute := -1
@@ -30,6 +31,7 @@ func update_match(live) -> void:
 		motion_progress = 0.0
 		motion_duration = 0.4 / maxf(1.0,float(live.speed))
 		flight_height = 0.0
+		rolling_pass = false
 		motion_minute = live.minute
 	players.clear()
 	field_ball = live.spatial_ball if not live.spatial_positions.is_empty() else Vector2(-1,-1)
@@ -45,6 +47,7 @@ func update_match(live) -> void:
 	for e in live.events.slice(seen_events):
 		if e.event == "goal": goal_queue.append(e.duplicate())
 		if new_motion and e.event == "pass":
+			rolling_pass = e.get("kind","short") == "short"
 			flight_height = {"short":0.0,"long":0.09,"cross":0.14}.get(e.get("kind","short"),0.0)
 	for p in players:
 		var key := str(p.side)+":"+str(p.id)
@@ -81,11 +84,19 @@ func _process(delta: float) -> void:
 		var key := str(p.side)+":"+str(p.id)
 		var from: Vector2 = start_players.get(key,p.point)
 		displayed_players[key] = from.lerp(p.point,motion_progress)
-	displayed_ball = ball_start.lerp(field_ball,motion_progress)
+	displayed_ball = ball_start.lerp(field_ball,ball_travel_fraction(motion_progress))
 	if not animation.is_empty():
 		progress += delta / 0.8
 		if progress >= 1.0: next_goal()
 	queue_redraw()
+
+# Normalized rolling friction; aerial passes use constant horizontal velocity.
+func ball_travel_fraction(t: float) -> float:
+	t = clampf(t,0,1)
+	return t*(1.6-0.6*t) if rolling_pass else t
+
+func ball_height() -> float:
+	return 4.0*motion_progress*(1.0-motion_progress)*flight_height if animation.is_empty() else 0.0
 
 func ball_point() -> Vector2:
 	if animation.is_empty(): return displayed_ball
@@ -120,6 +131,6 @@ func _draw():
 	var ball := ball_point()
 	if ball.x >= 0:
 		var ground := (pitch.position+ball*pitch.size).round()
-		var height := 4.0*motion_progress*(1.0-motion_progress)*flight_height*pitch.size.y if animation.is_empty() else 0.0
+		var height := ball_height()*pitch.size.y
 		if height > 0: draw_circle(ground,2,Color("#183523"))
 		draw_circle(ground-Vector2(0,height),3,Color.WHITE)
