@@ -599,3 +599,38 @@ func claim_draft() -> int:
 	next.coins += reward
 	next.erase("draft")
 	return reward if persist(next) else 0
+
+# Consumed inventory slots remain reserved so existing indices never shift.
+const SBC_RULES = {"silver_exchange":{"minimum":65,"reward":75},"gold_exchange":{"minimum":75,"reward":80},"elite_exchange":{"minimum":80,"reward":85}}
+
+func submit_sbc(challenge: String, indices: Array) -> Dictionary:
+	if not SBC_RULES.has(challenge) or indices.size() != 11 or state.get("coach","") == "": return {}
+	if state.get("sbc_claims",{}).has(challenge): return {}
+	var used: Dictionary = {}
+	var people: Dictionary = {}
+	var protected: Dictionary = {}
+	for p in lineup(): protected[p.owned_index] = true
+	var consumed: Dictionary = state.get("consumed_cards",{})
+	var total := 0.0
+	for index in indices:
+		if not index is int or index < 0 or index >= state.owned.size(): return {}
+		if used.has(index) or protected.has(index) or consumed.has(str(index)): return {}
+		var card: Dictionary = cards[state.owned[index]]
+		if people.has(card.person_id): return {}
+		people[card.person_id] = true
+		used[index] = true
+		total += float(card.ovr)
+	var rule: Dictionary = SBC_RULES[challenge]
+	if total/11.0 < rule.minimum: return {}
+	var pool: Array = []
+	for card in cards.values():
+		if card.ovr >= rule.reward: pool.append(card.id)
+	if pool.is_empty(): return {}
+	var reward = pool[rng.randi_range(0,pool.size()-1)]
+	var next := state.duplicate(true)
+	next["consumed_cards"] = next.get("consumed_cards",{})
+	for index in indices: next.consumed_cards[str(index)] = true
+	next.owned.append(reward)
+	next["sbc_claims"] = next.get("sbc_claims",{})
+	next.sbc_claims[challenge] = reward
+	return {"card":reward,"min_ovr":rule.reward} if persist(next) else {}
