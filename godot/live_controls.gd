@@ -251,6 +251,7 @@ func trait_odds(probability: float, p: Dictionary, style_id: String) -> float:
 	return probability*mult/(1.0-probability+probability*mult)
 
 func spatial_step(chances: Array) -> void:
+	transition_left = maxi(0,transition_left-1)
 	var team: Array = starters if possession_side==0 else opponent
 	var rival: Array = opponent if possession_side==0 else starters
 	var available := team.filter(func(p): return not p.get("sent_off",false) and not p.get("injured",false) and p.position!="GK")
@@ -285,7 +286,7 @@ func spatial_step(chances: Array) -> void:
 			carrier_id = str(carrier.id)
 			advance_run = minf(0.22,advance_run+0.06)
 		else:
-			possession_side = 1-possession_side
+			recover_possession(defender)
 			carrier_id = str(defender.id)
 			advance_run = 0.0
 			events.append({"minute":minute,"event":"tackle","side":possession_side,"player_id":defender.id})
@@ -299,7 +300,7 @@ func spatial_step(chances: Array) -> void:
 	var duel_kind := "tackle" if pass_kind=="short" else "intercept"
 	var tackle_prob := trait_odds(1.0-pass_prob,defender,duel_kind)
 	if random.randf()<tackle_prob:
-		possession_side = 1-possession_side
+		recover_possession(defender)
 		carrier_id = str(defender.id)
 		advance_run = 0.0
 		events.append({"minute":minute,"event":duel_kind,"side":possession_side,"player_id":carrier_id})
@@ -327,6 +328,10 @@ func update_spatial_positions() -> void:
 				if role!="GK":
 					x += (0.10 if possession_side==side else -0.025)
 					if possession_side==side and str(p.id)==carrier_id: x += advance_run
+					if possession_side==side and transition_left>0 and role in ["MF","FW"]:
+						x += 0.07*skill(p,"pace")/100.0+0.01*style_level(p,"burst")
+					if possession_side!=side and role=="DF":
+						x += clampf((float(tactics.get("line",50))-50)/500.0,-0.1,0.1) if side==0 else 0.0
 					if side==0: x += (float(tactics.get("mentality",50))-50)/500.0
 				var y := float(i+1)/float(group.size()+1)
 				if role!="GK" and possession_side==side and str(p.id)!=carrier_id and carrier_id!="":
@@ -395,6 +400,7 @@ func resolve_open_shot(shooter: Dictionary, rival: Array, kind: String, assist_i
 	possession_side = 1-possession_side
 	carrier_id = ""
 	advance_run = 0.0
+	transition_left = 0
 
 
 func receiver_score(carrier: Dictionary, candidate: Dictionary, defenders: Array, side: int) -> float:
@@ -408,7 +414,7 @@ func receiver_score(carrier: Dictionary, candidate: Dictionary, defenders: Array
 		lane = minf(lane,point.distance_to(Geometry2D.get_closest_point_to_segment(point,origin,target)))
 	var forward := (target.x-origin.x)*(1.0 if side==0 else -1.0)
 	var vision := skill(carrier,"passing")/100.0+0.05*style_level(carrier,"vision")
-	return 3.0*space+2.0*lane+forward*vision-0.6*origin.distance_to(target)+0.10*skill(candidate,"mentality")/100.0+0.025*style_level(candidate,"teamwork")
+	return 3.0*space+2.0*lane+forward*vision*(2.5 if transition_left>0 else 1.0)-0.6*origin.distance_to(target)+0.10*skill(candidate,"mentality")/100.0+0.025*style_level(candidate,"teamwork")
 
 func choose_receiver(carrier: Dictionary, targets: Array, defenders: Array, side: int) -> Dictionary:
 	if targets.is_empty(): return carrier
@@ -420,3 +426,12 @@ func choose_receiver(carrier: Dictionary, targets: Array, defenders: Array, side
 			best_score=value
 			best=candidate
 	return best
+
+
+var transition_left := 0
+
+func recover_possession(defender: Dictionary) -> void:
+	possession_side = 1-possession_side
+	carrier_id = str(defender.id)
+	advance_run = 0.0
+	transition_left = 3
