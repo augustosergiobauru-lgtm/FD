@@ -783,6 +783,64 @@ foram bloqueados pela mesma trava do `enrich.py`. O que resolveria cada
 grupo: P569 de dia no Wikidata (95), fusão de itens duplicados no
 Wikidata (339 + 1), ou revisão manual de variantes de nome para os 714.
 
+## Calibração 11 — FC27 completo (GitHub EA_FC_ANALYSIS) (2026-12-08)
+
+**Resultado: 1.906 versões novas casadas (1.841 com OVR alterado), 30
+linhas FC25 reclassificadas para o FC27 completo.** Totais acumulados
+(2026/27, 22.499 versões): 9.645 FC26 + 314 eFootball + 295 pesdb +
+710 FC25 + 2.724 FC27 = **13.688 (60,9%)**. Ainda FD-v0.2: 9.567; sem
+correspondência: 9.567 (o total calibrado é o mesmo que o de linhas de
+calibração). Pendentes com OVR ≥ 75: 523 → **364**. PlayStyles aprovados: 17.086 (inalterados).
+Nenhum valor anterior foi sobrescrito exceto as 30 reclassificações;
+nenhuma carta especial, facecard, README, formação ou pack foi tocado.
+Testes: 87 (81 + 6 novos em `test_calibrate_fc27full.py`); auditoria
+com integridade ok e 0 erros de chave estrangeira. As 24 resoluções de
+divergência da rodada 8 foram preservadas no relatório — o
+`calibrate_ratings.py` agora as carrega do relatório anterior antes de
+reescrevê-lo (antes, uma nova rodada as apagaria).
+
+**Fonte: o arquivo completo do FC27 no GitHub público
+LakshmiKanth11/EA_FC_ANALYSIS, `data/players.csv` (19.789 linhas,
+retirado da API pública de ratings da EA, snapshot 2026-09-12), baixado
+para `raw/fc27_full_players.csv` (sha256
+18ed434e5bb90f9afa72363d14438005c785eb4b8872a64c89c75bb38e14e911).
+Só o futebol masculino entra (17.849 linhas; 1.940 linhas femininas
+excluídas).** O arquivo FC27 do Kaggle (9.962 linhas) é um subconjunto
+FUT.GG do mesmo jogo, por isso o arquivo completo é tentado DEPOIS das
+linhas Rare do Kaggle (snapshot mais novo, out/2026) e ANTES do FC25.
+**Validação de escala** em 12.026 sobreposições por EA id com o FC26:
+FC27−FC26 média +0,77, mediana 0, MAE 1,82, 74,6% dentro de 2 — por
+isso o OVR é usado **direto, sem deslocamento**, teto 94. O casamento
+é por clube (nome+clube+posição compatível) e depois fallback por nome,
+ambos com **trava de idade** (idades de 12/09/2026). A fonte
+`version_calibration` continua 'FC27' (a auditoria conta junto); a
+`match_key` marca '(FC27 full; age-checked)' para distinguir do
+Kaggle. Por clube (casados): St Johnstone 15, AC Horsens 15, Buriram
+15, Santos Laguna 14, Marítimo 14, Académico de Viseu 14, Atlante 14,
+FC Vaduz 14, ADO Den Haag 13, Real Sociedad B 13, Deportivo Cuenca 12,
+Audax Italiano 12, Alverca 12, Lommel 12, IK Start 11, Beveren 11,
+Botafogo 11, Puebla 11, Hajduk Split 11, O'Higgins 11, e outros.
+
+**Limite conhecido:** apelidos não casam — ex.: 'Juanmi Latasa' (FD)
+é 'Juan Miguel Latasa Fernández' / 'Latasa' no arquivo, então não casa
+no casamento exato por nome (nem subsequência: 'Juanmi' não é token de
+'Juan Miguel'). Fica pendente; resolver exigiria um dicionário de
+apelidos/diminutivos, que seria adivinhação sem fonte.
+
+**Ainda pendente: 9.567 versões.** Maiores blocos: Rússia 410 (RUS-L1:
+sem nenhuma fonte pública atual — fora do FC, do eFootball e do FM),
+Ucrânia 301, Brasileirão 309 (Remo 45 fictício no eFootball; resto
+parcial), J-League 286, Vietnã 270, Liga MX 252 restantes, Belarus 246,
+Bulgária 243, Emirados 237, Tchéquia 230, Finlândia 223, Espanha
+Segunda 221 restantes, Sérvia 220, Eslováquia 213, Primeira Liga 212
+restantes, Grécia 211, Chipre 209, Cazaquistão 208, Chile 205, Israel
+203, MLS 201, Egito 190, Azerbaijão 189, Hungria 176, Argélia 161.
+Essas ligas estão fora do FC27 (ou só com parte dos clubes) e fora do
+eFootball atual; o que as resolveria é uma base pública com OVR para
+cada liga (ex.: páginas de time do efootballdb/pesdb para os clubes
+que o eFootball tem, ou um dataset FM público) ou o login do Kaggle
+para o FC25 completo com o Brasileirão real.
+
 ## Como reproduzir
 
 ```sh

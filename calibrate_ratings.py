@@ -348,6 +348,45 @@ def fc27_age_ok(fd_birth_year, fc27_age):
         return True
     return fd_birth_year in (2026-fc27_age-1,2026-fc27_age)
 
+# FC27 full database — calibration round 11 (see docstring / CALIBRATION.md).
+# Source: GitHub LakshmiKanth11/EA_FC_ANALYSIS, data/players.csv (19,789
+# rows, pulled from EA's public ratings API, snapshot 2026-09-12). Men's
+# only (17,849 rows); the Kaggle FC27 file (9,962 rows) is a FUT.GG subset
+# of the same game, so the full file is tried AFTER the Kaggle Rare rows
+# (newer snapshot) and BEFORE FC25. Same scale as FC26 (validated on
+# 12,026 EA-id overlaps: FC27full-FC26 mean +0.77, median 0, MAE 1.82,
+# 74.6% within 2), so the OVR is used directly, no shift, clamped to
+# [48, 94]. Same guards as the Kaggle file: club match first, then the
+# name fallback, both with the age window (ages as of 2026-09-12).
+# version_calibration source stays 'FC27' (the audit counts it); the
+# match_key carries '(FC27 full; age-checked)' so the two FC27 files
+# stay distinguishable.
+def load_fc27_full(path):
+    import datetime
+    snap = datetime.date(2026, 9, 12)
+    out = []
+    with open(path, encoding='utf-8') as f:
+        for r in csv.DictReader(f):
+            if r.get('gender') != "Men's Football":
+                continue
+            names = {norm_name(r.get('common_name')),
+                     norm_name((r.get('first_name') or '') + ' ' + (r.get('last_name') or ''))}
+            names.discard('')
+            try:
+                d, m, y = map(int, (r.get('birthdate') or '').split('-'))
+                born = datetime.date(y, m, d)
+                age = snap.year - born.year - ((snap.month, snap.day) < (born.month, born.day))
+                birth_year = y
+            except (ValueError, TypeError):
+                age, birth_year = None, fc_birth_year(r.get('birthdate'))
+            out.append({'id': r.get('player_id'), 'names': names,
+                        'club': norm_club(r.get('club')),
+                        'pos': BROAD.get((r.get('position') or '').strip()),
+                        'ovr': int(r['overall_rating']),
+                        'nat': normalize_code(r.get('nationality')),
+                        'birth_year': birth_year, 'age': age})
+    return out
+
 def build_index(rows):
     """(normalised name, broad position) -> FC rows. Matching then looks up
     only the handful of players sharing the name, instead of scanning the
@@ -771,6 +810,16 @@ def main():
         if (ROOT/pesdb_path).exists():
             pesdb_rows=load_pesdb(ROOT/pesdb_path)
             pesdb_idx=build_short_index(pesdb_rows)
+    # Round 11: FC27 full database (GitHub EA_FC_ANALYSIS, snapshot
+    # 2026-09-12, men's only), tried after the Kaggle FC27 Rare rows
+    # (newer) and before FC25. See load_fc27_full.
+    fc27full_rows = []
+    fc27full_idx = {}
+    if 'fc27full' in sources:
+        fc27full_path = ROOT / sources['fc27full']['file']
+        if fc27full_path.exists():
+            fc27full_rows = load_fc27_full(fc27full_path)
+            fc27full_idx = build_index(fc27full_rows)
     # Round 6: FC25 SoFIFA (Nov 2024 snapshot), tried only when FC26,
     # eFootball and pesdb all find no match. See load_fc25/match_fc25.
     fc25_rows=[]
@@ -813,7 +862,9 @@ def main():
         'fc25_rows':len(fc25_rows),'fc25_matched':0,'fc25_changed':0,
         'fc25_unchanged':0,'fc25_matches':[],'fc25_by_league':[],
         'fc27ovr_rows':len(fc27rare),'fc27ovr_matched':0,'fc27ovr_changed':0,
-        'fc27ovr_unchanged':0,'fc27ovr_matches':[],'fc27ovr_by_club':[]}
+        'fc27ovr_unchanged':0,'fc27ovr_matches':[],'fc27ovr_by_club':[],
+        'fc27full_rows':len(fc27full_rows),'fc27full_matched':0,'fc27full_changed':0,
+        'fc27full_unchanged':0,'fc27full_matches':[],'fc27full_by_club':[]}
     all_versions=list(db.execute("""SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.method,
         p.name,c.title,s.nationality,bp.birth_date FROM versions v
         JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
@@ -844,6 +895,7 @@ def main():
     pending_by_club=collections.Counter()
     fc25_by_league=collections.Counter()
     fc27ovr_by_club=collections.Counter()
+    fc27full_by_club=collections.Counter()
     efoot_by_club=collections.Counter()
     pesdb_by_club=collections.Counter()
     corinthians={'total':0,'calibrated_this_run':0,'still_unmatched':0,'players':[]}
@@ -986,6 +1038,44 @@ def main():
                         report['fc27ovr_matches'].append([name,title,pos,ovr,new_ovr,m27o['ovr'],m27o_key])
                     short_matched=True
             if not short_matched:
+                # Round 11: FC27 full database (GitHub, snapshot
+                # 2026-09-12), tried after the Kaggle Rare rows (newer
+                # snapshot) and before FC25. Same guards as round 7
+                # (club match, then name fallback, both age-checked);
+                # OVR used directly, clamped [48, 94]. source stays
+                # 'FC27'; the match_key marks the full file.
+                m27f = None; m27f_key = None
+                _cand = match_idx(fd, fc27full_idx)
+                if _cand and fc27_age_ok(fd_year, _cand.get('age')):
+                    m27f = _cand
+                    m27f_key = 'name+club+position (FC27 full; age-checked)'
+                if not m27f:
+                    _fb, _fbkey = match_fallback(fd, fc27full_idx)
+                    if _fb and fc27_age_ok(fd_year, _fb.get('age')):
+                        m27f = _fb
+                        m27f_key = 'name+nationality+DOB (club differs; FC27 full; age-checked)'
+                if m27f:
+                    converted = max(48, min(94, m27f['ovr']))
+                    report['fc27full_matched'] += 1
+                    fc27full_by_club[title] += 1
+                    changed = 1 if converted != ovr else 0
+                    new_ovr = ovr
+                    if changed:
+                        new_ovr, values = ratings.estimate_target(pos, converted)
+                        db.execute('UPDATE versions SET overall=?,method=? WHERE id=?', (new_ovr, 'FC27-calibrated', vid))
+                        for a, v in zip(ratings.ATTR, values):
+                            db.execute('UPDATE attributes SET value=? WHERE version_id=? AND attribute=?', (v, vid, a))
+                        report['fc27full_changed'] += 1
+                    else:
+                        report['fc27full_unchanged'] += 1
+                    db.execute('INSERT OR REPLACE INTO version_calibration VALUES (?,?,?,?,?,?,?,?,?,?)',
+                        (vid, 'FC27', m27f['id'], converted, new_ovr, ovr, None, m27f['club'], m27f_key, changed))
+                    if title == 'SC Corinthians Paulista':
+                        corinthians['calibrated_this_run'] += 1
+                    if len(report['fc27full_matches']) < 400:
+                        report['fc27full_matches'].append([name, title, pos, ovr, new_ovr, m27f['ovr'], m27f_key])
+                    short_matched = True
+            if not short_matched:
                 # Round 6: FC25 SoFIFA, only when FC26/eFootball/pesdb all
                 # found nothing. Same guards as the analysis (unique
                 # name+league+position+age); OVR is the FC25 value +1 drift,
@@ -1050,6 +1140,7 @@ def main():
     report['pending_by_club']=[[t,n] for t,n in pending_by_club.most_common(30)]
     report['fc25_by_league']=[[t,n] for t,n in fc25_by_league.most_common()]
     report['fc27ovr_by_club']=[[t,n] for t,n in fc27ovr_by_club.most_common()]
+    report['fc27full_by_club']=[[t,n] for t,n in fc27full_by_club.most_common()]
     report['efootball_by_club']=[[t,n] for t,n in efoot_by_club.most_common()]
     report['pesdb_by_club']=[[t,n] for t,n in pesdb_by_club.most_common()]
     # FC-vs-eFootball divergences (audit only, never overwritten): versions
@@ -1106,6 +1197,9 @@ def main():
         'fc27ovr_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='FC27'").fetchone()[0],
         'fc27ovr_matched_this_run':report['fc27ovr_matched'],
         'fc27ovr_changed_this_run':report['fc27ovr_changed'],
+        'fc27full_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='FC27' AND match_key LIKE '%FC27 full%'").fetchone()[0],
+        'fc27full_matched_this_run':report['fc27full_matched'],
+        'fc27full_changed_this_run':report['fc27full_changed'],
         'efootball_matched_this_run':report['efootball_matched'],
         'efootball_changed_this_run':report['efootball_changed'],
         'pesdb_matched_this_run':report['pesdb_matched'],
@@ -1133,6 +1227,16 @@ def main():
         import statistics
         report['ovr_delta_fc25_minus_fd']={'mean':round(statistics.mean(deltas_25),2),'median':statistics.median(deltas_25),'min':min(deltas_25),'max':max(deltas_25)}
     db.commit(); db.close()
+    # Round 8 recorded the divergence resolutions in this same file; the
+    # report dict is rebuilt every run, so carry them over instead of
+    # wiping them.
+    try:
+        _old = json.loads((ROOT / 'calibration_report.json').read_text(encoding='utf-8'))
+        for _k in ('divergence_resolutions', 'divergence_resolutions_applied'):
+            if _k in _old:
+                report[_k] = _old[_k]
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
     (ROOT/'calibration_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps({k:v for k,v in report.items() if k not in ('pending_ovr_75plus','ambiguous_names','club_aliases_applied','pending_by_club','efootball_matches','efootball_single_token_matches','efootball_divergences','efootball_by_club','pesdb_matches','pesdb_single_token_matches','pesdb_divergences','pesdb_by_club','fc25_matches','fc25_by_league','fc27ovr_matches','fc27ovr_by_club')},ensure_ascii=False,indent=2))
     print('pending_ovr_75plus:',len(report['pending_ovr_75plus']),'ambiguous:',len(report['ambiguous_names']))
@@ -1145,6 +1249,8 @@ def main():
     print('pesdb_divergences:', report['pesdb_divergences'])
     print('fc25_by_league:', report['fc25_by_league'])
     print('fc27ovr_by_club:', report['fc27ovr_by_club'])
+    print('fc27full_by_club:', report['fc27full_by_club'])
+    print('fc27full_matches sample:', report['fc27full_matches'][:10])
     print('fc27ovr_matches sample:', report['fc27ovr_matches'][:10])
     print('fc25_matches sample:', report['fc25_matches'][:10])
     print('corinthians:', corinthians)

@@ -40,6 +40,18 @@
     "excluded": "Fake-name rows from the old 'Brazilian League' snapshots (Palmeiras, Cruzeiro) are never mapped to real players by inference — only real-name rows are used. Single-snapshot unverified values left pending: Gamba Okunuki LMF 75, Kishimoto RB 75; Avispa Nagaishi GK 76, Murakami GK 76, Iwasaki LMF 75/76, Wellington CF 75; Kashiwa Sugioka LB 78, Tezuka CMF 75; Machida Nakayama CB 75; V-Varen Pituca CMF 73. Botafogo and Coritiba (pesdb) surfaced no usable Standard OVRs in search snippets. Remo's pesdb squad is fictional (fake names, OVR 55-57 filler) — same as efootballdb.",
     "sha256": null
   },
+  "fc27full": {
+    "dataset": "EA FC 27 full player database, via GitHub LakshmiKanth11/EA_FC_ANALYSIS (data/players.csv), pulled from EA's public ratings API",
+    "url": "https://github.com/LakshmiKanth11/EA_FC_ANALYSIS",
+    "file": "raw/fc27_full_players.csv",
+    "sha256": "18ed434e5bb90f9afa72363d14438005c785eb4b8872a64c89c75bb38e14e911",
+    "rows": 19789,
+    "men_rows": 17849,
+    "collected": "2026-12-08",
+    "snapshot": "2026-09-12",
+    "used_for": "OVR calibration only (round 11), tried after the Kaggle FC27 Rare rows (newer snapshot) and before FC25. Men's only; OVR used directly, no shift (validated on 12,026 EA-id overlaps with FC26: FC27full-FC26 mean +0.77, median 0, MAE 1.82, 74.6% within 2), clamped [48, 94]. Club match first, then the name fallback, both with the age window (ages as of 2026-09-12). version_calibration source stays 'FC27'; the match_key carries '(FC27 full; age-checked)'.",
+    "leagues_covered": "LALIGA HYPERMOTION, Liga Portugal, ROSHN Saudi League, K League 1, Liga BBVA MX, MLS, CONMEBOL Libertadores/Sudamericana, CSL, Thailand League, United Emirates League, Finnliiga, Liga do Brasil, Liga Azerbaijan, Liga Bulgaria, Ceska Liga, Ukrayina Liha, Liga Hrvatska, Liga Cyprus, Hellas Liga, Magyar Liga, Liga Colombia (men's counts in raw file)"
+  },
   "fc25": {
     "dataset": "EA FC 25 player ratings from SoFIFA (Hugging Face jmacd867/SoFifa-Dataset-2024, combined snapshot 2024-11-12)",
     "url": "https://huggingface.co/datasets/jmacd867/SoFifa-Dataset-2024/resolve/main/all_fifa_players.csv",
