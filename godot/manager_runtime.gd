@@ -73,7 +73,7 @@ func starter(coach: String) -> bool:
 		return false
 	var chosen: Array = []
 	var people: Dictionary = {}
-	for role in ROLES:
+	for role in active_roles():
 		var bronze: Array = []
 		var silver: Array = []
 		for card in cards.values():
@@ -172,7 +172,7 @@ func chemistry() -> int:
 	var thresholds := {"club":[2,4,7],"league":[3,5,8],"nation":[2,5,8]}
 	var counts := {"club":{},"league":{},"nation":{}}
 	for i in range(11):
-		if players[i].position != ROLES[i]:
+		if players[i].position != active_roles()[i]:
 			continue
 		for key in counts:
 			var value = players[i].get(key)
@@ -180,7 +180,7 @@ func chemistry() -> int:
 				counts[key][value] = counts[key].get(value,0)+1
 	var total := 0
 	for i in range(11):
-		if players[i].position != ROLES[i]:
+		if players[i].position != active_roles()[i]:
 			continue
 		var points := 0
 		for key in counts:
@@ -258,7 +258,7 @@ func play_match(match_id: String, opponent_club: String, home: bool, rain: bool 
 		var condition: Dictionary = conditions.get(str(p.owned_index),{"energy":100,"injured":false})
 		if condition.injured:
 			return {}
-		var fit := 1.0 if p.position == ROLES[i] else 0.82
+		var fit := 1.0 if p.position == active_roles()[i] else 0.82
 		strengths[0] += float(p.ovr)*fit*(0.65+0.35*float(condition.energy)/100.0)
 		strengths[1] += float(rival[i].ovr)
 	strengths[0] *= 0.94+0.06*chemistry()/33.0+0.05*bonding()
@@ -850,7 +850,7 @@ func equip_asset(id: String, slot: String) -> bool:
 	var item: Dictionary = asset_catalog[id]
 	if item.kind == "coach":
 		# Other formations require the dynamic lineup engine.
-		if slot != "coach" or item.formation != "4-4-2": return false
+		if slot != "coach" or not FORMATION_ROLES.has(item.formation): return false
 	elif item.kind == "stadium":
 		if slot != "stadium": return false
 	elif item.kind == "kit":
@@ -862,7 +862,10 @@ func equip_asset(id: String, slot: String) -> bool:
 	for other in next.equipped_assets:
 		if other != slot and next.equipped_assets[other] == id: return false
 	next.equipped_assets[slot] = id
-	if slot == "coach": next.coach = id
+	if slot == "coach":
+		next.coach = id
+		next["formation"] = item.formation
+		next["tactical_instructions"] = item.tactics.duplicate(true)
 	return persist(next)
 
 func venue_info() -> Dictionary:
@@ -872,3 +875,28 @@ func venue_info() -> Dictionary:
 	item["occupancy"] = float(state.get("occupancy",0.5))
 	item["fans"] = int(round(item.capacity*item.occupancy))
 	return item
+
+const FORMATION_ROLES = {
+	"4-4-2":["GK","DF","DF","DF","DF","MF","MF","MF","MF","FW","FW"],
+	"4-3-3":["GK","DF","DF","DF","DF","MF","MF","MF","FW","FW","FW"],
+	"4-2-3-1":["GK","DF","DF","DF","DF","MF","MF","MF","MF","MF","FW"],
+	"3-5-2":["GK","DF","DF","DF","MF","MF","MF","MF","MF","FW","FW"],
+	"5-3-2":["GK","DF","DF","DF","DF","DF","MF","MF","MF","FW","FW"],
+	"4-1-4-1":["GK","DF","DF","DF","DF","MF","MF","MF","MF","MF","FW"],
+	"3-4-3":["GK","DF","DF","DF","MF","MF","MF","MF","FW","FW","FW"]
+}
+
+func active_roles() -> Array:
+	return FORMATION_ROLES.get(str(state.get("formation","4-4-2")),ROLES).duplicate()
+
+func set_tactical_instructions(changes: Dictionary) -> bool:
+	if state.get("coach","") == "": return false
+	var next := state.duplicate(true)
+	var instructions: Dictionary = next.get("tactical_instructions",{})
+	for key in changes:
+		if key not in ["pressing","tempo","width","line","passing","mentality"]: return false
+		var value = changes[key]
+		if not (value is int or value is float) or value < 0 or value > 100: return false
+		instructions[key] = int(value)
+	next["tactical_instructions"] = instructions
+	return persist(next)
