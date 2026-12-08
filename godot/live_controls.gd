@@ -113,7 +113,7 @@ func simulate_minute() -> bool:
 	var pressing := clampf(float(tactics.get("pressing",50)),0,100)
 	var tempo := clampf(float(tactics.get("tempo",50)),0,100)
 	var mentality := clampf(float(tactics.get("mentality",50)),0,100)
-	var chances := [0.018*pow(h/a,2)*(0.9+0.002*tempo+0.002*(mentality-50)),0.018*pow(a/h,2)*(1.0+0.002*(mentality-50)-0.001*(pressing-50))]
+	var chances := [0.018*pow(h/a,1.4)*(0.9+0.002*tempo+0.002*(mentality-50)),0.018*pow(a/h,1.4)*(1.0+0.002*(mentality-50)-0.001*(pressing-50))]
 	spatial_step(chances)
 	set_piece_step()
 	for p in starters:
@@ -309,7 +309,7 @@ func spatial_step(chances: Array) -> void:
 		advance_run *= 0.5
 		if receiver.id!=carrier.id:
 			events.append({"minute":minute,"event":"pass","side":possession_side,"player_id":carrier.id,"receiver_id":receiver.id,"kind":pass_kind})
-		var chance := clampf(float(chances[possession_side])*4.0*shot_appetite(receiver),0.01,0.40)
+		var chance := clampf(float(chances[possession_side])*8.0*shot_appetite(receiver),0.01,0.40)
 		if weather_rain: chance *= 0.9
 		if random.randf()<chance:
 			var kind := "header" if pass_kind=="cross" and skill(receiver,"physical")>=65 else shot_kind(receiver,destination,possession_side)
@@ -389,7 +389,7 @@ func resolve_open_shot(shooter: Dictionary, rival: Array, kind: String, assist_i
 	var style_id: String = {"close":"clinical","long":"distance","header":"header"}[kind]
 	var ability := skill(shooter,"finishing")
 	if kind=="header": ability = (ability+skill(shooter,"physical"))/2.0
-	var conversion := trait_odds(clampf(base+(ability-skill(keeper,"goalkeeping"))/200.0,0.03,0.65),shooter,style_id)
+	var conversion := trait_odds(clampf(base+(ability-skill(keeper,"goalkeeping"))/300.0,0.03,0.65),shooter,style_id)
 	conversion = 1.0-trait_odds(1.0-conversion,keeper,"reach" if kind=="long" else "reflex")
 	var goal := random.randf()<conversion
 	var outcome := "goal" if goal else ("save" if random.randf()<clampf(0.4+skill(keeper,"goalkeeping")/200.0,0.4,0.9) else "miss")
