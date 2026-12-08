@@ -38,4 +38,6 @@ func _initialize():
 	assert(unequal.wins_a>unequal.wins_b and unequal.wins_b>0)
 	assert(equal.goals_a+equal.goals_b>=400 and equal.goals_a+equal.goals_b<=700)
 	assert(equal.shots>=1500 and equal.shots<=3000)
+	assert(equal.turnovers<4000 and unequal.turnovers<4000)
+	assert(equal.passes>11000 and unequal.passes>11000)
 	quit(0)
