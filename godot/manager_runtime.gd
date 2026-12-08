@@ -1384,7 +1384,7 @@ func begin_draft_match() -> RefCounted:
 		card["energy"] = 100
 		opponents.append(card)
 	var controller = preload("res://live_controls.gd").new()
-	if not controller.setup({"starters":starters,"bench":bench,"tactics":d.get("tactics",{}),"roles":{"captain":int(d.get("captain_slot",0))}}): return null
+	if not controller.setup({"starters":starters,"bench":bench,"tactics":d.get("tactics",{}),"chemistry":int(draft_chemistry_preview().get("total",0)),"roles":{"captain":int(d.get("captain_slot",0))}}): return null
 	draft_live_seed = rng.randi()
 	if not controller.configure_opponent(opponents,draft_live_seed,true,false): return null
 	draft_live_round = int(rival.round)
