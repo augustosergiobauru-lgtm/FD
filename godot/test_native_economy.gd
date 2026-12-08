@@ -4,7 +4,7 @@ func _initialize():
 	for role in ["GK","DF","MF","FW"]:
 		for tier in [60,70,80,90]:
 			for i in range(12):
-				var id := role+str(tier)+":"+str(i)
+				var id: String = str(role)+str(tier)+":"+str(i)
 				catalog.append({"id":id,"person_id":id,"name":id,"position":role,"ovr":tier,"club":"test","league":"test","nation":"test"})
 	var source := "user://economy_test_catalog.json"
 	var path := "user://economy_test_save.json"
