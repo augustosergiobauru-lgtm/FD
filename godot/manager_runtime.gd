@@ -544,3 +544,58 @@ func finish_season() -> Dictionary:
 	next.coins += reward
 	next.erase("league")
 	return result if persist(next) else {}
+
+# Draft cards are loans, never appended to the permanent collection.
+func start_draft() -> bool:
+	if state.get("coach","") == "" or state.has("draft"): return false
+	var next := state.duplicate(true)
+	next["draft"] = {"picked":[],"offers":[],"wins":0,"finished":false}
+	return persist(next)
+
+func draft_options() -> Array:
+	if not state.has("draft"): return []
+	var d: Dictionary = state.draft
+	if d.finished or d.picked.size() >= 11: return []
+	if not d.offers.is_empty(): return d.offers.duplicate()
+	var people: Dictionary = {}
+	for id in d.picked: people[cards[id].person_id] = true
+	var pool: Array = []
+	for card in cards.values():
+		if card.position == ROLES[d.picked.size()] and not people.has(card.person_id):
+			pool.append(card.id)
+	var offers: Array = []
+	while not pool.is_empty() and offers.size() < 5:
+		var id = pool.pop_at(rng.randi_range(0,pool.size()-1))
+		var person = cards[id].person_id
+		if people.has(person): continue
+		people[person] = true
+		offers.append(id)
+	if offers.size() != 5: return []
+	var next := state.duplicate(true)
+	next.draft.offers = offers
+	return offers if persist(next) else []
+
+func draft_pick(id: String) -> bool:
+	if not state.has("draft") or not state.draft.offers.has(id): return false
+	var next := state.duplicate(true)
+	next.draft.picked.append(id)
+	next.draft.offers = []
+	return persist(next)
+
+# Internal result settlement, called only by the future draft match controller.
+func settle_draft_round(round_no: int, won: bool) -> bool:
+	if not state.has("draft"): return false
+	var d: Dictionary = state.draft
+	if d.finished or d.picked.size() != 11 or round_no != int(d.wins)+1: return false
+	var next := state.duplicate(true)
+	if won: next.draft.wins = int(d.wins)+1
+	next.draft.finished = not won or next.draft.wins == 4
+	return persist(next)
+
+func claim_draft() -> int:
+	if not state.has("draft") or not state.draft.finished: return 0
+	var reward: int = [200,500,1000,2000,4000][int(state.draft.wins)]
+	var next := state.duplicate(true)
+	next.coins += reward
+	next.erase("draft")
+	return reward if persist(next) else 0
