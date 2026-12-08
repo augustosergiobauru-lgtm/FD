@@ -581,11 +581,31 @@ func draft_options() -> Array:
 			pool.append(card.id)
 	var offers: Array = []
 	while not pool.is_empty() and offers.size() < 5:
-		var id = pool.pop_at(rng.randi_range(0,pool.size()-1))
-		var person = cards[id].person_id
-		if people.has(person): continue
-		people[person] = true
-		offers.append(id)
+		var bands: Array = [[],[],[],[],[]]
+		for id in pool:
+			var card: Dictionary = cards[id]
+			if people.has(card.person_id): continue
+			if card.get("kind","") in ["historical","hero","icon","idol","epic"] and not card.get("approved",false): continue
+			var ovr := int(card.ovr)
+			if ovr >= 95: bands[0].append(id)
+			elif ovr >= 90: bands[1].append(id)
+			elif ovr >= 85: bands[2].append(id)
+			elif ovr >= 80: bands[3].append(id)
+			elif ovr >= 75: bands[4].append(id)
+		var weights: Array = [5,20,40,30,5]
+		var total := 0
+		for i in range(5):
+			if not bands[i].is_empty(): total += int(weights[i])
+		if total == 0: break
+		var roll := rng.randi_range(1,total)
+		for i in range(5):
+			if bands[i].is_empty(): continue
+			roll -= int(weights[i])
+			if roll <= 0:
+				var id = bands[i][rng.randi_range(0,bands[i].size()-1)]
+				people[cards[id].person_id] = true
+				offers.append(id)
+				break
 	if offers.size() != 5: return []
 	var next := state.duplicate(true)
 	next.draft.offers = offers
