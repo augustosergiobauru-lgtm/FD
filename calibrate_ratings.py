@@ -166,7 +166,10 @@ GK_STYLES={'sweeper','reach','claim','reflex','distribution'}
 def norm_name(s):
     if not s: return ''
     s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode('ascii')
-    return re.sub(r'[^a-z ]','',s.lower()).strip()
+    # Hyphens join name parts ('Byeon Jun-soo', 'Al-Dawsari'): split them,
+    # otherwise 'jun-soo' collapses to 'junsoo' and never matches 'jun soo'.
+    s=s.lower().replace('-',' ')
+    return re.sub(r'[^a-z ]','',s).strip()
 STOP={'fc','ac','afc','cf','cfc','acf','sc','ssc','asd','calcio','club','deportivo','sporting',
  'olympique','borussia','real','us','as','ss','cd','ud','ca','rc','ec','de','aj'}
 # Club canonicalisation (FD normalised name -> FC normalised name).
@@ -586,6 +589,118 @@ def match_efootball(fd, indexes, counters=None):
 def match_pesdb(fd, indexes, counters=None):
     return match_short_source(fd, indexes, counters, 'pesdb base')
 
+# FC25 SoFIFA — calibration round 6 (see docstring / CALIBRATION.md).
+# Source: Hugging Face jmacd867/SoFifa-Dataset-2024, all_fifa_players.csv
+# (combined snapshot 2024-11-12, 18,579 players, 51 leagues). The file has
+# NO team column ('Joined Team' holds the joined date) and NO nationality
+# column, so the league replaces the club as context: a match needs a
+# UNIQUE (name, broad/compatible position, league) candidate whose age
+# window agrees with the FD birth year (age as of 2024-11-12, so the FD
+# birth year must be 2024-age or 2024-age-1). Tiers: exact name; FD name
+# tokens a subsequence of the source name ('Yuri Alberto' in
+# 'Yuri Alberto Monteiro da Silva'); same token set in any order (Korean
+# names flip family/given order: FD 'Byeon Jun-soo' vs 'Jun Soo Byeon');
+# single-token FD name = first or last token of the source name.
+# EXCLUDED: the 'Série A (Brazil)' subset is FABRICATED — 280 rows, only
+# 5 distinct ages (24/28/32/36/40), no real player (no Endrick, Gerson,
+# Arrascaeta, Hulk...); it is never loaded. All other leagues were
+# spot-checked (real stars + realistic age spread 16-42).
+# Scale: FC25 OVR is on the EA scale like FC26, but the snapshot is two
+# seasons older. Validated on 3,497 identity-verified FC26 overlaps:
+# FC26-FC25 mean +1.11, median +1, MAE 1.78, 74.5% within 2 (OLS fit
+# FC26 = 10.52 + 0.864*FC25, MAE 1.70 — barely better, so the simple +1
+# shift is used, clamped to [48, 94]). Never overwrites FC26/eFootball/
+# pesdb calibrations; tried only after those three fail.
+FC25_LEAGUE_TO_COMP={
+ 'Liga Profesional de Fútbol (Argentina)':'ARG-PD','Major League Soccer (United States)':'USA-MLS',
+ 'Championship (England)':'ENG-CH','League One (England)':'ENG-L1','League Two (England)':'ENG-L2',
+ 'La Liga 2 (Spain)':'ESP-SD','La Liga (Spain)':'ESP-LL','Serie A (Italy)':'ITA-SA',
+ 'Premier League (England)':'ENG-PL','Serie B (Italy)':'ITA-SB','3. Liga (Germany)':'DEU-L3',
+ '2. Bundesliga (Germany)':'DEU-B2','Eredivisie (Netherlands)':'NLD-ED','Bundesliga (Germany)':'DEU-BL',
+ 'Ligue 1 (France)':'FRA-L1','Süper Lig (Türkiye)':'TUR-SL','Primeira Liga (Portugal)':'PRT-PL',
+ 'Pro League (Saudi Arabia)':'SAU-PL','Ligue 2 (France)':'FRA-L2','Super League (China PR)':'CHN-SL',
+ 'Ekstraklasa (Poland)':'POL-L1','K League 1 (Korea Republic)':'KOR-L1','Eliteserien (Norway)':'NOR-L1',
+ 'Pro League (Belgium)':'BEL-PL','Liga I (Romania)':'ROU-L1','Allsvenskan (Sweden)':'SWE-L1',
+ 'Super League (India)':'IND-SL','Super League (Switzerland)':'CHE-SL','Bundesliga (Austria)':'AUT-BL',
+ 'A-League Men (Australia)':'AUS-L1','Premiership (Scotland)':'SCO-PL',
+ 'Premier Division (Republic of Ireland)':'IRL-PD','División Profesional (Paraguay)':'PRY-L1',
+ 'Primera Division (Chile)':'CHL-L1','Primera División (Uruguay)':'URY-L1',
+ 'Categoría Primera A (Colombia)':'COL-L1','División de Fútbol Profesional (Bolivia)':'BOL-L1',
+ 'Serie A (Ecuador)':'ECU-SA','Primera Division (Venezuela)':'VEN-L1','Liga 1 (Peru)':'PER-L1',
+ 'Super League (Greece)':'GRC-SL','První liga (Czechia)':'CZE-L1',
+ 'Hrvatska nogometna liga (Croatia)':'HRV-L1','Premier League (Ukraine)':'UKR-L1',
+ 'Pro League (United Arab Emirates)':'ARE-PL','Nemzeti Bajnokság I (Hungary)':'HUN-L1',
+ '1. Division (Cyprus)':'CYP-L1','Veikkausliiga (Finland)':'FIN-L1','Premyer Liqa (Azerbaijan)':'AZE-L1'}
+def fc25_to_fd(ovr):
+    return max(48,min(94,ovr+1))
+def load_fc25(path):
+    out=[]
+    with open(path,encoding='utf-8') as f:
+        for r in csv.DictReader(f):
+            if not (r.get('Source_File') or '').startswith('combined'):
+                continue
+            if r.get('League')=='Série A (Brazil)':
+                continue  # fabricated subset, see comment above
+            comp=FC25_LEAGUE_TO_COMP.get(r.get('League'))
+            if not comp:
+                continue
+            m=re.match(r'(\d+)',(r.get('Overall Score') or '').strip())
+            if not m:
+                continue
+            try:
+                age=int(r.get('Age'))
+            except (TypeError,ValueError):
+                continue
+            poss=set()
+            for tok in (r.get('Position') or '').split(','):
+                poss.add(BROAD.get(tok.strip()))
+            bp=BROAD.get((r.get('Best Position') or '').strip())
+            if bp:
+                poss.add(bp)
+            poss.discard(None)
+            nm=norm_name(r.get('Player'))
+            out.append({'id':r.get('Player ID'),'name':nm,'toks':nm.split(),
+                'poss':poss,'ovr':int(m.group(1)),'age':age,'comp':comp})
+    return out
+def _fc25_is_subseq(a,b):
+    it=iter(b)
+    return all(t in it for t in a)
+def match_fc25(fd, club_comps, idx_by_comp):
+    """fd: main-loop dict (names set, pos, birth_year). club_comps: the FD
+    club's 2026/27 competition codes. idx_by_comp: comp -> FC25 rows.
+    Returns (row, key) or (None, None)."""
+    if not fd.get('names'):
+        return None, None
+    fd_name=next(iter(fd['names']))
+    fd_toks=fd_name.split()
+    fd_year=fd.get('birth_year')
+    for comp in sorted(club_comps or []):
+        ok=[]
+        for r in idx_by_comp.get(comp,[]):
+            if fd['pos'] not in r['poss'] and not (r['poss'] & COMPAT_POSITIONS.get(fd['pos'],{fd['pos']})):
+                continue
+            if fd_year is not None and fd_year not in (2024-r['age']-1,2024-r['age']):
+                continue
+            if r['name']==fd_name:
+                tier=1
+            elif len(fd_toks)>=2 and _fc25_is_subseq(fd_toks,r['toks']):
+                tier=2
+            elif len(fd_toks)>=2 and sorted(fd_toks)==sorted(r['toks']):
+                tier=2
+            elif len(fd_toks)==1 and r['toks'] and fd_toks[0] in (r['toks'][0],r['toks'][-1]):
+                tier=3
+            else:
+                continue
+            ok.append((tier,r))
+        if not ok:
+            continue
+        best=min(t for t,_ in ok)
+        ok=[r for t,r in ok if t==best]
+        if len(ok)==1:
+            return ok[0],'name+league+position+age tier%d (FC25 SoFIFA Nov 2024; +1 drift)'%best
+        return None, None
+    return None, None
+
 def main():
     db=sqlite3.connect(ROOT/'fd_ratings.sqlite')
     db.execute('ATTACH DATABASE ? AS history',(str(ROOT/'fd_history.sqlite'),))
@@ -624,6 +739,24 @@ def main():
         if (ROOT/pesdb_path).exists():
             pesdb_rows=load_pesdb(ROOT/pesdb_path)
             pesdb_idx=build_short_index(pesdb_rows)
+    # Round 6: FC25 SoFIFA (Nov 2024 snapshot), tried only when FC26,
+    # eFootball and pesdb all find no match. See load_fc25/match_fc25.
+    fc25_rows=[]
+    fc25_idx={}
+    if 'fc25' in sources:
+        fc25_path=ROOT/sources['fc25']['file']
+        if (ROOT/fc25_path).exists():
+            fc25_rows=load_fc25(ROOT/fc25_path)
+            import collections as _c
+            fc25_idx=_c.defaultdict(list)
+            for _r in fc25_rows:
+                fc25_idx[_r['comp']].append(_r)
+    # FD club -> 2026/27 competition codes (league context for FC25,
+    # which has no team column).
+    club_comps={}
+    for _season,_comp,_club in db.execute(
+            "SELECT season, competition, club_id FROM history.club_seasons WHERE season='2026/27'"):
+        club_comps.setdefault(_club,set()).add(_comp)
     # Cumulative totals BEFORE this run (the report must stay cumulative:
     # earlier runs already calibrated 3,258 versions; this run only touches
     # versions still marked FD-v0.2).
@@ -644,7 +777,9 @@ def main():
         'efootball_divergences':[],'efootball_by_club':[],
         'pesdb_rows':len(pesdb_rows),'pesdb_matched':0,'pesdb_changed':0,
         'pesdb_unchanged':0,'pesdb_matches':[],'pesdb_single_token_matches':[],
-        'pesdb_divergences':[],'pesdb_by_club':[]}
+        'pesdb_divergences':[],'pesdb_by_club':[],
+        'fc25_rows':len(fc25_rows),'fc25_matched':0,'fc25_changed':0,
+        'fc25_unchanged':0,'fc25_matches':[],'fc25_by_league':[]}
     all_versions=list(db.execute("""SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.method,
         p.name,c.title,s.nationality,bp.birth_date FROM versions v
         JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
@@ -673,6 +808,7 @@ def main():
     versions=[v for v in all_versions if v[5]=='FD-v0.2']
     import collections
     pending_by_club=collections.Counter()
+    fc25_by_league=collections.Counter()
     efoot_by_club=collections.Counter()
     pesdb_by_club=collections.Counter()
     corinthians={'total':0,'calibrated_this_run':0,'still_unmatched':0,'players':[]}
@@ -777,6 +913,32 @@ def main():
                         report['pesdb_single_token_matches'].append([name,title,pos,ovr,new_ovr,m_pb['ovr'],pb_key])
                     short_matched=True
             if not short_matched:
+                # Round 6: FC25 SoFIFA, only when FC26/eFootball/pesdb all
+                # found nothing. Same guards as the analysis (unique
+                # name+league+position+age); OVR is the FC25 value +1 drift,
+                # clamped to [48, 94]. Never overwrites an earlier source.
+                m25,fc25_key=match_fc25(fd,club_comps.get(club,set()),fc25_idx)
+                if m25:
+                    converted=fc25_to_fd(m25['ovr'])
+                    report['fc25_matched']+=1
+                    fc25_by_league[m25['comp']]+=1
+                    changed=1 if converted!=ovr else 0
+                    new_ovr=ovr
+                    if changed:
+                        new_ovr,values=ratings.estimate_target(pos,converted)
+                        db.execute('UPDATE versions SET overall=?,method=? WHERE id=?',(new_ovr,'FC25-calibrated',vid))
+                        for a,v in zip(ratings.ATTR,values):
+                            db.execute('UPDATE attributes SET value=? WHERE version_id=? AND attribute=?',(v,vid,a))
+                        report['fc25_changed']+=1
+                    else: report['fc25_unchanged']+=1
+                    db.execute('INSERT OR REPLACE INTO version_calibration VALUES (?,?,?,?,?,?,?,?,?,?)',
+                        (vid,'FC25','sofifa-'+str(m25['id']),converted,new_ovr,ovr,None,m25['comp'],fc25_key+' (raw %d)'%m25['ovr'],changed))
+                    if title=='SC Corinthians Paulista':
+                        corinthians['calibrated_this_run']+=1
+                    if len(report['fc25_matches'])<400:
+                        report['fc25_matches'].append([name,title,pos,ovr,new_ovr,m25['ovr'],fc25_key])
+                    short_matched=True
+            if not short_matched:
                 # Neither short source matched: distinguish ambiguous (several
                 # candidates) from no candidate.
                 cand=[]
@@ -813,6 +975,7 @@ def main():
         FROM versions v JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
         WHERE v.season='2026/27' AND v.method='FD-v0.2' AND v.overall>=75""")]
     report['pending_by_club']=[[t,n] for t,n in pending_by_club.most_common(30)]
+    report['fc25_by_league']=[[t,n] for t,n in fc25_by_league.most_common()]
     report['efootball_by_club']=[[t,n] for t,n in efoot_by_club.most_common()]
     report['pesdb_by_club']=[[t,n] for t,n in pesdb_by_club.most_common()]
     # FC-vs-eFootball divergences (audit only, never overwritten): versions
@@ -863,6 +1026,9 @@ def main():
         'efootball_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='eFootball'").fetchone()[0],
         'fc26_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='FC26'").fetchone()[0],
         'pesdb_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='pesdb'").fetchone()[0],
+        'fc25_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='FC25'").fetchone()[0],
+        'fc25_matched_this_run':report['fc25_matched'],
+        'fc25_changed_this_run':report['fc25_changed'],
         'efootball_matched_this_run':report['efootball_matched'],
         'efootball_changed_this_run':report['efootball_changed'],
         'pesdb_matched_this_run':report['pesdb_matched'],
@@ -881,9 +1047,13 @@ def main():
     if deltas_pb:
         import statistics
         report['ovr_delta_pesdb_minus_fd']={'mean':round(statistics.mean(deltas_pb),2),'median':statistics.median(deltas_pb),'min':min(deltas_pb),'max':max(deltas_pb)}
+    deltas_25=[r[0]-r[1] for r in db.execute("SELECT fc_overall,old_overall FROM version_calibration WHERE source='FC25'")]
+    if deltas_25:
+        import statistics
+        report['ovr_delta_fc25_minus_fd']={'mean':round(statistics.mean(deltas_25),2),'median':statistics.median(deltas_25),'min':min(deltas_25),'max':max(deltas_25)}
     db.commit(); db.close()
     (ROOT/'calibration_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-    print(json.dumps({k:v for k,v in report.items() if k not in ('pending_ovr_75plus','ambiguous_names','club_aliases_applied','pending_by_club','efootball_matches','efootball_single_token_matches','efootball_divergences','efootball_by_club','pesdb_matches','pesdb_single_token_matches','pesdb_divergences','pesdb_by_club')},ensure_ascii=False,indent=2))
+    print(json.dumps({k:v for k,v in report.items() if k not in ('pending_ovr_75plus','ambiguous_names','club_aliases_applied','pending_by_club','efootball_matches','efootball_single_token_matches','efootball_divergences','efootball_by_club','pesdb_matches','pesdb_single_token_matches','pesdb_divergences','pesdb_by_club','fc25_matches','fc25_by_league')},ensure_ascii=False,indent=2))
     print('pending_ovr_75plus:',len(report['pending_ovr_75plus']),'ambiguous:',len(report['ambiguous_names']))
     print('pending_by_club top10:', report['pending_by_club'][:10])
     print('efootball_by_club:', report['efootball_by_club'])
@@ -892,5 +1062,7 @@ def main():
     print('pesdb_by_club:', report['pesdb_by_club'])
     print('pesdb_single_token_matches:', report['pesdb_single_token_matches'])
     print('pesdb_divergences:', report['pesdb_divergences'])
+    print('fc25_by_league:', report['fc25_by_league'])
+    print('fc25_matches sample:', report['fc25_matches'][:10])
     print('corinthians:', corinthians)
 if __name__=='__main__': main()

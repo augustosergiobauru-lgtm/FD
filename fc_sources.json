@@ -40,5 +40,16 @@
     "excluded": "Fake-name rows from the old 'Brazilian League' snapshots (Palmeiras, Cruzeiro) are never mapped to real players by inference — only real-name rows are used. Single-snapshot unverified values left pending: Gamba Okunuki LMF 75, Kishimoto RB 75; Avispa Nagaishi GK 76, Murakami GK 76, Iwasaki LMF 75/76, Wellington CF 75; Kashiwa Sugioka LB 78, Tezuka CMF 75; Machida Nakayama CB 75; V-Varen Pituca CMF 73. Botafogo and Coritiba (pesdb) surfaced no usable Standard OVRs in search snippets. Remo's pesdb squad is fictional (fake names, OVR 55-57 filler) — same as efootballdb.",
     "sha256": null
   },
+  "fc25": {
+    "dataset": "EA FC 25 player ratings from SoFIFA (Hugging Face jmacd867/SoFifa-Dataset-2024, combined snapshot 2024-11-12)",
+    "url": "https://huggingface.co/datasets/jmacd867/SoFifa-Dataset-2024/resolve/main/all_fifa_players.csv",
+    "file": "raw/fc25_sofifa.csv",
+    "sha256": "89a5bca3a613386aedc4a0bc552d8774372d686ba89cedf655366b8ad5061df8",
+    "rows": 18579,
+    "rows_used": 18299,
+    "collected": "2026-12-08",
+    "used_for": "OVR calibration only, for versions FC26/eFootball/pesdb could not match. No team column (league is the context) and no nationality column; match needs UNIQUE name+league+position+age-window. OVR target = FC25 OVR + 1 (Nov-2024 to FC26 drift: validated n=3497, FC26-FC25 mean +1.11, median +1, MAE 1.78), clamped to [48, 94].",
+    "excluded": "The 'Série A (Brazil)' subset (280 rows) is FABRICATED and never loaded: only 5 distinct ages (24/28/32/36/40), no real player (no Endrick, Gerson, Arrascaeta, Hulk, Paulinho). All other leagues spot-checked (real stars, realistic age spread 16-42). FC 25 Kaggle (aniss7/fifa-player-data-from-sofifa-2025-06-03) needs login and was not used."
+  },
   "note": "FC 26/FC 27 never replace the FD base (OpenFootball/Reep). They only calibrate OVR and add PlayStyles where a safe unique name+club+position match exists. Raw files are git-ignored (raw/); this manifest pins URL + sha256 for reproducibility."
 }

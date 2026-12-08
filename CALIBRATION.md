@@ -560,6 +560,75 @@ R1–R5 + o matcher estendido) para a próxima rodada aplicar
 mecanicamente. O Vissel Kobe id=158 (duplicata legada do efootballdb,
 OVRs ~5 acima da página fresca id=16542) nunca foi usado.
 
+## Calibração 6 — FC25 SoFIFA + correção de hífen (2026-12-08)
+
+**Resultado: 955 versões novas com evidência nesta rodada (738 via FC25,
+689 com OVR alterado; 217 via FC26, destravadas pela correção de hífen
+abaixo).** Totais acumulados (temporada 2026/27, 22.499 versões):
+9.654 FC26 + 307 eFootball + 295 pesdb + 738 FC25 = **10.994 (48,9%)**.
+Ainda FD-v0.2: 12.162; sem correspondência: 11.506. Pendentes com OVR
+≥ 75: 683 → **594**. PlayStyles aprovados: 16.796 → **17.086** (+290).
+Nenhum valor FC/eFootball/pesdb foi sobrescrito; nenhuma carta especial,
+facecard, README, formação ou pack foi tocado. Testes: 70 (61 + 9 novos
+em `test_calibrate_fc25.py`); auditoria com integridade ok e 0 erros de
+chave estrangeira em base/history/ratings/performance.
+
+**Fonte nova: FC25 SoFIFA.** Hugging Face `jmacd867/SoFifa-Dataset-2024`,
+`all_fifa_players.csv`, snapshot combinado de 2024-11-12, 18.579 jogadores,
+51 ligas (ver `fc_sources.json`, sha256 pinado). O arquivo **não tem
+coluna de time** (`Joined Team` guarda a data de entrada) nem de
+nacionalidade — por isso a liga substitui o clube como contexto: o
+casamento exige (nome, liga, posição ampla/compatível) **único** e janela
+de idade concordando com o ano de nascimento FD (idade em 12/11/2024 ⇒
+ano ∈ {2024−idade−1, 2024−idade}). Tiers: nome exato; tokens do nome FD
+subsequência do nome fonte; mesmo conjunto de tokens em qualquer ordem
+(nomes coreanos invertem família/nome: FD `Byeon Jun-soo` × FC25
+`Jun Soo Byeon`); nome FD de um token = primeiro/último token da fonte.
+**Escala:** OVR FC25 está na escala EA, mas o retrato é 2 temporadas mais
+velho. Validado em 3.497 sobreposições verificadas por identidade com o
+FC26: FC26−FC25 média +1,11, mediana +1, MAE 1,78, 74,5% dentro de 2
+(ajuste OLS FC26 = 10,52 + 0,864×FC25, MAE 1,70 — ganho marginal, então
+usa-se o deslocamento simples **+1**, teto 94). Diferença FC25−FD nesta
+rodada: média −3,7, mediana −3,5, mín −23, máx +16 (o FD simulado
+superestima as ligas menores; ex.: Jorn Berkhout 73→61, Boyd Reith
+73→66). Por liga (casados): Chile 72, Segunda 53, La Liga 50, Colômbia
+50, Noruega 46, Argentina 41, Suécia 34, MLS 30, Bolívia 30, Romênia 24,
+Uruguai 23, Primeira Liga 22, Paraguai 22, Saudita 21, Peru 20, Bélgica
+18, Austrália 18, Itália B 16, Coreia 16, Championship 16, Polônia 15,
+Holanda 14, Turquia 14, França 2ª 13, Inglaterra 12, França 10, Itália
+10, Tchéquia 7, Alemanha 2ª 7, Alemanha 4, Venezuela 4, Finlândia 2,
+Ucrânia 1, Azerbaijão 1, Chipre 1, Hungria 1.
+
+**Série A (Brasil) do FC25: FABRICADA — nunca usada.** O subconjunto tem
+280 linhas, só 5 idades distintas (24/28/32/36/40) e nenhum jogador real
+(sem Endrick, Gerson, Arrascaeta, Hulk, Paulinho, Veiga; nomes como
+`Ronaldo Jailson Cabrais Petri`). As demais ligas foram verificadas por
+amostragem (astros reais + idades 16–42). O FC25 do Kaggle
+(aniss7/fifa-player-data-from-sofifa-2025-06-03) continua exigindo login
+e não foi usado. **FM 24/26: sem dataset público acessível** — só listas
+top-50 na imprensa, updates pagos e leitores de save (exigem o jogo, que
+o Augusto não tem); registrado e pulado.
+
+**Correção de hífen em `norm_name()`.** `Jun-soo` colapsava para `junsoo`
+e nunca casava com `jun soo`; agora o hífen vira espaço nos dois lados.
+Isso destravou 217 calibrações FC26 nesta rodada (ex.: Byeon Jun-soo e
+Hong Yun-sang via fallback com DOB verificado). Nenhum teste anterior
+fixava esse comportamento.
+
+**Ainda pendente: 11.506 versões.** Maiores blocos: Liga MX 394 (o FC25
+não tem Liga MX; falta coletar pesdb/efootballdb por clube), Rússia
+(Zenit, Spartak, CSKA, Dinamo, Rostov, Lokomotiv, Akron, Krylia,
+Baltika, Orenburg, Dynamo Makhachkala — ~300; fora do FC25 e do
+eFootball atual), J-League restante 287, Brasileirão restante ~300
+(Remo 45 fictício no eFootball; Palmeiras/Cruzeiro/Bragantino/Botafogo/
+Internacional/Coritiba parciais), Malásia (Johor 58), Tailândia (Port 29,
+Ratchaburi 28, Buriram 27), África do Sul (Mamelodi 36, Orlando Pirates
+26), Egito (Al Ahly 33), Chile (O'Higgins 28, Huachipato 26),
+Finlândia (KuPS 28), Eslováquia (Slovan 26), Sérvia (Red Star 26),
+Vietnã (Hanoi 27, Viettel 26), Coreia restante e Segunda/Primeira
+Liga restantes (jogadores que entraram depois de nov/2024 ou de
+clubes B).
+
 ## Como reproduzir
 
 ```sh

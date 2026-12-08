@@ -2,32 +2,25 @@
   "fc26_rows": 16228,
   "fc27_rows": 9962,
   "versions_total": 22499,
-  "ovr_matched": 563,
-  "ovr_changed": 0,
-  "ovr_unchanged": 563,
+  "ovr_matched": 780,
+  "ovr_changed": 214,
+  "ovr_unchanged": 566,
   "ovr_ambiguous": 0,
-  "ovr_unmatched": 12461,
-  "styles_from_fc27": 1318,
-  "styles_from_fc26_fallback": 209,
-  "styles_inserted": 0,
+  "ovr_unmatched": 11506,
+  "styles_from_fc27": 1352,
+  "styles_from_fc26_fallback": 395,
+  "styles_inserted": 290,
   "styles_skipped_unmapped": {
-    "Slide Tackle": 77,
-    "Pinged Pass": 139,
-    "Footwork": 106,
-    "Far Throw": 84,
-    "Long Throw": 50,
-    "Enforcer": 39
+    "Slide Tackle": 88,
+    "Pinged Pass": 149,
+    "Footwork": 110,
+    "Far Throw": 86,
+    "Long Throw": 55,
+    "Enforcer": 43
   },
-  "styles_skipped_position": 146,
-  "styles_versions": 1339,
+  "styles_skipped_position": 152,
+  "styles_versions": 1476,
   "pending_ovr_75plus": [
-    [
-      "Q100529585",
-      "Sergio Carreira",
-      "Celta de Vigo",
-      "DF",
-      75
-    ],
     [
       "Q100894027",
       "Leopold Querfeld",
@@ -40,13 +33,6 @@
       "Ange-Yoan Bonny",
       "Inter Milan",
       "FW",
-      75
-    ],
-    [
-      "Q101156112",
-      "Ramon Terrats",
-      "Getafe CF",
-      "MF",
       75
     ],
     [
@@ -68,13 +54,6 @@
       "Yasin Ayari",
       "Brighton & Hove Albion F.C.",
       "MF",
-      75
-    ],
-    [
-      "Q104215027",
-      "Elye Wahi",
-      "OGC Nice",
-      "FW",
       75
     ],
     [
@@ -130,13 +109,6 @@
       "Q105477902",
       "Josh Wilson-Esbrand",
       "Manchester City F.C.",
-      "DF",
-      75
-    ],
-    [
-      "Q105681392",
-      "Alejandro Balde",
-      "FC Barcelona",
       "DF",
       75
     ],
@@ -204,37 +176,9 @@
       75
     ],
     [
-      "Q106930407",
-      "Beñat Turrientes",
-      "Real Sociedad",
-      "MF",
-      75
-    ],
-    [
-      "Q107035459",
-      "Jon Ander Olasagasti",
-      "Levante UD",
-      "MF",
-      75
-    ],
-    [
       "Q107542811",
       "Valentín Barco",
       "Chelsea F.C.",
-      "MF",
-      75
-    ],
-    [
-      "Q107585778",
-      "José Manuel Copete",
-      "Valencia CF",
-      "DF",
-      75
-    ],
-    [
-      "Q108108918",
-      "Alberto Moleiro",
-      "Villarreal CF",
       "MF",
       75
     ],
@@ -257,13 +201,6 @@
       "Mamadou Sarr",
       "Real Sociedad",
       "DF",
-      75
-    ],
-    [
-      "Q108187044",
-      "Justin Bengui",
-      "Olympique Lyonnais",
-      "GK",
       75
     ],
     [
@@ -484,13 +421,6 @@
       75
     ],
     [
-      "Q112182604",
-      "Arthur",
-      "SV Werder Bremen",
-      "DF",
-      75
-    ],
-    [
       "Q112194550",
       "Zoumana Diallo",
       "OGC Nice",
@@ -501,13 +431,6 @@
       "Q112206567",
       "Christian Mawissa",
       "AS Monaco FC",
-      "DF",
-      75
-    ],
-    [
-      "Q112265111",
-      "Adrià Altimira",
-      "Deportivo de La Coruña",
       "DF",
       75
     ],
@@ -568,20 +491,6 @@
       75
     ],
     [
-      "Q113400106",
-      "Jon Aramburu",
-      "Real Sociedad",
-      "DF",
-      75
-    ],
-    [
-      "Q113427641",
-      "Alexsandro Ribeiro",
-      "Lille OSC",
-      "DF",
-      75
-    ],
-    [
       "Q113464781",
       "Wilson Odobert",
       "Tottenham Hotspur F.C.",
@@ -617,13 +526,6 @@
       75
     ],
     [
-      "Q113688253",
-      "Álvaro Djaló",
-      "Athletic Bilbao",
-      "FW",
-      75
-    ],
-    [
       "Q113894431",
       "Kike Salas",
       "Sevilla FC",
@@ -635,13 +537,6 @@
       "Carlos Dotor",
       "Málaga CF",
       "MF",
-      75
-    ],
-    [
-      "Q114136986",
-      "Jorge Herrando",
-      "CA Osasuna",
-      "DF",
       75
     ],
     [
@@ -701,13 +596,6 @@
       75
     ],
     [
-      "Q115925662",
-      "Rémy Labeau",
-      "AJ Auxerre",
-      "FW",
-      75
-    ],
-    [
       "Q115937785",
       "Kaiki Bruno",
       "Como 1907",
@@ -746,13 +634,6 @@
       "Q116213056",
       "Roy Revivo",
       "Elche CF",
-      "DF",
-      75
-    ],
-    [
-      "Q116481497",
-      "Pelayo Fernández",
-      "Rayo Vallecano",
       "DF",
       75
     ],
@@ -820,20 +701,6 @@
       75
     ],
     [
-      "Q117277515",
-      "Kim Ji-soo",
-      "Brentford F.C.",
-      "DF",
-      75
-    ],
-    [
-      "Q117312887",
-      "Fermín López",
-      "FC Barcelona",
-      "MF",
-      75
-    ],
-    [
       "Q117661592",
       "César Palacios",
       "Fulham F.C.",
@@ -862,13 +729,6 @@
       75
     ],
     [
-      "Q118442011",
-      "Ismail Bouneb",
-      "Le Havre AC",
-      "MF",
-      75
-    ],
-    [
       "Q118571544",
       "Justin Oboavwoduo",
       "Juventus FC",
@@ -880,20 +740,6 @@
       "David Mella",
       "Deportivo de La Coruña",
       "FW",
-      75
-    ],
-    [
-      "Q118724922",
-      "Jayden Danns",
-      "Liverpool F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q118767830",
-      "James McConnell",
-      "Liverpool F.C.",
-      "MF",
       75
     ],
     [
@@ -942,13 +788,6 @@
       "Q119454675",
       "Manuel Ángel",
       "Fulham F.C.",
-      "MF",
-      75
-    ],
-    [
-      "Q120491938",
-      "Luis Hasa",
-      "Frosinone Calcio",
       "MF",
       75
     ],
@@ -1093,13 +932,6 @@
       75
     ],
     [
-      "Q123698330",
-      "Mikel Jauregizar",
-      "Athletic Bilbao",
-      "MF",
-      75
-    ],
-    [
       "Q123709305",
       "Oso",
       "Racing Club de Strasbourg Alsace",
@@ -1131,13 +963,6 @@
       "Q124219755",
       "Sidiki Cherif",
       "Coventry City F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q124256126",
-      "Isaac Romero",
-      "Sevilla FC",
       "FW",
       75
     ],
@@ -1200,13 +1025,6 @@
     [
       "Q124737310",
       "Teun Gijselhart",
-      "Deportivo de La Coruña",
-      "MF",
-      75
-    ],
-    [
-      "Q124788846",
-      "Jonathan Asp Jensen",
       "Deportivo de La Coruña",
       "MF",
       75
@@ -1373,13 +1191,6 @@
       75
     ],
     [
-      "Q129167404",
-      "Ali Dembélé",
-      "US Lecce",
-      "DF",
-      75
-    ],
-    [
       "Q129259885",
       "Michel Junior Diaz",
       "Troyes AC",
@@ -1513,13 +1324,6 @@
       75
     ],
     [
-      "Q13057",
-      "Mathieu Gorgelin",
-      "RC Lens",
-      "GK",
-      75
-    ],
-    [
       "Q131295855",
       "Mikel Rodríguez",
       "Deportivo Alavés",
@@ -1534,13 +1338,6 @@
       75
     ],
     [
-      "Q131319730",
-      "Ángel Fortuño",
-      "RCD Espanyol",
-      "GK",
-      75
-    ],
-    [
       "Q131395989",
       "Aitor Mañas",
       "Deportivo Alavés",
@@ -1552,13 +1349,6 @@
       "Faik Sakar",
       "FC Augsburg",
       "FW",
-      75
-    ],
-    [
-      "Q131518757",
-      "Joshua King",
-      "Fulham F.C.",
-      "MF",
       75
     ],
     [
@@ -2105,13 +1895,6 @@
       "Jamaldeen Jimoh-Aloba",
       "Aston Villa F.C.",
       "MF",
-      75
-    ],
-    [
-      "Q13634114",
-      "José Giménez",
-      "Deportivo de La Coruña",
-      "DF",
       75
     ],
     [
@@ -2976,13 +2759,6 @@
       75
     ],
     [
-      "Q150268",
-      "David de Gea",
-      "ACF Fiorentina",
-      "GK",
-      75
-    ],
-    [
       "Q15043990",
       "Przemysław Frankowski",
       "Stade Rennais F.C.",
@@ -3000,20 +2776,6 @@
       "Q15221199",
       "Adama Traoré",
       "Deportivo de La Coruña",
-      "FW",
-      75
-    ],
-    [
-      "Q15396247",
-      "José Luis Gayà",
-      "Valencia CF",
-      "DF",
-      75
-    ],
-    [
-      "Q15427728",
-      "Ayoze Pérez",
-      "Villarreal CF",
       "FW",
       75
     ],
@@ -3046,31 +2808,10 @@
       75
     ],
     [
-      "Q15964494",
-      "Roberto Gagliardini",
-      "Cagliari Calcio",
-      "MF",
-      75
-    ],
-    [
       "Q16069260",
       "Sheraldo Becker",
       "FSV Mainz 05",
       "FW",
-      75
-    ],
-    [
-      "Q16174734",
-      "Lee Kang-in",
-      "Atlético Madrid",
-      "MF",
-      75
-    ],
-    [
-      "Q16234741",
-      "Lee Jae-sung",
-      "FSV Mainz 05",
-      "MF",
       75
     ],
     [
@@ -3092,13 +2833,6 @@
       "Gonçalo Guedes",
       "Real Sociedad",
       "FW",
-      75
-    ],
-    [
-      "Q16830322",
-      "Alexander Schwolow",
-      "FSV Mainz 05",
-      "GK",
       75
     ],
     [
@@ -3137,13 +2871,6 @@
       75
     ],
     [
-      "Q18426157",
-      "Kingsley Ehizibue",
-      "Genoa CFC",
-      "DF",
-      75
-    ],
-    [
       "Q18551518",
       "Hwang Hee-chan",
       "FC Schalke 04",
@@ -3162,13 +2889,6 @@
       "Mërgim Vojvoda",
       "Udinese Calcio",
       "DF",
-      75
-    ],
-    [
-      "Q18637930",
-      "Fabián",
-      "Paris Saint-Germain F.C.",
-      "MF",
       75
     ],
     [
@@ -3214,13 +2934,6 @@
       75
     ],
     [
-      "Q19948076",
-      "Álvaro Odriozola",
-      "Real Sociedad",
-      "DF",
-      75
-    ],
-    [
       "Q19968645",
       "Josip Juranović",
       "1. FC Union Berlin",
@@ -3246,27 +2959,6 @@
       "Grischa Prömel",
       "VfB Stuttgart",
       "MF",
-      75
-    ],
-    [
-      "Q20492429",
-      "Yeray Álvarez",
-      "Athletic Bilbao",
-      "DF",
-      75
-    ],
-    [
-      "Q20492762",
-      "Asier Villalibre",
-      "Racing de Santander",
-      "FW",
-      75
-    ],
-    [
-      "Q20683269",
-      "Antonio Sivera",
-      "Deportivo Alavés",
-      "GK",
       75
     ],
     [
@@ -3312,44 +3004,9 @@
       75
     ],
     [
-      "Q21195147",
-      "Mikel Oyarzabal",
-      "Real Sociedad",
-      "FW",
-      75
-    ],
-    [
-      "Q21286402",
-      "Takehiro Tomiyasu",
-      "Crystal Palace F.C.",
-      "DF",
-      75
-    ],
-    [
-      "Q21546191",
-      "Carles Aleñá",
-      "Deportivo Alavés",
-      "MF",
-      75
-    ],
-    [
-      "Q21621180",
-      "Issa Diop",
-      "Ipswich Town F.C.",
-      "DF",
-      75
-    ],
-    [
       "Q22001795",
       "Arnaut Danjuma",
       "Valencia CF",
-      "FW",
-      75
-    ],
-    [
-      "Q22004701",
-      "Gorka Guruzeta",
-      "Athletic Bilbao",
       "FW",
       75
     ],
@@ -3403,31 +3060,10 @@
       75
     ],
     [
-      "Q23762797",
-      "Gaëtan Perrin",
-      "Lille OSC",
-      "MF",
-      75
-    ],
-    [
       "Q23799421",
       "Florian Sotoca",
       "RC Lens",
       "FW",
-      75
-    ],
-    [
-      "Q23907908",
-      "Igor Zubeldia",
-      "Real Sociedad",
-      "DF",
-      75
-    ],
-    [
-      "Q24258613",
-      "Carlos Benavídez",
-      "Deportivo Alavés",
-      "MF",
       75
     ],
     [
@@ -3613,13 +3249,6 @@
       75
     ],
     [
-      "Q28699707",
-      "Kim Min-jae",
-      "FC Bayern Munich",
-      "DF",
-      75
-    ],
-    [
       "Q2876432",
       "Aïssa Mandi",
       "Levante UD",
@@ -3631,20 +3260,6 @@
       "Jon Guridi",
       "Sevilla FC",
       "MF",
-      75
-    ],
-    [
-      "Q28973866",
-      "Vinícius Júnior",
-      "Real Madrid CF",
-      "FW",
-      75
-    ],
-    [
-      "Q29001672",
-      "Matteo Grandi",
-      "Venezia F.C.",
-      "GK",
       75
     ],
     [
@@ -3683,13 +3298,6 @@
       75
     ],
     [
-      "Q327842",
-      "Manuel Gulde",
-      "SC Freiburg",
-      "DF",
-      75
-    ],
-    [
       "Q3303586",
       "Mbwana Samatta",
       "Le Havre AC",
@@ -3701,20 +3309,6 @@
       "Niklas Stark",
       "SV Werder Bremen",
       "DF",
-      75
-    ],
-    [
-      "Q3467456",
-      "Djené",
-      "Getafe CF",
-      "DF",
-      75
-    ],
-    [
-      "Q348813",
-      "Fraser Forster",
-      "AFC Bournemouth",
-      "GK",
       75
     ],
     [
@@ -3732,20 +3326,6 @@
       75
     ],
     [
-      "Q36346274",
-      "Jeong Woo-yeong",
-      "1. FC Union Berlin",
-      "MF",
-      75
-    ],
-    [
-      "Q36696872",
-      "Josh Dasilva",
-      "Brentford F.C.",
-      "MF",
-      75
-    ],
-    [
       "Q38053896",
       "Rubén Vargas",
       "Sevilla FC",
@@ -3753,23 +3333,9 @@
       75
     ],
     [
-      "Q38681499",
-      "Fernando Calero",
-      "Málaga CF",
-      "DF",
-      75
-    ],
-    [
       "Q38681528",
       "Miguel Loureiro",
       "Deportivo de La Coruña",
-      "DF",
-      75
-    ],
-    [
-      "Q38693097",
-      "Gleison Bremer",
-      "Juventus FC",
       "DF",
       75
     ],
@@ -3791,27 +3357,6 @@
       "Q39161128",
       "Johan Vásquez",
       "Genoa CFC",
-      "DF",
-      75
-    ],
-    [
-      "Q39189395",
-      "Juan Berrocal",
-      "Málaga CF",
-      "DF",
-      75
-    ],
-    [
-      "Q40958022",
-      "Andoni Gorosabel",
-      "RCD Espanyol",
-      "DF",
-      75
-    ],
-    [
-      "Q4125587",
-      "Victor Lindelöf",
-      "Aston Villa F.C.",
       "DF",
       75
     ],
@@ -3984,20 +3529,6 @@
       75
     ],
     [
-      "Q5550103",
-      "Gerard",
-      "Villarreal CF",
-      "FW",
-      75
-    ],
-    [
-      "Q55640535",
-      "Alejandro Catena",
-      "CA Osasuna",
-      "DF",
-      75
-    ],
-    [
       "Q55820199",
       "Faris Moumbagna",
       "Olympique de Marseille",
@@ -4110,13 +3641,6 @@
       75
     ],
     [
-      "Q58494476",
-      "Mykhailo Mudryk",
-      "Tottenham Hotspur F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q58494963",
       "Lucien Agoumé",
       "Sevilla FC",
@@ -4135,13 +3659,6 @@
       "Lucas Vázquez",
       "Bayer 04 Leverkusen",
       "DF",
-      75
-    ],
-    [
-      "Q59914804",
-      "Ndary Adopo",
-      "Cagliari Calcio",
-      "MF",
       75
     ],
     [
@@ -4243,13 +3760,6 @@
       75
     ],
     [
-      "Q63368196",
-      "Daniel Vivian",
-      "Athletic Bilbao",
-      "DF",
-      75
-    ],
-    [
       "Q63384393",
       "Josep Martínez",
       "Inter Milan",
@@ -4292,13 +3802,6 @@
       75
     ],
     [
-      "Q64029237",
-      "Kouadio Koné",
-      "AS Roma",
-      "MF",
-      75
-    ],
-    [
       "Q64031854",
       "Yukhym Konoplya",
       "Borussia Mönchengladbach",
@@ -4317,13 +3820,6 @@
       "Enrico Delprato",
       "Parma FC",
       "DF",
-      75
-    ],
-    [
-      "Q65159565",
-      "Jorge de Frutos",
-      "Rayo Vallecano",
-      "FW",
       75
     ],
     [
@@ -4439,27 +3935,6 @@
       75
     ],
     [
-      "Q66466886",
-      "Oihan Sancet",
-      "Athletic Bilbao",
-      "MF",
-      75
-    ],
-    [
-      "Q66528894",
-      "Jon Moncayola",
-      "CA Osasuna",
-      "MF",
-      75
-    ],
-    [
-      "Q66528969",
-      "Ramón",
-      "Málaga CF",
-      "MF",
-      75
-    ],
-    [
       "Q66606360",
       "Riki Rodríguez",
       "Deportivo de La Coruña",
@@ -4488,13 +3963,6 @@
       75
     ],
     [
-      "Q67085348",
-      "Rodrigo Riquelme",
-      "Real Betis",
-      "FW",
-      75
-    ],
-    [
       "Q67402231",
       "Simone Panada",
       "Venezia F.C.",
@@ -4511,13 +3979,6 @@
     [
       "Q699094",
       "Michael Gregoritsch",
-      "SC Freiburg",
-      "FW",
-      75
-    ],
-    [
-      "Q699094",
-      "Michael Gregoritsch",
       "FC Augsburg",
       "FW",
       75
@@ -4527,13 +3988,6 @@
       "Derrick Köhn",
       "1. FC Union Berlin",
       "DF",
-      75
-    ],
-    [
-      "Q72603655",
-      "Amad",
-      "Manchester United F.C.",
-      "FW",
       75
     ],
     [
@@ -4565,24 +4019,10 @@
       75
     ],
     [
-      "Q7822898",
-      "Antonio Martínez",
-      "Deportivo Alavés",
-      "FW",
-      75
-    ],
-    [
       "Q78515852",
       "Manu Sánchez",
       "Levante UD",
       "DF",
-      75
-    ],
-    [
-      "Q80968148",
-      "Germán Valera",
-      "Elche CF",
-      "MF",
       75
     ],
     [
@@ -4611,13 +4051,6 @@
       "Costinha",
       "Brighton & Hove Albion F.C.",
       "DF",
-      75
-    ],
-    [
-      "Q85872272",
-      "Julio Enciso",
-      "Ipswich Town F.C.",
-      "FW",
       75
     ],
     [
@@ -4670,13 +4103,6 @@
       75
     ],
     [
-      "Q96757612",
-      "Jon Pacheco",
-      "Real Sociedad",
-      "DF",
-      75
-    ],
-    [
       "Q97097982",
       "Rodrigo Muniz",
       "Fulham F.C.",
@@ -4695,13 +4121,6 @@
       "Usman Simbakoli",
       "Angers SCO",
       "FW",
-      75
-    ],
-    [
-      "Q97348626",
-      "Teddy Boulhendi",
-      "OGC Nice",
-      "GK",
       75
     ],
     [
@@ -4733,13 +4152,6 @@
       75
     ],
     [
-      "Q98546080",
-      "Ameen Al-Dakhil",
-      "VfB Stuttgart",
-      "DF",
-      75
-    ],
-    [
       "Q98609820",
       "Ilan Kebbal",
       "Paris FC",
@@ -4754,38 +4166,10 @@
       75
     ],
     [
-      "Q98815421",
-      "Daniel Cárdenas",
-      "Rayo Vallecano",
-      "GK",
-      75
-    ],
-    [
       "Q99304097",
       "David Larrubia",
       "Málaga CF",
       "MF",
-      75
-    ],
-    [
-      "Q99432331",
-      "Alexandru Borbei",
-      "US Lecce",
-      "GK",
-      75
-    ],
-    [
-      "Q99485542",
-      "Sávio",
-      "Tottenham Hotspur F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q99659218",
-      "Flavien Enzo Boyomo",
-      "CA Osasuna",
-      "DF",
       75
     ],
     [
@@ -4794,30 +4178,14 @@
       "US Lecce",
       "FW",
       75
-    ],
-    [
-      "Q99675666",
-      "Jofre Carreras",
-      "RCD Espanyol",
-      "FW",
-      75
     ]
   ],
   "ambiguous_names": [],
   "efootball_rows": 469,
-  "efootball_matched": 78,
-  "efootball_changed": 55,
+  "efootball_matched": 23,
+  "efootball_changed": 0,
   "efootball_unchanged": 23,
   "efootball_matches": [
-    [
-      "Breno Lopes",
-      "Coritiba Foot Ball Club",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (eFootball base)"
-    ],
     [
       "Giovanni Augusto",
       "Associação Chapecoense de Futebol",
@@ -4826,51 +4194,6 @@
       73,
       71,
       "name+club+position (eFootball base)"
-    ],
-    [
-      "Kento Tachibanada",
-      "Kawasaki Frontale",
-      "MF",
-      73,
-      62,
-      63,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Tomoki Hayakawa",
-      "Kashima Antlers",
-      "GK",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Tiago Cóser",
-      "Coritiba Foot Ball Club",
-      "DF",
-      73,
-      57,
-      59,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Gustavo Silva",
-      "Coritiba Foot Ball Club",
-      "MF",
-      73,
-      67,
-      67,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Max Alves",
-      "Associação Chapecoense de Futebol",
-      "MF",
-      73,
-      70,
-      69,
-      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
       "Gabriel Grando",
@@ -4882,15 +4205,6 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Danilo Boza",
-      "Urawa Red Diamonds",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
       "Adson",
       "CR Vasco da Gama",
       "FW",
@@ -4898,78 +4212,6 @@
       73,
       71,
       "name+club+position (eFootball base)"
-    ],
-    [
-      "Joaquín Lavega",
-      "Coritiba Foot Ball Club",
-      "FW",
-      73,
-      65,
-      65,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Reon Yamahara",
-      "Kawasaki Frontale",
-      "DF",
-      73,
-      67,
-      67,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Naomichi Ueda",
-      "Kashima Antlers",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Akito Suzuki",
-      "Sanfrecce Hiroshima",
-      "FW",
-      73,
-      65,
-      65,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Shuto Nakano",
-      "Sanfrecce Hiroshima",
-      "DF",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Sota Miura",
-      "Kawasaki Frontale",
-      "DF",
-      73,
-      66,
-      66,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Jamerson Bahia",
-      "Esporte Clube Vitória",
-      "DF",
-      73,
-      74,
-      72,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Andrés Gómez",
-      "CR Vasco da Gama",
-      "FW",
-      73,
-      77,
-      74,
-      "suffix+club+position (eFootball base; FD full name is trailing tokens)"
     ],
     [
       "Mycael",
@@ -4987,15 +4229,6 @@
       73,
       73,
       71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Lucas Ronier",
-      "Coritiba Foot Ball Club",
-      "FW",
-      73,
-      71,
-      70,
       "name+club+position (eFootball base)"
     ],
     [
@@ -5017,84 +4250,12 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Evertton Araújo",
-      "CR Flamengo",
-      "MF",
-      73,
-      74,
-      72,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Nicolas Bosshardt",
-      "São Paulo FC",
-      "DF",
-      73,
-      65,
-      65,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Rubens Ricoldi",
-      "Associação Chapecoense de Futebol",
-      "FW",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Yoshinori Mutō",
-      "Vissel Kobe",
-      "FW",
-      73,
-      70,
-      69,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Hayao Kawabe",
-      "Sanfrecce Hiroshima",
-      "MF",
-      73,
-      67,
-      67,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
       "Samuel Gustafson",
       "Urawa Red Diamonds",
       "MF",
       73,
       73,
       71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Keno",
-      "Coritiba Foot Ball Club",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Anderson Lopes",
-      "Vissel Kobe",
-      "FW",
-      73,
-      67,
-      67,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Tinga",
-      "Coritiba Foot Ball Club",
-      "DF",
-      73,
-      66,
-      66,
       "name+club+position (eFootball base)"
     ],
     [
@@ -5107,15 +4268,6 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Yūya Ōsako",
-      "Vissel Kobe",
-      "FW",
-      73,
-      65,
-      65,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
       "Yago Felipe",
       "Associação Chapecoense de Futebol",
       "MF",
@@ -5125,66 +4277,12 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Matheus Sávio",
-      "Urawa Red Diamonds",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Pedro Rocha",
-      "Coritiba Foot Ball Club",
-      "FW",
-      73,
-      69,
-      68,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Tatsuya Ito",
-      "Kawasaki Frontale",
-      "FW",
-      73,
-      66,
-      66,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Thiago Santos",
-      "Coritiba Foot Ball Club",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
       "Emmanuel Martínez",
       "Esporte Clube Vitória",
       "MF",
       73,
       73,
       71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Marlon Xavier",
-      "Grêmio FBPA",
-      "DF",
-      73,
-      75,
-      73,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Léo Ceará",
-      "Kashima Antlers",
-      "FW",
-      73,
-      77,
-      74,
       "name+club+position (eFootball base)"
     ],
     [
@@ -5197,30 +4295,12 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Josué",
-      "Coritiba Foot Ball Club",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
       "Alex Santana",
       "SC Corinthians Paulista",
       "MF",
       73,
       73,
       71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Taiyo Koga",
-      "Kashiwa Reysol",
-      "DF",
-      73,
-      74,
-      72,
       "name+club+position (eFootball base)"
     ],
     [
@@ -5242,33 +4322,6 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Svend Brodersen",
-      "Kawasaki Frontale",
-      "GK",
-      73,
-      63,
-      64,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Keisuke Ōsako",
-      "Sanfrecce Hiroshima",
-      "GK",
-      73,
-      66,
-      66,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Yasuto Wakizaka",
-      "Kawasaki Frontale",
-      "MF",
-      73,
-      71,
-      70,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
       "Bruno Pacheco",
       "Associação Chapecoense de Futebol",
       "DF",
@@ -5285,24 +4338,6 @@
       73,
       71,
       "name+club+position (eFootball base)"
-    ],
-    [
-      "Kevin Viveros",
-      "Club Athletico Paranaense",
-      "FW",
-      73,
-      77,
-      74,
-      "initial+club+position (eFootball base; source initial expanded)"
-    ],
-    [
-      "Daiju Sasaki",
-      "Vissel Kobe",
-      "MF",
-      73,
-      74,
-      72,
-      "last-name+club+position (eFootball base; FD full name)"
     ],
     [
       "Alisson",
@@ -5332,39 +4367,12 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Shūichi Gonda",
-      "Vissel Kobe",
-      "GK",
-      73,
-      63,
-      64,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Shusaku Nishikawa",
-      "Urawa Red Diamonds",
-      "GK",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
       "Daniel Fuzato",
       "CR Vasco da Gama",
       "GK",
       73,
       73,
       71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Maicon",
-      "Coritiba Foot Ball Club",
-      "DF",
-      73,
-      61,
-      62,
       "name+club+position (eFootball base)"
     ],
     [
@@ -5377,87 +4385,6 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Shunki Higashi",
-      "Sanfrecce Hiroshima",
-      "MF",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Felipe Jonatan",
-      "Coritiba Foot Ball Club",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Yan",
-      "Kashima Antlers",
-      "FW",
-      73,
-      75,
-      73,
-      "first-name+club+position (eFootball base; FD single-token name)"
-    ],
-    [
-      "Sebastián Gómez",
-      "Coritiba Foot Ball Club",
-      "MF",
-      73,
-      69,
-      68,
-      "initial+club+position (eFootball base; source initial expanded)"
-    ],
-    [
-      "Bruno Melo",
-      "Coritiba Foot Ball Club",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Naoto Arai",
-      "Sanfrecce Hiroshima",
-      "DF",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Marcinho",
-      "Kawasaki Frontale",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Élber",
-      "Kashima Antlers",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Matheus Bueno",
-      "Kashima Antlers",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
       "Pedro Raul",
       "SC Corinthians Paulista",
       "FW",
@@ -5465,261 +4392,9 @@
       73,
       71,
       "name+club+position (eFootball base)"
-    ],
-    [
-      "Takuro Kaneko",
-      "Urawa Red Diamonds",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Yuki Yamamoto",
-      "Kawasaki Frontale",
-      "MF",
-      73,
-      62,
-      63,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Derik Lacerda",
-      "Kawasaki Frontale",
-      "FW",
-      73,
-      63,
-      64,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Kim Tae-hyeon",
-      "Kashima Antlers",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Edu Ribeiro",
-      "Esporte Clube Vitória",
-      "DF",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
     ]
   ],
   "efootball_single_token_matches": [
-    [
-      "Kento Tachibanada",
-      "Kawasaki Frontale",
-      "MF",
-      73,
-      62,
-      63,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Tiago Cóser",
-      "Coritiba Foot Ball Club",
-      "DF",
-      73,
-      57,
-      59,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Gustavo Silva",
-      "Coritiba Foot Ball Club",
-      "MF",
-      73,
-      67,
-      67,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Max Alves",
-      "Associação Chapecoense de Futebol",
-      "MF",
-      73,
-      70,
-      69,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Joaquín Lavega",
-      "Coritiba Foot Ball Club",
-      "FW",
-      73,
-      65,
-      65,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Reon Yamahara",
-      "Kawasaki Frontale",
-      "DF",
-      73,
-      67,
-      67,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Akito Suzuki",
-      "Sanfrecce Hiroshima",
-      "FW",
-      73,
-      65,
-      65,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Shuto Nakano",
-      "Sanfrecce Hiroshima",
-      "DF",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Sota Miura",
-      "Kawasaki Frontale",
-      "DF",
-      73,
-      66,
-      66,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Jamerson Bahia",
-      "Esporte Clube Vitória",
-      "DF",
-      73,
-      74,
-      72,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Evertton Araújo",
-      "CR Flamengo",
-      "MF",
-      73,
-      74,
-      72,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Nicolas Bosshardt",
-      "São Paulo FC",
-      "DF",
-      73,
-      65,
-      65,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Rubens Ricoldi",
-      "Associação Chapecoense de Futebol",
-      "FW",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Yoshinori Mutō",
-      "Vissel Kobe",
-      "FW",
-      73,
-      70,
-      69,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Hayao Kawabe",
-      "Sanfrecce Hiroshima",
-      "MF",
-      73,
-      67,
-      67,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Anderson Lopes",
-      "Vissel Kobe",
-      "FW",
-      73,
-      67,
-      67,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Yūya Ōsako",
-      "Vissel Kobe",
-      "FW",
-      73,
-      65,
-      65,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Tatsuya Ito",
-      "Kawasaki Frontale",
-      "FW",
-      73,
-      66,
-      66,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Marlon Xavier",
-      "Grêmio FBPA",
-      "DF",
-      73,
-      75,
-      73,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Svend Brodersen",
-      "Kawasaki Frontale",
-      "GK",
-      73,
-      63,
-      64,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Keisuke Ōsako",
-      "Sanfrecce Hiroshima",
-      "GK",
-      73,
-      66,
-      66,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Yasuto Wakizaka",
-      "Kawasaki Frontale",
-      "MF",
-      73,
-      71,
-      70,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Daiju Sasaki",
-      "Vissel Kobe",
-      "MF",
-      73,
-      74,
-      72,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
     [
       "Juan Felipe Aguirre",
       "Club Athletico Paranaense",
@@ -5728,60 +4403,6 @@
       73,
       71,
       "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Shūichi Gonda",
-      "Vissel Kobe",
-      "GK",
-      73,
-      63,
-      64,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Shunki Higashi",
-      "Sanfrecce Hiroshima",
-      "MF",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Yan",
-      "Kashima Antlers",
-      "FW",
-      73,
-      75,
-      73,
-      "first-name+club+position (eFootball base; FD single-token name)"
-    ],
-    [
-      "Naoto Arai",
-      "Sanfrecce Hiroshima",
-      "DF",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Yuki Yamamoto",
-      "Kawasaki Frontale",
-      "MF",
-      73,
-      62,
-      63,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Edu Ribeiro",
-      "Esporte Clube Vitória",
-      "DF",
-      73,
-      69,
-      68,
-      "first-name+club+position (eFootball base; FD full name)"
     ]
   ],
   "efootball_divergences": [
@@ -5995,55 +4616,27 @@
   ],
   "efootball_by_club": [
     [
-      "Coritiba Foot Ball Club",
-      14
-    ],
-    [
-      "Kawasaki Frontale",
-      9
-    ],
-    [
-      "Kashima Antlers",
-      7
-    ],
-    [
       "Associação Chapecoense de Futebol",
-      6
-    ],
-    [
-      "Sanfrecce Hiroshima",
-      6
-    ],
-    [
-      "Urawa Red Diamonds",
-      5
-    ],
-    [
-      "CR Vasco da Gama",
-      5
-    ],
-    [
-      "Vissel Kobe",
-      5
-    ],
-    [
-      "Esporte Clube Vitória",
       4
     ],
     [
-      "Grêmio FBPA",
-      3
-    ],
-    [
-      "Club Athletico Paranaense",
-      3
+      "CR Vasco da Gama",
+      4
     ],
     [
       "SC Corinthians Paulista",
       3
     ],
     [
-      "Kashiwa Reysol",
+      "Grêmio FBPA",
+      2
+    ],
+    [
+      "Club Athletico Paranaense",
+      2
+    ],
+    [
+      "Esporte Clube Vitória",
       2
     ],
     [
@@ -6055,154 +4648,19 @@
       2
     ],
     [
-      "CR Flamengo",
+      "Urawa Red Diamonds",
       1
     ],
     [
-      "São Paulo FC",
+      "Kashiwa Reysol",
       1
     ]
   ],
   "pesdb_rows": 373,
-  "pesdb_matched": 295,
-  "pesdb_changed": 277,
+  "pesdb_matched": 18,
+  "pesdb_changed": 0,
   "pesdb_unchanged": 18,
   "pesdb_matches": [
-    [
-      "Ryotaro Tsunoda",
-      "Yokohama F. Marinos",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Masaya Shibayama",
-      "Cerezo Osaka",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Eduardo Santos",
-      "Red Bull Bragantino",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Thiago Andrade",
-      "Cerezo Osaka",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yota Sato",
-      "Nagoya Grampus",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shuto Tanabe",
-      "Tokyo Verdy",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hiroki Akino",
-      "Avispa Fukuoka",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Rikuto Hashimoto",
-      "Vissel Kobe",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takaya Kimura",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Tomoaki Ōkubo",
-      "Kashiwa Reysol",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Chihiro Kato",
-      "Mito HollyHock",
-      "MF",
-      73,
-      63,
-      64,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kayky",
-      "SC Internacional",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Naohiro Sugiyama",
-      "JEF United Chiba",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Maaya Sako",
-      "Tokyo Verdy",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Naoki Hayashi",
-      "Tokyo Verdy",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
     [
       "Andrés Hurtado",
       "Red Bull Bragantino",
@@ -6211,204 +4669,6 @@
       73,
       71,
       "suffix+club+position (pesdb base; FD full name is trailing tokens)"
-    ],
-    [
-      "Konosuke Nishikawa",
-      "Mito HollyHock",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Mateus Brunetti",
-      "Shimizu S-Pulse",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Haruki Arai",
-      "Kyoto Sanga FC",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hiroto Yamami",
-      "Tokyo Verdy",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Fabinho",
-      "Red Bull Bragantino",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Taichi Kikuchi",
-      "Nagoya Grampus",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Eiji Miyamoto",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuto Yamashita",
-      "Mito HollyHock",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kaina Tanimura",
-      "Yokohama F. Marinos",
-      "FW",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Welton Felipe",
-      "Gamba Osaka",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shuhei Matsubara",
-      "Mito HollyHock",
-      "GK",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Marcelo Ryan",
-      "FC Tokyo",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yudai Kimura",
-      "Nagoya Grampus",
-      "FW",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Taishi Semba",
-      "Mito HollyHock",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Haruka Motoyama",
-      "Fagiano Okayama",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Riku Yamane",
-      "Yokohama F. Marinos",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuta Ueda",
-      "JEF United Chiba",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Vitor Roque",
-      "SE Palmeiras",
-      "FW",
-      73,
-      79,
-      76,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hayate Tanaka",
-      "FC Tokyo",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Genta Miura",
-      "Gamba Osaka",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "George Onaiwu",
-      "Yokohama F. Marinos",
-      "FW",
-      73,
-      65,
-      65,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Gakuji Ōta",
-      "Kyoto Sanga FC",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
     ],
     [
       "Sei Muroya",
@@ -6420,192 +4680,12 @@
       "name+club+position (pesdb base)"
     ],
     [
-      "Kazuki Kozuka",
-      "Shimizu S-Pulse",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Alexander Scholz",
-      "FC Tokyo",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Motoki Nagakura",
-      "FC Tokyo",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kyohei Noborizato",
-      "Cerezo Osaka",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Masaya Matsumoto",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
       "Kento Hashimoto",
       "FC Tokyo",
       "MF",
       73,
       73,
       71,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kengo Nagai",
-      "Kashiwa Reysol",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ibuki Fujita",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryota Suzuki",
-      "JEF United Chiba",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kōta Tawaratsumida",
-      "FC Tokyo",
-      "FW",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Keisuke Tsukui",
-      "Kashima Antlers",
-      "DF",
-      73,
-      63,
-      64,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Reiju Tsuruno",
-      "Avispa Fukuoka",
-      "FW",
-      73,
-      63,
-      64,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Masato Shigemi",
-      "Avispa Fukuoka",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shinnosuke Fukuda",
-      "Kyoto Sanga FC",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Sen Takagi",
-      "Shimizu S-Pulse",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Justin Homma",
-      "Vissel Kobe",
-      "DF",
-      73,
-      59,
-      61,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Gaku Nawata",
-      "Gamba Osaka",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Gakuto Kawamura",
-      "Tokyo Verdy",
-      "MF",
-      73,
-      58,
-      60,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Kein Satō",
-      "FC Tokyo",
-      "FW",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryota Kuboniwa",
-      "JEF United Chiba",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryosuke Shirai",
-      "Tokyo Verdy",
-      "FW",
-      73,
-      59,
-      61,
       "name+club+position (pesdb base)"
     ],
     [
@@ -6618,408 +4698,12 @@
       "name+club+position (pesdb base)"
     ],
     [
-      "Wataru Goto",
-      "FC Tokyo",
-      "GK",
-      73,
-      61,
-      62,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shosei Usui",
-      "Avispa Fukuoka",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yui Inokoshi",
-      "Shimizu S-Pulse",
-      "GK",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shioki Takayama",
-      "Vissel Kobe",
-      "GK",
-      73,
-      59,
-      61,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Alix Vinicius",
-      "Red Bull Bragantino",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Koki Kumasaka",
-      "Kashiwa Reysol",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Joi Yamamoto",
-      "Tokyo Verdy",
-      "MF",
-      73,
-      59,
-      61,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Rin Mito",
-      "Gamba Osaka",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kiichi Yamazaki",
-      "Mito HollyHock",
-      "MF",
-      73,
-      59,
-      61,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Keisuke Nakamura",
-      "Tokyo Verdy",
-      "GK",
-      73,
-      62,
-      63,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kosei Suwama",
-      "Yokohama F. Marinos",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yu Hashimoto",
-      "Avispa Fukuoka",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "João Pedro",
-      "Kyoto Sanga FC",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Homare Tokuda",
-      "Kashima Antlers",
-      "FW",
-      73,
-      61,
-      62,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takuji Yonemoto",
-      "Kyoto Sanga FC",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yugo Okawa",
-      "Kashima Antlers",
-      "DF",
-      73,
-      61,
-      62,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Minato Yoshida",
-      "Kashima Antlers",
-      "FW",
-      73,
-      59,
-      61,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Yusei Yamanouchi",
-      "Kashiwa Reysol",
-      "DF",
-      73,
-      62,
-      63,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yosuke Uchida",
-      "Tokyo Verdy",
-      "DF",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Issei Kumatoriya",
-      "Tokyo Verdy",
-      "FW",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shungo Sugiura",
-      "Nagoya Grampus",
-      "FW",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yoon Sung-jun",
-      "Kyoto Sanga FC",
-      "MF",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ken Isibor",
-      "Cerezo Osaka",
-      "GK",
-      73,
-      59,
-      61,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kaito Yamada",
-      "Vissel Kobe",
-      "DF",
-      73,
-      59,
-      61,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Minato Kamiyama",
-      "Mito HollyHock",
-      "GK",
-      73,
-      62,
-      63,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hayata Yamamoto",
-      "Mito HollyHock",
-      "MF",
-      73,
-      65,
-      65,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Kenta Itakura",
-      "Mito HollyHock",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yudai Shimamoto",
-      "Shimizu S-Pulse",
-      "MF",
-      73,
-      62,
-      63,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ichika Maeda",
-      "Avispa Fukuoka",
-      "FW",
-      73,
-      63,
-      64,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Travis Takahashi",
-      "Cerezo Osaka",
-      "DF",
-      73,
-      63,
-      64,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Keisuke Tada",
-      "Mito HollyHock",
-      "FW",
-      73,
-      59,
-      61,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Tomotaro Sasaki",
-      "Shimizu S-Pulse",
-      "GK",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kanshiro Suemune",
-      "Fagiano Okayama",
-      "FW",
-      73,
-      59,
-      61,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryo Senda",
-      "Fagiano Okayama",
-      "DF",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Makoto Himeno",
-      "JEF United Chiba",
-      "MF",
-      73,
-      59,
-      61,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Sota Ofuji",
-      "Tokyo Verdy",
-      "FW",
-      73,
-      57,
-      59,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shun Matsuda",
-      "Fagiano Okayama",
-      "GK",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Alex Souza",
-      "Kyoto Sanga FC",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shota Yamashita",
-      "Mito HollyHock",
-      "MF",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takato Yamamoto",
-      "Gamba Osaka",
-      "FW",
-      73,
-      58,
-      60,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Keigo Suzuki",
-      "Shimizu S-Pulse",
-      "MF",
-      73,
-      57,
-      59,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Lucas Evangelista",
-      "SE Palmeiras",
-      "MF",
-      73,
-      79,
-      76,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Gabriel",
-      "Red Bull Bragantino",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
       "Shinji Kagawa",
       "Cerezo Osaka",
       "MF",
       73,
       73,
       71,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Matheus Pereira",
-      "Cruzeiro EC",
-      "MF",
-      73,
-      81,
-      77,
       "name+club+position (pesdb base)"
     ],
     [
@@ -7032,147 +4716,12 @@
       "name+club+position (pesdb base)"
     ],
     [
-      "Yosuke Ideguchi",
-      "Vissel Kobe",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kentaro Kakoi",
-      "Kyoto Sanga FC",
-      "GK",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuji Kajikawa",
-      "Kashima Antlers",
-      "GK",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yūsuke Kobayashi",
-      "JEF United Chiba",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takashi Sawada",
-      "V-Varen Nagasaki",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Hokuto Shimoda",
-      "FC Machida Zelvia",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Koya Yuruki",
-      "Kashiwa Reysol",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kazuya Miyahara",
-      "Tokyo Verdy",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shinnosuke Hatanaka",
-      "Cerezo Osaka",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (pesdb base)"
-    ],
-    [
       "Hiroyuki Mae",
       "FC Machida Zelvia",
       "MF",
       73,
       73,
       71,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryogo Yamasaki",
-      "V-Varen Nagasaki",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shinnosuke Nakatani",
-      "Gamba Osaka",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kento Misao",
-      "Kashima Antlers",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Mateus Castro",
-      "Nagoya Grampus",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Erik",
-      "FC Machida Zelvia",
-      "FW",
-      73,
-      71,
-      70,
-      "first-name+club+position (pesdb base; FD single-token name)"
-    ],
-    [
-      "Dion Cools",
-      "Cerezo Osaka",
-      "DF",
-      73,
-      74,
-      72,
       "name+club+position (pesdb base)"
     ],
     [
@@ -7185,597 +4734,12 @@
       "name+club+position (pesdb base)"
     ],
     [
-      "Masaya Okugawa",
-      "Kyoto Sanga FC",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takuma Nishimura",
-      "FC Machida Zelvia",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryoya Ogawa",
-      "Kashima Antlers",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "José Aurelio Suárez",
-      "JEF United Chiba",
-      "GK",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yoshinori Suzuki",
-      "Kyoto Sanga FC",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
       "Ryuta Koike",
       "Kashima Antlers",
       "DF",
       73,
       73,
       71,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Gaku Shibasaki",
-      "Kashima Antlers",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yohei Takeda",
-      "Nagoya Grampus",
-      "GK",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Teruhito Nakagawa",
-      "FC Tokyo",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ataru Esaka",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Agustín Sant'Anna",
-      "Red Bull Bragantino",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Koya Kitagawa",
-      "Shimizu S-Pulse",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Thomas Deng",
-      "Yokohama F. Marinos",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Juninho",
-      "SC Internacional",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Masaaki Murakami",
-      "Kyoto Sanga FC",
-      "GK",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hiroto Goya",
-      "JEF United Chiba",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Oh Se-hun",
-      "Shimizu S-Pulse",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Masato Yuzawa",
-      "Avispa Fukuoka",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Rikito Inoue",
-      "Cerezo Osaka",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Jordy Croux",
-      "Yokohama F. Marinos",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryuji Izumi",
-      "Nagoya Grampus",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Matheus Vidotto",
-      "Tokyo Verdy",
-      "GK",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Issam Jebali",
-      "Gamba Osaka",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Neta Lavi",
-      "FC Machida Zelvia",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Dean David",
-      "Yokohama F. Marinos",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Mitsuki Saito",
-      "Kyoto Sanga FC",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Mizuki Arai",
-      "Mito HollyHock",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Masaya Tashiro",
-      "Avispa Fukuoka",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yūta Kamiya",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yusuke Segawa",
-      "Kashiwa Reysol",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Tsukasa Morishima",
-      "Nagoya Grampus",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Lucas Fernandes",
-      "Cerezo Osaka",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ibrahim Drešević",
-      "FC Machida Zelvia",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takahiro Ko",
-      "FC Tokyo",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Masato Morishige",
-      "FC Tokyo",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ikki Arai",
-      "V-Varen Nagasaki",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Rei Hirakawa",
-      "Tokyo Verdy",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Keiya Shiihashi",
-      "Avispa Fukuoka",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Manato Shinada",
-      "JEF United Chiba",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takuya Uchida",
-      "Nagoya Grampus",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Sodai Hasukawa",
-      "Shimizu S-Pulse",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yudai Konishi",
-      "Kashiwa Reysol",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuya Yamagishi",
-      "Nagoya Grampus",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Daichi Tagami",
-      "Fagiano Okayama",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Satoki Uejō",
-      "Cerezo Osaka",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Yota Maejima",
-      "Avispa Fukuoka",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Keiya Sento",
-      "FC Machida Zelvia",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuto Nagatomo",
-      "FC Tokyo",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Fabrício Bruno",
-      "Cruzeiro EC",
-      "DF",
-      73,
-      79,
-      76,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kosuke Saito",
-      "Tokyo Verdy",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hijiri Onaga",
-      "V-Varen Nagasaki",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Teruki Hara",
-      "Nagoya Grampus",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kyosuke Tagawa",
-      "Kashima Antlers",
-      "FW",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuri Araujo",
-      "Yokohama F. Marinos",
-      "FW",
-      73,
-      69,
-      68,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Félix Torres",
-      "SC Internacional",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takumi Nagura",
-      "V-Varen Nagasaki",
-      "MF",
-      73,
-      65,
-      65,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kaito Chida",
-      "Kashima Antlers",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Akira Fantini",
-      "Kyoto Sanga FC",
-      "GK",
-      73,
-      65,
-      65,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryo Miyaichi",
-      "Yokohama F. Marinos",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takayuki Mae",
-      "JEF United Chiba",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Koki Yonekura",
-      "JEF United Chiba",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Joaquín Piquerez",
-      "SE Palmeiras",
-      "DF",
-      73,
-      78,
-      75,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takashi Usami",
-      "Gamba Osaka",
-      "MF",
-      73,
-      79,
-      76,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hiroki Mawatari",
-      "Tokyo Verdy",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Temma Matsuda",
-      "Kyoto Sanga FC",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Daiki Miya",
-      "Avispa Fukuoka",
-      "DF",
-      73,
-      71,
-      70,
       "name+club+position (pesdb base)"
     ],
     [
@@ -7788,210 +4752,12 @@
       "name+club+position (pesdb base)"
     ],
     [
-      "Kazuki Tanaka",
-      "JEF United Chiba",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Jean Patric",
-      "Vissel Kobe",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuya Oki",
-      "Shimizu S-Pulse",
-      "GK",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Haruki Saruta",
-      "Kashiwa Reysol",
-      "GK",
-      73,
-      65,
-      65,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Naoki Tsubaki",
-      "JEF United Chiba",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Ren Komatsu",
-      "Vissel Kobe",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuya Fukuda",
-      "Tokyo Verdy",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shimpei Fukuoka",
-      "Kyoto Sanga FC",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Arata Watanabe",
-      "Mito HollyHock",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Sachiro Toshima",
-      "Kashiwa Reysol",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Togo Umeda",
-      "Shimizu S-Pulse",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kohei Okuno",
-      "Avispa Fukuoka",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
       "Koji Toriumi",
       "JEF United Chiba",
       "DF",
       73,
       73,
       71,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Masaru Hidaka",
-      "JEF United Chiba",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Juninho Capixaba",
-      "Red Bull Bragantino",
-      "DF",
-      73,
-      78,
-      75,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Aleksandar Čavrić",
-      "Kashima Antlers",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Henrique Trevisan",
-      "Kyoto Sanga FC",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Bruno Henrique",
-      "SC Internacional",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shunya Yoneda",
-      "V-Varen Nagasaki",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shuhei Tokumoto",
-      "Nagoya Grampus",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Eduardo Sasha",
-      "Red Bull Bragantino",
-      "FW",
-      73,
-      77,
-      74,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Rafael Elias",
-      "Kyoto Sanga FC",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Riku Matsuda",
-      "Tokyo Verdy",
-      "DF",
-      73,
-      66,
-      66,
       "name+club+position (pesdb base)"
     ],
     [
@@ -8004,48 +4770,12 @@
       "name+club+position (pesdb base)"
     ],
     [
-      "Shintaro Nago",
-      "Avispa Fukuoka",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Goro Kawanami",
-      "Fagiano Okayama",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
       "Gōtoku Sakai",
       "Vissel Kobe",
       "DF",
       73,
       73,
       71,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kensuke Nagai",
-      "Nagoya Grampus",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Marco Túlio",
-      "Kyoto Sanga FC",
-      "FW",
-      73,
-      69,
-      68,
       "name+club+position (pesdb base)"
     ],
     [
@@ -8058,96 +4788,6 @@
       "name+club+position (pesdb base)"
     ],
     [
-      "Yuki Soma",
-      "FC Machida Zelvia",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ikuma Sekigawa",
-      "Kashima Antlers",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kaio Jorge",
-      "Cruzeiro EC",
-      "FW",
-      73,
-      79,
-      76,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryosuke Kojima",
-      "Kashiwa Reysol",
-      "GK",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Tokuma Suzuki",
-      "Gamba Osaka",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Capixaba",
-      "Shimizu S-Pulse",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shōta Fujio",
-      "FC Machida Zelvia",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Koki Morita",
-      "Tokyo Verdy",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Johan Carbonero",
-      "SC Internacional",
-      "FW",
-      73,
-      77,
-      74,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kazuki Fujita",
-      "Avispa Fukuoka",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
       "Ryuho Kikuchi",
       "FC Machida Zelvia",
       "MF",
@@ -8155,42 +4795,6 @@
       73,
       71,
       "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Takumi Nakamura",
-      "Cerezo Osaka",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Keita Takahata",
-      "V-Varen Nagasaki",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Shogo Sasaki",
-      "Gamba Osaka",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Taishi Taguchi",
-      "JEF United Chiba",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
     ],
     [
       "Daihachi Okamura",
@@ -8202,282 +4806,12 @@
       "name+club+position (pesdb base)"
     ],
     [
-      "Yuya Nagasawa",
-      "Tokyo Verdy",
-      "GK",
-      73,
-      65,
-      65,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Katsuhiro Nakayama",
-      "Nagoya Grampus",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Masahito Ono",
-      "Nagoya Grampus",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Rui Sueyoshi",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuto Yamada",
-      "Kashiwa Reysol",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yusei Egawa",
-      "V-Varen Nagasaki",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuji Kitajima",
-      "Avispa Fukuoka",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Noah Kenshin Browne",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
       "Mao Hosoya",
       "Kashiwa Reysol",
       "FW",
       73,
       73,
       71,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Jun Nishikawa",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Riku Handa",
-      "Gamba Osaka",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kim Seung-gyu",
-      "FC Tokyo",
-      "GK",
-      73,
-      74,
-      72,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hiroki Iikura",
-      "Yokohama F. Marinos",
-      "GK",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Rio Omori",
-      "FC Tokyo",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hayato Okuda",
-      "Cerezo Osaka",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kyota Tokiwa",
-      "FC Tokyo",
-      "MF",
-      73,
-      58,
-      60,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shuto Abe",
-      "Gamba Osaka",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Teppei Oka",
-      "Avispa Fukuoka",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuki Nogami",
-      "Nagoya Grampus",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Tomoya Miki",
-      "Avispa Fukuoka",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Hisashi Jogo",
-      "Avispa Fukuoka",
-      "FW",
-      73,
-      63,
-      64,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Eduardo",
-      "JEF United Chiba",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Lucão",
-      "Fagiano Okayama",
-      "FW",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Marcelo Lomba",
-      "SE Palmeiras",
-      "GK",
-      73,
-      75,
-      73,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Powell Obinna Obi",
-      "Avispa Fukuoka",
-      "GK",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shunta Tanaka",
-      "Cerezo Osaka",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Alexandro Bernabei",
-      "SC Internacional",
-      "DF",
-      73,
-      77,
-      74,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Shoji Toyama",
-      "Gamba Osaka",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Zain Issaka",
-      "JEF United Chiba",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryō Takeuchi",
-      "Fagiano Okayama",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ryōhei Shirasaki",
-      "FC Machida Zelvia",
-      "MF",
-      73,
-      70,
-      69,
       "name+club+position (pesdb base)"
     ],
     [
@@ -8488,262 +4822,9 @@
       73,
       71,
       "name+club+position (pesdb base)"
-    ],
-    [
-      "Yutaka Yoshida",
-      "Shimizu S-Pulse",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kaito Suzuki",
-      "Tokyo Verdy",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Tomoya Inukai",
-      "Kashiwa Reysol",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuji Takahashi",
-      "Shimizu S-Pulse",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yūta Matsumura",
-      "Kashima Antlers",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kai Matsuzaki",
-      "Shimizu S-Pulse",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuma Obata",
-      "Avispa Fukuoka",
-      "GK",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Asahi Uenaka",
-      "Gamba Osaka",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Ayumu Ōhata",
-      "Cerezo Osaka",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Paulinho",
-      "SC Internacional",
-      "MF",
-      73,
-      74,
-      72,
-      "first-name+club+position (pesdb base; FD single-token name)"
-    ],
-    [
-      "Kenta Matsumoto",
-      "Kashiwa Reysol",
-      "GK",
-      73,
-      70,
-      69,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Yuan Matsuhashi",
-      "Tokyo Verdy",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Jelani Reshaun Sumiyoshi",
-      "Shimizu S-Pulse",
-      "DF",
-      73,
-      70,
-      69,
-      "initial+club+position (pesdb base; source initial expanded)"
-    ],
-    [
-      "Ryoya Yamashita",
-      "Gamba Osaka",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Fuki Yamada",
-      "FC Tokyo",
-      "FW",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Cássio",
-      "Cruzeiro EC",
-      "GK",
-      73,
-      79,
-      76,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Alan Patrick",
-      "SC Internacional",
-      "MF",
-      73,
-      79,
-      76,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Itsuki Someno",
-      "Tokyo Verdy",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Takumi Mase",
-      "Mito HollyHock",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kenta Inoue",
-      "Shimizu S-Pulse",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kento Hashimoto",
-      "FC Tokyo",
-      "DF",
-      73,
-      69,
-      68,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Kazuki Fujimoto",
-      "Avispa Fukuoka",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+compatible_position (pesdb base)"
-    ],
-    [
-      "Hisashi Appiah Tawiah",
-      "Kyoto Sanga FC",
-      "DF",
-      73,
-      70,
-      69,
-      "initial+club+position (pesdb base; source initial expanded)"
-    ],
-    [
-      "Ryō Nemoto",
-      "Mito HollyHock",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Isidro Pitta",
-      "Red Bull Bragantino",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+position (pesdb base)"
-    ],
-    [
-      "Go Kambayashi",
-      "Cerezo Osaka",
-      "GK",
-      73,
-      61,
-      62,
-      "name+club+position (pesdb base)"
     ]
   ],
-  "pesdb_single_token_matches": [
-    [
-      "Erik",
-      "FC Machida Zelvia",
-      "FW",
-      73,
-      71,
-      70,
-      "first-name+club+position (pesdb base; FD single-token name)"
-    ],
-    [
-      "Paulinho",
-      "SC Internacional",
-      "MF",
-      73,
-      74,
-      72,
-      "first-name+club+position (pesdb base; FD single-token name)"
-    ]
-  ],
+  "pesdb_single_token_matches": [],
   "pesdb_divergences": [
     [
       "Hayato Inamura",
@@ -8757,93 +4838,3816 @@
   ],
   "pesdb_by_club": [
     [
-      "Tokyo Verdy",
-      23
-    ],
-    [
-      "Avispa Fukuoka",
-      22
-    ],
-    [
-      "Kyoto Sanga FC",
-      19
-    ],
-    [
-      "JEF United Chiba",
-      18
-    ],
-    [
-      "Shimizu S-Pulse",
-      18
-    ],
-    [
-      "FC Tokyo",
-      18
-    ],
-    [
-      "Fagiano Okayama",
-      17
-    ],
-    [
-      "Cerezo Osaka",
-      16
-    ],
-    [
-      "Nagoya Grampus",
-      16
-    ],
-    [
-      "Gamba Osaka",
-      16
-    ],
-    [
-      "Mito HollyHock",
-      15
-    ],
-    [
-      "Kashima Antlers",
-      15
-    ],
-    [
-      "Kashiwa Reysol",
-      14
-    ],
-    [
       "FC Machida Zelvia",
-      14
-    ],
-    [
-      "Yokohama F. Marinos",
-      12
-    ],
-    [
-      "Red Bull Bragantino",
-      9
-    ],
-    [
-      "Vissel Kobe",
-      8
-    ],
-    [
-      "SC Internacional",
-      8
-    ],
-    [
-      "V-Varen Nagasaki",
-      8
-    ],
-    [
-      "SE Palmeiras",
       5
     ],
     [
-      "Cruzeiro EC",
-      4
+      "FC Tokyo",
+      2
+    ],
+    [
+      "Kashima Antlers",
+      2
+    ],
+    [
+      "Red Bull Bragantino",
+      1
+    ],
+    [
+      "SE Palmeiras",
+      1
+    ],
+    [
+      "Cerezo Osaka",
+      1
+    ],
+    [
+      "Gamba Osaka",
+      1
+    ],
+    [
+      "JEF United Chiba",
+      1
+    ],
+    [
+      "Vissel Kobe",
+      1
+    ],
+    [
+      "Avispa Fukuoka",
+      1
+    ],
+    [
+      "Kashiwa Reysol",
+      1
+    ],
+    [
+      "Yokohama F. Marinos",
+      1
     ]
   ],
-  "ovr_fallback_matches": 244,
-  "ovr_fallback_dob_verified": 244,
+  "fc25_rows": 18299,
+  "fc25_matched": 738,
+  "fc25_changed": 689,
+  "fc25_unchanged": 49,
+  "fc25_matches": [
+    [
+      "Dylan Tavares",
+      "FC Sochaux-Montbéliard",
+      "DF",
+      66,
+      67,
+      66,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Sergio Carreira",
+      "Celta de Vigo",
+      "DF",
+      75,
+      70,
+      69,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Simon Gefvert",
+      "Västerås SK Fotboll",
+      "MF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ângelo Gabriel",
+      "Al-Nassr FC",
+      "MF",
+      73,
+      74,
+      73,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jorn Berkhout",
+      "SC Cambuur",
+      "DF",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ramon Terrats",
+      "Getafe CF",
+      "MF",
+      75,
+      76,
+      75,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Tommaso Milanese",
+      "Ascoli Calcio 1898 FC",
+      "MF",
+      66,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Boyd Reith",
+      "Sparta Rotterdam",
+      "DF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Karim Zedadka",
+      "Empoli F.C.",
+      "MF",
+      66,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Tom Reyners",
+      "Lommel SK",
+      "FW",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Andres Dumitrescu",
+      "FC Petrolul Ploiești",
+      "DF",
+      64,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alejandro Cabrera",
+      "Estudiantes de Río Cuarto",
+      "MF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Elye Wahi",
+      "OGC Nice",
+      "FW",
+      75,
+      78,
+      77,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Cristian Zavala",
+      "Coquimbo Unido",
+      "FW",
+      73,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Luciano Cingolani",
+      "Gimnasia y Esgrima de Mendoza",
+      "FW",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Cristian Trujillo",
+      "Deportes Tolima",
+      "MF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Renzo Malanca",
+      "Huachipato FC",
+      "DF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Pedro Ramírez",
+      "Deportivo Riestra",
+      "DF",
+      73,
+      62,
+      61,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ignasi Vilarrasa",
+      "Burgos CF",
+      "DF",
+      66,
+      67,
+      66,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jeong Sang-bin",
+      "St. Louis City SC",
+      "FW",
+      73,
+      67,
+      66,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mathis Lachuer",
+      "Real Valladolid",
+      "MF",
+      66,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Marvin Bejarano",
+      "C.D. Real Tomayapo",
+      "DF",
+      64,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Eduardo Darias",
+      "Peñarol",
+      "MF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kim Min-jun",
+      "Bucheon FC 1995",
+      "MF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Maksym Khlan",
+      "Górnik Zabrze",
+      "MF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Víctor Cedrón",
+      "Asociación Deportiva Tarma",
+      "MF",
+      64,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Daniel Ruiz",
+      "Millonarios F.C.",
+      "MF",
+      73,
+      76,
+      75,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gabriel Busanello",
+      "Malmö FF",
+      "DF",
+      73,
+      74,
+      73,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alejandro Balde",
+      "FC Barcelona",
+      "DF",
+      75,
+      83,
+      82,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Leandro Díaz",
+      "O'Higgins F.C.",
+      "DF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ibrahima Fofana",
+      "Hammarby Fotboll",
+      "DF",
+      73,
+      61,
+      60,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alouis Diriken",
+      "Sint-Truidense VV",
+      "MF",
+      73,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Joaquín Gutiérrez",
+      "Deportes La Serena",
+      "DF",
+      73,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Said Hamulić",
+      "Wisła Płock",
+      "FW",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jorge Luiz",
+      "Pohang Steelers",
+      "FW",
+      73,
+      68,
+      67,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Paulo Moreira",
+      "F.C. Famalicão",
+      "MF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Benjamín Gazzolo",
+      "Coquimbo Unido",
+      "DF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Abdussalam Magashy",
+      "Kalmar FF",
+      "MF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Nicolae Păun",
+      "Sepsi OSK Sfântu Gheorghe",
+      "MF",
+      64,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Saleh Abu Al-Shamat",
+      "Al-Ahli Saudi FC",
+      "MF",
+      73,
+      57,
+      56,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jeyson Chura",
+      "Club Blooming",
+      "FW",
+      64,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Beñat Turrientes",
+      "Real Sociedad",
+      "MF",
+      75,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Sander Kartum",
+      "Aalesunds FK",
+      "MF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jon Ander Olasagasti",
+      "Levante UD",
+      "MF",
+      75,
+      68,
+      67,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Aritz Aldasoro",
+      "Real Oviedo",
+      "MF",
+      66,
+      67,
+      66,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Paik Sang-hoon",
+      "FC Seoul",
+      "MF",
+      73,
+      60,
+      59,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Manuel Osifo",
+      "Oud-Heverlee Leuven",
+      "MF",
+      73,
+      59,
+      58,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Niklas Wassberg",
+      "SK Brann",
+      "MF",
+      73,
+      62,
+      61,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jon Guruzeta",
+      "SD Eibar",
+      "FW",
+      66,
+      67,
+      66,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Maximiliano Rodríguez",
+      "Huachipato FC",
+      "FW",
+      73,
+      67,
+      66,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Antonio Castillo",
+      "Cobresal",
+      "DF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alessandro Sersanti",
+      "Modena FC 2018",
+      "MF",
+      66,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "José Manuel Copete",
+      "Valencia CF",
+      "DF",
+      75,
+      76,
+      75,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bilal Brahimi",
+      "Pau FC",
+      "FW",
+      66,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Nikolaj Möller",
+      "Sandefjord Fotball",
+      "FW",
+      73,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Aleš Mandous",
+      "FK Pardubice",
+      "GK",
+      73,
+      74,
+      73,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Philip Aukland",
+      "Aalesunds FK",
+      "DF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Callum Doyle",
+      "Wrexham A.F.C.",
+      "DF",
+      66,
+      73,
+      72,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Woobens Pacius",
+      "Nashville SC",
+      "FW",
+      73,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Dennis Cirkin",
+      "Queens Park Rangers F.C.",
+      "DF",
+      66,
+      71,
+      70,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alberto Moleiro",
+      "Villarreal CF",
+      "MF",
+      75,
+      79,
+      78,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Noam Mayoka-Tika",
+      "Royal Charleroi SC",
+      "MF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Justin Bengui",
+      "Olympique Lyonnais",
+      "GK",
+      75,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Andrew Moran",
+      "Preston North End F.C.",
+      "MF",
+      66,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Myles Peart-Harris",
+      "Middlesbrough F.C.",
+      "MF",
+      66,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Manuel Ricciardi",
+      "SS Juve Stabia",
+      "DF",
+      66,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Iván Chapela",
+      "CD Tenerife",
+      "FW",
+      66,
+      70,
+      69,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "David Rodríguez",
+      "CD Tenerife",
+      "DF",
+      66,
+      68,
+      67,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bautista Kociubinski",
+      "Estudiantes de La Plata",
+      "MF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Nordine Kandil",
+      "AS Nancy",
+      "FW",
+      66,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Riccardo Turicchia",
+      "Virtus Entella",
+      "DF",
+      66,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Flavio Bianchi",
+      "Empoli F.C.",
+      "FW",
+      66,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Daniel Vašulín",
+      "FC Zbrojovka Brno",
+      "FW",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Adrián Butzke",
+      "C.S. Marítimo",
+      "FW",
+      73,
+      68,
+      67,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Emerson Batalla",
+      "Atlético Bucaramanga",
+      "FW",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Sabit Ngor",
+      "Brisbane Roar FC",
+      "FW",
+      64,
+      52,
+      51,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mathias Sauer",
+      "Sandefjord Fotball",
+      "FW",
+      73,
+      63,
+      62,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Iván Fresneda",
+      "Sporting CP",
+      "DF",
+      73,
+      74,
+      73,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Micael",
+      "Inter Miami CF",
+      "DF",
+      73,
+      68,
+      67,
+      "name+league+position+age tier3 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Franchesco Flores",
+      "Alianza Atlético",
+      "MF",
+      64,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Matías Abaldo",
+      "Club Atlético Independiente",
+      "FW",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Raúl Sánchez",
+      "CD Castellón",
+      "FW",
+      66,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "José Ángel Carmona",
+      "Sevilla FC",
+      "DF",
+      75,
+      75,
+      74,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Hussein Carneil",
+      "Halmstads BK",
+      "MF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Franco Zanelatto",
+      "FBC Melgar",
+      "FW",
+      64,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Wilmer Odefalk",
+      "IF Brommapojkarna",
+      "MF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Adrian Bajrami",
+      "S.C. Braga",
+      "DF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jairo Vélez",
+      "Alianza Lima",
+      "MF",
+      64,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Cristopher Barrera",
+      "Everton de Viña del Mar",
+      "DF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Malcom Adu Ares",
+      "SD Eibar",
+      "FW",
+      66,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Anthony Markanich",
+      "Minnesota United FC",
+      "DF",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Max Anchor",
+      "Seattle Sounders FC",
+      "GK",
+      73,
+      52,
+      51,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Noah Sahsah",
+      "Rosenborg BK",
+      "FW",
+      73,
+      57,
+      56,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Arthur",
+      "SV Werder Bremen",
+      "DF",
+      75,
+      70,
+      69,
+      "name+league+position+age tier3 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Adrià Altimira",
+      "Deportivo de La Coruña",
+      "DF",
+      75,
+      67,
+      66,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Antonio Pacheco",
+      "Albacete Balompié",
+      "MF",
+      66,
+      65,
+      64,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bryan González",
+      "Club Deportivo Universidad Católica",
+      "MF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Benjamín Rojas",
+      "O'Higgins F.C.",
+      "DF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Leander Øy",
+      "Sarpsborg 08 FF",
+      "GK",
+      73,
+      57,
+      56,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jader Quiñónes",
+      "Once Caldas",
+      "MF",
+      73,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Maicol León",
+      "Huachipato FC",
+      "MF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Dion Krasniqi",
+      "IF Elfsborg",
+      "FW",
+      73,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Frank Adjei",
+      "Hammarby Fotboll",
+      "MF",
+      73,
+      61,
+      60,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Lucas Soto",
+      "Everton de Viña del Mar",
+      "MF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Finn Stam",
+      "Willem II Tilburg",
+      "DF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jon Aramburu",
+      "Real Sociedad",
+      "DF",
+      75,
+      68,
+      67,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alexsandro Ribeiro",
+      "Lille OSC",
+      "DF",
+      75,
+      78,
+      77,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Marko Tući",
+      "Gangwon FC",
+      "DF",
+      73,
+      71,
+      70,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ibrahima Bangoura",
+      "KRC Genk",
+      "MF",
+      73,
+      60,
+      59,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Enock Agyei",
+      "Burnley F.C.",
+      "FW",
+      66,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jhamir D'Arrigo",
+      "FBC Melgar",
+      "FW",
+      64,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Håvar Jenssen",
+      "KFUM-Kameratene Oslo",
+      "GK",
+      73,
+      61,
+      60,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Johannes Nuñez",
+      "Fredrikstad FK",
+      "FW",
+      73,
+      66,
+      65,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Cosmin Matei",
+      "Sepsi OSK Sfântu Gheorghe",
+      "MF",
+      64,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Diego Acosta",
+      "Club 2 de Mayo",
+      "FW",
+      64,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Joedrick Pupe",
+      "Sint-Truidense VV",
+      "DF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Álvaro Djaló",
+      "Athletic Bilbao",
+      "FW",
+      75,
+      78,
+      77,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Zakaria Hawsawi",
+      "Al-Ahli Saudi FC",
+      "DF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Antonio Casas",
+      "Sporting de Gijón",
+      "FW",
+      66,
+      68,
+      67,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jorge Herrando",
+      "CA Osasuna",
+      "DF",
+      75,
+      72,
+      71,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Momodou Sonko",
+      "KAA Gent",
+      "FW",
+      73,
+      65,
+      64,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Israel Salazar",
+      "G.D. Estoril Praia",
+      "FW",
+      73,
+      64,
+      63,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jakob Kindberg",
+      "Kalmar FF",
+      "GK",
+      73,
+      59,
+      58,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Marcos Luna",
+      "UD Almería",
+      "DF",
+      66,
+      66,
+      65,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alassan",
+      "CD Tenerife",
+      "FW",
+      66,
+      63,
+      62,
+      "name+league+position+age tier3 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Santiago Silva",
+      "Huachipato FC",
+      "MF",
+      73,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Matheus Nunes",
+      "C.D. Santa Clara",
+      "DF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Harun Ibrahim",
+      "BK Häcken",
+      "MF",
+      73,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Roni Hudd",
+      "Helsingin Jalkapalloklubi",
+      "FW",
+      64,
+      59,
+      58,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Rémy Labeau",
+      "AJ Auxerre",
+      "FW",
+      75,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Tijn Smolenaars",
+      "PSV Eindhoven",
+      "GK",
+      73,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Clarismario Santos",
+      "Melbourne Victory FC",
+      "FW",
+      64,
+      51,
+      50,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Axel Encinas",
+      "Unión La Calera",
+      "MF",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Diego Céspedes",
+      "Ñublense",
+      "MF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Pelayo Fernández",
+      "Rayo Vallecano",
+      "DF",
+      75,
+      60,
+      59,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Carlos Garcés",
+      "LA Galaxy",
+      "DF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Amar Gërxhaliu",
+      "Erzurumspor F.K.",
+      "DF",
+      73,
+      57,
+      56,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alberto Dadie",
+      "Burgos CF",
+      "DF",
+      66,
+      63,
+      62,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Troy Nyhammer",
+      "Tromsø IL",
+      "MF",
+      73,
+      60,
+      59,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mathías De Ritis",
+      "San Lorenzo de Almagro",
+      "DF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ulises Ortegoza",
+      "Racing Club de Avellaneda",
+      "MF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Rodrigo Chagas",
+      "Juventud de Las Piedras",
+      "MF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Luis Paz",
+      "Club Bolívar",
+      "DF",
+      64,
+      62,
+      61,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Leonardo Valencia",
+      "Deportes Limache",
+      "MF",
+      73,
+      72,
+      71,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Leonardo Valencia",
+      "Deportes Concepción (Chile)",
+      "MF",
+      73,
+      72,
+      71,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ignacio Rodríguez",
+      "Racing Club de Avellaneda",
+      "DF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Andre Brooks",
+      "Norwich City F.C.",
+      "MF",
+      66,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kacper Śmiglewski",
+      "KS Cracovia",
+      "FW",
+      73,
+      59,
+      58,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Oberdan",
+      "Jeonbuk Hyundai Motors",
+      "FW",
+      73,
+      76,
+      75,
+      "name+league+position+age tier3 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Robert Sălceanu",
+      "FC Rapid București",
+      "DF",
+      64,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Felipe Chamorro",
+      "Deportes La Serena",
+      "MF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Fermín López",
+      "FC Barcelona",
+      "MF",
+      75,
+      77,
+      76,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Martin Hellan",
+      "Sandefjord Fotball",
+      "DF",
+      73,
+      59,
+      58,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Chris Rindov",
+      "LA Galaxy",
+      "DF",
+      73,
+      54,
+      53,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ben Hamed Touré",
+      "FC Annecy",
+      "FW",
+      66,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ismail Bouneb",
+      "Le Havre AC",
+      "MF",
+      75,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jayden Danns",
+      "Liverpool F.C.",
+      "FW",
+      75,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Calum Scanlon",
+      "Cardiff City F.C.",
+      "DF",
+      66,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "James McConnell",
+      "Liverpool F.C.",
+      "MF",
+      75,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kapit Djoco",
+      "FC Sochaux-Montbéliard",
+      "FW",
+      66,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kim Dong-heon",
+      "Incheon United FC",
+      "GK",
+      73,
+      66,
+      65,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kim Geon-hui",
+      "Incheon United FC",
+      "DF",
+      73,
+      59,
+      58,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Emanuel Paniagua",
+      "Academia del Balompié Boliviano",
+      "FW",
+      64,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bogdan Ungureanu",
+      "FC Rapid București",
+      "GK",
+      64,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bogdan Oteliță",
+      "Sepsi OSK Sfântu Gheorghe",
+      "DF",
+      64,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Lukáš Masopust",
+      "FC Slovan Liberec",
+      "MF",
+      73,
+      73,
+      72,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "João Vasconcelos",
+      "C.D. Santa Clara",
+      "MF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bruno Iribarne",
+      "Burgos CF",
+      "GK",
+      66,
+      64,
+      63,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Luis Hasa",
+      "Frosinone Calcio",
+      "MF",
+      75,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Yani Quintero",
+      "América de Cali",
+      "MF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Robert Silaghi",
+      "Sepsi OSK Sfântu Gheorghe",
+      "MF",
+      64,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Renzo Machado",
+      "Liverpool F.C. (Montevideo)",
+      "FW",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Samuel Teles",
+      "CS Universitatea Craiova",
+      "MF",
+      64,
+      66,
+      65,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Herman Magnusson",
+      "Västerås SK Fotboll",
+      "DF",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alejandro Azócar",
+      "Coquimbo Unido",
+      "FW",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Benjamín Chandía",
+      "Coquimbo Unido",
+      "FW",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Shiloh 't Zand",
+      "Fortuna Sittard",
+      "MF",
+      73,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Sander Innvær",
+      "Tromsø IL",
+      "MF",
+      73,
+      57,
+      56,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Tom Slončík",
+      "FC Hradec Králové",
+      "MF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Iván Román",
+      "Colo-Colo",
+      "DF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Navin Malysh",
+      "FC Dynamo Kyiv",
+      "MF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Talal Haji",
+      "Al-Ettifaq Club",
+      "FW",
+      73,
+      59,
+      58,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Daouda Weidmann",
+      "FC Twente",
+      "MF",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gijs Besselink",
+      "FC Twente",
+      "MF",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Max Larsson",
+      "Djurgårdens IF Fotboll",
+      "DF",
+      73,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kaique Pereira",
+      "Sporting CP",
+      "GK",
+      73,
+      62,
+      61,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Iustin Doicaru",
+      "FCV Farul Constanța",
+      "FW",
+      64,
+      60,
+      59,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Juan Pérez",
+      "Club de Gimnasia y Esgrima La Plata",
+      "FW",
+      73,
+      65,
+      64,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Leander Alvheim",
+      "Kristiansund BK",
+      "FW",
+      73,
+      54,
+      53,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Facundo Lencioni",
+      "Gimnasia y Esgrima de Mendoza",
+      "FW",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mikel Jauregizar",
+      "Athletic Bilbao",
+      "MF",
+      75,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mustafa Hekimoğlu",
+      "Beşiktaş J.K.",
+      "FW",
+      73,
+      65,
+      64,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Aboubacar Bassinga",
+      "UD Las Palmas",
+      "MF",
+      66,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gustav Nyheim",
+      "Lillestrøm SK",
+      "MF",
+      73,
+      56,
+      55,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Elvis Hernández",
+      "Coquimbo Unido",
+      "DF",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Isaac Romero",
+      "Sevilla FC",
+      "FW",
+      75,
+      74,
+      73,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Samuel Velásquez",
+      "Atlético Nacional",
+      "DF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ander Madariaga",
+      "SD Eibar",
+      "MF",
+      66,
+      58,
+      57,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Niilo Kujasalo",
+      "Kuopion Palloseura",
+      "MF",
+      64,
+      54,
+      53,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Harry Whitwell",
+      "West Bromwich Albion F.C.",
+      "MF",
+      66,
+      54,
+      53,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Diego Ulloa",
+      "Colo-Colo",
+      "DF",
+      73,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ezequiel Naya",
+      "Central Córdoba de Santiago del Estero",
+      "FW",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mohamed Bawa",
+      "GAIS",
+      "MF",
+      73,
+      54,
+      53,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Juan Fedorco",
+      "Club Atlético Independiente",
+      "DF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kimani Stewart-Baynes",
+      "Colorado Rapids",
+      "FW",
+      73,
+      52,
+      51,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gastón Valles",
+      "CE Sabadell FC",
+      "FW",
+      66,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Carlos Cortés",
+      "Llaneros F.C.",
+      "FW",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Cristian Neira",
+      "Alianza Lima",
+      "MF",
+      64,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Josen Escobar",
+      "América de Cali",
+      "MF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Rodrigo Atencio",
+      "Independiente Rivadavia",
+      "FW",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Martín Mundaca",
+      "Coquimbo Unido",
+      "FW",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jens Magnusson",
+      "Västerås SK Fotboll",
+      "MF",
+      73,
+      56,
+      55,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Théo Borne",
+      "Grenoble Foot 38",
+      "GK",
+      66,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Felipe Cairus",
+      "Racing Club de Montevideo",
+      "MF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kevin Amaro",
+      "Liverpool F.C. (Montevideo)",
+      "DF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bleon Kurtulus",
+      "Malmö FF",
+      "DF",
+      73,
+      55,
+      54,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Esteban Crucci",
+      "Montevideo Wanderers F.C.",
+      "FW",
+      73,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Hammam Al-Hammami",
+      "Al Shabab Club",
+      "MF",
+      73,
+      54,
+      53,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gilberto Batista",
+      "Moreirense F.C.",
+      "DF",
+      73,
+      65,
+      64,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Thiago Espinosa",
+      "Peñarol",
+      "DF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Juan José Mera",
+      "Deportes Tolima",
+      "DF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Awad Aman",
+      "Al-Nassr FC",
+      "DF",
+      73,
+      55,
+      54,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Georgi Minoungou",
+      "Colorado Rapids",
+      "FW",
+      73,
+      55,
+      54,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Borja Vázquez",
+      "Cádiz CF",
+      "FW",
+      66,
+      54,
+      53,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "David Popa",
+      "FCSB",
+      "FW",
+      64,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gustavo Almada",
+      "Club Blooming",
+      "GK",
+      64,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Matías González",
+      "Peñarol",
+      "DF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Serdar Dursun",
+      "Gaziantep F.K.",
+      "FW",
+      73,
+      71,
+      70,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Victor Ekström",
+      "IK Sirius Fotboll",
+      "DF",
+      73,
+      56,
+      55,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Francisco Petrasso",
+      "Rio Ave F.C.",
+      "DF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Carlos Albarrán",
+      "Córdoba CF",
+      "DF",
+      66,
+      66,
+      65,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alexandr Bužek",
+      "FC Slovan Liberec",
+      "MF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Karl Gunnarsson",
+      "Västerås SK Fotboll",
+      "MF",
+      73,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jake Najdovski",
+      "Adelaide United FC",
+      "FW",
+      64,
+      55,
+      54,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ali Dembélé",
+      "US Lecce",
+      "DF",
+      75,
+      63,
+      62,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Antonio Cordero",
+      "Cádiz CF",
+      "FW",
+      66,
+      63,
+      62,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Friday Adams",
+      "FC Universitatea Cluj",
+      "MF",
+      64,
+      64,
+      63,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Stanley Wilson",
+      "AIK Fotboll",
+      "MF",
+      73,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Max Vartuli",
+      "Adelaide United FC",
+      "GK",
+      64,
+      54,
+      53,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jhon Velásquez",
+      "Club Bolívar",
+      "MF",
+      64,
+      57,
+      56,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Rafael Nel",
+      "Sporting CP",
+      "FW",
+      73,
+      68,
+      67,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ruben Ramos",
+      "Sporting Kansas City",
+      "FW",
+      73,
+      52,
+      51,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jorge Peña",
+      "O'Higgins F.C.",
+      "GK",
+      73,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Vicente Vega",
+      "Everton de Viña del Mar",
+      "DF",
+      73,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Leon-Oumar Wechsel",
+      "Hannover 96",
+      "GK",
+      66,
+      57,
+      56,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mathieu Gorgelin",
+      "RC Lens",
+      "GK",
+      75,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jackson Travis",
+      "Colorado Rapids",
+      "DF",
+      73,
+      54,
+      53,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Matthew Grimaldi",
+      "Melbourne Victory FC",
+      "MF",
+      64,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Adam Basse",
+      "Raków Częstochowa",
+      "FW",
+      73,
+      55,
+      54,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jeremías Merlo",
+      "Club de Gimnasia y Esgrima La Plata",
+      "FW",
+      73,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Selim Telib",
+      "Hertha BSC",
+      "MF",
+      66,
+      57,
+      56,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ángel Fortuño",
+      "RCD Espanyol",
+      "GK",
+      75,
+      66,
+      65,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Marcelo Expósito",
+      "Burgos CF",
+      "MF",
+      66,
+      61,
+      60,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mateusz Szczepaniak",
+      "Legia Warsaw",
+      "MF",
+      73,
+      57,
+      56,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alexandr Sojka",
+      "FC Viktoria Plzeň",
+      "MF",
+      73,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Joshua King",
+      "Fulham F.C.",
+      "MF",
+      75,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Abel Walatee",
+      "Sydney FC",
+      "FW",
+      64,
+      57,
+      56,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Christopher Simon",
+      "Motor Lublin",
+      "MF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Charbel Shamoon",
+      "Perth Glory FC",
+      "DF",
+      64,
+      54,
+      53,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Elias Bakatukanda",
+      "VfL Osnabrück",
+      "DF",
+      66,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Nathan Walker",
+      "Wellington Phoenix FC",
+      "FW",
+      64,
+      56,
+      55,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Harrie Kuster",
+      "SC Telstar",
+      "MF",
+      73,
+      59,
+      58,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Nicolás Cárcamo",
+      "Huachipato FC",
+      "MF",
+      73,
+      55,
+      54,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gabriel Sotomayor",
+      "The Strongest",
+      "FW",
+      64,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "César Álvarez",
+      "CD Tenerife",
+      "DF",
+      66,
+      61,
+      60,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Emiliano Ramos",
+      "Everton de Viña del Mar",
+      "FW",
+      73,
+      57,
+      56,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Víctor Cabañas",
+      "Club Rubio Ñu",
+      "DF",
+      64,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Luis Vargas",
+      "Club Sportivo San Lorenzo",
+      "DF",
+      64,
+      61,
+      60,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Malik Henry",
+      "Toronto FC",
+      "MF",
+      73,
+      56,
+      55,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Victor Halvorsen",
+      "Sarpsborg 08 FF",
+      "MF",
+      73,
+      58,
+      57,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Tiago Gonçalves",
+      "FC Argeș Pitești",
+      "DF",
+      64,
+      62,
+      61,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Nate Crockford",
+      "San Jose Earthquakes",
+      "GK",
+      73,
+      50,
+      49,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ibrahima Ba",
+      "Sporting CP",
+      "DF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "William Osnes-Ringen",
+      "Hamarkameratene",
+      "MF",
+      73,
+      55,
+      54,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Emile Doucouré",
+      "KRC Genk",
+      "GK",
+      73,
+      52,
+      51,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jan Plug",
+      "Excelsior Rotterdam",
+      "DF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Fabio Andrea Ruggeri",
+      "Carrarese Calcio 1908",
+      "DF",
+      66,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mohammed Sulaiman",
+      "Al-Ahli Saudi FC",
+      "DF",
+      73,
+      54,
+      53,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Niklas Fuglestad",
+      "Viking FK",
+      "FW",
+      73,
+      60,
+      59,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Tobias Moi",
+      "Viking FK",
+      "MF",
+      73,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jack Warshawsky",
+      "Melbourne Victory FC",
+      "GK",
+      64,
+      56,
+      55,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "José Giménez",
+      "Deportivo de La Coruña",
+      "DF",
+      75,
+      84,
+      83,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Cristian Toro",
+      "Huachipato FC",
+      "DF",
+      73,
+      62,
+      61,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jordan Lauton",
+      "Brisbane Roar FC",
+      "MF",
+      64,
+      53,
+      52,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mohammed Barnawi",
+      "Al-Ittihad Club (Jeddah)",
+      "DF",
+      73,
+      53,
+      52,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Marco Cruz",
+      "Vitória S.C.",
+      "MF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Benjamín Mellado",
+      "Huachipato FC",
+      "DF",
+      73,
+      58,
+      57,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Sebastián Mella",
+      "Huachipato FC",
+      "GK",
+      73,
+      53,
+      52,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "D'Alessandro Montenegro",
+      "Alianza Lima",
+      "DF",
+      64,
+      56,
+      55,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jhair Soto",
+      "Asociación Deportiva Tarma",
+      "DF",
+      64,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kieran Sargeant",
+      "San Diego FC",
+      "DF",
+      73,
+      51,
+      50,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Filip Lissah",
+      "Swansea City A.F.C.",
+      "DF",
+      66,
+      57,
+      56,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Luke Vickery",
+      "Macarthur FC",
+      "FW",
+      64,
+      52,
+      51,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Pablo Erustes",
+      "FBC Melgar",
+      "FW",
+      64,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Andrés Rodríguez",
+      "UD Las Palmas",
+      "DF",
+      66,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ismael Sierra",
+      "G.D. Estoril Praia",
+      "DF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Víctor Sánchez",
+      "Córdoba CF",
+      "FW",
+      66,
+      61,
+      60,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Amín Molinas",
+      "Club Libertad",
+      "MF",
+      64,
+      56,
+      55,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Édouard Soumah-Abbad",
+      "FC Metz",
+      "FW",
+      66,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Julio Vila",
+      "Club Blooming",
+      "DF",
+      64,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Julián Ceballos",
+      "Gimnasia y Esgrima de Mendoza",
+      "MF",
+      73,
+      60,
+      59,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Joseph Knowles",
+      "Auckland FC",
+      "GK",
+      64,
+      53,
+      52,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Thomas Lehne Olsen",
+      "Lillestrøm SK",
+      "FW",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alejandro Camargo",
+      "Coquimbo Unido",
+      "MF",
+      73,
+      72,
+      71,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Diego Oyarzún",
+      "Everton de Viña del Mar",
+      "DF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Adnan Aganović",
+      "Sepsi OSK Sfântu Gheorghe",
+      "MF",
+      64,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "David de Gea",
+      "ACF Fiorentina",
+      "GK",
+      75,
+      85,
+      84,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Fernando Martínez",
+      "UD Almería",
+      "GK",
+      66,
+      75,
+      74,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Georges-Kévin Nkoudou",
+      "Abha Club",
+      "FW",
+      73,
+      78,
+      77,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gerso Fernandes",
+      "Incheon United FC",
+      "MF",
+      73,
+      73,
+      72,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "José Luis Gayà",
+      "Valencia CF",
+      "DF",
+      75,
+      83,
+      82,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ayoze Pérez",
+      "Villarreal CF",
+      "FW",
+      75,
+      82,
+      81,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Carlos Clerc",
+      "Real Valladolid",
+      "DF",
+      66,
+      74,
+      73,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jaime Arrascaita",
+      "The Strongest",
+      "MF",
+      64,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Thiago Martins",
+      "New York City FC",
+      "DF",
+      73,
+      72,
+      71,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gilles Dewaele",
+      "KV Kortrijk",
+      "DF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Roberto Gagliardini",
+      "Cagliari Calcio",
+      "MF",
+      75,
+      74,
+      73,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Álvaro Medrán",
+      "Al-Ettifaq Club",
+      "MF",
+      73,
+      80,
+      79,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mourad Batna",
+      "Al Fateh SC",
+      "FW",
+      73,
+      77,
+      76,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "José Luis Morales",
+      "Real Oviedo",
+      "FW",
+      66,
+      77,
+      76,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jorge Arias",
+      "Millonarios F.C.",
+      "DF",
+      73,
+      71,
+      70,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alan Benítez",
+      "Club Libertad",
+      "DF",
+      64,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Claudio González",
+      "Deportes Limache",
+      "GK",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jefersson Martínez",
+      "Atlético Junior",
+      "GK",
+      73,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Linus Wahlqvist",
+      "Pogoń Szczecin",
+      "DF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alexis Zapata",
+      "Independiente Santa Fe",
+      "MF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Augusto Max",
+      "Club de Gimnasia y Esgrima La Plata",
+      "MF",
+      73,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jeremías Ledesma",
+      "Rosario Central",
+      "GK",
+      73,
+      82,
+      81,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kevin Méndez",
+      "Unión La Calera",
+      "MF",
+      73,
+      72,
+      71,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Sebastian Ohlsson",
+      "Degerfors IF",
+      "MF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Raúl Castro",
+      "The Strongest",
+      "MF",
+      64,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Frédéric Nsabiyumva",
+      "Västerås SK Fotboll",
+      "DF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gilles Ruyssen",
+      "KV Kortrijk",
+      "DF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alexander Schwolow",
+      "FSV Mainz 05",
+      "GK",
+      75,
+      71,
+      70,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Federico Cristóforo",
+      "Club Sportivo San Lorenzo",
+      "GK",
+      64,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "José León",
+      "CD Tenerife",
+      "DF",
+      66,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Noah Sonko Sundberg",
+      "Göztepe S.K.",
+      "DF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Manuel Fernández",
+      "Coquimbo Unido",
+      "DF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Enrique Triverio",
+      "Club Always Ready",
+      "FW",
+      64,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Facundo Boné",
+      "Internacional de Bogotá",
+      "MF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ignacio Malcorra",
+      "Club Atlético Independiente",
+      "MF",
+      73,
+      76,
+      75,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Higinio Marín",
+      "Albacete Balompié",
+      "FW",
+      66,
+      70,
+      69,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bernard Mensah",
+      "Al-Riyadh SC",
+      "MF",
+      73,
+      75,
+      74,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Adam Lundqvist",
+      "BK Häcken",
+      "DF",
+      73,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Diego Zabala",
+      "Liverpool F.C. (Montevideo)",
+      "FW",
+      73,
+      73,
+      72,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Kingsley Ehizibue",
+      "Genoa CFC",
+      "DF",
+      75,
+      72,
+      71,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Lee Ju-yong",
+      "Incheon United FC",
+      "DF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Brecht Dejaegere",
+      "KV Kortrijk",
+      "MF",
+      73,
+      75,
+      74,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Fabián",
+      "Paris Saint-Germain F.C.",
+      "MF",
+      75,
+      83,
+      82,
+      "name+league+position+age tier3 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bilal Boutobba",
+      "Eyüpspor",
+      "FW",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Leonardo Castro",
+      "Millonarios F.C.",
+      "FW",
+      73,
+      75,
+      74,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Favio Álvarez",
+      "Club Atlético Banfield",
+      "MF",
+      73,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Zach Clough",
+      "Newcastle Jets FC",
+      "MF",
+      64,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Baldomero Perlaza",
+      "Independiente Medellín",
+      "MF",
+      73,
+      73,
+      72,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Juan Cornejo",
+      "Coquimbo Unido",
+      "DF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Dimitri Oberlin",
+      "Sepsi OSK Sfântu Gheorghe",
+      "FW",
+      64,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Axel Werner",
+      "Rosario Central",
+      "GK",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Danilo Santacruz",
+      "Club Nacional",
+      "MF",
+      64,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Michał Szromnik",
+      "Śląsk Wrocław",
+      "GK",
+      73,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Joaquín Varela",
+      "Independiente Medellín",
+      "DF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Lucas Suárez",
+      "Club Atlético Sarmiento",
+      "DF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Stiven Vega",
+      "Millonarios F.C.",
+      "MF",
+      73,
+      71,
+      70,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Andrés Llinás",
+      "Millonarios F.C.",
+      "DF",
+      73,
+      75,
+      74,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Álvaro Odriozola",
+      "Real Sociedad",
+      "DF",
+      75,
+      77,
+      76,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Luca Zidane",
+      "CD Leganés",
+      "GK",
+      66,
+      71,
+      70,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mehdi Jeannin",
+      "FC Sochaux-Montbéliard",
+      "GK",
+      66,
+      65,
+      64,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Victor Wernersson",
+      "Västerås SK Fotboll",
+      "DF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ezequiel Ham",
+      "Atlético Tucumán",
+      "MF",
+      73,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Nilson Castrillón",
+      "Atlético Bucaramanga",
+      "DF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jeison Angulo",
+      "Independiente Santa Fe",
+      "DF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ignacio Bailone",
+      "Club Nacional",
+      "FW",
+      64,
+      63,
+      62,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Leandro Sosa",
+      "Danubio F.C.",
+      "DF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Patrick Andrade",
+      "Araz-Naxçıvan PFK",
+      "MF",
+      64,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Issam Chebake",
+      "Krasava ENY Ypsonas FC",
+      "DF",
+      64,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Thomas Didillon",
+      "Willem II Tilburg",
+      "GK",
+      73,
+      68,
+      67,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Rudy Cardozo",
+      "Club Independiente Petrolero",
+      "MF",
+      64,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Alejandro Chumacero",
+      "Academia del Balompié Boliviano",
+      "MF",
+      64,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Mohammed Jahfali",
+      "Al Faisaly FC",
+      "DF",
+      73,
+      64,
+      63,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Yeray Álvarez",
+      "Athletic Bilbao",
+      "DF",
+      75,
+      82,
+      81,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Yanis Rahmani",
+      "CE Sabadell FC",
+      "FW",
+      66,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Asier Villalibre",
+      "Racing de Santander",
+      "FW",
+      75,
+      74,
+      73,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jorge Henríquez",
+      "Deportes Concepción (Chile)",
+      "MF",
+      73,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Antonio Sivera",
+      "Deportivo Alavés",
+      "GK",
+      75,
+      77,
+      76,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Nikolay Obolskiy",
+      "CE Sabadell FC",
+      "FW",
+      66,
+      61,
+      60,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Vebjørn Hoff",
+      "Molde FK",
+      "MF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Jimmy Martínez",
+      "Club Deportivo Universidad Católica",
+      "MF",
+      73,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Nick Gillekens",
+      "KVC Westerlo",
+      "GK",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Sebastian Schonlau",
+      "Holstein Kiel",
+      "DF",
+      66,
+      73,
+      72,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Bruno Godeau",
+      "SK Beveren",
+      "DF",
+      73,
+      70,
+      69,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Rubén Alcaraz",
+      "Granada CF",
+      "MF",
+      66,
+      74,
+      73,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Gerard Valentín",
+      "CD Tenerife",
+      "DF",
+      66,
+      72,
+      71,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Rodi Ferreira",
+      "Club Rubio Ñu",
+      "DF",
+      64,
+      67,
+      66,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Piris Da Motta",
+      "Cerro Porteño",
+      "MF",
+      64,
+      71,
+      70,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Cristian Carracedo",
+      "Córdoba CF",
+      "FW",
+      66,
+      66,
+      65,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Hwang Mun-ki",
+      "Gangwon FC",
+      "DF",
+      73,
+      69,
+      68,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Thierry Ambrose",
+      "KV Kortrijk",
+      "FW",
+      73,
+      71,
+      70,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Ander Cantero",
+      "Burgos CF",
+      "GK",
+      66,
+      72,
+      71,
+      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Luis de la Cruz",
+      "Sportivo Trinidense",
+      "MF",
+      64,
+      68,
+      67,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "Tino Casali",
+      "VfL Bochum",
+      "GK",
+      66,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ],
+    [
+      "John Olav Norheim",
+      "IK Start",
+      "DF",
+      73,
+      66,
+      65,
+      "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
+    ]
+  ],
+  "fc25_by_league": [
+    [
+      "CHL-L1",
+      72
+    ],
+    [
+      "ESP-SD",
+      53
+    ],
+    [
+      "ESP-LL",
+      50
+    ],
+    [
+      "COL-L1",
+      50
+    ],
+    [
+      "NOR-L1",
+      46
+    ],
+    [
+      "ARG-PD",
+      41
+    ],
+    [
+      "SWE-L1",
+      34
+    ],
+    [
+      "USA-MLS",
+      30
+    ],
+    [
+      "BOL-L1",
+      30
+    ],
+    [
+      "ROU-L1",
+      24
+    ],
+    [
+      "URY-L1",
+      23
+    ],
+    [
+      "PRT-PL",
+      22
+    ],
+    [
+      "PRY-L1",
+      22
+    ],
+    [
+      "SAU-PL",
+      21
+    ],
+    [
+      "PER-L1",
+      20
+    ],
+    [
+      "BEL-PL",
+      18
+    ],
+    [
+      "AUS-L1",
+      18
+    ],
+    [
+      "ITA-SB",
+      16
+    ],
+    [
+      "KOR-L1",
+      16
+    ],
+    [
+      "ENG-CH",
+      16
+    ],
+    [
+      "POL-L1",
+      15
+    ],
+    [
+      "NLD-ED",
+      14
+    ],
+    [
+      "TUR-SL",
+      14
+    ],
+    [
+      "FRA-L2",
+      13
+    ],
+    [
+      "ENG-PL",
+      12
+    ],
+    [
+      "FRA-L1",
+      10
+    ],
+    [
+      "ITA-SA",
+      10
+    ],
+    [
+      "CZE-L1",
+      7
+    ],
+    [
+      "DEU-B2",
+      7
+    ],
+    [
+      "DEU-BL",
+      4
+    ],
+    [
+      "VEN-L1",
+      4
+    ],
+    [
+      "FIN-L1",
+      2
+    ],
+    [
+      "UKR-L1",
+      1
+    ],
+    [
+      "AZE-L1",
+      1
+    ],
+    [
+      "CYP-L1",
+      1
+    ],
+    [
+      "HUN-L1",
+      1
+    ]
+  ],
+  "ovr_fallback_matches": 322,
+  "ovr_fallback_dob_verified": 322,
   "fallback_sample": [
+    [
+      "Bassam Al-Hurayji",
+      "Al Taawoun FC",
+      "DF",
+      "al ahli",
+      62
+    ],
     [
       "Marko Lazetić",
       "FC Noah",
@@ -8901,6 +8705,27 @@
       66
     ],
     [
+      "Byeon Jun-soo",
+      "Gimcheon Sangmu FC",
+      "DF",
+      "gwangju",
+      69
+    ],
+    [
+      "Byeon Jun-soo",
+      "Jeonbuk Hyundai Motors",
+      "FW",
+      "gwangju",
+      69
+    ],
+    [
+      "Hong Yun-sang",
+      "Gimcheon Sangmu FC",
+      "FW",
+      "pohang steelers",
+      65
+    ],
+    [
       "Franco Baldassarra",
       "FK Kauno Žalgiris",
       "MF",
@@ -8936,6 +8761,13 @@
       64
     ],
     [
+      "Lee Han-beom",
+      "Club Brugge KV",
+      "DF",
+      "midtjylland",
+      69
+    ],
+    [
       "Matěj Jurásek",
       "AC Sparta Prague",
       "FW",
@@ -8957,6 +8789,13 @@
       64
     ],
     [
+      "Kim Ryun-seong",
+      "Jeju SK FC",
+      "DF",
+      "jeju united",
+      65
+    ],
+    [
       "Samuel Gueulette",
       "FC UTA Arad",
       "MF",
@@ -8976,48 +8815,6 @@
       "MF",
       "winterthur",
       66
-    ],
-    [
-      "Ulises Sánchez",
-      "Gimnasia y Esgrima de Mendoza",
-      "FW",
-      "belgrano",
-      73
-    ],
-    [
-      "Konrad Faber",
-      "VfL Osnabrück",
-      "DF",
-      "dynamo dresden",
-      66
-    ],
-    [
-      "Jordi Escobar",
-      "AD Ceuta FC",
-      "FW",
-      "avs futebol sad",
-      66
-    ],
-    [
-      "Thierno Baldé",
-      "AS Nancy",
-      "DF",
-      "estac troyes",
-      66
-    ],
-    [
-      "Tommaso Baldanzi",
-      "Genoa CFC",
-      "MF",
-      "roma",
-      75
-    ],
-    [
-      "Seydouba Cissé",
-      "Al-Kholood Club",
-      "MF",
-      "leganes",
-      73
     ]
   ],
   "pending_by_club": [
@@ -9054,14 +8851,6 @@
       28
     ],
     [
-      "Kuopion Palloseura",
-      28
-    ],
-    [
-      "O'Higgins F.C.",
-      28
-    ],
-    [
       "Tigres UANL",
       27
     ],
@@ -9082,11 +8871,11 @@
       27
     ],
     [
-      "FC Akron Tolyatti",
+      "Kuopion Palloseura",
       27
     ],
     [
-      "FC Seoul",
+      "FC Akron Tolyatti",
       27
     ],
     [
@@ -9118,10 +8907,6 @@
       26
     ],
     [
-      "Huachipato FC",
-      26
-    ],
-    [
       "Thể Công–Viettel FC",
       26
     ],
@@ -9140,6 +8925,18 @@
     [
       "PFC CSKA Moscow",
       26
+    ],
+    [
+      "Ninh Binh FC",
+      25
+    ],
+    [
+      "FC Spartak Moscow",
+      25
+    ],
+    [
+      "Toluca FC",
+      25
     ]
   ],
   "corinthians": {
@@ -9183,21 +8980,24 @@
     ]
   },
   "cumulative": {
-    "ovr_matched_total": 10039,
-    "ovr_matched_before_this_run": 9687,
-    "ovr_matched_this_run": 563,
-    "ovr_changed_this_run": 0,
-    "approved_playstyle_links_total": 16796,
+    "ovr_matched_total": 10994,
+    "ovr_matched_before_this_run": 10039,
+    "ovr_matched_this_run": 780,
+    "ovr_changed_this_run": 214,
+    "approved_playstyle_links_total": 17086,
     "approved_playstyle_links_before_this_run": 16796,
-    "styles_inserted_this_run": 0,
+    "styles_inserted_this_run": 290,
     "efootball_matched_total": 307,
-    "fc26_matched_total": 9437,
+    "fc26_matched_total": 9654,
     "pesdb_matched_total": 295,
-    "efootball_matched_this_run": 78,
-    "efootball_changed_this_run": 55,
-    "pesdb_matched_this_run": 295,
-    "pesdb_changed_this_run": 277,
-    "still_fd_v02": 13065
+    "fc25_matched_total": 738,
+    "fc25_matched_this_run": 738,
+    "fc25_changed_this_run": 689,
+    "efootball_matched_this_run": 23,
+    "efootball_changed_this_run": 0,
+    "pesdb_matched_this_run": 18,
+    "pesdb_changed_this_run": 0,
+    "still_fd_v02": 12162
   },
   "club_aliases_applied": [
     [
@@ -9802,8 +9602,8 @@
     ]
   ],
   "ovr_delta_fc26_minus_fd": {
-    "mean": -2.28,
-    "median": -2,
+    "mean": -2.4,
+    "median": -2.0,
     "min": -25,
     "max": 20
   },
@@ -9818,5 +9618,11 @@
     "median": -4,
     "min": -16,
     "max": 8
+  },
+  "ovr_delta_fc25_minus_fd": {
+    "mean": -3.7,
+    "median": -3.5,
+    "min": -23,
+    "max": 16
   }
 }

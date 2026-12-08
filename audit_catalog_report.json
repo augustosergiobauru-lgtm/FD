@@ -34,7 +34,7 @@
     "distinct_players": 22139,
     "performance_rows_unverified": 5356,
     "award_supported": 0,
-    "approved_playstyle_links": 16796,
+    "approved_playstyle_links": 17086,
     "missing_nationality": 100
   },
   "quality": {
@@ -46,5 +46,5 @@
     "history_people_unlinked": 1126
   },
   "release_ready": false,
-  "note": "Integrity is not factual completeness. Performance source unverified; 9437 FC26-calibrated, 307 eFootball-calibrated and 295 pesdb-calibrated of 22,499 season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."
+  "note": "Integrity is not factual completeness. Performance source unverified; 9654 FC26-calibrated, 307 eFootball-calibrated, 295 pesdb-calibrated and 738 FC25-calibrated of 22,499 season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."
 }
