@@ -48,8 +48,13 @@ func run():
 	pitch._process(0.2)
 	assert(pitch.displayed_players[key].distance_to(original+Vector2(0.05,0))<0.001)
 	assert(pitch.motion_progress > 0 and pitch.motion_progress < 1)
+	assert(absf(pitch.ball_height()-pitch.flight_height)<0.001)
 	pitch._process(0.2)
 	assert(pitch.displayed_players[key].distance_to(live.spatial_positions[key])<0.001)
 	assert(pitch.ball_point()==live.spatial_ball)
+	assert(pitch.ball_height()==0.0)
+	pitch.rolling_pass = true
+	assert(pitch.ball_travel_fraction(0.5)>0.5)
+	assert(is_equal_approx(pitch.ball_travel_fraction(1.0),1.0))
 	print("Goal visualization queue, assist, pause and deduplication passed")
 	quit(0)
