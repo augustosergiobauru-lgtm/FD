@@ -7,6 +7,26 @@ with nationality as a tie-breaker when several candidates share the key.
 Without a safe match, the version is left untouched and listed in the
 report as pending.
 
+Calibration round 2 (same script, 2026-12-08): club aliases + fallback.
+- CLUB_CANON (152 aliases) canonicalises club names that differ between
+  FD and EA (e.g. "SC Corinthians Paulista" -> "Corinthians",
+  EA fake names "Lombardia"/"Latium"/"Milano"/"Bergamo" -> Inter/Lazio/
+  Milan/Atalanta); norm_club() also strips parentheticals and maps
+  utd->united, munchen->munich. clubs_equal() accepts token-subset
+  matches only for distinctive tokens. Aliases were derived empirically
+  (>=3 full-name agreements per club pair); transfer clusters and
+  degenerate targets were excluded. See CALIBRATION.md.
+- Fallback (match_fallback): when the club does not match, a UNIQUE
+  full-name (name, broad position) candidate is accepted only if the
+  nationality agrees when both are known and the birth year agrees when
+  both are known (FD birth year from the Reep base, FC 26 from its
+  birthdate). Single-token names never enter the fallback. The match key
+  recorded is 'name+position+nationality+DOB (club differs)'.
+- Limitation found in round 2: FC 26/27 contain NO Brazilian Serie A
+  club at all, so Corinthians (and Santos, Gremio, etc.) cannot be
+  calibrated from these sources; only players found at other clubs via
+  the fallback were calibrated. See CALIBRATION.md.
+
 - OVR: from FC 26 (Hugging Face Kishohar/footballIQ, ea_fc26_players.csv,
   overallRating). The 8 attributes are recomputed with the existing
   ratings.estimate_target(pos, ovr) formula, and versions.method records
@@ -47,6 +67,109 @@ def norm_name(s):
     return re.sub(r'[^a-z ]','',s.lower()).strip()
 STOP={'fc','ac','afc','cf','cfc','acf','sc','ssc','asd','calcio','club','deportivo','sporting',
  'olympique','borussia','real','us','as','ss','cd','ud','ca','rc','ec','de','aj'}
+# Club canonicalisation (FD normalised name -> FC normalised name).
+# Evidence: >=3 full-name players agreeing on (name, broad position) in the
+# step-3 audit (see /tmp/alias_analysis.py, run 2026-12-08), plus well-known
+# EA fake names (Inter=Lombardia, Lazio=Latium, Milan=Milano,
+# Atalanta=Bergamo) and EA abbreviations (Spurs, LAFC, OL, OM, AGF...).
+# EXCLUDED on purpose: transfer clusters with no shared token
+# ('atlanta united' -> 'river plate', 'sudtirol' -> 'juve stabia'),
+# and degenerate targets ('gijon' -> 'r', 'la coruna' -> '').
+# NOTE: 'bayern munich' / 'newcastle united' / 'sheffield united' are NOT
+# here: the utd->united and munchen->munich token replacements below
+# already canonicalise both sides.
+CLUB_CANON={
+ 'aik fotboll':'aik','al ahli saudi':'al ahli','al hilal sfc':'al hilal',
+ 'al ittihad jeddah':'al ittihad','alaves':'d alaves','albacete balompie':'albacete bp',
+ 'argentinos juniors':'argentinos jrs','arges pitesti':'arges','asc otelul galati':'otelul galati',
+ 'atletico belgrano':'belgrano','atletico bucaramanga':'bucaramanga','atletico huracan':'huracan',
+ 'atletico independiente':'independiente','atletico lanus':'lanus','atletico nacional':'atl nacional',
+ 'atletico platense':'platense','atletico river plate':'river plate','atletico sarmiento':'sarmiento',
+ 'atletico tigre':'tigre','atletico velez sarsfield':'velez sarsfield','az alkmaar':'az',
+ 'beijing guoan':'beijing','besiktas jk':'besiktas','bohemian':'bohemians','bolton wanderers':'bolton',
+ 'brighton hove albion':'brighton','brugge kv':'brugge','central coast mariners':'central coast',
+ 'central cordoba santiago del estero':'central cordoba','cercle brugge ksv':'cercle brugge',
+ 'charlton athletic':'charlton ath','chengdu rongcheng':'chengdu','citta di palermo':'palermo',
+ 'cs universitatea craiova':'univ craiova','daejeon hana citizen':'daejeon hana',
+ 'defensa y justicia':'defensa','dinamo bucuresti':'dinamo','djurgardens if fotboll':'djurgardens if',
+ 'eintracht braunschweig':'braunschweig','estrela da amadora':'estrela amadora',
+ 'estudiantes la plata':'estudiantes','excelsior rotterdam':'excelsior','fcv farul constanta':'farul constanta',
+ 'fenerbahce sk football':'fenerbahce','fk csikszereda miercurea ciuc':'fk csikszereda',
+ 'galatasaray sk football':'galatasaray','gaziantep fk':'gaziantep','gd estoril praia':'estoril praia',
+ 'genclerbirligi sk':'genclerbirligi','gimnasia y esgrima la plata':'gimnasia','gladbach':'m gladbach',
+ 'gnk dinamo zagreb':'dinamo zagreb','goztepe sk':'goztepe','grasshopper zurich':'gc zurich',
+ 'hammarby fotboll':'hammarby if','hnk hajduk split':'hajduk split','if brommapojkarna':'brommapojkarna',
+ 'ik sirius fotboll':'ik sirius','independiente del valle':'idv','independiente rivadavia':'ind rivadavia',
+ 'instituto atletico central cordoba':'instituto','inter':'lombardia','ipswich town':'ipswich',
+ 'istanbul basaksehir fk':'basaksehir','jagiellonia biaystok':'jagiellonia','jeonbuk hyundai motors':'jeonbuk hyundai',
+ 'kansas city':'kc','kasmpasa sk':'kasmpasa','kfum kameratene oslo':'kfum kameratene','ks cracovia':'cracovia',
+ 'lazio':'latium','le havre':'havre','legia warsaw':'legia warszawa','lille osc':'losc lille',
+ 'melbourne victory':'melb victory','milan':'milano','montpellier hsc':'montpellier',
+ 'nacional football':'nacional','nancy':'nancy lorraine','new england revolution':'new england',
+ 'new york red bulls':'red bulls','newell s old boys':'newell s','norwich city':'norwich',
+ 'nottm forest':'nott m forest','odense boldklub':'odense bk','oud heverlee leuven':'oh leuven',
+ 'oviedo':'r oviedo','paris saint germain':'paris sg','petrolul ploiesti':'petrolul',
+ 'philadelphia union':'philadelphia','preston north end':'preston','psv eindhoven':'psv',
+ 'qingdao west coast':'qingdao w coast','queens park rangers':'qpr','racing avellaneda':'racing',
+ 'racing montevideo':'racing','racing santander':'r racing','racing strasbourg alsace':'strasbourg',
+ 'rakow czestochowa':'rakow','rapid bucuresti':'rapid','red bull salzburg':'rb salzburg',
+ 'rheindorf altach':'scr altach','riestra':'dep riestra','royal charleroi':'sp charleroi',
+ 'royale union saint gilloise':'r union st g','san jose earthquakes':'sj earthquakes',
+ 'san lorenzo almagro':'san lorenzo','sandefjord fotball':'sandefjord','sarpsborg ff':'sarpsborg',
+ 'seattle sounders':'sounders','shenzhen peng city':'sz peng city','sk rapid wien':'sk rapid',
+ 'sk slavia prague':'slavia praha','snderjyske fodbold':'snderjyske','sparta prague':'sparta praha',
+ 'spvgg greuther furth':'furth','st patrick s athletic':'st pats','sv ried':'sv oberbank ried',
+ 'sv zulte waregem':'zulte waregem','talleres cordoba':'talleres','tianjin jinmen tiger':'tianjin jmt',
+ 'troyes':'estac troyes','uc sampdoria':'sampdoria','union santa fe':'union',
+ 'universidad catolica':'uni catolica','universidad catolica ecuador':'u catolica',
+ 'universidad chile':'u chile','universitario deportes':'universitario','universitatea cluj':'univ cluj',
+ 'valladolid':'r valladolid','vancouver whitecaps':'whitecaps','virtus entella':'entella',
+ 'wellington phoenix':'well phoenix','west bromwich albion':'west brom','west ham united':'west ham',
+ 'western sydney wanderers':'ws wanderers','zhejiang professional':'zhejiang pro',
+ # EA nicknames / abbreviations (verified by >=5 agreeing players each):
+ 'tottenham':'spurs','los angeles':'lafc','lyonnais':'ol','atalanta bc':'bergamo',
+ 'aarhus gymnastikforening':'agf','copenhagen':'kbenhavn','marseille':'om',
+ 'stade lavallois':'laval mfc','helsingin jalkapalloklubi':'hjk helsinki',
+ 'heart of midlothian':'hearts','hamarkameratene':'hamkam fotball','sint truidense vv':'stvv',
+ 'corinthians paulista':'corinthians'}
+TOKEN_REPLACE={'utd':'united','munchen':'munich'}
+GENERIC_CLUB_TOKENS={'rapid','union','city','united','athletic','sporting','real','atletico',
+ 'deportivo','racing','estudiantes','universidad','club','fc','america','atletico'}
+def norm_club(s):
+    if not s: return ''
+    t=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode('ascii').lower()
+    t=re.sub(r'\([^)]*\)',' ',t)  # '(football)', '(Chile)', '(Jeddah)' ...
+    t=t.replace('.','')
+    t=re.sub(r'[^a-z0-9 ]',' ',t)
+    t=' '.join(t.split())
+    if t in ALIASES:
+        # ALIASES result is already canonical (e.g. 'sporting cp' -> 'sporting');
+        # apply only token replacements (utd->united) and the club-alias
+        # table (e.g. 'inter' -> 'lombardia'), never the STOP filter.
+        a=' '.join(TOKEN_REPLACE.get(x,x) for x in ALIASES[t].split())
+        return CLUB_CANON.get(a,a)
+    toks=[TOKEN_REPLACE.get(x,x) for x in t.split() if x not in STOP and not x.isdigit()]
+    if not toks:
+        # Never return '' for a real name (e.g. bare 'Sporting' is all STOP words).
+        toks=[TOKEN_REPLACE.get(x,x) for x in t.split() if not x.isdigit()]
+    t=' '.join(toks)
+    t=ALIASES.get(t,t)
+    return CLUB_CANON.get(t,t)
+def clubs_equal(a,b):
+    """Club names are the same club? Exact, canon (already applied in
+    norm_club), or one token set containing the other (abbreviations such
+    as 'brighton' for 'Brighton & Hove Albion'). Single-token subsets only
+    count for distinctive tokens, so generic 'rapid'/'union' never merge
+    two different clubs."""
+    if not a or not b: return False
+    if a==b: return True
+    ta=set(a.split()); tb=set(b.split())
+    small, big = (ta,tb) if len(ta)<=len(tb) else (tb,ta)
+    if small and small <= big:
+        if len(small)>=2: return True
+        tok=next(iter(small))
+        if len(tok)>=5 and tok not in GENERIC_CLUB_TOKENS: return True
+    return False
 ALIASES={'internazionale':'inter','inter milan':'inter','ac milan':'milan',
  'fc barcelona':'barcelona','paris saint-germain':'psg','paris st germain':'psg',
  'tottenham hotspur':'tottenham','wolverhampton wanderers':'wolves',
@@ -62,19 +185,12 @@ ALIASES={'internazionale':'inter','inter milan':'inter','ac milan':'milan',
  'mallorca':'mallorca','rayo vallecano':'rayo','girona fc':'girona',
  'leganes':'leganes','valladolid':'valladolid','sao paulo':'sao paulo',
  'atletico mineiro':'atletico mg','vasco da gama':'vasco','internacional':'internacional'}
-def norm_club(s):
-    if not s: return ''
-    t=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode('ascii').lower()
-    t=t.replace('.','')  # 'F.C.' -> 'FC', so the token is removed below
-    t=re.sub(r'[^a-z0-9 ]',' ',t)
-    t=' '.join(t.split())
-    if t in ALIASES: return ALIASES[t]
-    toks=[x for x in t.split() if x not in STOP and not x.isdigit()]
-    t=' '.join(toks)
-    return ALIASES.get(t,t)
-
 def split_styles(s):
     return [x.strip() for x in (s or '').split(',') if x.strip()]
+
+def fc_birth_year(s):
+    m=re.search(r'(\d{4})',s or '')
+    return int(m.group(1)) if m else None
 
 def load_fc26(path):
     out=[]
@@ -85,6 +201,7 @@ def load_fc26(path):
             out.append({'id':r['id'],'names':names,'club':norm_club(r['team']),
                 'pos':BROAD.get((r['position'] or '').strip()),
                 'ovr':int(r['overallRating']),'nat':normalize_code(r['nationality']),
+                'birth_year':fc_birth_year(r.get('birthdate')),
                 'base':split_styles(r['playStyles']),'plus':[x.rstrip('+') for x in split_styles(r['playStylesPlus'])]})
     return out
 def load_fc27(path):
@@ -98,14 +215,64 @@ def load_fc27(path):
                 'base':split_styles(r['playstyles_base']),'plus':split_styles(r['playstyles_plus'])})
     return out
 
-def match(fd, rows):
-    """Unique match on (name, club, broad position); nationality breaks ties."""
-    cand=[r for r in rows if r['pos']==fd['pos'] and r['club']==fd['club'] and (fd['names'] & r['names'])]
+def build_index(rows):
+    """(normalised name, broad position) -> FC rows. Matching then looks up
+    only the handful of players sharing the name, instead of scanning the
+    whole FC file per FD version."""
+    import collections
+    idx=collections.defaultdict(list)
+    for r in rows:
+        for n in r['names']:
+            if n:
+                idx[(n,r['pos'])].append(r)
+    return idx
+
+def match_idx(fd, idx):
+    """Unique match on (name, broad position) + compatible club (exact,
+    canon or token-subset); nationality breaks ties. Returns None unless
+    exactly one candidate survives."""
+    cand=[]
+    for n in fd['names']:
+        cand.extend(idx.get((n,fd['pos']),[]))
+    # de-duplicate by FC id (a row can appear under several names)
+    seen={}
+    for r in cand:
+        seen[r['id']]=r
+    cand=list(seen.values())
+    cand=[r for r in cand if clubs_equal(fd['club'],r['club'])]
     if len(cand)==1: return cand[0]
     if len(cand)>1 and fd.get('nat'):
         nat=[r for r in cand if r['nat']==fd['nat']]
         if len(nat)==1: return nat[0]
     return None
+
+def match(fd, rows):
+    """Backwards-compatible slow path (kept for tests/scripts that call it
+    directly): build the index and delegate."""
+    return match_idx(fd, build_index(rows))
+
+def match_fallback(fd, idx):
+    """Fallback when the club does not match: the same person at another
+    club (transfer, or a stale FD squad). Only accepts a UNIQUE full-name
+    (name, broad position) candidate whose nationality agrees when both are
+    known and whose birth year agrees when both are known (FD birth year
+    comes from the Reep base, FC26 from its birthdate). Single-token names
+    are never accepted here: 'Gabriel' at two clubs is not one person.
+    Returns (row, key) or (None, None)."""
+    if len(fd['names'])==1 and len(next(iter(fd['names'])).split())<2:
+        return None, None
+    cand=[]
+    for n in fd['names']:
+        cand.extend(idx.get((n,fd['pos']),[]))
+    cand=list({r['id']:r for r in cand}.values())
+    if len(cand)!=1: return None, None
+    r=cand[0]
+    if fd.get('nat') and r.get('nat') and fd['nat']!=r['nat']: return None, None
+    fd_year=fd.get('birth_year')
+    fc_year=r.get('birth_year')
+    if fd_year and fc_year and fd_year!=fc_year: return None, None
+    key='name+position+nationality+DOB (club differs)'
+    return r, key
 
 def main():
     db=sqlite3.connect(ROOT/'fd_ratings.sqlite')
@@ -126,6 +293,15 @@ def main():
     sources=json.loads((ROOT/'fc_sources.json').read_text(encoding='utf-8'))
     fc26=load_fc26(ROOT/sources['fc26']['file'])
     fc27=load_fc27(ROOT/sources['fc27']['file'])
+    idx26=build_index(fc26); idx27=build_index(fc27)
+    # Cumulative totals BEFORE this run (the report must stay cumulative:
+    # earlier runs already calibrated 3,258 versions; this run only touches
+    # versions still marked FD-v0.2).
+    cal_before=db.execute('SELECT count(*) FROM version_calibration').fetchone()[0]
+    try:
+        styles_before=db.execute("SELECT count(*) FROM version_playstyles WHERE approved=1").fetchone()[0]
+    except Exception:
+        styles_before=0
     # FD style beneficiary lookup
     bene={row[0]:row[1] for row in db.execute('SELECT id,beneficiary FROM playstyles')}
     report={'fc26_rows':len(fc26),'fc27_rows':len(fc27),'versions_total':0,
@@ -133,15 +309,41 @@ def main():
         'styles_from_fc27':0,'styles_from_fc26_fallback':0,'styles_inserted':0,
         'styles_skipped_unmapped':{},'styles_skipped_position':0,'styles_versions':0,
         'pending_ovr_75plus':[],'ambiguous_names':[]}
-    versions=list(db.execute("""SELECT v.id,v.person_id,v.club_id,v.position,v.overall,
-        p.name,c.title,s.nationality FROM versions v
+    all_versions=list(db.execute("""SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.method,
+        p.name,c.title,s.nationality,bp.birth_date FROM versions v
         JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
         LEFT JOIN history.squads s ON s.person_id=v.person_id AND s.club_id=v.club_id AND s.season=v.season
-        WHERE v.season='2026/27' AND v.method='FD-v0.2'"""))
-    report['versions_total']=len(versions)
-    for vid,pid,club,pos,ovr,name,title,nat in versions:
-        fd={'names':{norm_name(name)},'club':norm_club(title),'pos':pos,'nat':normalize_code(nat) if nat else None}
-        m26=match(fd,fc26); m27=match(fd,fc27)
+        LEFT JOIN base.people bp ON bp.id=v.person_id
+        WHERE v.season='2026/27'"""))
+    report['versions_total']=len(all_versions)
+    versions=[v for v in all_versions if v[5]=='FD-v0.2']
+    import collections
+    pending_by_club=collections.Counter()
+    corinthians={'total':0,'calibrated_this_run':0,'still_unmatched':0,'players':[]}
+    for vid,pid,club,pos,ovr,method,name,title,nat,bdate in all_versions:
+        if title=='SC Corinthians Paulista':
+            corinthians['total']+=1
+            corinthians['players'].append(name)
+    report['ovr_fallback_matches']=0
+    report['ovr_fallback_dob_verified']=0
+    report['fallback_sample']=[]
+    for vid,pid,club,pos,ovr,method,name,title,nat,bdate in versions:
+        fd_year=int(bdate[:4]) if bdate and bdate[:4].isdigit() else None
+        fd={'names':{norm_name(name)},'club':norm_club(title),'pos':pos,'nat':normalize_code(nat) if nat else None,'birth_year':fd_year}
+        m26=match_idx(fd,idx26); m27=match_idx(fd,idx27)
+        mkey='name+club+position'
+        if not m26:
+            fb,fbkey=match_fallback(fd,idx26)
+            if fb:
+                m26=fb; mkey=fbkey
+                report['ovr_fallback_matches']+=1
+                if fd_year and fb.get('birth_year'):
+                    report['ovr_fallback_dob_verified']+=1
+                if len(report['fallback_sample'])<25:
+                    report['fallback_sample'].append([name,title,pos,m26['club'],m26['ovr']])
+        if not m27:
+            fb27,_=match_fallback(fd,idx27)
+            if fb27: m27=fb27
         # OVR from FC26 only
         if m26:
             report['ovr_matched']+=1
@@ -155,13 +357,18 @@ def main():
                 report['ovr_changed']+=1
             else: report['ovr_unchanged']+=1
             db.execute('INSERT OR REPLACE INTO version_calibration VALUES (?,?,?,?,?,?,?,?,?,?)',
-                (vid,'FC26',m26['id'],m26['ovr'],new_ovr,ovr,None,m26['club'],'name+club+position',changed))
+                (vid,'FC26',m26['id'],m26['ovr'],new_ovr,ovr,None,m26['club'],mkey,changed))
+            if title=='SC Corinthians Paulista':
+                corinthians['calibrated_this_run']+=1
         else:
             # distinguish ambiguous (several candidates) from no candidate
-            cand=[r for r in fc26 if r['pos']==pos and r['club']==fd['club'] and (fd['names'] & r['names'])]
+            cand=[]
+            for n in fd['names']:
+                cand.extend(idx26.get((n,pos),[]))
+            cand=[r for r in {r['id']:r for r in cand}.values() if clubs_equal(fd['club'],r['club'])]
             if len(cand)>1: report['ovr_ambiguous']+=1; report['ambiguous_names'].append((pid,name,title))
             else: report['ovr_unmatched']+=1
-            if ovr>=75: report['pending_ovr_75plus'].append((pid,name,title,pos,ovr))
+            pending_by_club[title]+=1
         # PlayStyles: FC27 first, FC26 fallback
         src=None; style_rows=[]
         if m27: src='FC27'; style_rows=[(s,3) for s in m27['plus']]+[(s,2) for s in m27['base']]
@@ -181,15 +388,41 @@ def main():
             if seen:
                 report['styles_versions']+=1
                 for style_id,level in seen.items():
-                    ev=json.dumps({'source':src,'fc_id':m['id'],'ea_style':[k for k,v in EA_TO_FD.items() if v==style_id][0],'fd_style':style_id,'level':level,'match':'name+club+position'},ensure_ascii=False)
+                    ev=json.dumps({'source':src,'fc_id':m['id'],'ea_style':[k for k,v in EA_TO_FD.items() if v==style_id][0],'fd_style':style_id,'level':level,'match':mkey},ensure_ascii=False)
                     db.execute('INSERT OR IGNORE INTO version_playstyles VALUES (?,?,?,?,1)',(vid,style_id,level,ev))
                     report['styles_inserted']+=db.execute('SELECT changes()').fetchone()[0]
+    # Recompute pending >=75 from the DB (cumulative, after this run).
+    report['pending_ovr_75plus']=[list(r) for r in db.execute("""SELECT v.person_id,p.name,c.title,v.position,v.overall
+        FROM versions v JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
+        WHERE v.season='2026/27' AND v.method='FD-v0.2' AND v.overall>=75""")]
+    report['pending_by_club']=[[t,n] for t,n in pending_by_club.most_common(30)]
+    # still_unmatched: Corinthians versions still FD-v0.2 after this run
+    corinthians['still_unmatched']=db.execute("""SELECT count(*) FROM versions v JOIN history.clubs c ON c.id=v.club_id
+        WHERE v.season='2026/27' AND c.title='SC Corinthians Paulista' AND v.method='FD-v0.2'""").fetchone()[0]
+    report['corinthians']=corinthians
+    # Cumulative totals (all runs).
+    cal_after=db.execute('SELECT count(*) FROM version_calibration').fetchone()[0]
+    try:
+        styles_after=db.execute("SELECT count(*) FROM version_playstyles WHERE approved=1").fetchone()[0]
+    except Exception:
+        styles_after=styles_before+report['styles_inserted']
+    report['cumulative']={'ovr_matched_total':cal_after,
+        'ovr_matched_before_this_run':cal_before,
+        'ovr_matched_this_run':report['ovr_matched'],
+        'ovr_changed_this_run':report['ovr_changed'],
+        'approved_playstyle_links_total':styles_after,
+        'approved_playstyle_links_before_this_run':styles_before,
+        'styles_inserted_this_run':report['styles_inserted'],
+        'still_fd_v02':db.execute("SELECT count(*) FROM versions WHERE season='2026/27' AND method='FD-v0.2'").fetchone()[0]}
+    report['club_aliases_applied']=sorted(CLUB_CANON.items())
     deltas=[r[0]-r[1] for r in db.execute('SELECT fc_overall,old_overall FROM version_calibration')]
     if deltas:
         import statistics
         report['ovr_delta_fc26_minus_fd']={'mean':round(statistics.mean(deltas),2),'median':statistics.median(deltas),'min':min(deltas),'max':max(deltas)}
     db.commit(); db.close()
     (ROOT/'calibration_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-    print(json.dumps({k:v for k,v in report.items() if k not in ('pending_ovr_75plus','ambiguous_names')},ensure_ascii=False,indent=2))
+    print(json.dumps({k:v for k,v in report.items() if k not in ('pending_ovr_75plus','ambiguous_names','club_aliases_applied','pending_by_club')},ensure_ascii=False,indent=2))
     print('pending_ovr_75plus:',len(report['pending_ovr_75plus']),'ambiguous:',len(report['ambiguous_names']))
+    print('pending_by_club top10:', report['pending_by_club'][:10])
+    print('corinthians:', corinthians)
 if __name__=='__main__': main()

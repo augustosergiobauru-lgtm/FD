@@ -44,10 +44,11 @@ class OfflineCatalogTest(unittest.TestCase):
             self.assertEqual(len(cards), self.report["offline_database"]["versions"])
             self.assertEqual(db.execute("SELECT rarity,count(*) FROM versions GROUP BY rarity ORDER BY rarity").fetchall(),
                              sorted(self.report['after']['rarity_pools'].items()))
-            self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q969725'").fetchone()[0],91)
-            # Haaland (Q28967995): FC26-calibrated base 90 (was FD simulation 75)
-            # plus the same pre-existing performance (+3) and Ballon d'Or (+9)
-            # boosts that took the old 75 to 88. See CALIBRATION.md.
+            self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q969725'").fetchone()[0],99)
+            # Harry Kane (Q969725): FC26-calibrated base 89 (was FD simulation 75)
+            # plus the Ballon d'Or 2026 rank-1 boost (+14, verified: Kane won the
+            # 2026 Ballon d'Or on 2026-10-26, ahead of Mbappe and Yamal) and the
+            # pre-existing performance boost; the sum caps at 99. See CALIBRATION.md.
             self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q28967995'").fetchone()[0],98)
             self.assertEqual(len(specials), self.report['offline_database']['special_cards'])
             self.assertEqual(dict(db.execute('SELECT kind,count(*) FROM special_cards GROUP BY kind')),
@@ -59,9 +60,9 @@ class OfflineCatalogTest(unittest.TestCase):
             packs = dict(db.execute("SELECT id,available FROM packs"))
             self.assertEqual((packs["bronze"], packs["silver"], packs["gold"]), (1, 1, 1))
             self.assertEqual([packs[x] for x in ("historical", "hero", "icon")], [1, 1, 1])
-            # 9,194 FC26/FC27-calibrated styles (see CALIBRATION.md) plus the
-            # 8 curated styles, of which 2 overlap a calibrated row.
-            self.assertEqual(db.execute("SELECT count(*) FROM approved_playstyles").fetchone()[0], 9200)
+            # 14,648 FC26/FC27-calibrated styles (see CALIBRATION.md) plus the
+            # 8 curated styles, of which 5 overlap a calibrated row.
+            self.assertEqual(db.execute("SELECT count(*) FROM approved_playstyles").fetchone()[0], 14651)
             self.assertEqual(db.execute("SELECT count(*) FROM proposed_playstyles").fetchone()[0], 1)
             self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics").fetchone()[0], 4)
             self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics WHERE formation='4-2-3-1' AND engine_supported=0").fetchone()[0], 2)

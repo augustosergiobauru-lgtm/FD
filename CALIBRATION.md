@@ -116,14 +116,86 @@ esperado, pois FC 26/27 cobrem só as principais ligas e o FD tem
 
 ## Auditoria depois dos passos 2 + 3
 
-`python audit_catalog.py --season 2026/27` (ver `audit_catalog_report.json`):
+`python audit_catalog.py --season 2026/27` (ver `audit_catalog_report.json`;
+números atualizados depois da calibração 2, abaixo):
 
 - `missing_nationality`: 580 → **100**
 - `history_people_unlinked`: 1.247 → **1.126**
-- `approved_playstyle_links`: 0 → **9.194**
+- `approved_playstyle_links`: 0 → **14.648**
 - integridade ok em todas as bases, 0 erros de chave estrangeira
 - `release_ready`: **false** (facecards adiados, fonte de performance
   não verificada, notas restantes são estimativas FD)
+
+## Calibração 2 — aliases de clube + fallback por nome (08/12/2026, mesma branch)
+
+O passo 3 tinha calibrado só 3.451 de 22.499 versões (15,3%). O teste do
+Augusto mostrou o sintoma: **0 de 33 jogadores do Corinthians 2026/27**
+calibrados, todos em OVR 73 Prata. A investigação encontrou **duas**
+causas, não uma:
+
+1. **Nomes de clube diferentes.** `norm_club()` não batia
+   "SC Corinthians Paulista" com "Corinthians", "Inter Milan" com
+   "Lombardia" (nome falso da EA), "AC Milan" com "Milano", "SS Lazio"
+   com "Latium", "Atalanta BC" com "Bergamo", "Seattle Sounders FC" com
+   "Sounders", "Newcastle United" com "Newcastle Utd", etc. A análise
+   empírica (`/tmp/alias_analysis.py`) achou 156 pares de clubes com
+   ≥3 jogadores de nome completo concordando — e 2 armadilhas que foram
+   **excluídas**: aglomerados de transferência sem token em comum
+   ("atlanta united" → "river plate", "sudtirol" → "juve stabia") e
+   alvos degenerados ("gijon" → "r", "la coruna" → "").
+   Correção em `calibrate_ratings.py`: tabela `CLUB_CANON` (152 aliases),
+   remoção de parênteses ("(football)", "(Chile)"), `utd`→`united`,
+   `munchen`→`munich`, e `clubs_equal()` (subconjunto de tokens, só para
+   tokens distintivos — "rapid"/"union" genéricos nunca fundem clubes).
+   A correspondência passou a usar índice por (nome, posição), em vez de
+   varrer o arquivo FC inteiro por versão.
+2. **O FC 26/27 não tem o Brasileirão.** O arquivo FC 26 não tem
+   **nenhuma** linha de Corinthians, Palmeiras, Flamengo, Santos,
+   Grêmio ou qualquer clube da Série A — só as copas Libertadores/
+   Sudamericana. O FC 27 também não tem. Por isso o Corinthians **não
+   pode** ser calibrado com FC 26/27: dos 33 jogadores, só 4 existem no
+   FC 26 em outros clubes (Lingard no FC Seoul, Labyad no Dalian
+   Yingbo, Pedro Milans no Peñarol, João Pedro no Radomiak Radom) e
+   foram calibrados pelo fallback abaixo. Os outros 29 não existem em
+   nenhum dos dois arquivos. Para calibrá-los falta outra fonte
+   (ex.: base FC 25 do Sofifa, que inclui o Brasileirão — download no
+   Kaggle exige autenticação; ou raspagem do Sofifa FC 26 completo).
+
+**Fallback por nome (novo, só para quem não bateu pelo clube):** aceita
+somente nome completo (≥2 tokens) **único** em (nome, posição) no FC,
+com nacionalidade concordando quando conhecida e **ano de nascimento
+igual quando conhecido dos dois lados** (base Reep × birthdate do FC 26).
+Na simulação prévia: 3.279 aceitos, 3.260 com data de nascimento
+verificada igual, 118 rejeitados por nacionalidade diferente (pessoas
+diferentes com o mesmo nome — a trava funciona). Nomes de um token só
+("Gabriel", "Matheus") nunca entram no fallback. A origem fica em
+`version_calibration.match_key` =
+`name+position+nationality+DOB (club differs)`.
+
+Resultado acumulado (temporada 2026/27, 22.499 versões):
+
+| | Passo 3 | Depois da calibração 2 |
+|---|---|---:|
+| OVR com correspondência FC 26 | 3.451 (15,3%) | **8.262 (36,7%)** |
+| OVR alterado | 3.258 | **7.768 com OVR novo (+ 494 já iguais)** |
+| Versões com PlayStyles novos | 3.717 | **+ 1.552 nesta rodada (14.648 links aprovados no total)** |
+| Ainda sem correspondência (FD-v0.2) | 19.048 | **14.731** |
+| Pendentes com OVR ≥ 75 | 1.662 | **908** |
+
+Corinthians 2026/27: 33 jogadores, 4 calibrados (Lingard 74, Labyad 71,
+Pedro Milans 70, João Pedro 64 — todos com data de nascimento verificada),
+**29 ainda em OVR 73** por não existirem no FC 26/27. Os clubes mais
+afetados pelo que sobrou são os de ligas ausentes do FC 26/27:
+Johor Darul Ta'zim (58), Santos (49), Remo (45), Kashiwa Reysol (41),
+Vissel Kobe (38), Mamelodi Sundowns (36), Grêmio (36), Vitória (34).
+Ver `calibration_report.json` (`pending_by_club`, `corinthians`).
+
+Nota sobre Harry Kane no catálogo offline: a base FC26 dele é 89, e o
+`award_2026.json` (vitória no Ballon d'Or 2026, verificada na imprensa
+em 26/10/2026) dá +14, levando o OVR do catálogo a 99. O teste
+`test_offline_catalog.py` esperava 91 (valor da base antiga 75) e foi
+atualizado para 99 com esse comentário; o de PlayStyles foi de 9.200
+para 14.651 (14.648 calibrados + 8 curados, 5 sobrepostos).
 
 ## Como reproduzir
 
