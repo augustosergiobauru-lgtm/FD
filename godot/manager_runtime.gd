@@ -938,3 +938,55 @@ func choose_scorer(team: Array) -> String:
 	for i in range(pool.size()):
 		if roll <= weights[i]: return str(pool[i].id)
 	return str(pool.back().id)
+
+const MATCH_ROLES = ["captain","penalty","free_kick","corner"]
+
+func set_bench(indices: Array) -> bool:
+	if indices.size() > 7 or state.get("coach","") == "": return false
+	var people: Dictionary = {}
+	for p in lineup(): people[p.person_id] = true
+	var consumed: Dictionary = state.get("consumed_cards",{})
+	for index in indices:
+		if not index is int or index < 0 or index >= state.owned.size() or consumed.has(str(index)): return false
+		var card: Dictionary = cards[state.owned[index]]
+		if people.has(card.person_id): return false
+		people[card.person_id] = true
+	var next := state.duplicate(true)
+	next["bench"] = indices.duplicate()
+	return persist(next)
+
+func set_match_role(role: String, index: int) -> bool:
+	if role not in MATCH_ROLES: return false
+	var eligible := false
+	for p in lineup():
+		if int(p.owned_index) == index and not state.get("consumed_cards",{}).has(str(index)):
+			eligible = true
+	if not eligible: return false
+	var next := state.duplicate(true)
+	next["match_roles"] = next.get("match_roles",{})
+	next.match_roles[role] = index
+	return persist(next)
+
+func match_team_sheet() -> Dictionary:
+	var starters := lineup()
+	if starters.size() != 11: return {}
+	var people: Dictionary = {}
+	var active: Dictionary = {}
+	for p in starters:
+		if state.get("consumed_cards",{}).has(str(p.owned_index)): return {}
+		people[p.person_id] = true
+		active[int(p.owned_index)] = true
+	var substitutes: Array = []
+	for raw in state.get("bench",[]):
+		var index := int(raw)
+		if index < 0 or index >= state.owned.size() or state.get("consumed_cards",{}).has(str(index)): continue
+		var card: Dictionary = cards[state.owned[index]].duplicate(true)
+		if people.has(card.person_id): continue
+		people[card.person_id] = true
+		card["owned_index"] = index
+		substitutes.append(card)
+	var roles: Dictionary = {}
+	for role in state.get("match_roles",{}):
+		var index := int(state.match_roles[role])
+		if role in MATCH_ROLES and active.has(index): roles[role] = index
+	return {"starters":starters,"bench":substitutes,"roles":roles,"formation":state.get("formation","4-4-2"),"tactics":state.get("tactical_instructions",{}).duplicate(true)}
