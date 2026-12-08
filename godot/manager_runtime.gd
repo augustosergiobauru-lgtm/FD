@@ -726,3 +726,32 @@ func replace_sbc_card(challenge: String, indices: Array, slot: int, replacement:
 		total += int(card.ovr)
 	var average := total/11.0
 	return {"indices":proposed,"average":average,"valid":average >= SBC_RULES[challenge].minimum}
+
+const SPECIAL_PACKS = {"historical":[3000,{"historical":100}],"hero":[5000,{"historical":70,"hero":30}],"icon":[8000,{"historical":55,"hero":35,"icon":10}]}
+
+func open_special_pack(name: String) -> Array:
+	if not SPECIAL_PACKS.has(name) or state.get("coach","") == "": return []
+	var pack: Array = SPECIAL_PACKS[name]
+	if state.coins < pack[0]: return []
+	var odds: Dictionary = pack[1]
+	var pools: Dictionary = {}
+	for kind in odds: pools[kind] = []
+	for card in cards.values():
+		var kind := str(card.get("kind",""))
+		if pools.has(kind) and card.get("approved",false) == true and not str(card.get("facecard","")).is_empty() and not str(card.get("evidence","")).is_empty():
+			pools[kind].append(card.id)
+	for kind in pools:
+		if pools[kind].is_empty(): return []
+	var roll := rng.randi_range(1,100)
+	var drawn: Array = []
+	for kind in odds:
+		roll -= int(odds[kind])
+		if roll <= 0:
+			var pool: Array = pools[kind]
+			drawn.append(pool[rng.randi_range(0,pool.size()-1)])
+			break
+	if drawn.is_empty(): return []
+	var next := state.duplicate(true)
+	next.coins -= int(pack[0])
+	next.owned.append_array(drawn)
+	return drawn if persist(next) else []
