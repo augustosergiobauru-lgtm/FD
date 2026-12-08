@@ -841,6 +841,53 @@ cada liga (ex.: páginas de time do efootballdb/pesdb para os clubes
 que o eFootball tem, ou um dataset FM público) ou o login do Kaggle
 para o FC25 completo com o Brasileirão real.
 
+## Calibração 12 — tier de subsequência de nome (FC26 + FC27 completo) (2026-12-08)
+
+**Resultado: 228 versões novas casadas (95 FC26 + 133 FC27 completo).**
+Totais acumulados (2026/27, 22.499 versões): 9.740 FC26 + 314 eFootball
++ 295 pesdb + 700 FC25 + 2.854 FC27 = **13.903 (61,8%)**. Ainda FD-v0.2:
+9.351; sem linha de calibração: 8.596. Pendentes com OVR ≥ 75: 364 →
+**318**. PlayStyles aprovados: 17.086 → **17.171** (+85, vindos dos
+casamentos novos). Nenhum valor anterior foi sobrescrito exceto 10
+linhas FC25 reclassificadas para FC27; nenhuma carta especial, facecard,
+README, formação ou pack foi tocado. Testes: 94 (87 + 7 novos em
+`test_calibrate_subsequence.py`); auditoria com integridade ok e 0 erros
+de chave estrangeira. O teste `test_offline_catalog` teve o total fixo
+de PlayStyles aprovados atualizado (17.088 → 17.173, mesma aritmética:
+17.171 calibrados + 8 curados − 6 sobrepostos).
+
+**Regra (`match_name_subseq`, em `calibrate_ratings.py`):** nome FD com
+≥2 tokens cujos tokens são uma subsequência do nome da fonte no MESMO
+clube, ou o mesmo conjunto de tokens em outra ordem (virada
+família/nome coreano, como no FC25). Exige jogador único na fonte,
+posição compatível e ano de nascimento concordante (FC26) ou janela de
+idade (FC27 completo). Nomes de um token nunca entram; ambíguo rejeita.
+Casos: 'João Carlos Teixeira' → 'João Carlos Vilaça Teixeira'
+(Shanghai, FC26 72), 'Franco Romero' → 'Franco Agustín Romero'
+(Toluca, FC27 72), 'Óscar Mingueza' → 'Óscar Mingueza García'
+(Crystal Palace, FC27 80). A `match_key` registra
+'name-subsequence+club+position'.
+
+**Correção de contagem:** 'ainda FD-v0.2' (9.351) superestima o que
+falta — 755 versões têm linha de calibração com OVR inalterado (a nota
+da fonte era igual à simulação FD, então o método ficou FD-v0.2 e a
+versão é reprocessada a cada rodada). O total sem nenhuma evidência é
+**8.596** versões (22.499 − 13.903).
+
+**Ainda pendente: 8.596 versões sem evidência.** Maiores blocos por
+competição: Rússia 410, Ucrânia ~300, Brasileirão ~300 (Remo 45
+fictício no eFootball), J-League ~280, Vietnã ~270, Liga MX ~240,
+Belarus ~240, Bulgária ~240, Emirados ~230, Tchéquia ~230, Finlândia
+~220, Segunda ~210, Sérvia ~210, Eslováquia ~210, Primeira Liga ~200,
+Grécia ~200, Chipre ~200, Cazaquistão ~200, Chile ~200, Israel ~200,
+MLS ~190, Egito ~190, Azerbaijão ~180, Hungria ~170, Argélia ~160.
+Essas ligas estão fora do FC27 (ou só com parte dos clubes) e fora do
+eFootball atual; o que as resolveria é uma base pública com OVR para
+cada liga (ex.: páginas de time do efootballdb/pesdb para os clubes
+que o eFootball tem — Liga MX e MLS ainda não coletados — ou um
+dataset FM público) ou o login do Kaggle para o FC25 completo com o
+Brasileirão real.
+
 ## Como reproduzir
 
 ```sh

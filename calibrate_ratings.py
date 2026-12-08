@@ -473,6 +473,41 @@ def match_fallback(fd, idx):
     key='name+nationality+DOB (club/position differ)'
     return r, key
 
+def match_name_subseq(fd, club_rows, year_ok):
+    """Subsequence tier (round 12): an FD full name (>=2 tokens) whose
+    tokens are a subsequence of a source name at the SAME club, or the
+    same token set in any order (Korean family/given flip, as in FC25).
+    Catches players listed with middle names or suffixes the FD name
+    omits ('João Carlos Teixeira' vs 'João Carlos Vilaça Teixeira',
+    'Franco Romero' vs 'Franco Agustín Romero'). Unique source player
+    only; compatible position; year_ok(fd_birth_year, row) must hold.
+    Single-token FD names never enter. Returns the row or None."""
+    fd_toks = None
+    for n in fd['names']:
+        if len(n.split()) >= 2:
+            fd_toks = n.split()
+            break
+    if not fd_toks:
+        return None
+    def _subseq(a, b):
+        it = iter(b)
+        return all(t in it for t in a)
+    cands = []
+    for r in club_rows:
+        if r['pos'] != fd['pos'] and r['pos'] not in COMPAT_POSITIONS.get(fd['pos'], {fd['pos']}):
+            continue
+        if not year_ok(fd.get('birth_year'), r):
+            continue
+        for n in r['names']:
+            toks = n.split()
+            if len(toks) >= 2 and (_subseq(fd_toks, toks) or sorted(fd_toks) == sorted(toks)):
+                cands.append(r)
+                break
+    uniq = {r['id']: r for r in cands}
+    if len(uniq) == 1:
+        return next(iter(uniq.values()))
+    return None
+
 # eFootball (Konami) base cards — calibration round 4 (see docstring).
 EFOOT_BROAD={'GK':'GK','CB':'DF','RB':'DF','LB':'DF','DMF':'MF','CMF':'MF','AMF':'MF',
  'RMF':'MF','LMF':'MF','RWF':'FW','LWF':'FW','SS':'FW','CF':'FW'}
@@ -788,6 +823,11 @@ def main():
     fc26=load_fc26(ROOT/sources['fc26']['file'])
     fc27=load_fc27(ROOT/sources['fc27']['file'])
     idx26=build_index(fc26); idx27=build_index(fc27)
+    # Round 12: club -> rows maps for the subsequence tier (same club,
+    # FD name tokens inside a longer source name).
+    fc26_club_rows={}
+    for _r in fc26:
+        fc26_club_rows.setdefault(_r['club'],[]).append(_r)
     # Round 7: FC27 base items (Rare only) for OVR, with an age-window
     # guard (FC27 ages are Oct 2026). See load_fc27_rare/fc27_age_ok.
     fc27rare=[r for r in fc27 if r.get('rarity')=='Rare']
@@ -815,11 +855,15 @@ def main():
     # (newer) and before FC25. See load_fc27_full.
     fc27full_rows = []
     fc27full_idx = {}
+    fc27full_club_rows = {}
     if 'fc27full' in sources:
         fc27full_path = ROOT / sources['fc27full']['file']
         if fc27full_path.exists():
             fc27full_rows = load_fc27_full(fc27full_path)
             fc27full_idx = build_index(fc27full_rows)
+            fc27full_club_rows = {}
+            for _r in fc27full_rows:
+                fc27full_club_rows.setdefault(_r['club'], []).append(_r)
     # Round 6: FC25 SoFIFA (Nov 2024 snapshot), tried only when FC26,
     # eFootball and pesdb all find no match. See load_fc25/match_fc25.
     fc25_rows=[]
@@ -864,7 +908,8 @@ def main():
         'fc27ovr_rows':len(fc27rare),'fc27ovr_matched':0,'fc27ovr_changed':0,
         'fc27ovr_unchanged':0,'fc27ovr_matches':[],'fc27ovr_by_club':[],
         'fc27full_rows':len(fc27full_rows),'fc27full_matched':0,'fc27full_changed':0,
-        'fc27full_unchanged':0,'fc27full_matches':[],'fc27full_by_club':[]}
+        'fc27full_unchanged':0,'fc27full_matches':[],'fc27full_by_club':[],
+        'subseq_fc26':0,'subseq_fc27full':0,'subseq_matches':[]}
     all_versions=list(db.execute("""SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.method,
         p.name,c.title,s.nationality,bp.birth_date FROM versions v
         JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
@@ -924,6 +969,17 @@ def main():
                     report['ovr_fallback_dob_verified']+=1
                 if len(report['fallback_sample'])<25:
                     report['fallback_sample'].append([name,title,pos,m26['club'],m26['ovr']])
+        if not m26:
+            # Round 12: subsequence tier — FD name tokens inside a longer
+            # source name at the same club (middle names/suffixes omitted
+            # in FD), unique, compatible position, birth year agrees.
+            _sub=match_name_subseq(fd, fc26_club_rows.get(fd['club'],[]),
+                lambda y, r: y is None or r.get('birth_year') is None or y == r['birth_year'])
+            if _sub:
+                m26=_sub; mkey='name-subsequence+club+position (FC26)'
+                report['subseq_fc26']+=1
+                if len(report['subseq_matches'])<400:
+                    report['subseq_matches'].append([name,title,pos,ovr,_sub['ovr'],'FC26'])
         if not m27:
             fb27,_=match_fallback(fd,idx27)
             if fb27: m27=fb27
@@ -1049,6 +1105,17 @@ def main():
                 if _cand and fc27_age_ok(fd_year, _cand.get('age')):
                     m27f = _cand
                     m27f_key = 'name+club+position (FC27 full; age-checked)'
+                if not m27f:
+                    # Round 12: subsequence tier (same rules as FC26 above,
+                    # with the FC27 age window instead of the birth year).
+                    _sub = match_name_subseq(fd, fc27full_club_rows.get(fd['club'], []),
+                        lambda y, r: fc27_age_ok(y, r.get('age')))
+                    if _sub:
+                        m27f = _sub
+                        m27f_key = 'name-subsequence+club+position (FC27 full; age-checked)'
+                        report['subseq_fc27full'] += 1
+                        if len(report['subseq_matches']) < 400:
+                            report['subseq_matches'].append([name, title, pos, ovr, _sub['ovr'], 'FC27 full'])
                 if not m27f:
                     _fb, _fbkey = match_fallback(fd, fc27full_idx)
                     if _fb and fc27_age_ok(fd_year, _fb.get('age')):
@@ -1200,6 +1267,9 @@ def main():
         'fc27full_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='FC27' AND match_key LIKE '%FC27 full%'").fetchone()[0],
         'fc27full_matched_this_run':report['fc27full_matched'],
         'fc27full_changed_this_run':report['fc27full_changed'],
+        'subseq_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE match_key LIKE '%subsequence%'").fetchone()[0],
+        'subseq_fc26_this_run':report['subseq_fc26'],
+        'subseq_fc27full_this_run':report['subseq_fc27full'],
         'efootball_matched_this_run':report['efootball_matched'],
         'efootball_changed_this_run':report['efootball_changed'],
         'pesdb_matched_this_run':report['pesdb_matched'],
@@ -1250,6 +1320,7 @@ def main():
     print('fc25_by_league:', report['fc25_by_league'])
     print('fc27ovr_by_club:', report['fc27ovr_by_club'])
     print('fc27full_by_club:', report['fc27full_by_club'])
+    print('subseq_matches:', report['subseq_matches'][:10], 'fc26:', report['subseq_fc26'], 'fc27full:', report['subseq_fc27full'])
     print('fc27full_matches sample:', report['fc27full_matches'][:10])
     print('fc27ovr_matches sample:', report['fc27ovr_matches'][:10])
     print('fc25_matches sample:', report['fc25_matches'][:10])

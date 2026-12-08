@@ -63,11 +63,11 @@ class OfflineCatalogTest(unittest.TestCase):
             packs = dict(db.execute("SELECT id,available FROM packs"))
             self.assertEqual((packs["bronze"], packs["silver"], packs["gold"]), (1, 1, 1))
             self.assertEqual([packs[x] for x in ("historical", "hero", "icon")], [1, 1, 1])
-            # 17,086 FC26/FC27-calibrated styles (16,796 after round 5
-            # plus 290 in round 6, mostly re-matches unlocked by the
-            # norm_name hyphen fix — see CALIBRATION.md, round 6) plus
-            # the 8 curated styles, of which 6 overlap a calibrated row.
-            self.assertEqual(db.execute("SELECT count(*) FROM approved_playstyles").fetchone()[0], 17088)
+            # 17,171 FC26/FC27-calibrated styles (17,086 after round 7
+            # plus 85 in round 12, from the subsequence tier — see
+            # CALIBRATION.md, round 12) plus the 8 curated styles, of
+            # which 6 overlap a calibrated row.
+            self.assertEqual(db.execute("SELECT count(*) FROM approved_playstyles").fetchone()[0], 17173)
             self.assertEqual(db.execute("SELECT count(*) FROM proposed_playstyles").fetchone()[0], 1)
             self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics").fetchone()[0], 4)
             self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics WHERE formation='4-2-3-1' AND engine_supported=0").fetchone()[0], 2)

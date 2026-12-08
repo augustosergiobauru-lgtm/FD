@@ -2,24 +2,24 @@
   "fc26_rows": 16228,
   "fc27_rows": 9962,
   "versions_total": 22499,
-  "ovr_matched": 565,
-  "ovr_changed": 0,
-  "ovr_unchanged": 565,
+  "ovr_matched": 660,
+  "ovr_changed": 90,
+  "ovr_unchanged": 570,
   "ovr_ambiguous": 0,
-  "ovr_unmatched": 8811,
-  "styles_from_fc27": 449,
-  "styles_from_fc26_fallback": 210,
-  "styles_inserted": 0,
+  "ovr_unmatched": 8596,
+  "styles_from_fc27": 442,
+  "styles_from_fc26_fallback": 303,
+  "styles_inserted": 85,
   "styles_skipped_unmapped": {
-    "Pinged Pass": 34,
-    "Long Throw": 34,
-    "Enforcer": 32,
-    "Footwork": 35,
-    "Slide Tackle": 40,
-    "Far Throw": 23
+    "Pinged Pass": 35,
+    "Long Throw": 36,
+    "Enforcer": 33,
+    "Footwork": 37,
+    "Slide Tackle": 45,
+    "Far Throw": 24
   },
   "styles_skipped_position": 36,
-  "styles_versions": 507,
+  "styles_versions": 547,
   "pending_ovr_75plus": [
     [
       "Q100894027",
@@ -39,13 +39,6 @@
       "Q102156391",
       "Emanuele Valeri",
       "Parma FC",
-      "DF",
-      75
-    ],
-    [
-      "Q102292155",
-      "Óscar Mingueza",
-      "Crystal Palace F.C.",
       "DF",
       75
     ],
@@ -71,23 +64,9 @@
       75
     ],
     [
-      "Q104733764",
-      "Kaine Kesler",
-      "Coventry City F.C.",
-      "DF",
-      75
-    ],
-    [
       "Q104839804",
       "Otávio",
       "Paris FC",
-      "DF",
-      75
-    ],
-    [
-      "Q104889354",
-      "José Salinas",
-      "Málaga CF",
       "DF",
       75
     ],
@@ -155,13 +134,6 @@
       75
     ],
     [
-      "Q106930365",
-      "Julen Lobete",
-      "Málaga CF",
-      "MF",
-      75
-    ],
-    [
       "Q107542811",
       "Valentín Barco",
       "Chelsea F.C.",
@@ -197,24 +169,10 @@
       75
     ],
     [
-      "Q109353071",
-      "Raúl Torrente",
-      "Le Mans FC",
-      "DF",
-      75
-    ],
-    [
       "Q109462442",
       "Amar Abdirahman Ahmed",
       "US Lecce",
       "FW",
-      75
-    ],
-    [
-      "Q109719273",
-      "Flávio Nazinho",
-      "AS Monaco FC",
-      "DF",
       75
     ],
     [
@@ -246,13 +204,6 @@
       75
     ],
     [
-      "Q110220404",
-      "Marc Pubill",
-      "Atlético Madrid",
-      "DF",
-      75
-    ],
-    [
       "Q110268348",
       "César Tárrega",
       "Valencia CF",
@@ -267,38 +218,10 @@
       75
     ],
     [
-      "Q111220958",
-      "José Ángel Carmona",
-      "Sevilla FC",
-      "DF",
-      75
-    ],
-    [
       "Q111584129",
       "Ernest Nuamah",
       "Olympique Lyonnais",
       "FW",
-      75
-    ],
-    [
-      "Q111756912",
-      "Juan Carlos Arana",
-      "Racing de Santander",
-      "FW",
-      75
-    ],
-    [
-      "Q111819079",
-      "Álvaro Mantilla",
-      "Racing de Santander",
-      "DF",
-      75
-    ],
-    [
-      "Q112074138",
-      "Alejandro Primo",
-      "Levante UD",
-      "GK",
       75
     ],
     [
@@ -386,31 +309,10 @@
       75
     ],
     [
-      "Q114060576",
-      "Carlos Dotor",
-      "Málaga CF",
-      "MF",
-      75
-    ],
-    [
       "Q114405335",
       "Deivid Washington",
       "Racing Club de Strasbourg Alsace",
       "FW",
-      75
-    ],
-    [
-      "Q114627806",
-      "Unai Egiluz",
-      "Athletic Bilbao",
-      "DF",
-      75
-    ],
-    [
-      "Q114628070",
-      "Alejandro Rego",
-      "Athletic Bilbao",
-      "MF",
       75
     ],
     [
@@ -477,13 +379,6 @@
       75
     ],
     [
-      "Q117052841",
-      "Alejandro Iturbe",
-      "Elche CF",
-      "GK",
-      75
-    ],
-    [
       "Q118571544",
       "Justin Oboavwoduo",
       "Juventus FC",
@@ -537,41 +432,6 @@
       "Vincent Manuba",
       "FC Bayern Munich",
       "DF",
-      75
-    ],
-    [
-      "Q121879390",
-      "Arthur Avom",
-      "FC Lorient",
-      "MF",
-      75
-    ],
-    [
-      "Q122188589",
-      "Youssef Enríquez",
-      "Deportivo Alavés",
-      "DF",
-      75
-    ],
-    [
-      "Q122417337",
-      "Asier Osambela",
-      "CA Osasuna",
-      "MF",
-      75
-    ],
-    [
-      "Q122583363",
-      "Raúl Asencio",
-      "Real Madrid CF",
-      "DF",
-      75
-    ],
-    [
-      "Q122910207",
-      "Rodrigo Mendoza",
-      "Atlético Madrid",
-      "MF",
       75
     ],
     [
@@ -638,24 +498,10 @@
       75
     ],
     [
-      "Q124432224",
-      "Karl Etta Eyong",
-      "Levante UD",
-      "FW",
-      75
-    ],
-    [
       "Q124647398",
       "Antonín Kinský",
       "Tottenham Hotspur F.C.",
       "GK",
-      75
-    ],
-    [
-      "Q124659098",
-      "Iñigo Arguibide",
-      "CA Osasuna",
-      "DF",
       75
     ],
     [
@@ -687,23 +533,9 @@
       75
     ],
     [
-      "Q125822693",
-      "Jesse Bisiwu",
-      "FC Barcelona",
-      "FW",
-      75
-    ],
-    [
       "Q125918322",
       "Fletcher Boyd",
       "Aston Villa F.C.",
-      "MF",
-      75
-    ],
-    [
-      "Q125930120",
-      "Rafel Bauzà",
-      "RCD Espanyol",
       "MF",
       75
     ],
@@ -788,13 +620,6 @@
       "Q130442747",
       "Max Dowman",
       "Arsenal F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q131309598",
-      "Job Ochieng",
-      "Real Sociedad",
       "FW",
       75
     ],
@@ -918,13 +743,6 @@
       75
     ],
     [
-      "Q136038808",
-      "Christ Inao Oulaï",
-      "ACF Fiorentina",
-      "MF",
-      75
-    ],
-    [
       "Q136318830",
       "Relja Obrić",
       "Atalanta BC",
@@ -956,13 +774,6 @@
       "Q136678208",
       "Mahdi Nicoll-Jazuli",
       "Chelsea F.C.",
-      "MF",
-      75
-    ],
-    [
-      "Q136718467",
-      "Selton Sánchez",
-      "Athletic Bilbao",
       "MF",
       75
     ],
@@ -1034,13 +845,6 @@
       "Leonard Prescott",
       "FC Bayern Munich",
       "GK",
-      75
-    ],
-    [
-      "Q137733792",
-      "Bara Ndiaye",
-      "FC Bayern Munich",
-      "MF",
       75
     ],
     [
@@ -1237,13 +1041,6 @@
       "Djibril Ouziad",
       "Le Havre AC",
       "DF",
-      75
-    ],
-    [
-      "Q141321312",
-      "Xavier Mandza",
-      "OGC Nice",
-      "MF",
       75
     ],
     [
@@ -1499,13 +1296,6 @@
       75
     ],
     [
-      "Q19871936",
-      "Alfonso Pedraza",
-      "SS Lazio",
-      "DF",
-      75
-    ],
-    [
       "Q19968645",
       "Josip Juranović",
       "1. FC Union Berlin",
@@ -1545,13 +1335,6 @@
       "Taiwo Awoniyi",
       "Coventry City F.C.",
       "FW",
-      75
-    ],
-    [
-      "Q20994118",
-      "Rodrigo Hernández",
-      "FC Barcelona",
-      "MF",
       75
     ],
     [
@@ -1618,13 +1401,6 @@
       75
     ],
     [
-      "Q24451748",
-      "Reinildo Mandava",
-      "Sunderland A.F.C.",
-      "DF",
-      75
-    ],
-    [
       "Q24451806",
       "Dany Mota",
       "A.C. Monza",
@@ -1635,13 +1411,6 @@
       "Q24701050",
       "Jesper Karlsson",
       "Bologna FC 1909",
-      "FW",
-      75
-    ],
-    [
-      "Q25475867",
-      "Eneko Jauregi",
-      "Málaga CF",
       "FW",
       75
     ],
@@ -1663,20 +1432,6 @@
       "Q26704452",
       "André Almeida",
       "Racing de Santander",
-      "MF",
-      75
-    ],
-    [
-      "Q26857965",
-      "Ionuț Radu",
-      "Celta de Vigo",
-      "GK",
-      75
-    ],
-    [
-      "Q26924424",
-      "Florentino Luís",
-      "Ipswich Town F.C.",
       "MF",
       75
     ],
@@ -1786,13 +1541,6 @@
       75
     ],
     [
-      "Q28966437",
-      "Jon Guridi",
-      "Sevilla FC",
-      "MF",
-      75
-    ],
-    [
       "Q29855603",
       "Edu Expósito",
       "RCD Espanyol",
@@ -1811,13 +1559,6 @@
       "M'Bala Nzola",
       "Cagliari Calcio",
       "FW",
-      75
-    ],
-    [
-      "Q3077818",
-      "Pedro Bigas",
-      "Elche CF",
-      "DF",
       75
     ],
     [
@@ -1891,13 +1632,6 @@
       75
     ],
     [
-      "Q42269390",
-      "Tosin Aiyegun",
-      "FC Lorient",
-      "FW",
-      75
-    ],
-    [
       "Q42393774",
       "Jens Cajuste",
       "Málaga CF",
@@ -1968,13 +1702,6 @@
       75
     ],
     [
-      "Q51339710",
-      "Vakoun Bayo",
-      "Udinese Calcio",
-      "FW",
-      75
-    ],
-    [
       "Q5216541",
       "Dan Bentley",
       "Coventry City F.C.",
@@ -2020,13 +1747,6 @@
       "Q55357101",
       "Anastasios Douvikas",
       "Como 1907",
-      "FW",
-      75
-    ],
-    [
-      "Q55820199",
-      "Faris Moumbagna",
-      "Olympique de Marseille",
       "FW",
       75
     ],
@@ -2119,13 +1839,6 @@
       "Lucien Agoumé",
       "Sevilla FC",
       "MF",
-      75
-    ],
-    [
-      "Q59655998",
-      "Randal Kolo",
-      "Juventus FC",
-      "FW",
       75
     ],
     [
@@ -2224,27 +1937,6 @@
       "Josep Martínez",
       "Inter Milan",
       "GK",
-      75
-    ],
-    [
-      "Q63384759",
-      "Martín Zubimendi",
-      "Arsenal F.C.",
-      "MF",
-      75
-    ],
-    [
-      "Q63968167",
-      "Torbjørn Heggem",
-      "Bologna FC 1909",
-      "DF",
-      75
-    ],
-    [
-      "Q64006699",
-      "Jesús Areso",
-      "Athletic Bilbao",
-      "DF",
       75
     ],
     [
@@ -2542,23 +2234,9 @@
       75
     ],
     [
-      "Q98092491",
-      "Álvaro Fidalgo",
-      "Real Betis",
-      "MF",
-      75
-    ],
-    [
       "Q98609820",
       "Ilan Kebbal",
       "Paris FC",
-      "MF",
-      75
-    ],
-    [
-      "Q99304097",
-      "David Larrubia",
-      "Málaga CF",
       "MF",
       75
     ],
@@ -3205,19 +2883,10 @@
     ]
   ],
   "fc25_rows": 18299,
-  "fc25_matched": 21,
+  "fc25_matched": 11,
   "fc25_changed": 0,
-  "fc25_unchanged": 21,
+  "fc25_unchanged": 11,
   "fc25_matches": [
-    [
-      "José Ángel Carmona",
-      "Sevilla FC",
-      "DF",
-      75,
-      75,
-      74,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
     [
       "Diego Acosta",
       "Club 2 de Mayo",
@@ -3226,15 +2895,6 @@
       64,
       63,
       "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
-    [
-      "Marcos Luna",
-      "UD Almería",
-      "DF",
-      66,
-      66,
-      65,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
     ],
     [
       "Lukáš Masopust",
@@ -3246,15 +2906,6 @@
       "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
     ],
     [
-      "Carlos Albarrán",
-      "Córdoba CF",
-      "DF",
-      66,
-      66,
-      65,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
-    [
       "Diego Zabala",
       "Liverpool F.C. (Montevideo)",
       "FW",
@@ -3262,24 +2913,6 @@
       73,
       72,
       "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
-    [
-      "Cristian Carracedo",
-      "Córdoba CF",
-      "FW",
-      66,
-      66,
-      65,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
-    [
-      "Juan Insaurralde",
-      "Club Atlético Sarmiento",
-      "DF",
-      73,
-      73,
-      72,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
     ],
     [
       "Álvaro Fernández",
@@ -3309,24 +2942,6 @@
       "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
     ],
     [
-      "Jon Guridi",
-      "Sevilla FC",
-      "MF",
-      75,
-      75,
-      74,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
-    [
-      "Ole Selnæs",
-      "Rosenborg BK",
-      "MF",
-      73,
-      73,
-      72,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
-    [
       "Benjamín Berríos",
       "Everton de Viña del Mar",
       "MF",
@@ -3354,15 +2969,6 @@
       "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
     ],
     [
-      "Faris Moumbagna",
-      "Olympique de Marseille",
-      "FW",
-      75,
-      75,
-      74,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
-    [
       "Tomáš Wiesner",
       "FC Hradec Králové",
       "DF",
@@ -3370,24 +2976,6 @@
       73,
       72,
       "name+league+position+age tier1 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
-    [
-      "Jesús Areso",
-      "Athletic Bilbao",
-      "DF",
-      75,
-      75,
-      74,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
-    ],
-    [
-      "Adrián Lapeña",
-      "AD Ceuta FC",
-      "DF",
-      66,
-      66,
-      65,
-      "name+league+position+age tier2 (FC25 SoFIFA Nov 2024; +1 drift)"
     ],
     [
       "Marco Pérez",
@@ -3400,14 +2988,6 @@
     ]
   ],
   "fc25_by_league": [
-    [
-      "ESP-LL",
-      4
-    ],
-    [
-      "ESP-SD",
-      4
-    ],
     [
       "CZE-L1",
       2
@@ -3429,11 +3009,7 @@
       1
     ],
     [
-      "ARG-PD",
-      1
-    ],
-    [
-      "NOR-L1",
+      "ESP-LL",
       1
     ],
     [
@@ -3443,16 +3019,12 @@
     [
       "PRT-PL",
       1
-    ],
-    [
-      "FRA-L1",
-      1
     ]
   ],
   "fc27ovr_rows": 9384,
-  "fc27ovr_matched": 64,
+  "fc27ovr_matched": 62,
   "fc27ovr_changed": 0,
-  "fc27ovr_unchanged": 64,
+  "fc27ovr_unchanged": 62,
   "fc27ovr_matches": [
     [
       "Tommaso Milanese",
@@ -3932,24 +3504,6 @@
       "name+club+position (FC27 Rare; age-checked)"
     ],
     [
-      "Enric Llansana",
-      "RSC Anderlecht",
-      "MF",
-      73,
-      73,
-      73,
-      "name+club+position (FC27 Rare; age-checked)"
-    ],
-    [
-      "Torbjørn Heggem",
-      "Bologna FC 1909",
-      "DF",
-      75,
-      75,
-      75,
-      "name+club+position (FC27 Rare; age-checked)"
-    ],
-    [
       "Santiago Simón",
       "Toluca FC",
       "MF",
@@ -4213,14 +3767,6 @@
       1
     ],
     [
-      "RSC Anderlecht",
-      1
-    ],
-    [
-      "Bologna FC 1909",
-      1
-    ],
-    [
       "Portland Timbers",
       1
     ],
@@ -4242,378 +3788,54 @@
     ]
   ],
   "fc27full_rows": 17849,
-  "fc27full_matched": 1906,
-  "fc27full_changed": 1841,
-  "fc27full_unchanged": 65,
+  "fc27full_matched": 197,
+  "fc27full_changed": 126,
+  "fc27full_unchanged": 71,
   "fc27full_matches": [
     [
-      "Kerim Çalhanoğlu",
-      "Gaziantep F.K.",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Kai Fotheringham",
-      "St Johnstone F.C.",
-      "FW",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Zineddine Belaïd",
-      "Al Taawoun FC",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mitchy Ntelo",
-      "Aberdeen F.C.",
-      "FW",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Fredrik Pålerud",
-      "IK Start",
-      "DF",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Lenn Jastremski",
-      "SC Austria Lustenau",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "João Victor",
-      "Daejeon Hana Citizen",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Xander Lambrix",
-      "Sandefjord Fotball",
-      "DF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Fredrik Holmé",
-      "Fredrikstad FK",
-      "DF",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Malcolm Stolt",
-      "Kalmar FF",
-      "FW",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Gino Infantino",
-      "Argentinos Juniors",
+      "Franco Romero",
+      "Toluca FC",
       "MF",
       73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Nathan Tjoe-A-On",
-      "Willem II Tilburg",
+      "Óscar Mingueza",
+      "Crystal Palace F.C.",
       "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
+      75,
+      80,
+      80,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Lennart Mertens",
-      "SK Beveren",
+      "José Salinas",
+      "Málaga CF",
+      "DF",
+      75,
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Manuel Nieto",
+      "CD Eldense",
       "FW",
-      73,
-      69,
-      69,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Mateo Maccari",
-      "Deportivo Cuenca",
-      "MF",
-      64,
+      66,
       67,
       67,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Camillo Tavernelli",
-      "SS Arezzo",
-      "FW",
-      66,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Marko Božić",
-      "Wisła Kraków",
-      "FW",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Reece McAlear",
-      "St Johnstone F.C.",
-      "MF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mihael Onișa",
-      "FC Voluntari",
-      "MF",
-      64,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Isak Dahlqvist",
-      "Tromsø IL",
-      "MF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Sturla Ottesen",
-      "Lillestrøm SK",
+      "Paul Tabinas",
+      "GNK Dinamo Zagreb",
       "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Esteban Lozano",
-      "Santos Laguna",
-      "FW",
-      73,
       64,
-      64,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Mathis Servais",
-      "Millwall F.C.",
-      "MF",
-      66,
-      71,
-      71,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Lenn De Smet",
-      "KV Kortrijk",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Abbas Al-Hassan",
-      "Neom SC",
-      "MF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Renzo Malanca",
-      "Club Atlético Banfield",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Caio Vidal",
-      "PFC Ludogorets Razgrad",
-      "FW",
-      64,
-      73,
-      73,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Doni Arifi",
-      "SpVgg Greuther Fürth",
-      "MF",
-      66,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Vladislav Blănuță",
-      "FC Dynamo Kyiv",
-      "FW",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Federico Mateos",
-      "Audax Italiano",
-      "MF",
-      73,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Duk",
-      "Atlas F.C.",
-      "FW",
-      73,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jesús Rivas",
-      "Pumas UNAM",
-      "DF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Stênio",
-      "Modena FC 2018",
-      "MF",
-      66,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Alfonso Alvarado",
-      "Club León",
-      "FW",
-      73,
-      64,
-      64,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Jamal Baptiste",
-      "Sheffield United F.C.",
-      "DF",
-      66,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Leonardo Cerri",
-      "Grenoble Foot 38",
-      "FW",
-      66,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Lukas Mondele",
-      "Cercle Brugge KSV",
-      "MF",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jonathan Ægidius",
-      "Lyngby Boldklub",
-      "GK",
-      73,
-      64,
-      64,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Tony Lesueur",
-      "VfL Osnabrück",
-      "FW",
-      66,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jakub Martinec",
-      "AC Sparta Prague",
-      "DF",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Laurent Jans",
-      "SK Beveren",
-      "DF",
-      73,
-      67,
-      67,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Raphael Guzzo",
-      "C.S. Marítimo",
-      "MF",
-      73,
-      68,
-      68,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+      61,
+      61,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
       "Didier La Torre",
@@ -4625,1291 +3847,166 @@
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Deyverson",
-      "LDU Quito",
+      "Kevin Rosero",
+      "Club Necaxa",
+      "MF",
+      73,
+      69,
+      69,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Luis Angulo",
+      "Peñarol",
       "FW",
-      64,
+      73,
       71,
       71,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Giorgi Kvilitaia",
-      "Holstein Kiel",
-      "FW",
-      66,
-      70,
-      70,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Alberto Cerri",
-      "SS Arezzo",
-      "FW",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Armel Zohouri",
-      "Stade de Reims",
-      "DF",
-      66,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Matija Gluščević",
-      "Al-Ettifaq Club",
-      "FW",
-      73,
-      56,
-      56,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Andrej Đurić",
-      "Malmö FF",
-      "DF",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Archie Goodwin",
-      "Charlotte FC",
-      "FW",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Nile John",
-      "Moreirense F.C.",
-      "MF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Liam De Smet",
-      "KV Kortrijk",
-      "MF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Emeka Nnamani",
-      "Kalmar FF",
-      "FW",
-      73,
-      58,
-      58,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mark Mampassi",
-      "Rosenborg BK",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Matheus Mendes",
-      "F.C. Alverca",
-      "GK",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ivan Varfolomeev",
-      "Lincoln City F.C.",
-      "MF",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Melvin Mastil",
-      "FC Lausanne-Sport",
-      "GK",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Tomás Domingos",
-      "Académico de Viseu F.C.",
-      "DF",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Fábio Vianna",
-      "Sepsi OSK Sfântu Gheorghe",
-      "DF",
-      64,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Farouq Limouri",
-      "Grenoble Foot 38",
-      "DF",
-      66,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Malik Abubakari",
-      "S.C.U. Torreense",
-      "FW",
-      62,
-      63,
-      63,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Viktor Boone",
-      "SK Beveren",
-      "DF",
-      73,
-      68,
-      68,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Liam Hughes",
-      "Sligo Rovers F.C.",
-      "GK",
-      64,
-      57,
-      57,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Matheus Martins",
-      "Botafogo FR",
-      "FW",
-      73,
-      70,
-      70,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Tomáš Rigo",
-      "Stoke City F.C.",
+      "Oscar Fraulo",
+      "Derby County F.C.",
       "MF",
       66,
       69,
       69,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Moussa Kyabou",
-      "FC Sheriff Tiraspol",
-      "MF",
-      64,
-      62,
-      62,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Or Blorian",
-      "Sporting Kansas City",
-      "DF",
-      73,
-      56,
-      56,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Teodor Lungu",
-      "ASC Oțelul Galați",
-      "MF",
-      64,
+      "Noel López",
+      "CD Tenerife",
+      "FW",
+      66,
       65,
       65,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Donát Bárány",
-      "ADO Den Haag",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Tomoya Ando",
-      "FC St. Pauli",
+      "Álvaro Pérez",
+      "Real Valladolid",
       "DF",
       66,
-      70,
-      70,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mathias Nilsson",
-      "Örgryte IS",
-      "GK",
-      73,
-      58,
-      58,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ilyes Najim",
-      "SK Beveren",
-      "FW",
-      73,
-      64,
-      64,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Benny Díaz",
-      "FC Juárez",
-      "GK",
-      73,
-      62,
-      62,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Brahim Traoré",
-      "KS Cracovia",
-      "DF",
-      73,
       66,
       66,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Casper Winther",
-      "Brøndby IF",
+      "Håkon Hammer",
+      "Aalesunds FK",
       "MF",
-      73,
-      67,
-      67,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Charlie Vindehall",
-      "Örgryte IS",
-      "MF",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Filip Koperski",
-      "Radomiak Radom",
-      "DF",
       73,
       60,
       60,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Matthew Corcoran",
-      "Nashville SC",
+      "Martín Fernández",
+      "Gil Vicente F.C.",
       "MF",
       73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
+      68,
+      68,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Luis Riveros",
-      "Coquimbo Unido",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Yvan Dibango",
-      "LASK",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Dani Bolt",
-      "Johor Darul Ta'zim F.C.",
-      "DF",
-      64,
-      67,
-      67,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Daniel Aguirre",
-      "C.D. Guadalajara",
-      "DF",
-      73,
-      71,
-      71,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mylian Jimenez",
-      "ADO Den Haag",
-      "MF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Karlo Lusavec",
-      "AC Horsens",
-      "MF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Dieudonné Gaucho Debohi",
-      "Raków Częstochowa",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Wisdom Amey",
-      "Frosinone Calcio",
+      "Raúl Torrente",
+      "Le Mans FC",
       "DF",
       75,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Griffin Dillon",
-      "Real Salt Lake",
-      "MF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Łukasz Zjawiński",
-      "Legia Warsaw",
-      "FW",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Sacha Delaye",
-      "SC Austria Lustenau",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Nick Twisk",
-      "Derry City F.C.",
-      "MF",
-      64,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Raúl Castillo",
-      "Club Puebla",
-      "MF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Rúnar Þór Sigurgeirsson",
-      "Sønderjyske Fodbold",
-      "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Hong Sung-wook",
-      "Bucheon FC 1995",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Nicky Cleșcenco",
-      "Kilmarnock F.C.",
-      "MF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Lumbardh Dellova",
-      "Amed S.F.K.",
-      "DF",
-      73,
-      69,
-      69,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Miki Villar",
-      "Wieczysta Kraków",
-      "MF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mikel Goti",
-      "Real Oviedo",
+      "Timothy Ouma",
+      "Charlton Athletic F.C.",
       "MF",
       66,
-      69,
-      69,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "João Paulo",
-      "FCSB",
-      "MF",
       64,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
+      64,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Ruan Qilong",
-      "Chongqing Tonglianglong F.C.",
+      "Flávio Nazinho",
+      "AS Monaco FC",
       "DF",
-      64,
-      56,
-      56,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "He Xiaoqiang",
-      "Chongqing Tonglianglong F.C.",
-      "DF",
-      64,
-      57,
-      57,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Samuel Salter",
-      "GAIS",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ángel Rodado",
-      "Wisła Kraków",
-      "FW",
-      73,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Figueiredo",
-      "F.C. Alverca",
-      "FW",
-      73,
-      71,
-      71,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Sergi Puig",
-      "Girona FC",
-      "GK",
-      66,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Liu Jiahui",
-      "Henan F.C.",
-      "MF",
-      64,
-      52,
-      52,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Danijel Šturm",
-      "SK Slavia Prague",
-      "MF",
-      73,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Soufiane Messeguem",
-      "Académico de Viseu F.C.",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Dávid Krčík",
-      "FK Pardubice",
-      "DF",
-      73,
-      68,
-      68,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Alejandro Organista",
-      "Club Puebla",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Zhu Yue",
-      "Shanghai Shenhua F.C.",
-      "DF",
-      64,
-      54,
-      54,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Boris Lambert",
-      "KV Kortrijk",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Maxim Deman",
-      "SK Beveren",
-      "GK",
-      73,
-      61,
-      61,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Teun van Grunsven",
-      "Gwangju FC",
-      "DF",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jere Kallinen",
-      "Helsingin Jalkapalloklubi",
-      "MF",
-      64,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Kelvin Ehibhatiomhan",
-      "AC Horsens",
-      "FW",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Samy Baghdadi",
-      "FC Sochaux-Montbéliard",
-      "FW",
-      66,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Roberto Fernández",
-      "RCD Espanyol",
-      "FW",
       75,
-      74,
-      74,
-      "name+club+position (FC27 full; age-checked)"
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Daniel Toma",
-      "FC Voluntari",
+      "Gustavo Sánchez",
+      "Atlante F.C.",
+      "DF",
+      73,
+      63,
+      63,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Henrik Melland",
+      "Lillestrøm SK",
       "MF",
-      64,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
+      73,
+      63,
+      63,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Rivaldo Lozano",
+      "Peter González",
+      "Górnik Zabrze",
+      "FW",
+      73,
+      69,
+      69,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Iván Arboleda",
+      "Club Atlético Sarmiento",
+      "GK",
+      73,
+      69,
+      69,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jorge Rodríguez",
       "Atlas F.C.",
       "DF",
       73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Luis Calzadilla",
-      "Atlante F.C.",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Guillermo Balzi",
-      "Holstein Kiel",
-      "MF",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Béni Nkololo",
-      "Beijing Guoan F.C.",
-      "FW",
-      64,
       65,
       65,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Álex Balboa",
-      "Real Valladolid",
-      "MF",
-      66,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mattia Tirelli",
-      "Virtus Entella",
-      "FW",
-      66,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Anan Yodsangwal",
-      "Buriram United F.C.",
-      "FW",
-      64,
-      54,
-      54,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "N'Dri Philippe Koffi",
-      "US Catanzaro 1929",
-      "DF",
-      66,
-      65,
-      65,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Yoan Koré",
-      "Paris FC",
-      "DF",
-      75,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Lukas Ibertsberger",
-      "SC Austria Lustenau",
-      "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Nikola Knežević",
-      "Wieczysta Kraków",
-      "MF",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Edin Omeragić",
-      "Stade de Reims",
-      "GK",
-      66,
-      57,
-      57,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Pablo",
-      "West Ham United F.C.",
-      "FW",
-      66,
-      73,
-      73,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Rodrigo Andrade",
-      "C.S. Marítimo",
-      "MF",
-      73,
-      64,
-      64,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Siebe Wylin",
-      "Fortuna Sittard",
-      "DF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Bernat Guiu",
-      "Virtus Entella",
-      "FW",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Bautista Kociubinski",
-      "Montevideo City Torque",
-      "MF",
-      73,
-      67,
-      67,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Davide Lamesta",
-      "Benevento Calcio",
-      "FW",
-      66,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Zalán Vancsa",
-      "IK Sirius Fotboll",
-      "FW",
-      73,
-      65,
-      65,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Osaze De Rosario",
-      "Sønderjyske Fodbold",
-      "FW",
-      73,
-      63,
-      63,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Osaze De Rosario",
-      "Seattle Sounders FC",
-      "FW",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Flavio Bianchi",
-      "Empoli F.C.",
-      "FW",
-      66,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Guilherme Smith",
-      "Royale Union Saint-Gilloise",
-      "FW",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Matheus França",
-      "F.C. Alverca",
-      "MF",
-      73,
-      69,
-      69,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Mathieu Acapandié",
-      "HNK Hajduk Split",
-      "DF",
-      64,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Federico Gomes Gerth",
-      "Unión de Santa Fe",
-      "GK",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Diego Carreño",
+      "Nicolás Garrido",
       "O'Higgins F.C.",
-      "GK",
-      73,
-      57,
-      57,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Pedro Bondo",
-      "F.C. Famalicão",
-      "DF",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Iurie Iovu",
-      "Dundee United F.C.",
       "DF",
       73,
       64,
       64,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Tomás Jacob",
-      "Atlanta United FC",
+      "Martin Sjølstad",
+      "Randers FC",
+      "DF",
+      73,
+      64,
+      64,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Fernando Medrano",
+      "G.D. Estoril Praia",
       "DF",
       73,
       65,
       65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Samuele Righetti",
-      "SS Arezzo",
-      "DF",
-      66,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Steven Nador",
-      "Modena FC 2018",
-      "DF",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ulises Ciccioli",
-      "Rosario Central",
-      "DF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Malik Sawadogo",
-      "FC Vaduz",
-      "DF",
-      73,
-      57,
-      57,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Angelo Talia",
-      "Benevento Calcio",
-      "MF",
-      66,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Filippo Alessio",
-      "LR Vicenza",
-      "FW",
-      66,
-      64,
-      64,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Ángel Zapata",
-      "Club Tijuana",
-      "MF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ferran Jutglà",
-      "Celta de Vigo",
-      "FW",
-      75,
-      75,
-      75,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Miloš Ćoćić",
-      "FC Vaduz",
-      "MF",
-      73,
-      58,
-      58,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Gabi Caschili",
-      "SC Telstar",
-      "DF",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Sem Valk",
-      "SC Telstar",
-      "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Liu Shaoziyang",
-      "Beijing Guoan F.C.",
-      "GK",
-      64,
-      58,
-      58,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Dimitrios Stournaras",
-      "Olympiacos F.C.",
-      "GK",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Qi Yuxi",
-      "Tianjin Jinmen Tiger F.C.",
-      "GK",
-      64,
-      54,
-      54,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Christian Vestergaard",
-      "AC Horsens",
-      "DF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Carlo Adriano",
-      "Querétaro F.C.",
-      "MF",
-      73,
-      68,
-      68,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Mark Doyle",
-      "Drogheda United F.C.",
-      "FW",
-      64,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Johaneko Louis-Jean",
-      "Athletic Bilbao",
-      "DF",
-      75,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Richet Gómez",
-      "Club Always Ready",
-      "DF",
-      64,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Cheick Diabate",
-      "St Johnstone F.C.",
-      "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Nacho Quintana",
-      "FC Andorra",
-      "MF",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Cristhian Mosquera",
-      "Arsenal F.C.",
-      "DF",
-      75,
-      78,
-      78,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Sebastián Pérez Bouquet",
-      "Atlético San Luis",
-      "MF",
-      73,
-      65,
-      65,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Sekou Sylla",
-      "ADO Den Haag",
-      "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Nick de Groot",
-      "Fortuna Sittard",
-      "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Dillon Hoogewerf",
-      "Grenoble Foot 38",
-      "FW",
-      66,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Garang Kuol",
-      "FK Jablonec",
-      "MF",
-      73,
-      66,
-      66,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Mattia Bortolussi",
-      "Calcio Padova",
-      "FW",
-      66,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ebenezer Annan",
-      "FC Rapid București",
-      "DF",
-      64,
-      66,
-      66,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Mario Contra",
-      "ASC Oțelul Galați",
-      "GK",
-      64,
-      58,
-      58,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Isidoros Koutsidis",
-      "Eintracht Braunschweig",
-      "DF",
-      66,
-      63,
-      63,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Tiago Ribeiro",
-      "C.D. Santa Clara",
-      "MF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Muhamet Hyseni",
-      "FCV Farul Constanța",
-      "FW",
-      64,
-      56,
-      56,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Bonheur Mugisha",
-      "Al-Hazem FC",
-      "MF",
-      73,
-      58,
-      58,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Aleksander Andresen",
-      "Hamarkameratene",
-      "DF",
-      73,
-      56,
-      56,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Nassim Zoukit",
-      "FC Thun",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Rwan Cruz",
-      "PFC Ludogorets Razgrad",
-      "FW",
-      64,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Guillermo Larios",
-      "Alianza Atlético",
-      "FW",
-      64,
-      62,
-      62,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
       "Cleiton",
@@ -5918,78 +4015,6 @@
       66,
       66,
       66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Janus Seehusen",
-      "Aalesunds FK",
-      "MF",
-      73,
-      57,
-      57,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Moisés Mosquera",
-      "Sporting Kansas City",
-      "DF",
-      73,
-      71,
-      71,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Gabriel Misehouy",
-      "Girona FC",
-      "MF",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Art Smakaj",
-      "LASK",
-      "MF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Camil Mmaee",
-      "Sarpsborg 08 FF",
-      "FW",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ryūnosuke Satō",
-      "Valencia CF",
-      "MF",
-      75,
-      71,
-      71,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Raoul Giger",
-      "Wisła Kraków",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Diego Abreu",
-      "Club Tijuana",
-      "FW",
-      73,
-      62,
-      62,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
@@ -6002,751 +4027,94 @@
       "name+nationality+DOB (club differs; FC27 full; age-checked)"
     ],
     [
-      "Felipe Ogaz",
-      "O'Higgins F.C.",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jelle Van Neck",
-      "Olympique de Marseille",
-      "GK",
-      75,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Collins Sichenje",
-      "Charlton Athletic F.C.",
-      "DF",
-      66,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Lohann Doucet",
-      "Vitória S.C.",
-      "MF",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Paolo Guajardo",
-      "Audax Italiano",
-      "FW",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Milan Zonneveld",
-      "Sparta Rotterdam",
-      "FW",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Kevin Parra",
-      "Atlético Nacional",
-      "FW",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Francisco Barrios",
-      "Boston River",
-      "MF",
-      73,
-      66,
-      66,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Francisco Barrios",
-      "CFR Cluj",
-      "MF",
-      64,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Andrés Romero",
-      "Boston River",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "James Brown",
-      "St Patrick's Athletic F.C.",
-      "DF",
-      64,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Giovane",
-      "SSC Napoli",
-      "FW",
-      75,
-      71,
-      71,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Clayton",
-      "Olympiacos F.C.",
-      "FW",
-      73,
-      75,
-      75,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ivan Pavlić",
-      "Royale Union Saint-Gilloise",
-      "MF",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Leandro Antonetti",
-      "C.F. Estrela da Amadora",
-      "FW",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Håkon Røsten",
-      "KFUM-Kameratene Oslo",
-      "DF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Tristan Gooijer",
-      "Lommel SK",
-      "DF",
-      73,
-      65,
-      65,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Samuele Massolo",
-      "UC Sampdoria",
-      "GK",
-      66,
-      62,
-      62,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Elyaz Zidane",
-      "Red Star FC",
-      "DF",
-      66,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Joaquim",
-      "Tigres UANL",
-      "DF",
-      73,
-      74,
-      74,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Tom Saettel",
-      "Pau FC",
-      "MF",
-      66,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Zoumana Diallo",
-      "OGC Nice",
-      "FW",
-      75,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Oualid Agougil",
-      "FC Utrecht",
-      "MF",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Talha Ülvan",
-      "Eyüpspor",
-      "DF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Styopa Mkrtchyan",
-      "1. FC Nürnberg",
-      "DF",
-      66,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Marc Llinares",
-      "Śląsk Wrocław",
-      "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ibrahim Hesar",
-      "Estudiantes de Río Cuarto",
-      "FW",
-      73,
-      65,
-      65,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Wang Jinshuai",
-      "Henan F.C.",
-      "GK",
-      64,
-      55,
-      55,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Luke Chambers",
-      "Liverpool F.C.",
-      "DF",
-      75,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jeffinho",
-      "Liaoning Tieren F.C.",
-      "FW",
-      64,
-      72,
-      72,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ángel Baena",
-      "CE Sabadell FC",
-      "FW",
-      66,
-      67,
-      67,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Stefan Leković",
-      "C.F. Estrela da Amadora",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Alioune Ndoye",
-      "Vitória S.C.",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Rhaldney",
-      "Göztepe S.K.",
-      "MF",
-      73,
-      70,
-      70,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mauricio Isais",
-      "C.F. Pachuca",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Oliver Ross",
-      "Silkeborg IF",
-      "FW",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jovan Milošević",
-      "S.C. Braga",
-      "FW",
-      73,
-      72,
-      72,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Tomás Ahumada",
-      "Audax Italiano",
-      "GK",
-      73,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Kévin dos Santos",
-      "Derry City F.C.",
-      "MF",
-      64,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Furkan Demir",
-      "SK Rapid Wien",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mateo Biondic",
-      "Royale Union Saint-Gilloise",
-      "FW",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Arnaldo Castillo",
-      "O'Higgins F.C.",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Marcus Caldeira",
-      "Minnesota United FC",
-      "FW",
-      73,
-      54,
-      54,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Tamás Szűcs",
-      "F.C. Famalicão",
-      "MF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Arthur Vitelli",
-      "FC Sochaux-Montbéliard",
-      "DF",
-      66,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ari Sigurpálsson",
-      "IF Elfsborg",
-      "MF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Amine Et-Taïbi",
-      "Willem II Tilburg",
-      "DF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Lado Akhalaia",
-      "FC Vaduz",
-      "FW",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Cameron Peupion",
-      "ADO Den Haag",
-      "FW",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Renato Pantalon",
-      "CFR Cluj",
-      "DF",
-      64,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Iker Moreno",
-      "Club Puebla",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Aldo López",
-      "Santos Laguna",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Samuel Gidi",
-      "FC Cincinnati",
-      "MF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Diego Medina",
-      "Santos Laguna",
-      "MF",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Illian Hernández",
-      "C.F. Pachuca",
-      "FW",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Thiago Ojeda",
-      "Real Valladolid",
-      "MF",
-      66,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Pedro Pedraza",
-      "Club Necaxa",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Sam de Grand",
-      "Lommel SK",
-      "DF",
-      73,
-      65,
-      65,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Gu Sung-yun",
-      "FC Seoul",
-      "GK",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Víctor Barberà",
-      "Real Valladolid",
-      "FW",
-      66,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ryan Fosso",
-      "Standard Liège",
-      "MF",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ilias Kostis",
-      "CD Castellón",
-      "DF",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Travis Hernes",
-      "FC Groningen",
-      "MF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Santiago Trigos",
-      "Pumas UNAM",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Antoni Mikułko",
-      "Wieczysta Kraków",
-      "GK",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Daniel Júnior",
-      "C.D. Nacional",
-      "FW",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ettson Ayón",
-      "FC Juárez",
-      "FW",
-      73,
-      63,
-      63,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Zé Carlos",
-      "Gil Vicente F.C.",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Karol Borys",
-      "Śląsk Wrocław",
-      "MF",
-      73,
-      60,
-      60,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Rafał Adamski",
-      "Legia Warsaw",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Rafael Guerrero",
-      "Tigres UANL",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Emilio Martínez",
-      "Club Necaxa",
-      "DF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "André Duarte",
-      "FCSB",
-      "DF",
-      64,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ilyes Housni",
-      "AS Nancy",
-      "FW",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Alberto Herrera",
-      "Club Puebla",
-      "MF",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Andrés Montaño",
+      "Jesús Orozco",
       "Cruz Azul",
-      "MF",
+      "DF",
       73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Willy Vogt",
-      "Motherwell F.C.",
+      "Obilor Okeke",
+      "IF Brommapojkarna",
+      "FW",
+      73,
+      65,
+      65,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Mario Domínguez",
+      "Excelsior Rotterdam",
       "FW",
       73,
       62,
       62,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Andrei Coubiș",
-      "Lincoln City F.C.",
+      "Kaiky Naves",
+      "Club Necaxa",
       "DF",
-      66,
+      73,
       70,
       70,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Andrei Coubiș",
-      "FC Universitatea Cluj",
-      "DF",
-      64,
-      70,
-      70,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Matheus Gonçalves",
-      "Al-Ahli Saudi FC",
+      "Nils Mortimer",
+      "Académico de Viseu F.C.",
       "MF",
       73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
+      64,
+      64,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Edwin Agbaje",
-      "Drogheda United F.C.",
+      "Brian Bayeye",
+      "FC Botoșani",
       "DF",
       64,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
+      63,
+      63,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Dani Rodríguez",
-      "GNK Dinamo Zagreb",
+      "Juan Gauto",
+      "Club Atlético Platense",
       "FW",
-      64,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
+      73,
+      69,
+      69,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Diego Kochen",
-      "Lyngby Boldklub",
-      "GK",
+      "Rafael Fernández",
+      "Club Tijuana",
+      "DF",
+      73,
+      70,
+      70,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Victor Andersson",
+      "Vitória S.C.",
+      "MF",
       73,
       62,
       62,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Alejandro Rego",
+      "Athletic Bilbao",
+      "MF",
+      75,
+      73,
+      73,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
       "Álvaro Rodríguez",
@@ -6755,15 +4123,6 @@
       75,
       75,
       75,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Daniele Montevago",
-      "Modena FC 2018",
-      "FW",
-      66,
-      65,
-      65,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
@@ -6776,13 +4135,13 @@
       "name+nationality+DOB (club differs; FC27 full; age-checked)"
     ],
     [
-      "Gonçalo Tabuaço",
-      "C.S. Marítimo",
-      "GK",
-      73,
+      "Dalisson de Almeida",
+      "HNK Hajduk Split",
+      "MF",
       64,
-      64,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+      68,
+      68,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
       "Samuel Lobato",
@@ -6794,598 +4153,49 @@
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Adrian Gill",
-      "Atlanta United FC",
-      "MF",
-      73,
-      54,
-      54,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Sebastián González",
-      "LDU Quito",
-      "MF",
-      64,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Santiago Silva",
-      "Club Nacional de Football",
-      "MF",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Trent Koné-Doherty",
-      "Molde FK",
-      "FW",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Filip Čuić",
-      "Pogoń Szczecin",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Samuel Chukwudi",
-      "SV Ried",
+      "Kaiki Bruno",
+      "Como 1907",
       "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Cédric Nuozzi",
-      "F.C. Alverca",
-      "MF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ronny Labonne",
-      "FCSB",
-      "DF",
-      64,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ruan",
-      "Alanyaspor",
-      "MF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Patricio Boolsen",
-      "Deportivo Cuenca",
-      "DF",
-      64,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Du Yuezheng",
-      "Chongqing Tonglianglong F.C.",
-      "FW",
-      64,
-      56,
-      56,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Bruno Cabrera",
-      "Newell's Old Boys",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Celton Biai",
-      "Excelsior Rotterdam",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Kim Yong-hak",
-      "Pohang Steelers",
-      "MF",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Hwang Jae-hwan",
-      "Pohang Steelers",
-      "FW",
-      73,
-      58,
-      58,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jorge Hurtado",
-      "Deportes Tolima",
-      "FW",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Houssine Rahimi",
-      "Al Ain FC",
-      "FW",
-      64,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Carlos Baltazar",
-      "Club Puebla",
-      "MF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Miguel Vázquez",
-      "Club América",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ousmane Ba",
-      "FC Metz",
-      "GK",
-      66,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Rayan",
-      "AFC Bournemouth",
-      "FW",
       75,
-      79,
-      79,
-      "name+club+position (FC27 full; age-checked)"
+      75,
+      75,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Salvador Mariscal",
-      "Santos Laguna",
-      "MF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Dimitrios Monastirlis",
-      "PAOK FC",
-      "GK",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jimmy-Jay Morgan",
-      "West Bromwich Albion F.C.",
+      "Nicolás Vallejo",
+      "C.F. Pachuca",
       "FW",
-      66,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
+      73,
+      69,
+      69,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Eduardo Águila",
-      "Atlético San Luis",
-      "DF",
+      "Ángel Alarcón",
+      "FC Utrecht",
+      "FW",
       73,
       71,
       71,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Danel Dongmo",
-      "C.D. Nacional",
-      "MF",
+      "Daniel González",
+      "Atlante F.C.",
+      "FW",
       73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
+      61,
+      61,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Ryan Carr",
-      "St Mirren F.C.",
-      "MF",
-      73,
-      58,
-      58,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Flavio Paoletti",
-      "Mantova 1911",
+      "Aisar Ahmed",
+      "Real Oviedo",
       "DF",
       66,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Tomas Galvez",
-      "Go Ahead Eagles",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Juan Pablo Domínguez",
-      "Club León",
-      "MF",
-      73,
       69,
       69,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Michael Dacosta",
-      "Moreirense F.C.",
-      "MF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ville Koski",
-      "Deportivo Alavés",
-      "DF",
-      75,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Erko Tõugjas",
-      "Halmstads BK",
-      "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Anderson Villacorta",
-      "Sporting Cristal",
-      "DF",
-      64,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Francisco Salinas",
-      "Coquimbo Unido",
-      "DF",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Kevin Mantilla",
-      "Independiente Medellín",
-      "DF",
-      73,
-      68,
-      68,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Yeray Cabanzón",
-      "Real Valladolid",
-      "MF",
-      66,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Marino Illescas",
-      "AD Ceuta FC",
-      "MF",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Habib Sylla",
-      "ASC Oțelul Galați",
-      "DF",
-      64,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Joshua Mancha",
-      "Santos Laguna",
-      "MF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Sean Moore",
-      "Shelbourne F.C.",
-      "MF",
-      64,
-      58,
-      58,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Martín Maturana",
-      "O'Higgins F.C.",
-      "MF",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Óliver Rojas",
-      "Audax Italiano",
-      "MF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Alessandro Riep",
-      "Independiente Rivadavia",
-      "FW",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Jon Balda",
-      "Real Sociedad B",
-      "DF",
-      66,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Raúl Zúñiga",
-      "Club América",
-      "FW",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Renzo Tytens",
-      "Lyngby Boldklub",
-      "DF",
-      73,
-      61,
-      61,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Ian Luccas",
-      "F.C. Alverca",
-      "MF",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Dominik Ťapaj",
-      "FC Viktoria Plzeň",
-      "GK",
-      73,
-      57,
-      57,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Arnau Ortiz",
-      "Atlético Madrid",
-      "MF",
-      75,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Rik Vercauteren",
-      "Lommel SK",
-      "GK",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Enol Rodríguez",
-      "Córdoba CF",
-      "FW",
-      66,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Léo Linck",
-      "Botafogo FR",
-      "GK",
-      73,
-      70,
-      70,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Léo Linck",
-      "C.F. Estrela da Amadora",
-      "GK",
-      73,
-      70,
-      70,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Furkan Dursun",
-      "FC Thun",
-      "FW",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Pedro Soma",
-      "San Diego FC",
-      "MF",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Reshat Ramadani",
-      "FC Dynamo Kyiv",
-      "MF",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Erick Marcus",
-      "PFC Ludogorets Razgrad",
-      "FW",
-      64,
-      73,
-      73,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Paul Okon-Engstler",
-      "1. FC Köln",
-      "MF",
-      75,
-      65,
-      65,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Kasper Kiilerich",
-      "Viborg FF",
-      "DF",
-      73,
-      60,
-      60,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Stredair Appuah",
-      "Lommel SK",
-      "FW",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Daniel Pedrozo",
-      "Deportes Tolima",
-      "DF",
-      73,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Emersonn",
-      "Ipswich Town F.C.",
-      "FW",
-      75,
-      74,
-      74,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Emerson Negueba",
-      "Jeju SK FC",
-      "FW",
-      73,
-      68,
-      68,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Jesús Clemente",
-      "CD Eldense",
-      "DF",
-      66,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Alagie Saine",
-      "AC Horsens",
-      "DF",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
       "Calixte Ligue",
@@ -7397,103 +4207,13 @@
       "name+nationality+DOB (club differs; FC27 full; age-checked)"
     ],
     [
-      "Tiago Coimbra",
-      "IFK Göteborg",
+      "Filip Thorvaldsen",
+      "FC Twente",
       "FW",
       73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ayberk Karapo",
-      "Kasımpaşa S.K.",
-      "DF",
-      73,
-      60,
-      60,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "André Henrique",
-      "Göztepe S.K.",
-      "FW",
-      73,
-      70,
-      70,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Javier Fernández",
-      "1. FC Nürnberg",
-      "MF",
-      66,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Anders Børset",
-      "Kristiansund BK",
-      "DF",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "César Palacios",
-      "Fulham F.C.",
-      "MF",
-      75,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Marius Andresen",
-      "Aalesunds FK",
-      "DF",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Paulinho",
-      "Académico de Viseu F.C.",
-      "FW",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ismaël Baouf",
-      "SC Cambuur",
-      "DF",
-      73,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Tomás Silva",
-      "Académico de Viseu F.C.",
-      "MF",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Adrián Niño",
-      "Málaga CF",
-      "FW",
-      75,
-      72,
-      72,
-      "name+club+position (FC27 full; age-checked)"
+      64,
+      64,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
       "Joel López",
@@ -7505,1503 +4225,1430 @@
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Timur Tutierov",
-      "Sunderland A.F.C.",
-      "FW",
-      75,
-      63,
-      63,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Ran Binyamin",
-      "FC Dallas",
-      "MF",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Gabriel Xavier",
-      "Shenzhen Peng City F.C.",
+      "Noah John",
+      "Malmö FF",
       "DF",
-      64,
-      71,
-      71,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Pedro Lima",
-      "Sporting CP",
-      "MF",
-      73,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Endre Osenbroch",
-      "Aalesunds FK",
-      "MF",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mihail Gherasimencov",
-      "Vancouver Whitecaps FC",
-      "DF",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Drew Murray",
-      "WSG Tirol",
-      "DF",
-      73,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "David Puczka",
-      "Genoa CFC",
-      "DF",
-      75,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Dejan Sorgić",
-      "FC Vaduz",
-      "FW",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Eniss Shabani",
-      "Śląsk Wrocław",
-      "MF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Amara Diouf",
-      "Fenerbahçe S.K. (football)",
-      "FW",
       73,
       60,
       60,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Jakub Krzyżanowski",
-      "Wisła Kraków",
-      "DF",
-      73,
-      64,
-      64,
-      "name+club+position (FC27 full; age-checked)"
+      "Arlet Junior Zé",
+      "Eintracht Braunschweig",
+      "FW",
+      66,
+      59,
+      59,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Ebrima Singhateh",
-      "AC Sparta Prague",
-      "MF",
-      73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
+      "Gonzalo García",
+      "Fulham F.C.",
+      "FW",
+      75,
+      75,
+      75,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Gonçalo Sousa",
-      "Kocaelispor",
+      "Julian Gonstad",
+      "KFUM-Kameratene Oslo",
       "FW",
       73,
+      62,
+      62,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Youssef Enríquez",
+      "Deportivo Alavés",
+      "DF",
+      75,
+      70,
+      70,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Giacomo Stabile",
+      "FC Südtirol",
+      "DF",
+      66,
       66,
       66,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "João Tornich",
-      "LASK",
-      "DF",
+      "Oscar Kapskarmo",
+      "Sandefjord Fotball",
+      "FW",
       73,
-      70,
-      70,
+      64,
+      64,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Daniel Skaarud",
+      "Sandefjord Fotball",
+      "MF",
+      73,
+      54,
+      54,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Rodrigo Mendoza",
+      "Atlético Madrid",
+      "MF",
+      75,
+      71,
+      71,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Darius Paharnicu",
+      "ASC Oțelul Galați",
+      "GK",
+      64,
+      56,
+      56,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Edward Cedeño",
+      "UD Las Palmas",
+      "MF",
+      66,
+      66,
+      66,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Jesse Bal",
-      "ADO Den Haag",
+      "Jorge Rodarte",
+      "Cruz Azul",
+      "DF",
+      73,
+      66,
+      66,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Sekou Bangoura",
+      "Columbus Crew",
+      "MF",
+      73,
+      63,
+      63,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Alejandro Bran",
+      "FC Petrolul Ploiești",
+      "MF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Breno Herculano",
+      "FC Anyang",
+      "FW",
+      73,
+      60,
+      60,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jens Husebø",
+      "IK Start",
+      "DF",
+      73,
+      64,
+      64,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Tamble Monteiro",
+      "Rio Ave F.C.",
       "FW",
       73,
       65,
       65,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jesse Bisiwu",
+      "FC Barcelona",
+      "FW",
+      75,
+      67,
+      67,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Rafel Bauzà",
+      "RCD Espanyol",
+      "MF",
+      75,
+      68,
+      68,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jastin García",
+      "Girona FC",
+      "FW",
+      66,
+      68,
+      68,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Ricardo Pădurariu",
+      "FCSB",
+      "DF",
+      64,
+      64,
+      64,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "José Klinger",
-      "Club Deportivo Macará",
+      "Eric Pérez",
+      "SD Eibar",
+      "FW",
+      66,
+      62,
+      62,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Ale Meléndez",
+      "AD Ceuta FC",
+      "MF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Yeimar Mosquera",
+      "Vitória S.C.",
+      "DF",
+      73,
+      60,
+      60,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Ange N'Guessan",
+      "SK Slavia Prague",
+      "DF",
+      73,
+      67,
+      67,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Fellipe Jack",
+      "U.S. Cremonese",
+      "DF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Thalys",
+      "UD Almería",
+      "FW",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Ekain Orobengoa",
+      "Real Sociedad B",
+      "FW",
+      66,
+      61,
+      61,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Kader Meïté",
+      "Al Hilal SFC",
+      "FW",
+      73,
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Job Ochieng",
+      "Real Sociedad",
+      "FW",
+      75,
+      68,
+      68,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Carlos Guirao",
+      "CD Eldense",
+      "MF",
+      66,
+      67,
+      67,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Mamadou Barry",
+      "Al Shabab Club",
+      "DF",
+      73,
+      61,
+      61,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Mario Climent",
+      "F.C. Arouca",
+      "DF",
+      73,
+      68,
+      68,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Mewlan Mijit",
+      "Shandong Taishan F.C.",
       "MF",
       64,
-      61,
-      61,
+      54,
+      54,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jónatas Noro",
+      "Pafos FC",
+      "DF",
+      64,
+      64,
+      64,
       "name+nationality+DOB (club differs; FC27 full; age-checked)"
     ],
     [
-      "Daniel Mikołajewski",
-      "FC Luzern",
+      "Sergio Arribas",
+      "Cádiz CF",
+      "DF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Alessio Castellini",
+      "Mantova 1911",
+      "DF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Eder García",
+      "Córdoba CF",
+      "MF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Víctor Ríos",
+      "Atlas F.C.",
+      "MF",
+      73,
+      71,
+      71,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Carlos Eduardo",
+      "Sabah FK (Azerbaijan)",
+      "FW",
+      64,
+      64,
+      64,
+      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+    ],
+    [
+      "Wilson Lindberg",
+      "BK Häcken",
+      "MF",
+      73,
+      59,
+      59,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Fernando Pacheco",
+      "Al Faisaly FC",
+      "GK",
+      73,
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Anísio Cabral",
+      "S.L. Benfica",
       "FW",
       73,
-      62,
-      62,
-      "name+club+position (FC27 full; age-checked)"
+      63,
+      63,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Gustav Mortensen",
-      "Standard Liège",
-      "DF",
+      "Martim Gustavo",
+      "C.D. Nacional",
+      "MF",
       73,
-      61,
-      61,
+      60,
+      60,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Guilherme Fernandes",
+      "Córdoba CF",
+      "GK",
+      66,
+      69,
+      69,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Marc Domènech",
+      "FC Andorra",
+      "MF",
+      66,
+      66,
+      66,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Vittorio Magni",
-      "Cesena FC",
+      "Eduardo Ageu",
+      "Heart of Midlothian F.C.",
+      "MF",
+      73,
+      69,
+      69,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Brenner Lucas",
+      "C.D. Santa Clara",
+      "FW",
+      73,
+      67,
+      67,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Albert Caparrós",
+      "AD Ceuta FC",
       "DF",
+      66,
+      63,
+      63,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Benjamin Arthur",
+      "Portsmouth F.C.",
+      "DF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Sami Jalal",
+      "Viborg FF",
+      "FW",
+      73,
+      67,
+      67,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Fallou Cham",
+      "Hellas Verona F.C.",
+      "DF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Mihailo Bogićević",
+      "Helsingin Jalkapalloklubi",
+      "DF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Lander Astiazaran",
+      "Real Sociedad B",
+      "FW",
+      66,
+      65,
+      65,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Teddy Averlant",
+      "En Avant de Guingamp",
+      "FW",
       66,
       62,
       62,
-      "name+club+position (FC27 full; age-checked)"
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Daouda Traoré",
-      "Le Mans FC",
+      "Mario Jiménez",
+      "Granada CF",
+      "MF",
+      66,
+      59,
+      59,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Christ Inao Oulaï",
+      "ACF Fiorentina",
       "MF",
       75,
-      59,
-      59,
-      "name+club+position (FC27 full; age-checked)"
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Nathan Fernandes",
-      "PFC Ludogorets Razgrad",
-      "FW",
-      64,
-      69,
-      69,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Daniel de la Cruz",
-      "C.D. Nacional",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Beckham Castro",
-      "FC Lugano",
-      "FW",
-      73,
-      68,
-      68,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Mateja Stjepanović",
-      "Moreirense F.C.",
+      "Gianluca Okon",
+      "Club Brugge KV",
       "MF",
       73,
-      67,
-      67,
-      "name+club+position (FC27 full; age-checked)"
+      60,
+      60,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Tanner Rosborough",
-      "New York Red Bulls",
+      "Marlon Mena",
+      "SS Arezzo",
+      "DF",
+      66,
+      62,
+      62,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Hjalte Boe",
+      "FC Nordsjælland",
+      "FW",
+      73,
+      61,
+      61,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Selton Sánchez",
+      "Athletic Bilbao",
+      "MF",
+      75,
+      66,
+      66,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Juan Rengifo",
+      "Atlético Nacional",
       "MF",
       73,
-      55,
-      55,
-      "name+club+position (FC27 full; age-checked)"
+      71,
+      71,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Fabrizio Lora",
-      "Sporting Cristal",
-      "DF",
-      64,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Deniss Meļņiks",
-      "Falkirk F.C.",
-      "DF",
-      73,
-      61,
-      61,
-      "name+club+position (FC27 full; age-checked)"
-    ],
-    [
-      "Salim El Jebari",
-      "Córdoba CF",
+      "Matteo Spinaccè",
+      "Mantova 1911",
       "FW",
       66,
-      65,
-      65,
+      66,
+      66,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Jang Seok-hwan",
-      "Gwangju FC",
+      "Alejandro Mestanza",
+      "Académico de Viseu F.C.",
+      "MF",
+      73,
+      62,
+      62,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Bara Ndiaye",
+      "FC Bayern Munich",
+      "MF",
+      75,
+      64,
+      64,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Lucas Mbamba",
+      "KVC Westerlo",
       "DF",
       73,
       58,
       58,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Eddy Doué",
+      "C.F. Estrela da Amadora",
+      "MF",
+      73,
+      63,
+      63,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Samuel Adindu",
+      "IK Sirius Fotboll",
+      "FW",
+      73,
+      62,
+      62,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Sven Šunta",
+      "GNK Dinamo Zagreb",
+      "MF",
+      64,
+      64,
+      64,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Cho Wi-je",
-      "Jeonbuk Hyundai Motors",
+      "Élie Ntamon",
+      "Stade de Reims",
+      "DF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "William Nieroth",
+      "Malmö FF",
+      "GK",
+      73,
+      57,
+      57,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Malte Frejd",
+      "Malmö FF",
       "DF",
       73,
-      71,
-      71,
+      56,
+      56,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "José Luis Catalá",
+      "CE Sabadell FC",
+      "DF",
+      66,
+      63,
+      63,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Andreas Lausen",
+      "Gil Vicente F.C.",
+      "MF",
+      73,
+      61,
+      61,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Xavier Mandza",
+      "OGC Nice",
+      "MF",
+      75,
+      60,
+      60,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Edoardo Saporiti",
+      "Empoli F.C.",
+      "MF",
+      66,
+      66,
+      66,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Héctor Holguín",
-      "Santos Laguna",
+      "Matteo Gilli",
+      "SS Arezzo",
+      "DF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Matej Mamić",
+      "NK Radomlje",
+      "DF",
+      64,
+      64,
+      64,
+      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+    ],
+    [
+      "Luis Jiménez",
+      "Club Necaxa",
       "GK",
       73,
       62,
       62,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Matías Abisab",
+      "Club Blooming",
+      "MF",
+      64,
+      64,
+      64,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Manuel Ángel",
-      "Fulham F.C.",
+      "Jordan Marié",
+      "Dijon FCO",
+      "MF",
+      66,
+      66,
+      66,
+      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+    ],
+    [
+      "Paulo Henrique",
+      "Buriram United F.C.",
+      "FW",
+      64,
+      70,
+      70,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Filippo De Col",
+      "SS Arezzo",
+      "DF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Héctor Hernández",
+      "Gil Vicente F.C.",
+      "FW",
+      73,
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Boris Cmiljanić",
+      "Sepsi OSK Sfântu Gheorghe",
+      "FW",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Gerard Gumbau",
+      "Granada CF",
+      "MF",
+      66,
+      73,
+      73,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Arnold Garita",
+      "FCSB",
+      "FW",
+      64,
+      66,
+      66,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Rubén Duarte",
+      "Pumas UNAM",
+      "DF",
+      73,
+      73,
+      73,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Karol Angielski",
+      "Nea Salamis Famagusta FC",
+      "FW",
+      64,
+      64,
+      64,
+      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+    ],
+    [
+      "Alfonso Pedraza",
+      "SS Lazio",
+      "DF",
+      75,
+      76,
+      76,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Chimy Ávila",
+      "Club Atlético Independiente",
+      "FW",
+      73,
+      73,
+      73,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Juan Antonio Ros",
+      "FC Seoul",
+      "DF",
+      73,
+      70,
+      70,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Mikel Vesga",
+      "UD Almería",
+      "MF",
+      66,
+      71,
+      71,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Rodrigo Hernández",
+      "FC Barcelona",
       "MF",
       75,
-      65,
-      65,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+      90,
+      90,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ],
     [
-      "Leo Shahar",
-      "F.C. Arouca",
+      "Manuel Nicoletti",
+      "Ascoli Calcio 1898 FC",
       "DF",
-      73,
-      60,
-      60,
-      "name+nationality+DOB (club differs; FC27 full; age-checked)"
-    ],
-    [
-      "Wasiri Williams",
-      "Galway United F.C.",
-      "DF",
-      64,
-      57,
-      57,
+      66,
+      66,
+      66,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Andreas Nibe",
-      "Sarpsborg 08 FF",
+      "Enda Stevens",
+      "Shamrock Rovers F.C.",
+      "DF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Kim Jin-gyu",
+      "Jeonbuk Hyundai Motors",
       "MF",
       73,
+      73,
+      73,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Luis García",
+      "Toluca FC",
+      "GK",
+      73,
+      71,
+      71,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Mihlali Mayambela",
+      "AC Omonia",
+      "FW",
+      64,
       64,
       64,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Bogdan Oteliță",
+      "Aboubakar Keita",
+      "Sepsi OSK Sfântu Gheorghe",
+      "MF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jonas Martin",
+      "US Boulogne",
+      "MF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Sergio Reguilón",
+      "Inter Miami CF",
+      "DF",
+      73,
+      72,
+      72,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Allan",
+      "Botafogo FR",
+      "MF",
+      73,
+      73,
+      73,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jérémy Gelin",
+      "AS Nancy",
+      "MF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Heriberto Tavares",
+      "CS Universitatea Craiova",
+      "FW",
+      64,
+      69,
+      69,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Ion Cărăruș",
+      "FC Corvinul Hunedoara",
+      "MF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Florentino Luís",
+      "Ipswich Town F.C.",
+      "MF",
+      75,
+      77,
+      77,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Magnus Grødem",
+      "KFUM-Kameratene Oslo",
+      "FW",
+      73,
+      64,
+      64,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Gennaro Acampora",
+      "Ascoli Calcio 1898 FC",
+      "MF",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jon Guridi",
+      "Sevilla FC",
+      "MF",
+      75,
+      73,
+      73,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Víctor Campuzano",
+      "Sydney FC",
+      "FW",
+      64,
+      64,
+      64,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Geoffrey Lembet",
+      "AS Nancy",
+      "GK",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Lindsay Rose",
       "Sepsi OSK Sfântu Gheorghe",
       "DF",
       64,
-      63,
-      63,
+      64,
+      64,
       "name+club+position (FC27 full; age-checked)"
     ],
     [
-      "Jhon Banguera",
-      "Lommel SK",
-      "DF",
+      "Luis Malagón",
+      "Club América",
+      "GK",
       73,
+      74,
+      74,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Ronaldo Afonso",
+      "Radomiak Radom",
+      "MF",
+      73,
+      63,
+      63,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Shaka Mawuli",
+      "SS Arezzo",
+      "MF",
+      66,
+      65,
+      65,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Nikolai Frederiksen",
+      "WSG Tirol",
+      "FW",
+      73,
+      66,
+      66,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Aaron Calver",
+      "Auckland FC",
+      "DF",
+      64,
       64,
       64,
       "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jorge Díaz",
+      "Toluca FC",
+      "MF",
+      73,
+      66,
+      66,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "John García",
+      "Club Bolívar",
+      "MF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Miguel Ángel",
+      "Real Valladolid",
+      "DF",
+      66,
+      70,
+      70,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Benjamin Gomel",
+      "FC Sochaux-Montbéliard",
+      "FW",
+      66,
+      66,
+      66,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Florin Ilie",
+      "FC Corvinul Hunedoara",
+      "DF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Faris Moumbagna",
+      "Olympique de Marseille",
+      "FW",
+      75,
+      71,
+      71,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Moritz Kwarteng",
+      "1. FC Magdeburg",
+      "MF",
+      66,
+      67,
+      67,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Adrián Fuentes",
+      "RCD Mallorca",
+      "FW",
+      66,
+      74,
+      74,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Randal Kolo",
+      "Juventus FC",
+      "FW",
+      75,
+      77,
+      77,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Juan Sanabria",
+      "Real Salt Lake",
+      "MF",
+      73,
+      75,
+      75,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jefté Betancor",
+      "UD Las Palmas",
+      "MF",
+      66,
+      71,
+      71,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Santiago Rodríguez",
+      "Botafogo FR",
+      "MF",
+      73,
+      73,
+      73,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Paul Charpentier",
+      "Orense S.C.",
+      "FW",
+      64,
+      64,
+      64,
+      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+    ],
+    [
+      "Akor Adams",
+      "Venezia F.C.",
+      "FW",
+      75,
+      75,
+      75,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Terrence Douglas",
+      "SS Juve Stabia",
+      "DF",
+      66,
+      66,
+      66,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Olaus Skarsem",
+      "Sarpsborg 08 FF",
+      "MF",
+      73,
+      65,
+      65,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Caio Vinícius",
+      "Yunnan Yukun F.C.",
+      "MF",
+      64,
+      67,
+      67,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Adrián Lapeña",
+      "AD Ceuta FC",
+      "DF",
+      66,
+      66,
+      66,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Rômulo",
+      "Tigres UANL",
+      "MF",
+      73,
+      73,
+      73,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Kader Bamba",
+      "Granada CF",
+      "MF",
+      66,
+      70,
+      70,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Paul Delecroix",
+      "Dijon FCO",
+      "GK",
+      66,
+      66,
+      66,
+      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+    ],
+    [
+      "Quentin Bernard",
+      "Dijon FCO",
+      "DF",
+      66,
+      66,
+      66,
+      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+    ],
+    [
+      "Devid Bouah",
+      "SC Cambuur",
+      "DF",
+      73,
+      67,
+      67,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jug Stanojev",
+      "FC Universitatea Cluj",
+      "FW",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Mourad El Ghezouani",
+      "Club Tijuana",
+      "FW",
+      73,
+      68,
+      68,
+      "name-subsequence+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Costinha",
+      "Brighton & Hove Albion F.C.",
+      "DF",
+      75,
+      75,
+      75,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Eddie Guevara",
+      "Deportivo Cuenca",
+      "DF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Miguel Aucca",
+      "Cusco FC",
+      "MF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Jesús Mendieta",
+      "Alianza Atlético",
+      "DF",
+      64,
+      64,
+      64,
+      "name+nationality+DOB (club differs; FC27 full; age-checked)"
+    ],
+    [
+      "Mihajlo Ivančević",
+      "FC Corvinul Hunedoara",
+      "DF",
+      64,
+      64,
+      64,
+      "name+club+position (FC27 full; age-checked)"
+    ],
+    [
+      "Álvaro Fidalgo",
+      "Real Betis",
+      "MF",
+      75,
+      77,
+      77,
+      "name-subsequence+club+position (FC27 full; age-checked)"
     ]
   ],
   "fc27full_by_club": [
     [
-      "St Johnstone F.C.",
-      15
-    ],
-    [
-      "AC Horsens",
-      15
-    ],
-    [
-      "Buriram United F.C.",
-      15
-    ],
-    [
-      "Santos Laguna",
-      14
-    ],
-    [
-      "C.S. Marítimo",
-      14
-    ],
-    [
-      "Académico de Viseu F.C.",
-      14
-    ],
-    [
-      "Atlante F.C.",
-      14
-    ],
-    [
-      "FC Vaduz",
-      14
-    ],
-    [
-      "ADO Den Haag",
-      13
-    ],
-    [
-      "Real Sociedad B",
-      13
-    ],
-    [
-      "Deportivo Cuenca",
-      12
-    ],
-    [
-      "Audax Italiano",
-      12
-    ],
-    [
-      "F.C. Alverca",
-      12
-    ],
-    [
-      "Lommel SK",
-      12
-    ],
-    [
-      "IK Start",
-      11
-    ],
-    [
-      "SK Beveren",
-      11
-    ],
-    [
-      "Botafogo FR",
-      11
-    ],
-    [
-      "Club Puebla",
-      11
-    ],
-    [
-      "HNK Hajduk Split",
-      11
-    ],
-    [
-      "O'Higgins F.C.",
-      11
-    ],
-    [
-      "Dundalk F.C.",
-      11
-    ],
-    [
-      "Wisła Kraków",
-      10
-    ],
-    [
-      "Lyngby Boldklub",
-      10
-    ],
-    [
-      "Wieczysta Kraków",
-      10
-    ],
-    [
-      "Aalesunds FK",
-      10
-    ],
-    [
-      "Śląsk Wrocław",
-      10
-    ],
-    [
-      "Liaoning Tieren F.C.",
-      10
-    ],
-    [
-      "Sporting Cristal",
-      10
-    ],
-    [
       "SS Arezzo",
-      9
-    ],
-    [
-      "ASC Oțelul Galați",
-      9
-    ],
-    [
-      "Helsingin Jalkapalloklubi",
-      9
-    ],
-    [
-      "Club Tijuana",
-      9
-    ],
-    [
-      "Tigres UANL",
-      9
-    ],
-    [
-      "C.F. Pachuca",
-      9
-    ],
-    [
-      "Club Necaxa",
-      9
-    ],
-    [
-      "Dijon FCO",
-      9
-    ],
-    [
-      "SC Austria Lustenau",
-      8
-    ],
-    [
-      "PFC Ludogorets Razgrad",
-      8
-    ],
-    [
-      "Pumas UNAM",
-      8
-    ],
-    [
-      "Örgryte IS",
-      8
-    ],
-    [
-      "FC Juárez",
-      8
-    ],
-    [
-      "Coquimbo Unido",
-      8
-    ],
-    [
-      "Bucheon FC 1995",
-      8
-    ],
-    [
-      "FC Sochaux-Montbéliard",
-      8
-    ],
-    [
-      "FC Andorra",
-      8
-    ],
-    [
-      "Atlético San Luis",
-      8
-    ],
-    [
-      "C.D. Santa Clara",
-      8
-    ],
-    [
-      "Vitória S.C.",
-      8
-    ],
-    [
-      "Gil Vicente F.C.",
-      8
-    ],
-    [
-      "Mantova 1911",
-      8
-    ],
-    [
-      "SC Cambuur",
-      8
-    ],
-    [
-      "AIK Fotboll",
-      8
-    ],
-    [
-      "Willem II Tilburg",
-      7
-    ],
-    [
-      "KV Kortrijk",
-      7
-    ],
-    [
-      "Atlas F.C.",
-      7
-    ],
-    [
-      "Malmö FF",
-      7
-    ],
-    [
-      "Sepsi OSK Sfântu Gheorghe",
-      7
-    ],
-    [
-      "Real Salt Lake",
-      7
-    ],
-    [
-      "Derry City F.C.",
-      7
-    ],
-    [
-      "Montevideo City Torque",
-      7
-    ],
-    [
-      "Royale Union Saint-Gilloise",
-      7
-    ],
-    [
-      "F.C. Famalicão",
-      7
-    ],
-    [
-      "Querétaro F.C.",
-      7
-    ],
-    [
-      "FC Thun",
-      7
-    ],
-    [
-      "C.F. Estrela da Amadora",
-      7
-    ],
-    [
-      "Estudiantes de Río Cuarto",
-      7
-    ],
-    [
-      "Deportivo Alavés",
-      7
-    ],
-    [
-      "IFK Göteborg",
-      7
-    ],
-    [
-      "FC Dallas",
-      7
-    ],
-    [
-      "Royal Antwerp FC",
-      7
-    ],
-    [
-      "Shamrock Rovers F.C.",
-      7
-    ],
-    [
-      "Erzurumspor F.K.",
-      7
-    ],
-    [
-      "FC Shakhtar Donetsk",
-      7
-    ],
-    [
-      "FC Dinamo București",
-      7
-    ],
-    [
-      "AC Omonia",
-      7
-    ],
-    [
-      "FC Voluntari",
-      6
-    ],
-    [
-      "Sporting Kansas City",
-      6
-    ],
-    [
-      "C.D. Guadalajara",
-      6
-    ],
-    [
-      "Sønderjyske Fodbold",
-      6
-    ],
-    [
-      "Real Valladolid",
-      6
-    ],
-    [
-      "Virtus Entella",
-      6
-    ],
-    [
-      "IK Sirius Fotboll",
-      6
-    ],
-    [
-      "CE Sabadell FC",
-      6
-    ],
-    [
-      "CD Castellón",
-      6
-    ],
-    [
-      "GNK Dinamo Zagreb",
-      6
-    ],
-    [
-      "Club América",
-      6
-    ],
-    [
-      "Galway United F.C.",
-      6
-    ],
-    [
-      "Heart of Midlothian F.C.",
-      6
-    ],
-    [
-      "FC Basel",
-      6
-    ],
-    [
-      "RSC Anderlecht",
-      6
-    ],
-    [
-      "Grasshopper Club Zurich",
-      6
-    ],
-    [
-      "Incheon United FC",
-      6
-    ],
-    [
-      "Kalmar FF",
-      5
-    ],
-    [
-      "Club León",
-      5
-    ],
-    [
-      "Grenoble Foot 38",
-      5
-    ],
-    [
-      "AC Sparta Prague",
-      5
-    ],
-    [
-      "Stade de Reims",
-      5
-    ],
-    [
-      "Moreirense F.C.",
-      5
-    ],
-    [
-      "LASK",
-      5
-    ],
-    [
-      "FCSB",
-      5
-    ],
-    [
-      "Girona FC",
-      5
-    ],
-    [
-      "Benevento Calcio",
-      5
-    ],
-    [
-      "Drogheda United F.C.",
-      5
-    ],
-    [
-      "Hamarkameratene",
-      5
-    ],
-    [
-      "CFR Cluj",
-      5
-    ],
-    [
-      "St Patrick's Athletic F.C.",
-      5
-    ],
-    [
-      "FC Utrecht",
-      5
-    ],
-    [
-      "Standard Liège",
-      5
-    ],
-    [
-      "C.D. Nacional",
-      5
-    ],
-    [
-      "AS Nancy",
-      5
-    ],
-    [
-      "Pogoń Szczecin",
-      5
-    ],
-    [
-      "Alanyaspor",
-      5
-    ],
-    [
-      "Deportes Tolima",
-      5
-    ],
-    [
-      "St Mirren F.C.",
-      5
-    ],
-    [
-      "RC Celta Fortuna",
-      5
-    ],
-    [
-      "Sporting CP",
-      5
-    ],
-    [
-      "Falkirk F.C.",
-      5
-    ],
-    [
-      "NEC Nijmegen",
-      5
-    ],
-    [
-      "CD Tenerife",
-      5
-    ],
-    [
-      "Carrarese Calcio 1908",
-      5
-    ],
-    [
-      "Cádiz CF",
-      5
-    ],
-    [
-      "Gimnasia y Esgrima de Mendoza",
-      5
-    ],
-    [
-      "Rio Ave F.C.",
-      5
-    ],
-    [
-      "Columbus Crew",
-      5
-    ],
-    [
-      "FC Corvinul Hunedoara",
-      5
-    ],
-    [
-      "Racing Club de Strasbourg Alsace",
-      5
-    ],
-    [
-      "Orlando City SC",
-      5
-    ],
-    [
-      "Diriyah Club",
-      5
-    ],
-    [
-      "SK Sturm Graz",
-      5
-    ],
-    [
-      "Club Blooming",
-      5
-    ],
-    [
-      "Wellington Phoenix FC",
-      5
-    ],
-    [
-      "AJ Auxerre",
-      5
+      4
     ],
     [
       "Toluca FC",
-      5
+      3
     ],
     [
-      "Gaziantep F.K.",
-      4
+      "Club Necaxa",
+      3
     ],
     [
-      "Fredrikstad FK",
-      4
+      "Gil Vicente F.C.",
+      3
     ],
     [
-      "Lillestrøm SK",
-      4
-    ],
-    [
-      "Club Atlético Banfield",
-      4
-    ],
-    [
-      "FC Dynamo Kyiv",
-      4
-    ],
-    [
-      "Modena FC 2018",
-      4
-    ],
-    [
-      "LDU Quito",
-      4
-    ],
-    [
-      "Holstein Kiel",
-      4
-    ],
-    [
-      "Charlotte FC",
-      4
-    ],
-    [
-      "Rosenborg BK",
-      4
-    ],
-    [
-      "FC Lausanne-Sport",
-      4
-    ],
-    [
-      "FC St. Pauli",
-      4
-    ],
-    [
-      "Brøndby IF",
-      4
-    ],
-    [
-      "Raków Częstochowa",
-      4
-    ],
-    [
-      "Legia Warsaw",
-      4
-    ],
-    [
-      "Kilmarnock F.C.",
-      4
-    ],
-    [
-      "Amed S.F.K.",
-      4
-    ],
-    [
-      "Chongqing Tonglianglong F.C.",
-      4
-    ],
-    [
-      "Shanghai Shenhua F.C.",
-      4
-    ],
-    [
-      "Atlanta United FC",
-      4
-    ],
-    [
-      "SC Telstar",
-      4
-    ],
-    [
-      "Olympique de Marseille",
-      4
-    ],
-    [
-      "Boston River",
-      4
-    ],
-    [
-      "Motherwell F.C.",
-      4
-    ],
-    [
-      "FC Universitatea Cluj",
-      4
-    ],
-    [
-      "Qarabağ FK",
-      4
-    ],
-    [
-      "Molde FK",
-      4
-    ],
-    [
-      "SV Ried",
-      4
-    ],
-    [
-      "FC Metz",
-      4
-    ],
-    [
-      "Go Ahead Eagles",
-      4
+      "Malmö FF",
+      3
     ],
     [
       "AD Ceuta FC",
-      4
-    ],
-    [
-      "1. FC Köln",
-      4
-    ],
-    [
-      "Viborg FF",
-      4
-    ],
-    [
-      "Jeju SK FC",
-      4
-    ],
-    [
-      "Málaga CF",
-      4
-    ],
-    [
-      "Genoa CFC",
-      4
-    ],
-    [
-      "Cesena FC",
-      4
-    ],
-    [
-      "New York Red Bulls",
-      4
-    ],
-    [
-      "Casa Pia A.C.",
-      4
-    ],
-    [
-      "UD Las Palmas",
-      4
-    ],
-    [
-      "FSV Mainz 05",
-      4
-    ],
-    [
-      "CF Montréal",
-      4
-    ],
-    [
-      "Grazer AK",
-      4
-    ],
-    [
-      "Peñarol",
-      4
-    ],
-    [
-      "BK Häcken",
-      4
-    ],
-    [
-      "Aarhus Gymnastikforening",
-      4
-    ],
-    [
-      "Racing de Santander",
-      4
-    ],
-    [
-      "Dundee F.C.",
-      4
-    ],
-    [
-      "Pisa SC",
-      4
-    ],
-    [
-      "Wisła Płock",
-      4
-    ],
-    [
-      "Borussia Dortmund",
-      4
-    ],
-    [
-      "San Jose Earthquakes",
-      4
-    ],
-    [
-      "Toulouse FC",
-      4
-    ],
-    [
-      "Hellas Verona F.C.",
-      4
-    ],
-    [
-      "Newcastle Jets FC",
-      4
-    ],
-    [
-      "Melbourne City FC",
-      4
-    ],
-    [
-      "C.F. Monterrey",
-      4
-    ],
-    [
-      "Melbourne Victory FC",
-      4
-    ],
-    [
-      "Borussia Mönchengladbach",
-      4
-    ],
-    [
-      "Cusco FC",
-      4
-    ],
-    [
-      "Ascoli Calcio 1898 FC",
-      4
-    ],
-    [
-      "Aberdeen F.C.",
       3
     ],
     [
-      "Lincoln City F.C.",
+      "Granada CF",
       3
     ],
     [
-      "Sligo Rovers F.C.",
+      "Dijon FCO",
       3
     ],
     [
-      "Stoke City F.C.",
+      "Sepsi OSK Sfântu Gheorghe",
       3
     ],
     [
-      "Nashville SC",
+      "FC Corvinul Hunedoara",
       3
     ],
     [
-      "GAIS",
-      3
+      "CD Eldense",
+      2
     ],
     [
-      "Henan F.C.",
-      3
+      "GNK Dinamo Zagreb",
+      2
     ],
     [
-      "SK Slavia Prague",
-      3
+      "Real Valladolid",
+      2
     ],
     [
-      "Gwangju FC",
-      3
+      "Atlante F.C.",
+      2
     ],
     [
-      "RCD Espanyol",
-      3
-    ],
-    [
-      "US Catanzaro 1929",
-      3
-    ],
-    [
-      "West Ham United F.C.",
-      3
-    ],
-    [
-      "Fortuna Sittard",
-      3
-    ],
-    [
-      "Seattle Sounders FC",
-      3
-    ],
-    [
-      "Empoli F.C.",
-      3
-    ],
-    [
-      "Dundee United F.C.",
-      3
-    ],
-    [
-      "Rosario Central",
-      3
-    ],
-    [
-      "LR Vicenza",
-      3
-    ],
-    [
-      "Celta de Vigo",
-      3
-    ],
-    [
-      "Athletic Bilbao",
-      3
-    ],
-    [
-      "Club Always Ready",
-      3
-    ],
-    [
-      "Calcio Padova",
-      3
-    ],
-    [
-      "FCV Farul Constanța",
-      3
-    ],
-    [
-      "Alianza Atlético",
-      3
-    ],
-    [
-      "Sarpsborg 08 FF",
-      3
-    ],
-    [
-      "KFUM-Kameratene Oslo",
-      3
-    ],
-    [
-      "OGC Nice",
-      3
-    ],
-    [
-      "Eyüpspor",
-      3
-    ],
-    [
-      "Göztepe S.K.",
-      3
-    ],
-    [
-      "Silkeborg IF",
-      3
-    ],
-    [
-      "Minnesota United FC",
-      3
-    ],
-    [
-      "FC Groningen",
-      3
+      "Atlas F.C.",
+      2
     ],
     [
       "Cruz Azul",
-      3
+      2
     ],
     [
-      "AFC Bournemouth",
-      3
+      "Académico de Viseu F.C.",
+      2
     ],
     [
-      "Sporting de Gijón",
-      3
+      "Club Tijuana",
+      2
     ],
     [
-      "Excelsior Rotterdam",
-      3
+      "Vitória S.C.",
+      2
     ],
     [
-      "Al Ain FC",
-      3
+      "Athletic Bilbao",
+      2
     ],
     [
-      "West Bromwich Albion F.C.",
-      3
-    ],
-    [
-      "Shelbourne F.C.",
-      3
-    ],
-    [
-      "Atlético Madrid",
-      3
-    ],
-    [
-      "Córdoba CF",
-      3
-    ],
-    [
-      "Kasımpaşa S.K.",
-      3
-    ],
-    [
-      "Kristiansund BK",
-      3
-    ],
-    [
-      "Sunderland A.F.C.",
-      3
-    ],
-    [
-      "Vancouver Whitecaps FC",
-      3
-    ],
-    [
-      "WSG Tirol",
-      3
-    ],
-    [
-      "Kocaelispor",
-      3
-    ],
-    [
-      "FC Luzern",
-      3
-    ],
-    [
-      "FC Lugano",
-      3
-    ],
-    [
-      "Jeonbuk Hyundai Motors",
-      3
-    ],
-    [
-      "New England Revolution",
-      3
-    ],
-    [
-      "AS Saint-Étienne",
-      3
-    ],
-    [
-      "FC Petrolul Ploiești",
-      3
-    ],
-    [
-      "Sint-Truidense VV",
-      3
-    ],
-    [
-      "Watford F.C.",
-      3
-    ],
-    [
-      "Cerro Porteño",
-      3
-    ],
-    [
-      "Djurgårdens IF Fotboll",
-      3
-    ],
-    [
-      "F.C. Copenhagen",
-      3
-    ],
-    [
-      "Sevilla FC",
-      3
-    ],
-    [
-      "FC Red Bull Salzburg",
-      3
-    ],
-    [
-      "Portland Timbers",
-      3
-    ],
-    [
-      "Manchester United F.C.",
-      3
-    ],
-    [
-      "SV Werder Bremen",
-      3
-    ],
-    [
-      "A.C. Monza",
-      3
-    ],
-    [
-      "Jagiellonia Białystok",
-      3
-    ],
-    [
-      "Adelaide United FC",
-      3
-    ],
-    [
-      "Dalian Yingbo F.C.",
-      3
-    ],
-    [
-      "Shanghai Port F.C.",
-      3
-    ],
-    [
-      "Club Brugge KV",
-      3
-    ],
-    [
-      "Västerås SK Fotboll",
-      3
-    ],
-    [
-      "Cagliari Calcio",
-      3
-    ],
-    [
-      "S.L. Benfica",
-      3
-    ],
-    [
-      "D.C. United",
-      3
-    ],
-    [
-      "New York City FC",
-      3
-    ],
-    [
-      "CD Leganés",
-      3
-    ],
-    [
-      "KAA Gent",
-      3
-    ],
-    [
-      "SC Paderborn 07",
-      3
-    ],
-    [
-      "Albacete Balompié",
-      3
-    ],
-    [
-      "Hibernian F.C.",
-      3
-    ],
-    [
-      "Venezia F.C.",
-      3
-    ],
-    [
-      "Inter Miami CF",
-      3
-    ],
-    [
-      "AS Monaco FC",
-      3
-    ],
-    [
-      "Los Angeles FC",
-      3
-    ],
-    [
-      "Zhejiang Professional F.C.",
-      3
-    ],
-    [
-      "FC Midtjylland",
-      3
-    ],
-    [
-      "Feyenoord",
-      3
-    ],
-    [
-      "Eintracht Frankfurt",
-      3
-    ],
-    [
-      "Club Deportivo Universidad Católica",
-      3
-    ],
-    [
-      "Shandong Taishan F.C.",
-      3
-    ],
-    [
-      "Sydney FC",
-      3
-    ],
-    [
-      "Club Atlético Platense",
-      3
-    ],
-    [
-      "Atlético Junior",
-      3
-    ],
-    [
-      "Barracas Central",
-      3
-    ],
-    [
-      "FC UTA Arad",
-      3
-    ],
-    [
-      "Daejeon Hana Citizen",
+      "KFUM-Kameratene Oslo",
       2
     ],
     [
@@ -9009,231 +5656,15 @@
       2
     ],
     [
-      "Millwall F.C.",
+      "UD Las Palmas",
       2
     ],
     [
-      "Neom SC",
+      "FC Barcelona",
       2
     ],
     [
-      "Cercle Brugge KSV",
-      2
-    ],
-    [
-      "VfL Osnabrück",
-      2
-    ],
-    [
-      "Cienciano",
-      2
-    ],
-    [
-      "KS Cracovia",
-      2
-    ],
-    [
-      "Radomiak Radom",
-      2
-    ],
-    [
-      "Frosinone Calcio",
-      2
-    ],
-    [
-      "Real Oviedo",
-      2
-    ],
-    [
-      "Beijing Guoan F.C.",
-      2
-    ],
-    [
-      "Unión de Santa Fe",
-      2
-    ],
-    [
-      "Olympiacos F.C.",
-      2
-    ],
-    [
-      "Tianjin Jinmen Tiger F.C.",
-      2
-    ],
-    [
-      "Eintracht Braunschweig",
-      2
-    ],
-    [
-      "Al-Hazem FC",
-      2
-    ],
-    [
-      "Charlton Athletic F.C.",
-      2
-    ],
-    [
-      "Atlético Nacional",
-      2
-    ],
-    [
-      "SSC Napoli",
-      2
-    ],
-    [
-      "Pau FC",
-      2
-    ],
-    [
-      "1. FC Nürnberg",
-      2
-    ],
-    [
-      "S.C. Braga",
-      2
-    ],
-    [
-      "FC Cincinnati",
-      2
-    ],
-    [
-      "FC Seoul",
-      2
-    ],
-    [
-      "Al-Ahli Saudi FC",
-      2
-    ],
-    [
-      "Club Nacional de Football",
-      2
-    ],
-    [
-      "Newell's Old Boys",
-      2
-    ],
-    [
-      "Pohang Steelers",
-      2
-    ],
-    [
-      "PAOK FC",
-      2
-    ],
-    [
-      "Halmstads BK",
-      2
-    ],
-    [
-      "FC Viktoria Plzeň",
-      2
-    ],
-    [
-      "San Diego FC",
-      2
-    ],
-    [
-      "Fulham F.C.",
-      2
-    ],
-    [
-      "Shenzhen Peng City F.C.",
-      2
-    ],
-    [
-      "Fenerbahçe S.K. (football)",
-      2
-    ],
-    [
-      "Club Deportivo Macará",
-      2
-    ],
-    [
-      "Le Mans FC",
-      2
-    ],
-    [
-      "Oud-Heverlee Leuven",
-      2
-    ],
-    [
-      "Yunnan Yukun F.C.",
-      2
-    ],
-    [
-      "FC Twente",
-      2
-    ],
-    [
-      "KRC Genk",
-      2
-    ],
-    [
-      "Estudiantes de La Plata",
-      2
-    ],
-    [
-      "Club Deportivo Palestino",
-      2
-    ],
-    [
-      "Sabah FK (Azerbaijan)",
-      2
-    ],
-    [
-      "Trabzonspor",
-      2
-    ],
-    [
-      "US Lecce",
-      2
-    ],
-    [
-      "Hertha BSC",
-      2
-    ],
-    [
-      "Górnik Zabrze",
-      2
-    ],
-    [
-      "Rodez AF",
-      2
-    ],
-    [
-      "Wolfsberger AC",
-      2
-    ],
-    [
-      "Toronto FC",
-      2
-    ],
-    [
-      "Deportivo de La Coruña",
-      2
-    ],
-    [
-      "Rayo Vallecano",
-      2
-    ],
-    [
-      "Waterford F.C.",
-      2
-    ],
-    [
-      "Esporte Clube Bahia",
-      2
-    ],
-    [
-      "SK Brann",
-      2
-    ],
-    [
-      "Aston Villa F.C.",
-      2
-    ],
-    [
-      "U.S. Cremonese",
+      "FCSB",
       2
     ],
     [
@@ -9241,679 +5672,83 @@
       2
     ],
     [
-      "Talleres de Córdoba",
+      "Real Sociedad B",
       2
     ],
     [
-      "FC Augsburg",
+      "Mantova 1911",
       2
     ],
     [
-      "Odense Boldklub",
+      "Córdoba CF",
       2
     ],
     [
-      "Bristol City F.C.",
+      "Ascoli Calcio 1898 FC",
       2
     ],
     [
-      "Montpellier HSC",
+      "Botafogo FR",
       2
     ],
     [
-      "AZ Alkmaar",
+      "AS Nancy",
       2
     ],
     [
-      "US Boulogne",
-      2
-    ],
-    [
-      "ACF Fiorentina",
-      2
-    ],
-    [
-      "Portsmouth F.C.",
-      2
-    ],
-    [
-      "Central Coast Mariners FC",
-      2
-    ],
-    [
-      "PSV Eindhoven",
-      2
-    ],
-    [
-      "Troyes AC",
-      2
-    ],
-    [
-      "Zagłębie Lubin",
-      2
-    ],
-    [
-      "USL Dunkerque",
-      2
-    ],
-    [
-      "Getafe CF",
-      2
-    ],
-    [
-      "Galatasaray S.K. (football)",
-      2
-    ],
-    [
-      "Burgos CF",
-      2
-    ],
-    [
-      "Paris Saint-Germain F.C.",
-      2
-    ],
-    [
-      "Celtic F.C.",
-      2
-    ],
-    [
-      "FK Austria Wien",
-      2
-    ],
-    [
-      "Bohemian F.C.",
-      2
-    ],
-    [
-      "Real Madrid CF",
-      2
-    ],
-    [
-      "Bayer 04 Leverkusen",
-      2
-    ],
-    [
-      "Le Havre AC",
-      2
-    ],
-    [
-      "San Lorenzo de Almagro",
-      2
-    ],
-    [
-      "G.D. Estoril Praia",
-      2
-    ],
-    [
-      "Philadelphia Union",
-      2
-    ],
-    [
-      "Widzew Łódź",
-      2
-    ],
-    [
-      "Granada CF",
-      2
-    ],
-    [
-      "Piast Gliwice",
-      2
-    ],
-    [
-      "FC Nordsjælland",
-      2
-    ],
-    [
-      "1. FC Kaiserslautern",
-      2
-    ],
-    [
-      "PEC Zwolle",
-      2
-    ],
-    [
-      "Villarreal CF",
-      2
-    ],
-    [
-      "Brisbane Roar FC",
-      2
-    ],
-    [
-      "Club Atlético River Plate",
-      2
-    ],
-    [
-      "Gençlerbirliği S.K.",
-      2
-    ],
-    [
-      "Norwich City F.C.",
-      2
-    ],
-    [
-      "Middlesbrough F.C.",
-      2
-    ],
-    [
-      "Qingdao Hainiu F.C.",
-      2
-    ],
-    [
-      "Club Atlético Independiente",
-      2
-    ],
-    [
-      "Clermont Foot",
-      2
-    ],
-    [
-      "Club Libertad",
-      2
-    ],
-    [
-      "SD Eibar",
-      2
-    ],
-    [
-      "América de Cali",
-      2
-    ],
-    [
-      "Nottingham Forest F.C.",
-      2
-    ],
-    [
-      "Universidad Central de Venezuela F.C.",
-      2
-    ],
-    [
-      "Dynamo Dresden",
-      2
-    ],
-    [
-      "Houston Dynamo FC",
-      2
-    ],
-    [
-      "Qingdao West Coast F.C.",
-      2
-    ],
-    [
-      "Chengdu Rongcheng F.C.",
-      2
-    ],
-    [
-      "Al-Fayha Club",
-      2
-    ],
-    [
-      "Al-Riyadh SC",
-      2
-    ],
-    [
-      "Al Taawoun FC",
-      1
-    ],
-    [
-      "Argentinos Juniors",
-      1
-    ],
-    [
-      "Tromsø IL",
-      1
-    ],
-    [
-      "SpVgg Greuther Fürth",
-      1
-    ],
-    [
-      "Sheffield United F.C.",
-      1
-    ],
-    [
-      "Al-Ettifaq Club",
-      1
-    ],
-    [
-      "S.C.U. Torreense",
-      1
-    ],
-    [
-      "FC Sheriff Tiraspol",
-      1
-    ],
-    [
-      "Johor Darul Ta'zim F.C.",
-      1
-    ],
-    [
-      "FK Pardubice",
-      1
-    ],
-    [
-      "Paris FC",
-      1
-    ],
-    [
-      "Arsenal F.C.",
-      1
-    ],
-    [
-      "FK Jablonec",
-      1
-    ],
-    [
-      "FC Rapid București",
-      1
-    ],
-    [
-      "VfL Wolfsburg",
-      1
-    ],
-    [
-      "Valencia CF",
-      1
-    ],
-    [
-      "Sparta Rotterdam",
-      1
-    ],
-    [
-      "UC Sampdoria",
-      1
-    ],
-    [
-      "Red Star FC",
-      1
-    ],
-    [
-      "Liverpool F.C.",
-      1
-    ],
-    [
-      "SK Rapid Wien",
-      1
-    ],
-    [
-      "IF Elfsborg",
-      1
-    ],
-    [
-      "Independiente Medellín",
-      1
-    ],
-    [
-      "Independiente Rivadavia",
-      1
-    ],
-    [
-      "Ipswich Town F.C.",
-      1
-    ],
-    [
-      "CD Eldense",
-      1
-    ],
-    [
-      "HNK Rijeka",
-      1
-    ],
-    [
-      "F.C. Arouca",
-      1
-    ],
-    [
-      "BSC Young Boys",
-      1
-    ],
-    [
-      "Mjällby AIF",
-      1
-    ],
-    [
-      "1. FC Magdeburg",
-      1
-    ],
-    [
-      "Udinese Calcio",
-      1
-    ],
-    [
-      "SC Corinthians Paulista",
-      1
-    ],
-    [
-      "FC Südtirol",
-      1
-    ],
-    [
-      "SC Heerenveen",
-      1
-    ],
-    [
-      "FC Dynamo Moscow",
-      1
-    ],
-    [
-      "Al Shabab Club",
-      1
-    ],
-    [
-      "CA Osasuna",
-      1
-    ],
-    [
-      "Al Qadsiah FC",
-      1
-    ],
-    [
-      "St. Louis City SC",
-      1
-    ],
-    [
-      "SV Darmstadt 98",
-      1
-    ],
-    [
-      "ŠK Slovan Bratislava",
-      1
-    ],
-    [
-      "RCD Mallorca",
-      1
-    ],
-    [
-      "Club Atlético Tigre",
-      1
-    ],
-    [
-      "Club Universitario de Deportes",
-      1
-    ],
-    [
-      "Al-Ittihad Club (Jeddah)",
-      1
-    ],
-    [
-      "Levante UD",
-      1
-    ],
-    [
-      "US Avellino 1912",
-      1
-    ],
-    [
-      "Southampton F.C.",
-      1
-    ],
-    [
-      "Rangers F.C.",
-      1
-    ],
-    [
-      "SS Lazio",
-      1
-    ],
-    [
-      "Colorado Rapids",
-      1
-    ],
-    [
-      "FK Čukarički",
-      1
-    ],
-    [
-      "Pafos FC",
-      1
-    ],
-    [
-      "Wolverhampton Wanderers F.C.",
-      1
-    ],
-    [
-      "OFK Beograd",
-      1
-    ],
-    [
-      "AS Roma",
-      1
-    ],
-    [
-      "FC Krasnodar",
-      1
-    ],
-    [
-      "IF Brommapojkarna",
-      1
-    ],
-    [
-      "AFC Ajax",
-      1
-    ],
-    [
-      "FK Bodø/Glimt",
-      1
-    ],
-    [
-      "FC Lorient",
-      1
-    ],
-    [
-      "AEK Athens F.C.",
-      1
-    ],
-    [
-      "Wydad AC",
-      1
-    ],
-    [
-      "Angers SCO",
-      1
-    ],
-    [
-      "Botev Plovdiv",
-      1
-    ],
-    [
-      "FC Bayern Munich",
-      1
-    ],
-    [
-      "RC Lens",
-      1
-    ],
-    [
-      "Stade Brestois 29",
-      1
-    ],
-    [
-      "FC Barcelona",
-      1
-    ],
-    [
-      "Beşiktaş J.K.",
-      1
-    ],
-    [
-      "VfB Stuttgart",
-      1
-    ],
-    [
-      "TSV Hartberg",
-      1
-    ],
-    [
-      "Cardiff City F.C.",
-      1
-    ],
-    [
-      "Glentoran F.C.",
-      1
-    ],
-    [
-      "Club de Gimnasia y Esgrima La Plata",
-      1
-    ],
-    [
-      "Chicago Fire FC",
-      1
-    ],
-    [
-      "TS Galaxy F.C.",
-      1
-    ],
-    [
-      "RB Leipzig",
-      1
-    ],
-    [
-      "Karlsruher SC",
-      1
-    ],
-    [
-      "Blackburn Rovers F.C.",
-      1
-    ],
-    [
-      "Samsunspor",
-      1
-    ],
-    [
-      "SC Rheindorf Altach",
-      1
-    ],
-    [
-      "Perth Glory FC",
-      1
-    ],
-    [
-      "Defensa y Justicia",
-      1
-    ],
-    [
-      "Korona Kielce",
-      1
-    ],
-    [
-      "Atlético Tucumán",
-      1
-    ],
-    [
-      "Club Atlético Vélez Sarsfield",
-      1
-    ],
-    [
-      "Burnley F.C.",
-      1
-    ],
-    [
-      "Hannover 96",
-      1
-    ],
-    [
-      "FC Argeș Pitești",
-      1
-    ],
-    [
-      "Wuhan Three Towns F.C.",
-      1
-    ],
-    [
-      "SV Elversberg",
-      1
-    ],
-    [
-      "Lille OSC",
-      1
-    ],
-    [
-      "Al-Kholood Club",
-      1
-    ],
-    [
-      "1. FC Union Berlin",
-      1
-    ],
-    [
-      "Viking FK",
-      1
-    ],
-    [
-      "Western Sydney Wanderers FC",
-      1
-    ],
-    [
-      "Al Hilal SFC",
-      1
-    ],
-    [
-      "Deportivo Maldonado",
-      1
-    ],
-    [
-      "FC St. Gallen",
-      1
-    ],
-    [
-      "Stade Lavallois",
-      1
-    ],
-    [
-      "VfL Bochum",
+      "Crystal Palace F.C.",
       1
     ],
     [
-      "1. FC Heidenheim",
+      "Málaga CF",
       1
     ],
     [
-      "NK Radomlje",
+      "Cienciano",
       1
     ],
     [
-      "KV Mechelen",
+      "Peñarol",
       1
     ],
     [
-      "Swansea City A.F.C.",
+      "Derby County F.C.",
       1
     ],
     [
-      "Racing Club de Avellaneda",
+      "CD Tenerife",
       1
     ],
     [
-      "Stade Tunisien",
+      "Aalesunds FK",
       1
     ],
     [
-      "US Città di Palermo",
+      "Le Mans FC",
       1
     ],
     [
-      "Abha Club",
+      "Charlton Athletic F.C.",
       1
     ],
     [
-      "Central Córdoba de Santiago del Estero",
+      "AS Monaco FC",
       1
     ],
     [
-      "Nea Salamis Famagusta FC",
+      "Lillestrøm SK",
       1
     ],
     [
-      "Juventud de Las Piedras",
+      "Górnik Zabrze",
       1
     ],
     [
-      "Deportivo La Guaira F.C.",
+      "Club Atlético Sarmiento",
       1
     ],
     [
-      "APOEL FC",
+      "O'Higgins F.C.",
       1
     ],
     [
@@ -9921,119 +5756,107 @@
       1
     ],
     [
-      "A.E. Kifisia F.C.",
+      "G.D. Estoril Praia",
       1
     ],
     [
-      "Al-Khaleej FC",
+      "VfL Wolfsburg",
       1
     ],
     [
-      "Al Faisaly FC",
+      "CFR Cluj",
       1
     ],
     [
-      "Real Betis",
+      "IF Brommapojkarna",
       1
     ],
     [
-      "Club Atlético Huracán",
+      "Excelsior Rotterdam",
       1
     ],
     [
-      "Vålerenga Fotball",
+      "FC Botoșani",
       1
     ],
     [
-      "FC Zürich",
+      "Club Atlético Platense",
       1
     ],
     [
-      "Maccabi Netanya F.C.",
+      "AFC Bournemouth",
       1
     ],
     [
-      "Club Independiente Petrolero",
+      "Sporting de Gijón",
       1
     ],
     [
-      "PAC Omonia 29M",
+      "HNK Hajduk Split",
       1
     ],
     [
-      "Deportivo Riestra",
+      "Qarabağ FK",
       1
     ],
     [
-      "Club Guaraní",
+      "Como 1907",
       1
     ],
     [
-      "Auckland FC",
+      "C.F. Pachuca",
       1
     ],
     [
-      "Bolton Wanderers F.C.",
+      "FC Utrecht",
       1
     ],
     [
-      "Club Bolívar",
+      "Real Oviedo",
       1
     ],
     [
-      "LA Galaxy",
+      "HNK Rijeka",
       1
     ],
     [
-      "Hanoi FC",
+      "FC Twente",
       1
     ],
     [
-      "Motor Lublin",
+      "RC Celta Fortuna",
       1
     ],
     [
-      "Club Atlético Aldosivi",
+      "Eintracht Braunschweig",
       1
     ],
     [
-      "Torino F.C.",
+      "Fulham F.C.",
       1
     ],
     [
-      "Çorum F.K.",
+      "Deportivo Alavés",
       1
     ],
     [
-      "Instituto Atlético Central Córdoba",
+      "FC Südtirol",
       1
     ],
     [
-      "Independiente Santa Fe",
+      "Atlético Madrid",
       1
     ],
     [
-      "Orense S.C.",
+      "ASC Oțelul Galați",
       1
     ],
     [
-      "Hapoel Be'er Sheva F.C.",
+      "Columbus Crew",
       1
     ],
     [
-      "Servette FC",
-      1
-    ],
-    [
-      "FC Lokomotiv Sofia",
-      1
-    ],
-    [
-      "FC Kryvbas Kryvyi Rih",
-      1
-    ],
-    [
-      "Brighton & Hove Albion F.C.",
+      "FC Petrolul Ploiești",
       1
     ],
     [
@@ -10041,16 +5864,2152 @@
       1
     ],
     [
-      "Gangwon FC",
+      "IK Start",
       1
     ],
     [
-      "U.S. Sassuolo Calcio",
+      "Rio Ave F.C.",
       1
     ],
     [
-      "Barcelona S.C.",
+      "RCD Espanyol",
       1
+    ],
+    [
+      "Girona FC",
+      1
+    ],
+    [
+      "SD Eibar",
+      1
+    ],
+    [
+      "SK Slavia Prague",
+      1
+    ],
+    [
+      "U.S. Cremonese",
+      1
+    ],
+    [
+      "Al Hilal SFC",
+      1
+    ],
+    [
+      "Real Sociedad",
+      1
+    ],
+    [
+      "Al Shabab Club",
+      1
+    ],
+    [
+      "F.C. Arouca",
+      1
+    ],
+    [
+      "Shandong Taishan F.C.",
+      1
+    ],
+    [
+      "Pafos FC",
+      1
+    ],
+    [
+      "Cádiz CF",
+      1
+    ],
+    [
+      "Sabah FK (Azerbaijan)",
+      1
+    ],
+    [
+      "BK Häcken",
+      1
+    ],
+    [
+      "Al Faisaly FC",
+      1
+    ],
+    [
+      "S.L. Benfica",
+      1
+    ],
+    [
+      "C.D. Nacional",
+      1
+    ],
+    [
+      "FC Andorra",
+      1
+    ],
+    [
+      "Heart of Midlothian F.C.",
+      1
+    ],
+    [
+      "C.D. Santa Clara",
+      1
+    ],
+    [
+      "Portsmouth F.C.",
+      1
+    ],
+    [
+      "Viborg FF",
+      1
+    ],
+    [
+      "Hellas Verona F.C.",
+      1
+    ],
+    [
+      "Helsingin Jalkapalloklubi",
+      1
+    ],
+    [
+      "En Avant de Guingamp",
+      1
+    ],
+    [
+      "ACF Fiorentina",
+      1
+    ],
+    [
+      "Club Brugge KV",
+      1
+    ],
+    [
+      "FC Nordsjælland",
+      1
+    ],
+    [
+      "Atlético Nacional",
+      1
+    ],
+    [
+      "FC Bayern Munich",
+      1
+    ],
+    [
+      "KVC Westerlo",
+      1
+    ],
+    [
+      "C.F. Estrela da Amadora",
+      1
+    ],
+    [
+      "IK Sirius Fotboll",
+      1
+    ],
+    [
+      "Stade de Reims",
+      1
+    ],
+    [
+      "CE Sabadell FC",
+      1
+    ],
+    [
+      "OGC Nice",
+      1
+    ],
+    [
+      "Empoli F.C.",
+      1
+    ],
+    [
+      "NK Radomlje",
+      1
+    ],
+    [
+      "Club Blooming",
+      1
+    ],
+    [
+      "Buriram United F.C.",
+      1
+    ],
+    [
+      "Pumas UNAM",
+      1
+    ],
+    [
+      "Nea Salamis Famagusta FC",
+      1
+    ],
+    [
+      "SS Lazio",
+      1
+    ],
+    [
+      "Club Atlético Independiente",
+      1
+    ],
+    [
+      "FC Seoul",
+      1
+    ],
+    [
+      "Shamrock Rovers F.C.",
+      1
+    ],
+    [
+      "Jeonbuk Hyundai Motors",
+      1
+    ],
+    [
+      "AC Omonia",
+      1
+    ],
+    [
+      "US Boulogne",
+      1
+    ],
+    [
+      "Inter Miami CF",
+      1
+    ],
+    [
+      "CS Universitatea Craiova",
+      1
+    ],
+    [
+      "Ipswich Town F.C.",
+      1
+    ],
+    [
+      "Sevilla FC",
+      1
+    ],
+    [
+      "Sydney FC",
+      1
+    ],
+    [
+      "Club América",
+      1
+    ],
+    [
+      "Radomiak Radom",
+      1
+    ],
+    [
+      "WSG Tirol",
+      1
+    ],
+    [
+      "Auckland FC",
+      1
+    ],
+    [
+      "Club Bolívar",
+      1
+    ],
+    [
+      "FC Sochaux-Montbéliard",
+      1
+    ],
+    [
+      "Olympique de Marseille",
+      1
+    ],
+    [
+      "1. FC Magdeburg",
+      1
+    ],
+    [
+      "RCD Mallorca",
+      1
+    ],
+    [
+      "Juventus FC",
+      1
+    ],
+    [
+      "Real Salt Lake",
+      1
+    ],
+    [
+      "Orense S.C.",
+      1
+    ],
+    [
+      "Venezia F.C.",
+      1
+    ],
+    [
+      "SS Juve Stabia",
+      1
+    ],
+    [
+      "Sarpsborg 08 FF",
+      1
+    ],
+    [
+      "Yunnan Yukun F.C.",
+      1
+    ],
+    [
+      "Tigres UANL",
+      1
+    ],
+    [
+      "SC Cambuur",
+      1
+    ],
+    [
+      "FC Universitatea Cluj",
+      1
+    ],
+    [
+      "Brighton & Hove Albion F.C.",
+      1
+    ],
+    [
+      "Deportivo Cuenca",
+      1
+    ],
+    [
+      "Cusco FC",
+      1
+    ],
+    [
+      "Alianza Atlético",
+      1
+    ],
+    [
+      "Real Betis",
+      1
+    ]
+  ],
+  "subseq_fc26": 95,
+  "subseq_fc27full": 133,
+  "subseq_matches": [
+    [
+      "Franco Romero",
+      "Toluca FC",
+      "MF",
+      73,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Óscar Mingueza",
+      "Crystal Palace F.C.",
+      "DF",
+      75,
+      80,
+      "FC27 full"
+    ],
+    [
+      "João Carlos Teixeira",
+      "Shanghai Shenhua F.C.",
+      "MF",
+      64,
+      72,
+      "FC26"
+    ],
+    [
+      "Lautaro De León",
+      "FC Andorra",
+      "FW",
+      66,
+      65,
+      "FC26"
+    ],
+    [
+      "David Costa",
+      "Portland Timbers",
+      "MF",
+      73,
+      75,
+      "FC26"
+    ],
+    [
+      "Kaine Kesler",
+      "Coventry City F.C.",
+      "DF",
+      75,
+      72,
+      "FC26"
+    ],
+    [
+      "José Salinas",
+      "Málaga CF",
+      "DF",
+      75,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Manuel Nieto",
+      "CD Eldense",
+      "FW",
+      66,
+      67,
+      "FC27 full"
+    ],
+    [
+      "Paul Tabinas",
+      "GNK Dinamo Zagreb",
+      "DF",
+      64,
+      61,
+      "FC27 full"
+    ],
+    [
+      "Kevin Rosero",
+      "Club Necaxa",
+      "MF",
+      73,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Luis Angulo",
+      "Peñarol",
+      "FW",
+      73,
+      71,
+      "FC27 full"
+    ],
+    [
+      "Julen Lobete",
+      "Málaga CF",
+      "MF",
+      75,
+      67,
+      "FC26"
+    ],
+    [
+      "Javier Martón",
+      "SD Eibar",
+      "FW",
+      66,
+      67,
+      "FC26"
+    ],
+    [
+      "Oscar Fraulo",
+      "Derby County F.C.",
+      "MF",
+      66,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Rafael Rodrigues",
+      "Al Ain FC",
+      "DF",
+      64,
+      66,
+      "FC26"
+    ],
+    [
+      "Noel López",
+      "CD Tenerife",
+      "FW",
+      66,
+      65,
+      "FC27 full"
+    ],
+    [
+      "Álvaro Pérez",
+      "Real Valladolid",
+      "DF",
+      66,
+      66,
+      "FC27 full"
+    ],
+    [
+      "Håkon Hammer",
+      "Aalesunds FK",
+      "MF",
+      73,
+      60,
+      "FC27 full"
+    ],
+    [
+      "Martín Fernández",
+      "Gil Vicente F.C.",
+      "MF",
+      73,
+      68,
+      "FC27 full"
+    ],
+    [
+      "Raúl Torrente",
+      "Le Mans FC",
+      "DF",
+      75,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Timothy Ouma",
+      "Charlton Athletic F.C.",
+      "MF",
+      66,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Flávio Nazinho",
+      "AS Monaco FC",
+      "DF",
+      75,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Gustavo Sánchez",
+      "Atlante F.C.",
+      "DF",
+      73,
+      63,
+      "FC27 full"
+    ],
+    [
+      "Ferran Jutglà",
+      "Celta de Vigo",
+      "FW",
+      75,
+      75,
+      "FC26"
+    ],
+    [
+      "Saúl del Cerro",
+      "Burgos CF",
+      "DF",
+      66,
+      63,
+      "FC26"
+    ],
+    [
+      "Henrik Melland",
+      "Lillestrøm SK",
+      "MF",
+      73,
+      63,
+      "FC27 full"
+    ],
+    [
+      "Marc Pubill",
+      "Atlético Madrid",
+      "DF",
+      75,
+      73,
+      "FC26"
+    ],
+    [
+      "Peter González",
+      "Górnik Zabrze",
+      "FW",
+      73,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Abdurasul Abudulam",
+      "Henan F.C.",
+      "MF",
+      64,
+      54,
+      "FC26"
+    ],
+    [
+      "Iván Arboleda",
+      "Club Atlético Sarmiento",
+      "GK",
+      73,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Jorge Rodríguez",
+      "Atlas F.C.",
+      "DF",
+      73,
+      65,
+      "FC27 full"
+    ],
+    [
+      "Nicolás Garrido",
+      "O'Higgins F.C.",
+      "DF",
+      73,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Martin Sjølstad",
+      "Randers FC",
+      "DF",
+      73,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Fernando Medrano",
+      "G.D. Estoril Praia",
+      "DF",
+      73,
+      65,
+      "FC27 full"
+    ],
+    [
+      "José Ángel Carmona",
+      "Sevilla FC",
+      "DF",
+      75,
+      76,
+      "FC26"
+    ],
+    [
+      "Juan Carlos Arana",
+      "Racing de Santander",
+      "FW",
+      75,
+      70,
+      "FC26"
+    ],
+    [
+      "Álvaro Mantilla",
+      "Racing de Santander",
+      "DF",
+      75,
+      66,
+      "FC26"
+    ],
+    [
+      "Jesús Orozco",
+      "Cruz Azul",
+      "DF",
+      73,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Obilor Okeke",
+      "IF Brommapojkarna",
+      "FW",
+      73,
+      65,
+      "FC27 full"
+    ],
+    [
+      "Mario Domínguez",
+      "Excelsior Rotterdam",
+      "FW",
+      73,
+      62,
+      "FC27 full"
+    ],
+    [
+      "Alejandro Primo",
+      "Levante UD",
+      "GK",
+      75,
+      60,
+      "FC26"
+    ],
+    [
+      "Kaiky Naves",
+      "Club Necaxa",
+      "DF",
+      73,
+      70,
+      "FC27 full"
+    ],
+    [
+      "Luis Marquinez",
+      "Atlético Nacional",
+      "GK",
+      73,
+      67,
+      "FC26"
+    ],
+    [
+      "Nils Mortimer",
+      "Académico de Viseu F.C.",
+      "MF",
+      73,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Brian Bayeye",
+      "FC Botoșani",
+      "DF",
+      64,
+      63,
+      "FC27 full"
+    ],
+    [
+      "Hamza Akman",
+      "Eyüpspor",
+      "MF",
+      73,
+      57,
+      "FC26"
+    ],
+    [
+      "Carlos Dotor",
+      "Málaga CF",
+      "MF",
+      75,
+      68,
+      "FC26"
+    ],
+    [
+      "Juan Gauto",
+      "Club Atlético Platense",
+      "FW",
+      73,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Rafael Fernández",
+      "Club Tijuana",
+      "DF",
+      73,
+      70,
+      "FC27 full"
+    ],
+    [
+      "Victor Andersson",
+      "Vitória S.C.",
+      "MF",
+      73,
+      62,
+      "FC27 full"
+    ],
+    [
+      "Unai Egiluz",
+      "Athletic Bilbao",
+      "DF",
+      75,
+      70,
+      "FC26"
+    ],
+    [
+      "Alejandro Rego",
+      "Athletic Bilbao",
+      "MF",
+      75,
+      73,
+      "FC27 full"
+    ],
+    [
+      "Marcos Luna",
+      "UD Almería",
+      "DF",
+      66,
+      70,
+      "FC26"
+    ],
+    [
+      "Dalisson de Almeida",
+      "HNK Hajduk Split",
+      "MF",
+      64,
+      68,
+      "FC27 full"
+    ],
+    [
+      "Kaiki Bruno",
+      "Como 1907",
+      "DF",
+      75,
+      75,
+      "FC27 full"
+    ],
+    [
+      "Nicolás Vallejo",
+      "C.F. Pachuca",
+      "FW",
+      73,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Ángel Alarcón",
+      "FC Utrecht",
+      "FW",
+      73,
+      71,
+      "FC27 full"
+    ],
+    [
+      "Daniel González",
+      "Atlante F.C.",
+      "FW",
+      73,
+      61,
+      "FC27 full"
+    ],
+    [
+      "Álvaro Aceves",
+      "Real Valladolid",
+      "GK",
+      66,
+      66,
+      "FC26"
+    ],
+    [
+      "Aksel Potur",
+      "Hamarkameratene",
+      "MF",
+      73,
+      60,
+      "FC26"
+    ],
+    [
+      "Aisar Ahmed",
+      "Real Oviedo",
+      "DF",
+      66,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Alejandro Iturbe",
+      "Elche CF",
+      "GK",
+      75,
+      66,
+      "FC26"
+    ],
+    [
+      "Filip Thorvaldsen",
+      "FC Twente",
+      "FW",
+      73,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Noah John",
+      "Malmö FF",
+      "DF",
+      73,
+      60,
+      "FC27 full"
+    ],
+    [
+      "Arlet Junior Zé",
+      "Eintracht Braunschweig",
+      "FW",
+      66,
+      59,
+      "FC27 full"
+    ],
+    [
+      "Antonio Espigares",
+      "Gil Vicente F.C.",
+      "DF",
+      73,
+      66,
+      "FC26"
+    ],
+    [
+      "Gonzalo García",
+      "Fulham F.C.",
+      "FW",
+      75,
+      75,
+      "FC27 full"
+    ],
+    [
+      "Diego Hormigo",
+      "Granada CF",
+      "DF",
+      66,
+      64,
+      "FC26"
+    ],
+    [
+      "Alisson Santana",
+      "FC Shakhtar Donetsk",
+      "FW",
+      73,
+      70,
+      "FC26"
+    ],
+    [
+      "Julian Gonstad",
+      "KFUM-Kameratene Oslo",
+      "FW",
+      73,
+      62,
+      "FC27 full"
+    ],
+    [
+      "Arthur Avom",
+      "FC Lorient",
+      "MF",
+      75,
+      71,
+      "FC26"
+    ],
+    [
+      "Youssef Enríquez",
+      "Deportivo Alavés",
+      "DF",
+      75,
+      70,
+      "FC27 full"
+    ],
+    [
+      "Asier Osambela",
+      "CA Osasuna",
+      "MF",
+      75,
+      61,
+      "FC26"
+    ],
+    [
+      "Raúl Asencio",
+      "Real Madrid CF",
+      "DF",
+      75,
+      77,
+      "FC26"
+    ],
+    [
+      "Oscar Kapskarmo",
+      "Sandefjord Fotball",
+      "FW",
+      73,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Daniel Skaarud",
+      "Sandefjord Fotball",
+      "MF",
+      73,
+      54,
+      "FC27 full"
+    ],
+    [
+      "Rodrigo Mendoza",
+      "Atlético Madrid",
+      "MF",
+      75,
+      71,
+      "FC27 full"
+    ],
+    [
+      "Darius Paharnicu",
+      "ASC Oțelul Galați",
+      "GK",
+      64,
+      56,
+      "FC27 full"
+    ],
+    [
+      "Jorge Rodarte",
+      "Cruz Azul",
+      "DF",
+      73,
+      66,
+      "FC27 full"
+    ],
+    [
+      "Sekou Bangoura",
+      "Columbus Crew",
+      "MF",
+      73,
+      63,
+      "FC27 full"
+    ],
+    [
+      "Oscar Verhoeven",
+      "San Diego FC",
+      "DF",
+      73,
+      56,
+      "FC26"
+    ],
+    [
+      "Breno Herculano",
+      "FC Anyang",
+      "FW",
+      73,
+      60,
+      "FC27 full"
+    ],
+    [
+      "Jacob Hödl",
+      "SK Sturm Graz",
+      "MF",
+      73,
+      53,
+      "FC26"
+    ],
+    [
+      "Jens Husebø",
+      "IK Start",
+      "DF",
+      73,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Karl Etta Eyong",
+      "Levante UD",
+      "FW",
+      75,
+      66,
+      "FC26"
+    ],
+    [
+      "Iñaki Rupérez",
+      "Real Sociedad B",
+      "DF",
+      66,
+      64,
+      "FC26"
+    ],
+    [
+      "Iñigo Arguibide",
+      "CA Osasuna",
+      "DF",
+      75,
+      59,
+      "FC26"
+    ],
+    [
+      "Tamble Monteiro",
+      "Rio Ave F.C.",
+      "FW",
+      73,
+      65,
+      "FC27 full"
+    ],
+    [
+      "Jesse Bisiwu",
+      "FC Barcelona",
+      "FW",
+      75,
+      67,
+      "FC27 full"
+    ],
+    [
+      "Rafel Bauzà",
+      "RCD Espanyol",
+      "MF",
+      75,
+      68,
+      "FC27 full"
+    ],
+    [
+      "Jastin García",
+      "Girona FC",
+      "FW",
+      66,
+      68,
+      "FC27 full"
+    ],
+    [
+      "Carlos Albarrán",
+      "Córdoba CF",
+      "DF",
+      66,
+      67,
+      "FC26"
+    ],
+    [
+      "Eric Pérez",
+      "SD Eibar",
+      "FW",
+      66,
+      62,
+      "FC27 full"
+    ],
+    [
+      "Jiří Panoš",
+      "FC Viktoria Plzeň",
+      "MF",
+      73,
+      63,
+      "FC26"
+    ],
+    [
+      "Tobias Dahl",
+      "Rosenborg BK",
+      "MF",
+      73,
+      58,
+      "FC26"
+    ],
+    [
+      "Antonio Cordero",
+      "KVC Westerlo",
+      "FW",
+      73,
+      69,
+      "FC26"
+    ],
+    [
+      "Yeimar Mosquera",
+      "Vitória S.C.",
+      "DF",
+      73,
+      60,
+      "FC27 full"
+    ],
+    [
+      "Ange N'Guessan",
+      "SK Slavia Prague",
+      "DF",
+      73,
+      67,
+      "FC27 full"
+    ],
+    [
+      "Ekain Orobengoa",
+      "Real Sociedad B",
+      "FW",
+      66,
+      61,
+      "FC27 full"
+    ],
+    [
+      "Kader Meïté",
+      "Al Hilal SFC",
+      "FW",
+      73,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Job Ochieng",
+      "Real Sociedad",
+      "FW",
+      75,
+      68,
+      "FC27 full"
+    ],
+    [
+      "Carlos Guirao",
+      "CD Eldense",
+      "MF",
+      66,
+      67,
+      "FC27 full"
+    ],
+    [
+      "Mamadou Barry",
+      "Al Shabab Club",
+      "DF",
+      73,
+      61,
+      "FC27 full"
+    ],
+    [
+      "Mario Climent",
+      "F.C. Arouca",
+      "DF",
+      73,
+      68,
+      "FC27 full"
+    ],
+    [
+      "Mewlan Mijit",
+      "Shandong Taishan F.C.",
+      "MF",
+      64,
+      54,
+      "FC27 full"
+    ],
+    [
+      "Laurits Pedersen",
+      "Randers FC",
+      "MF",
+      73,
+      62,
+      "FC26"
+    ],
+    [
+      "Francisco Chissumba",
+      "F.C. Alverca",
+      "DF",
+      73,
+      70,
+      "FC26"
+    ],
+    [
+      "Gabriel David",
+      "Royal Antwerp FC",
+      "FW",
+      73,
+      55,
+      "FC26"
+    ],
+    [
+      "Víctor Ríos",
+      "Atlas F.C.",
+      "MF",
+      73,
+      71,
+      "FC27 full"
+    ],
+    [
+      "Wilson Lindberg",
+      "BK Häcken",
+      "MF",
+      73,
+      59,
+      "FC27 full"
+    ],
+    [
+      "Fernando Pacheco",
+      "Al Faisaly FC",
+      "GK",
+      73,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Anísio Cabral",
+      "S.L. Benfica",
+      "FW",
+      73,
+      63,
+      "FC27 full"
+    ],
+    [
+      "Martim Gustavo",
+      "C.D. Nacional",
+      "MF",
+      73,
+      60,
+      "FC27 full"
+    ],
+    [
+      "Guilherme Fernandes",
+      "Córdoba CF",
+      "GK",
+      66,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Eduardo Ageu",
+      "Heart of Midlothian F.C.",
+      "MF",
+      73,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Brenner Lucas",
+      "C.D. Santa Clara",
+      "FW",
+      73,
+      67,
+      "FC27 full"
+    ],
+    [
+      "Albert Caparrós",
+      "AD Ceuta FC",
+      "DF",
+      66,
+      63,
+      "FC27 full"
+    ],
+    [
+      "Sami Jalal",
+      "Viborg FF",
+      "FW",
+      73,
+      67,
+      "FC27 full"
+    ],
+    [
+      "Lander Astiazaran",
+      "Real Sociedad B",
+      "FW",
+      66,
+      65,
+      "FC27 full"
+    ],
+    [
+      "Teddy Averlant",
+      "En Avant de Guingamp",
+      "FW",
+      66,
+      62,
+      "FC27 full"
+    ],
+    [
+      "Mario Jiménez",
+      "Granada CF",
+      "MF",
+      66,
+      59,
+      "FC27 full"
+    ],
+    [
+      "Christ Inao Oulaï",
+      "ACF Fiorentina",
+      "MF",
+      75,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Gianluca Okon",
+      "Club Brugge KV",
+      "MF",
+      73,
+      60,
+      "FC27 full"
+    ],
+    [
+      "Nureli Abbas",
+      "Beijing Guoan F.C.",
+      "GK",
+      64,
+      49,
+      "FC26"
+    ],
+    [
+      "Marlon Mena",
+      "SS Arezzo",
+      "DF",
+      66,
+      62,
+      "FC27 full"
+    ],
+    [
+      "Hjalte Boe",
+      "FC Nordsjælland",
+      "FW",
+      73,
+      61,
+      "FC27 full"
+    ],
+    [
+      "Selton Sánchez",
+      "Athletic Bilbao",
+      "MF",
+      75,
+      66,
+      "FC27 full"
+    ],
+    [
+      "Juan Rengifo",
+      "Atlético Nacional",
+      "MF",
+      73,
+      71,
+      "FC27 full"
+    ],
+    [
+      "Alejandro Mestanza",
+      "Académico de Viseu F.C.",
+      "MF",
+      73,
+      62,
+      "FC27 full"
+    ],
+    [
+      "Bara Ndiaye",
+      "FC Bayern Munich",
+      "MF",
+      75,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Lucas Mbamba",
+      "KVC Westerlo",
+      "DF",
+      73,
+      58,
+      "FC27 full"
+    ],
+    [
+      "Eddy Doué",
+      "C.F. Estrela da Amadora",
+      "MF",
+      73,
+      63,
+      "FC27 full"
+    ],
+    [
+      "Luis Martínez",
+      "Club Guaraní",
+      "MF",
+      64,
+      64,
+      "FC26"
+    ],
+    [
+      "Samuel Adindu",
+      "IK Sirius Fotboll",
+      "FW",
+      73,
+      62,
+      "FC27 full"
+    ],
+    [
+      "William Nieroth",
+      "Malmö FF",
+      "GK",
+      73,
+      57,
+      "FC27 full"
+    ],
+    [
+      "Malte Frejd",
+      "Malmö FF",
+      "DF",
+      73,
+      56,
+      "FC27 full"
+    ],
+    [
+      "José Luis Catalá",
+      "CE Sabadell FC",
+      "DF",
+      66,
+      63,
+      "FC27 full"
+    ],
+    [
+      "Andreas Lausen",
+      "Gil Vicente F.C.",
+      "MF",
+      73,
+      61,
+      "FC27 full"
+    ],
+    [
+      "Xavier Mandza",
+      "OGC Nice",
+      "MF",
+      75,
+      60,
+      "FC27 full"
+    ],
+    [
+      "Luis Jiménez",
+      "Club Necaxa",
+      "GK",
+      73,
+      62,
+      "FC27 full"
+    ],
+    [
+      "Samuel Radlinger",
+      "FK Austria Wien",
+      "GK",
+      73,
+      71,
+      "FC26"
+    ],
+    [
+      "Paulo Henrique",
+      "Buriram United F.C.",
+      "FW",
+      64,
+      70,
+      "FC27 full"
+    ],
+    [
+      "David Remeseiro",
+      "Al-Fayha Club",
+      "MF",
+      73,
+      73,
+      "FC26"
+    ],
+    [
+      "Héctor Hernández",
+      "Gil Vicente F.C.",
+      "FW",
+      73,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Gerard Gumbau",
+      "Granada CF",
+      "MF",
+      66,
+      73,
+      "FC27 full"
+    ],
+    [
+      "Jesús Vallejo",
+      "Albacete Balompié",
+      "DF",
+      66,
+      72,
+      "FC26"
+    ],
+    [
+      "Hólmbert Friðjónsson",
+      "Gwangju FC",
+      "FW",
+      73,
+      65,
+      "FC26"
+    ],
+    [
+      "José Ángel Pozo",
+      "Pogoń Szczecin",
+      "MF",
+      73,
+      68,
+      "FC26"
+    ],
+    [
+      "Arnold Garita",
+      "FCSB",
+      "FW",
+      64,
+      66,
+      "FC27 full"
+    ],
+    [
+      "Anuar Tuhami",
+      "AD Ceuta FC",
+      "MF",
+      66,
+      69,
+      "FC26"
+    ],
+    [
+      "Alfonso Pedraza",
+      "SS Lazio",
+      "DF",
+      75,
+      76,
+      "FC27 full"
+    ],
+    [
+      "Juan Antonio Ros",
+      "FC Seoul",
+      "DF",
+      73,
+      70,
+      "FC27 full"
+    ],
+    [
+      "Mikel Vesga",
+      "UD Almería",
+      "MF",
+      66,
+      71,
+      "FC27 full"
+    ],
+    [
+      "Cristian Carracedo",
+      "Córdoba CF",
+      "FW",
+      66,
+      73,
+      "FC26"
+    ],
+    [
+      "Rodrigo Hernández",
+      "FC Barcelona",
+      "MF",
+      75,
+      90,
+      "FC27 full"
+    ],
+    [
+      "Antonio Raillo",
+      "RCD Mallorca",
+      "DF",
+      66,
+      81,
+      "FC26"
+    ],
+    [
+      "Luis García",
+      "Toluca FC",
+      "GK",
+      73,
+      71,
+      "FC27 full"
+    ],
+    [
+      "Sergio Reguilón",
+      "Inter Miami CF",
+      "DF",
+      73,
+      72,
+      "FC27 full"
+    ],
+    [
+      "Reinildo Mandava",
+      "Sunderland A.F.C.",
+      "DF",
+      75,
+      79,
+      "FC26"
+    ],
+    [
+      "Eneko Jauregi",
+      "Málaga CF",
+      "FW",
+      75,
+      68,
+      "FC26"
+    ],
+    [
+      "Juan Insaurralde",
+      "Club Atlético Sarmiento",
+      "DF",
+      73,
+      70,
+      "FC26"
+    ],
+    [
+      "Heriberto Tavares",
+      "CS Universitatea Craiova",
+      "FW",
+      64,
+      69,
+      "FC27 full"
+    ],
+    [
+      "Sergio Akieme",
+      "Stade de Reims",
+      "DF",
+      66,
+      73,
+      "FC26"
+    ],
+    [
+      "Ionuț Radu",
+      "Celta de Vigo",
+      "GK",
+      75,
+      74,
+      "FC26"
+    ],
+    [
+      "Florentino Luís",
+      "Ipswich Town F.C.",
+      "MF",
+      75,
+      77,
+      "FC27 full"
+    ],
+    [
+      "Alberto Quiles",
+      "Tianjin Jinmen Tiger F.C.",
+      "FW",
+      64,
+      73,
+      "FC26"
+    ],
+    [
+      "Óscar Melendo",
+      "Shanghai Port F.C.",
+      "FW",
+      64,
+      71,
+      "FC26"
+    ],
+    [
+      "Magnus Grødem",
+      "KFUM-Kameratene Oslo",
+      "FW",
+      73,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Cristian Salvador",
+      "Tianjin Jinmen Tiger F.C.",
+      "FW",
+      64,
+      67,
+      "FC26"
+    ],
+    [
+      "Luis Suárez",
+      "Sporting CP",
+      "FW",
+      73,
+      77,
+      "FC26"
+    ],
+    [
+      "Jon Guridi",
+      "Sevilla FC",
+      "MF",
+      75,
+      73,
+      "FC27 full"
+    ],
+    [
+      "Víctor Campuzano",
+      "Sydney FC",
+      "FW",
+      64,
+      64,
+      "FC27 full"
+    ],
+    [
+      "Pedro Bigas",
+      "Elche CF",
+      "DF",
+      75,
+      74,
+      "FC26"
+    ],
+    [
+      "Baba Rahman",
+      "PAOK FC",
+      "DF",
+      73,
+      76,
+      "FC26"
+    ],
+    [
+      "Ole Selnæs",
+      "Rosenborg BK",
+      "MF",
+      73,
+      72,
+      "FC26"
+    ],
+    [
+      "Guillermo Vallejo",
+      "AD Ceuta FC",
+      "GK",
+      66,
+      65,
+      "FC26"
+    ],
+    [
+      "Luis Malagón",
+      "Club América",
+      "GK",
+      73,
+      74,
+      "FC27 full"
+    ],
+    [
+      "Mirahmetjan Muzepper",
+      "Chengdu Rongcheng F.C.",
+      "MF",
+      64,
+      59,
+      "FC26"
+    ],
+    [
+      "Juan Berrocal",
+      "Atlanta United FC",
+      "DF",
+      73,
+      71,
+      "FC26"
+    ],
+    [
+      "Tosin Aiyegun",
+      "FC Lorient",
+      "FW",
+      75,
+      71,
+      "FC26"
+    ],
+    [
+      "Ronaldo Afonso",
+      "Radomiak Radom",
+      "MF",
+      73,
+      63,
+      "FC27 full"
+    ],
+    [
+      "Shaka Mawuli",
+      "SS Arezzo",
+      "MF",
+      66,
+      65,
+      "FC27 full"
+    ],
+    [
+      "Nikolai Frederiksen",
+      "WSG Tirol",
+      "FW",
+      73,
+      66,
+      "FC27 full"
+    ],
+    [
+      "Genís Montolio",
+      "FC Thun",
+      "DF",
+      73,
+      66,
+      "FC26"
+    ],
+    [
+      "Jorge Díaz",
+      "Toluca FC",
+      "MF",
+      73,
+      66,
+      "FC27 full"
+    ],
+    [
+      "Christian Borchgrevink",
+      "Heart of Midlothian F.C.",
+      "DF",
+      73,
+      65,
+      "FC26"
+    ],
+    [
+      "Murilo Costa",
+      "Gil Vicente F.C.",
+      "FW",
+      73,
+      71,
+      "FC26"
+    ],
+    [
+      "Igor Liziero",
+      "C.D. Nacional",
+      "MF",
+      73,
+      70,
+      "FC26"
+    ],
+    [
+      "Vakoun Bayo",
+      "Udinese Calcio",
+      "FW",
+      75,
+      69,
+      "FC26"
+    ],
+    [
+      "Lukas Mai",
+      "FC Lugano",
+      "DF",
+      73,
+      68,
+      "FC26"
+    ],
+    [
+      "Kady Borges",
+      "Qarabağ FK",
+      "MF",
+      64,
+      70,
+      "FC26"
+    ],
+    [
+      "Miguel Ángel",
+      "Real Valladolid",
+      "DF",
+      66,
+      70,
+      "FC27 full"
+    ],
+    [
+      "Faris Moumbagna",
+      "Olympique de Marseille",
+      "FW",
+      75,
+      71,
+      "FC27 full"
+    ],
+    [
+      "Moritz Kwarteng",
+      "VfL Bochum",
+      "MF",
+      66,
+      69,
+      "FC26"
+    ],
+    [
+      "Moritz Kwarteng",
+      "1. FC Magdeburg",
+      "MF",
+      66,
+      67,
+      "FC27 full"
+    ],
+    [
+      "Adrián Fuentes",
+      "RCD Mallorca",
+      "FW",
+      66,
+      74,
+      "FC27 full"
+    ],
+    [
+      "Jean Marcelin",
+      "SK Rapid Wien",
+      "DF",
+      73,
+      69,
+      "FC26"
+    ],
+    [
+      "Jesús Owono",
+      "FC Andorra",
+      "GK",
+      66,
+      67,
+      "FC26"
+    ],
+    [
+      "Randal Kolo",
+      "Juventus FC",
+      "FW",
+      75,
+      77,
+      "FC27 full"
+    ],
+    [
+      "Víctor Mollejo",
+      "Burgos CF",
+      "FW",
+      66,
+      70,
+      "FC26"
+    ],
+    [
+      "Juan Sanabria",
+      "Real Salt Lake",
+      "MF",
+      73,
+      75,
+      "FC27 full"
+    ],
+    [
+      "Jefté Betancor",
+      "UD Las Palmas",
+      "MF",
+      66,
+      71,
+      "FC27 full"
+    ],
+    [
+      "Oscar Maritu",
+      "Yunnan Yukun F.C.",
+      "FW",
+      64,
+      70,
+      "FC26"
+    ],
+    [
+      "Akor Adams",
+      "Venezia F.C.",
+      "FW",
+      75,
+      75,
+      "FC27 full"
+    ],
+    [
+      "Terrence Douglas",
+      "SS Juve Stabia",
+      "DF",
+      66,
+      66,
+      "FC27 full"
+    ],
+    [
+      "Enric Llansana",
+      "RSC Anderlecht",
+      "MF",
+      73,
+      72,
+      "FC26"
+    ],
+    [
+      "Olaus Skarsem",
+      "Sarpsborg 08 FF",
+      "MF",
+      73,
+      65,
+      "FC27 full"
+    ],
+    [
+      "Hernán López",
+      "Argentinos Juniors",
+      "MF",
+      73,
+      73,
+      "FC26"
+    ],
+    [
+      "Caio Vinícius",
+      "Yunnan Yukun F.C.",
+      "MF",
+      64,
+      67,
+      "FC27 full"
+    ],
+    [
+      "Martín Zubimendi",
+      "Arsenal F.C.",
+      "MF",
+      75,
+      83,
+      "FC26"
+    ],
+    [
+      "Torbjørn Heggem",
+      "Bologna FC 1909",
+      "DF",
+      75,
+      73,
+      "FC26"
+    ],
+    [
+      "Jesús Areso",
+      "Athletic Bilbao",
+      "DF",
+      75,
+      76,
+      "FC26"
+    ],
+    [
+      "Adrián Lapeña",
+      "AD Ceuta FC",
+      "DF",
+      66,
+      66,
+      "FC27 full"
+    ],
+    [
+      "Enric Franquesa",
+      "CD Leganés",
+      "DF",
+      66,
+      72,
+      "FC26"
+    ],
+    [
+      "Kader Bamba",
+      "Granada CF",
+      "MF",
+      66,
+      70,
+      "FC27 full"
+    ],
+    [
+      "Aune Heggebø",
+      "West Bromwich Albion F.C.",
+      "FW",
+      66,
+      68,
+      "FC26"
+    ],
+    [
+      "Sergio Bermejo",
+      "Gil Vicente F.C.",
+      "FW",
+      73,
+      68,
+      "FC26"
+    ],
+    [
+      "Devid Bouah",
+      "SC Cambuur",
+      "DF",
+      73,
+      67,
+      "FC27 full"
+    ],
+    [
+      "Mourad El Ghezouani",
+      "Club Tijuana",
+      "FW",
+      73,
+      68,
+      "FC27 full"
+    ],
+    [
+      "Alejandro Francés",
+      "Girona FC",
+      "DF",
+      66,
+      75,
+      "FC26"
+    ],
+    [
+      "Ricard Sánchez",
+      "G.D. Estoril Praia",
+      "DF",
+      73,
+      71,
+      "FC26"
+    ],
+    [
+      "Andri Baldursson",
+      "Kasımpaşa S.K.",
+      "MF",
+      73,
+      62,
+      "FC26"
+    ],
+    [
+      "Andri Guðjohnsen",
+      "Blackburn Rovers F.C.",
+      "FW",
+      66,
+      68,
+      "FC26"
+    ],
+    [
+      "Dion Beljo",
+      "GNK Dinamo Zagreb",
+      "FW",
+      64,
+      73,
+      "FC26"
+    ],
+    [
+      "Álvaro Fidalgo",
+      "Real Betis",
+      "MF",
+      75,
+      77,
+      "FC27 full"
+    ],
+    [
+      "Abdoul Tapsoba",
+      "Radomiak Radom",
+      "FW",
+      73,
+      64,
+      "FC26"
+    ],
+    [
+      "David Larrubia",
+      "Málaga CF",
+      "MF",
+      75,
+      69,
+      "FC26"
+    ],
+    [
+      "Marvin Park",
+      "UD Las Palmas",
+      "DF",
+      66,
+      68,
+      "FC26"
     ]
   ],
   "ovr_fallback_matches": 244,
@@ -10356,7 +8315,7 @@
   ],
   "corinthians": {
     "total": 33,
-    "calibrated_this_run": 5,
+    "calibrated_this_run": 4,
     "still_unmatched": 11,
     "players": [
       "Raniele",
@@ -10395,30 +8354,33 @@
     ]
   },
   "cumulative": {
-    "ovr_matched_total": 13688,
-    "ovr_matched_before_this_run": 11791,
-    "ovr_matched_this_run": 565,
-    "ovr_changed_this_run": 0,
-    "approved_playstyle_links_total": 17086,
+    "ovr_matched_total": 13903,
+    "ovr_matched_before_this_run": 13688,
+    "ovr_matched_this_run": 660,
+    "ovr_changed_this_run": 90,
+    "approved_playstyle_links_total": 17171,
     "approved_playstyle_links_before_this_run": 17086,
-    "styles_inserted_this_run": 0,
+    "styles_inserted_this_run": 85,
     "efootball_matched_total": 314,
-    "fc26_matched_total": 9645,
+    "fc26_matched_total": 9740,
     "pesdb_matched_total": 295,
-    "fc25_matched_total": 710,
-    "fc25_matched_this_run": 21,
+    "fc25_matched_total": 700,
+    "fc25_matched_this_run": 11,
     "fc25_changed_this_run": 0,
-    "fc27ovr_matched_total": 2724,
-    "fc27ovr_matched_this_run": 64,
+    "fc27ovr_matched_total": 2854,
+    "fc27ovr_matched_this_run": 62,
     "fc27ovr_changed_this_run": 0,
-    "fc27full_matched_total": 1906,
-    "fc27full_matched_this_run": 1906,
-    "fc27full_changed_this_run": 1841,
+    "fc27full_matched_total": 2038,
+    "fc27full_matched_this_run": 197,
+    "fc27full_changed_this_run": 126,
+    "subseq_matched_total": 228,
+    "subseq_fc26_this_run": 95,
+    "subseq_fc27full_this_run": 133,
     "efootball_matched_this_run": 23,
     "efootball_changed_this_run": 0,
     "pesdb_matched_this_run": 18,
     "pesdb_changed_this_run": 0,
-    "still_fd_v02": 9567
+    "still_fd_v02": 9351
   },
   "club_aliases_applied": [
     [
@@ -11024,7 +8986,7 @@
   ],
   "ovr_delta_fc26_minus_fd": {
     "mean": -2.4,
-    "median": -2,
+    "median": -2.0,
     "min": -25,
     "max": 20
   },
@@ -11041,13 +9003,13 @@
     "max": 8
   },
   "ovr_delta_fc27_minus_fd": {
-    "mean": -5.51,
+    "mean": -5.47,
     "median": -6.0,
     "min": -25,
     "max": 21
   },
   "ovr_delta_fc25_minus_fd": {
-    "mean": -3.85,
+    "mean": -3.91,
     "median": -4.0,
     "min": -23,
     "max": 16
