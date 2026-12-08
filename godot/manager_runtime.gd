@@ -569,7 +569,25 @@ func finish_season() -> Dictionary:
 # Draft cards are loans, never appended to the permanent collection.
 const DRAFT_ENTRY_PRICE = 1500
 
+# Check capacity before spending coins or a token. Do not invent ratings.
+func draft_catalog_ready() -> bool:
+	var role_people: Dictionary = {"GK":{},"DF":{},"MF":{},"FW":{}}
+	var captain_people: Dictionary = {}
+	for card in cards.values():
+		if card.get("kind","") in ["historical","hero","icon","idol","epic"] and not card.get("approved",false): continue
+		if int(card.ovr) < 75 or not role_people.has(card.position): continue
+		role_people[card.position][card.person_id] = true
+		if int(card.ovr) >= 85: captain_people[card.person_id] = true
+	if captain_people.size() < 5: return false
+	for formation in FORMATION_ROLES:
+		var roles: Array = FORMATION_ROLES[formation].duplicate()
+		roles.append_array(["GK","DF","DF","MF","MF","FW","FW","DF","MF","FW","MF","FW"])
+		for role in role_people:
+			if role_people[role].size() < roles.count(role)+4: return false
+	return true
+
 func start_draft(use_token: bool = false) -> bool:
+	if not draft_catalog_ready(): return false
 	if state.get("coach","") == "" or state.has("draft"): return false
 	var next := state.duplicate(true)
 	if use_token:
