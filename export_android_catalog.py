@@ -16,7 +16,10 @@ def export(ratings, history, season, output, performance=None, profiles=None, ma
         if profiles:
             from player_profiles import apply_profiles
             apply_profiles(cards, profiles, manifest)
-        payload = {'schema': 1, 'season': season, 'provisional': True, 'cards': cards}
+        from season_metadata import add_metadata, award_prior
+        metadata = add_metadata(cards, history, ratings, season)
+        award_prior(cards, ratings, season)
+        payload = {'schema': 1, 'season': season, 'provisional': True, 'cards': cards, **metadata}
         Path(output).write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         return len(cards)
     finally:
