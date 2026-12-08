@@ -113,11 +113,13 @@ func rarity(ovr: int) -> String:
 	if ovr <= 84: return "gold"
 	return "elite"
 
-func open_pack(name: String) -> Array:
+func open_pack(name: String, earned: bool = false) -> Array:
 	if not PACKS.has(name) or state.get("coach","") == "":
 		return []
 	var pack: Array = PACKS[name]
-	if state.coins < pack[0]:
+	if earned:
+		if int(state.get("unopened_packs",{}).get(name,0)) < 1: return []
+	elif state.coins < pack[0]:
 		return []
 	var pools: Dictionary = {}
 	for tier in pack[1]:
@@ -139,7 +141,10 @@ func open_pack(name: String) -> Array:
 				drawn.append(pool[rng.randi_range(0,pool.size()-1)])
 				break
 	var next := state.duplicate(true)
-	next.coins -= pack[0]
+	if earned:
+		next.unopened_packs[name] = int(next.unopened_packs[name])-1
+	else:
+		next.coins -= pack[0]
 	next.owned.append_array(drawn)
 	return drawn if persist(next) else []
 
@@ -1339,3 +1344,19 @@ func draft_opponent() -> Dictionary:
 
 func draft_entry_options() -> Dictionary:
 	return {"price":DRAFT_ENTRY_PRICE,"tokens":int(state.get("draft_tokens",0)),"coins":int(state.get("coins",0)),"active":state.has("draft")}
+
+func earned_pack_inventory() -> Dictionary:
+	return state.get("unopened_packs",{}).duplicate(true)
+
+func open_earned_special() -> Array:
+	if int(state.get("unopened_packs",{}).get("special",0)) < 1: return []
+	var pool: Array = []
+	for card in cards.values():
+		if int(card.ovr) >= 85 and (card.get("kind","") not in ["historical","hero","icon","idol","epic"] or (card.get("approved",false) and not str(card.get("facecard","")).is_empty() and not str(card.get("evidence","")).is_empty())):
+			pool.append(card.id)
+	if pool.is_empty(): return []
+	var id = pool[rng.randi_range(0,pool.size()-1)]
+	var next := state.duplicate(true)
+	next.unopened_packs["special"] = int(next.unopened_packs["special"])-1
+	next.owned.append(id)
+	return [id] if persist(next) else []
