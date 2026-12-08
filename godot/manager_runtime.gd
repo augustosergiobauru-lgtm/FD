@@ -1220,3 +1220,54 @@ func draft_choose_coach(id: String) -> bool:
 	next.draft["coach"] = id
 	next.draft["tactics"] = item.tactics.duplicate(true)
 	return persist(next)
+
+# Read-only preview, including the reserved captain slot.
+func draft_chemistry_preview(candidate: String = "") -> Dictionary:
+	if not state.has("draft"): return {}
+	var d: Dictionary = state.draft
+	var formation: String = d.get("formation","")
+	if not FORMATION_ROLES.has(formation): return {}
+	var roles: Array = FORMATION_ROLES[formation]
+	var ids: Array = d.picked.duplicate()
+	if candidate != "":
+		if not d.offers.has(candidate) or not cards.has(candidate): return {}
+		ids.append(candidate)
+	if d.has("captain") and d.picked.size() < 23:
+		ids.insert(mini(int(d.captain_slot),ids.size()),d.captain)
+	elif not d.has("captain") and candidate != "":
+		ids = []
+		ids.resize(11)
+		ids[roles.find(cards[candidate].position)] = candidate
+	# Map incomplete picks around the captain's actual slot.
+	if d.has("captain") and d.picked.size() < 23:
+		ids = d.picked.duplicate()
+		if candidate != "": ids.append(candidate)
+		while ids.size() < int(d.captain_slot): ids.append(null)
+		ids.insert(int(d.captain_slot),d.captain)
+	var counts: Dictionary = {"club":{},"league":{},"nation":{}}
+	var thresholds: Dictionary = {"club":[2,4,7],"league":[3,5,8],"nation":[2,5,8]}
+	var eligible: Dictionary = {}
+	for i in range(mini(11,ids.size())):
+		if ids[i] == null or not cards.has(ids[i]): continue
+		var card: Dictionary = cards[ids[i]]
+		if card.position != roles[i]: continue
+		eligible[i] = card
+		for key in counts:
+			var value = card.get(key)
+			if value != null and value != "": counts[key][value] = int(counts[key].get(value,0))+1
+	var coach: Dictionary = asset_catalog.get(d.get("coach",""),{})
+	for key in ["league","nation"]:
+		var value = coach.get(key)
+		if value != null and value != "": counts[key][value] = int(counts[key].get(value,0))+1
+	var total: int = 0
+	var slots: Array = []
+	for i in range(11):
+		var points: int = 0
+		if eligible.has(i):
+			for key in counts:
+				for threshold in thresholds[key]:
+					if int(counts[key].get(eligible[i].get(key),0)) >= threshold: points += 1
+		points = mini(3,points)
+		total += points
+		slots.append(points)
+	return {"total":total,"maximum":33,"slots":slots}
