@@ -1,0 +1,65 @@
+"""Release-level checks against the real pinned source databases."""
+import json
+import sqlite3
+import tempfile
+import unittest
+from pathlib import Path
+
+from catalog_release import run
+
+
+class OfflineCatalogTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.root = Path(__file__).parent
+        dependencies = ("fd.sqlite", "fd_history.sqlite", "fd_ratings.sqlite",
+                        "fd_performance.sqlite", "raw/people.csv")
+        if any(not (cls.root / name).is_file() for name in dependencies):
+            raise unittest.SkipTest("generate the pinned source databases first")
+        cls.temp = tempfile.TemporaryDirectory()
+        cls.output = Path(cls.temp.name)
+        cls.report = run(cls.root, "2026/27", cls.output, "2026-12-08")
+
+    @classmethod
+    def tearDownClass(cls):
+        if hasattr(cls, "temp"):
+            cls.temp.cleanup()
+
+    def test_all_playable_cards_match_json_and_have_roster_citations(self):
+        cards = json.loads((self.output / "manager_catalog.json").read_text())["cards"]
+        with sqlite3.connect(self.output / "fd_manager.sqlite") as db:
+            self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
+            self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(), [])
+            rows = dict(db.execute("SELECT id,overall FROM versions"))
+            self.assertEqual(rows, {c["id"]: c["ovr"] for c in cards})
+            actual = {}
+            for vid, attr, value in db.execute("SELECT version_id,name,value FROM attributes"):
+                actual.setdefault(vid, {})[attr] = value
+            self.assertEqual(actual, {c["id"]: c["attributes"] for c in cards})
+            self.assertEqual(db.execute("SELECT count(DISTINCT version_id) FROM roster_pages").fetchone()[0], len(cards))
+            self.assertEqual(db.execute("SELECT count(*) FROM roster_pages WHERE revision<=0 OR title='' OR language=''").fetchone()[0], 0)
+            self.assertEqual(db.execute("SELECT count(*) FROM versions WHERE rating_status!='simulation_estimate'").fetchone()[0], 0)
+            self.assertEqual(len(cards), self.report["offline_database"]["versions"])
+
+    def test_candidates_do_not_unlock_gameplay(self):
+        with sqlite3.connect(self.output / "fd_manager.sqlite") as db:
+            packs = dict(db.execute("SELECT id,available FROM packs"))
+            self.assertEqual((packs["bronze"], packs["silver"], packs["gold"]), (1, 1, 0))
+            self.assertEqual([packs[x] for x in ("historical", "hero", "icon")], [0, 0, 0])
+            self.assertEqual(db.execute("SELECT count(*) FROM approved_playstyles").fetchone()[0], 0)
+            self.assertEqual(db.execute("SELECT count(*) FROM proposed_playstyles").fetchone()[0], 1)
+            self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics").fetchone()[0], 4)
+            self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics WHERE formation='4-2-3-1' AND engine_supported=0").fetchone()[0], 2)
+            self.assertEqual(db.execute("SELECT count(*) FROM crest_review WHERE asset_path IS NOT NULL").fetchone()[0], 0)
+            self.assertEqual(db.execute("SELECT count(*) FROM special_review WHERE status='pending_review'").fetchone()[0], 339)
+            self.assertEqual(db.execute("SELECT sum(weight) FROM pack_odds WHERE pack_id='silver'").fetchone()[0], 100)
+            db.execute("PRAGMA foreign_keys=ON")
+            with self.assertRaises(sqlite3.IntegrityError):
+                db.execute("INSERT INTO approved_playstyles VALUES ('missing','maestro',1,'fixture')")
+            with self.assertRaises(sqlite3.IntegrityError):
+                db.execute("""INSERT INTO crest_review(kind,entity_id,rights_status,asset_path)
+                    VALUES ('club','Q1','approved','unreviewed.png')""")
+
+
+if __name__ == "__main__":
+    unittest.main()

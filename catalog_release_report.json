@@ -185,5 +185,28 @@
   "icon_nominations": 6,
   "approved_special_cards": 0,
   "release_ready": false,
-  "note": "Provisional game ratings; no approved crest or special-card assets in this export."
+  "note": "Provisional game ratings; no approved crest or special-card assets in this export.",
+  "offline_database": {
+    "file": "fd_manager.sqlite",
+    "players": 22139,
+    "versions": 22499,
+    "attributes": 179992,
+    "roster_pages": 22499,
+    "coaches": 4387,
+    "clubs": 1174,
+    "competitions": 90,
+    "stadiums": 258,
+    "base_clubs": 3476,
+    "base_leagues": 480,
+    "playstyle_definitions": 40,
+    "approved_playstyles": 0,
+    "documented_historical_tactics": 4,
+    "proposed_playstyles": 1,
+    "packs": 6,
+    "available_packs": 2,
+    "crest_candidates": 1266,
+    "special_candidates": 339,
+    "integrity": "ok",
+    "foreign_key_errors": 0
+  }
 }

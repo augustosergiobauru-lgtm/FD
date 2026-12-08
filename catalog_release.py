@@ -11,6 +11,7 @@ from performance_ratings import apply
 from crest_catalog import queue
 from historical_review_v2 import build as historical_review
 from review_individuals import review
+from offline_catalog import build as build_offline_catalog
 
 def metric(n, total):
     return {"count": n, "total": total, "percent": round(100*n/total, 2) if total else None}
@@ -67,6 +68,8 @@ def run(root, season, output, as_of="2026-12-08"):
             "icon_nominations":len(legends["nominations"]),
             "approved_special_cards":0,"release_ready":False,
             "note":"Provisional game ratings; no approved crest or special-card assets in this export."}
+    report["offline_database"] = build_offline_catalog(
+        output/"fd_manager.sqlite", root, season, as_of, cards, metadata, individual, crests, legends)
     for filename,payload in (
         ("manager_catalog.json",{"schema":1,"season":season,"provisional":True,"cards":cards,**metadata}),
         ("individual_review.json",individual), ("crest_review.json",crests),("historical_review.json",legends),("coverage.json",report)):
