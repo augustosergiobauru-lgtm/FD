@@ -1360,3 +1360,45 @@ func open_earned_special() -> Array:
 	next.unopened_packs["special"] = int(next.unopened_packs["special"])-1
 	next.owned.append(id)
 	return [id] if persist(next) else []
+
+var draft_live: RefCounted
+var draft_live_round: int = 0
+var draft_live_seed: int = 0
+
+func begin_draft_match() -> RefCounted:
+	if draft_live != null: return null
+	var rival: Dictionary = draft_opponent()
+	if rival.is_empty(): return null
+	var d: Dictionary = state.draft
+	var starters: Array = []
+	var bench: Array = []
+	var opponents: Array = []
+	for i in range(18):
+		var card: Dictionary = cards[d.picked[i]].duplicate(true)
+		card["owned_index"] = i
+		card["energy"] = 100
+		if i < 11: starters.append(card)
+		else: bench.append(card)
+	for id in rival.roster:
+		var card: Dictionary = cards[id].duplicate(true)
+		card["energy"] = 100
+		opponents.append(card)
+	var controller = preload("res://live_controls.gd").new()
+	if not controller.setup({"starters":starters,"bench":bench,"tactics":d.get("tactics",{}),"roles":{"captain":int(d.get("captain_slot",0))}}): return null
+	draft_live_seed = rng.randi()
+	if not controller.configure_opponent(opponents,draft_live_seed,true,false): return null
+	draft_live_round = int(rival.round)
+	draft_live = controller
+	return controller
+
+func finish_draft_match() -> Dictionary:
+	if draft_live == null or not state.has("draft"): return {}
+	var result: Dictionary = draft_live.result()
+	if result.is_empty(): return {}
+	var decision: Dictionary = preload("res://draft_tiebreak.gd").new().resolve(draft_live.starters,draft_live.opponent,int(result.goals_for),int(result.goals_against),draft_live_seed)
+	if decision.is_empty(): return {}
+	if not settle_draft_round(draft_live_round,int(decision.winner)==0): return {}
+	result["decision"] = decision
+	draft_live = null
+	draft_live_round = 0
+	return result
