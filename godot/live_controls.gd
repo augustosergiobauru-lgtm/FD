@@ -113,15 +113,7 @@ func simulate_minute() -> bool:
 	var tempo := clampf(float(tactics.get("tempo",50)),0,100)
 	var mentality := clampf(float(tactics.get("mentality",50)),0,100)
 	var chances := [0.018*pow(h/a,2)*(0.9+0.002*tempo+0.002*(mentality-50)),0.018*pow(a/h,2)*(1.0+0.002*(mentality-50)-0.001*(pressing-50))]
-	for side in range(2):
-		var chance: float = chances[side]
-		if weather_rain: chance *= 0.9
-		if random.randf() < clampf(chance,0.002,0.12):
-			score[side] += 1
-			var team: Array = starters if side == 0 else opponent
-			var scorer := select_attacker(team)
-			var helper := select_assist(team,scorer)
-			events.append({"minute":minute,"event":"goal","side":side,"score":score.duplicate(),"player_id":scorer.get("id",""),"owned_index":scorer.get("owned_index",-1),"assist_index":helper.get("owned_index",-1),"assist_id":helper.get("id","")})
+	spatial_step(chances)
 	set_piece_step()
 	for p in starters:
 		p["energy"] = maxf(0.0,float(p.get("energy",100))-(0.12+0.0015*pressing+0.0008*tempo))
@@ -180,7 +172,7 @@ func set_piece_step() -> void:
 		if taker.is_empty(): continue
 		var quality := clampf(float(taker.get("attributes",{}).get(key,taker.get("ovr",50)))/100.0,0,1)
 		var chance := 0.45+0.4*quality if kind == "penalty" else (0.025+0.09*quality)
-		var goal := random.randf() < chance
+		var goal := random.randf() < trait_odds(chance,taker,"specialist")
 		events.append({"minute":minute,"side":side,"event":kind,"player_id":str(taker.get("id","")),"goal":goal})
 		if goal:
 			score[side] += 1
@@ -243,3 +235,77 @@ func performance() -> Dictionary:
 			break
 	return {"players":rows,"man_of_match":best}
 
+
+var possession_side := 0
+var carrier_id := ""
+var spatial_ball := Vector2(0.5,0.5)
+var spatial_positions: Dictionary = {}
+
+func skill(p: Dictionary, key: String) -> float:
+	return clampf(float(p.get("attributes",{}).get(key,p.get("ovr",50))),0,100)
+
+func trait_odds(probability: float, p: Dictionary, style_id: String) -> float:
+	var level := clampi(int(p.get("styles",{}).get(style_id,0)),0,3)
+	var mult: float = 1.0+0.06*[0.0,1.0,1.65,2.2][level]
+	return probability*mult/(1.0-probability+probability*mult)
+
+func spatial_step(chances: Array) -> void:
+	var team: Array = starters if possession_side==0 else opponent
+	var rival: Array = opponent if possession_side==0 else starters
+	var available := team.filter(func(p): return not p.get("sent_off",false) and not p.get("injured",false) and p.position!="GK")
+	var defenders := rival.filter(func(p): return not p.get("sent_off",false) and not p.get("injured",false) and p.position!="GK")
+	if available.is_empty() or defenders.is_empty():
+		possession_side = 1-possession_side
+		carrier_id = ""
+		return
+	var carrier: Dictionary = available[0]
+	for p in available:
+		if str(p.id)==carrier_id: carrier = p
+	var receiver: Dictionary = available[random.randi_range(0,available.size()-1)]
+	var defender: Dictionary = defenders[random.randi_range(0,defenders.size()-1)]
+	var pass_prob := trait_odds(clampf(0.65+(skill(carrier,"passing")-skill(defender,"defending"))/200.0,0.2,0.95),carrier,"short_pass")
+	var tackle_prob := trait_odds(1.0-pass_prob,defender,"intercept")
+	if random.randf()<tackle_prob:
+		possession_side = 1-possession_side
+		carrier_id = str(defender.id)
+		events.append({"minute":minute,"event":"intercept","side":possession_side,"player_id":carrier_id})
+	else:
+		carrier_id = str(receiver.id)
+		if receiver.id!=carrier.id:
+			events.append({"minute":minute,"event":"pass","side":possession_side,"player_id":carrier.id,"receiver_id":receiver.id})
+		var chance := clampf(float(chances[possession_side])*6.0,0.01,0.65)
+		if weather_rain: chance *= 0.9
+		if random.randf()<chance:
+			var shooter: Dictionary = receiver
+			if shooter.position=="GK": shooter = select_attacker(team)
+			if not shooter.is_empty():
+				var keeper: Dictionary = rival[0]
+				var conversion := trait_odds(clampf(0.32+(skill(shooter,"finishing")-skill(keeper,"goalkeeping"))/200.0,0.08,0.65),shooter,"clinical")
+				conversion = 1.0-trait_odds(1.0-conversion,keeper,"reflex")
+				var goal := random.randf()<conversion
+				var outcome := "goal" if goal else ("save" if random.randf()<0.65 else "miss")
+				events.append({"minute":minute,"event":"shot","side":possession_side,"player_id":shooter.id,"outcome":outcome})
+				if goal:
+					score[possession_side]+=1
+					events.append({"minute":minute,"event":"goal","side":possession_side,"score":score.duplicate(),"player_id":shooter.id,"owned_index":shooter.get("owned_index",-1),"assist_id":carrier.id if carrier.id!=shooter.id else "","assist_index":carrier.get("owned_index",-1) if carrier.id!=shooter.id else -1})
+				possession_side = 1-possession_side
+				carrier_id = ""
+	update_spatial_positions()
+
+func update_spatial_positions() -> void:
+	spatial_positions.clear()
+	for side in range(2):
+		var team: Array = starters if side==0 else opponent
+		for role in ["GK","DF","MF","FW"]:
+			var group := team.filter(func(p): return p.position==role)
+			for i in range(group.size()):
+				var p: Dictionary = group[i]
+				var x: float = {"GK":0.07,"DF":0.19,"MF":0.32,"FW":0.44}[role]
+				if role!="GK":
+					x += (0.10 if possession_side==side else -0.025)
+					if side==0: x += (float(tactics.get("mentality",50))-50)/500.0
+				var y := float(i+1)/float(group.size()+1)
+				var pt := Vector2(clampf(x if side==0 else 1.0-x,0.04,0.96),y)
+				spatial_positions[str(side)+":"+str(p.id)] = pt
+				if side==possession_side and str(p.id)==carrier_id: spatial_ball=pt
+	if carrier_id.is_empty(): spatial_ball=Vector2(0.5,0.5)
