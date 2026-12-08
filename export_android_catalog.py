@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from real_catalog import RealCatalog
 
-def export(ratings, history, season, output, performance=None):
+def export(ratings, history, season, output, performance=None, profiles=None, manifest="sources.json"):
     catalog = RealCatalog(ratings, history)
     try:
         cards = sorted(catalog.cards(season), key=lambda c: c['id'])
@@ -13,6 +13,9 @@ def export(ratings, history, season, output, performance=None):
         if performance:
             from performance_ratings import apply
             apply(cards, season, performance)
+        if profiles:
+            from player_profiles import apply_profiles
+            apply_profiles(cards, profiles, manifest)
         payload = {'schema': 1, 'season': season, 'provisional': True, 'cards': cards}
         Path(output).write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         return len(cards)
@@ -24,4 +27,6 @@ if __name__ == '__main__':
     for name in ('ratings', 'history', 'season', 'output'):
         p.add_argument(name)
     p.add_argument('--performance')
+    p.add_argument('--profiles')
+    p.add_argument('--manifest', default='sources.json')
     print(export(**vars(p.parse_args())))
