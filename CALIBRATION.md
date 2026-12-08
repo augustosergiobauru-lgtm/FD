@@ -888,6 +888,31 @@ que o eFootball tem — Liga MX e MLS ainda não coletados — ou um
 dataset FM público) ou o login do Kaggle para o FC25 completo com o
 Brasileirão real.
 
+## Tarefa 4 — clubes uniformes e quedas entre temporadas (2026-12-08)
+
+**Clubes uniformes (recontagem após a rodada 12): 150 clubes com 11+
+versões no mesmo OVR (2.459 versões), todos 100% provisionais
+(FD-v0.2).** Era 179 no início do trabalho; caiu para 158 após a
+rodada 10 e 150 após a rodada 12, à medida que as rodadas calibraram
+jogadores desses clubes. Os 150 restantes são exatamente os blocos sem
+fonte (ex.: Al Ahly 33 a 64, Krylia/Rostov/Lokomotiv 27 a 73, Viettel
+26 a 64, Orlando Pirates 26 a 64, Dynamo Makhachkala 26 a 73, Nam
+Dinh/Ninh Binh 25 a 64, LNZ Cherkasy 25 a 73). Não há o que "corrigir"
+neles sem fonte: o OVR uniforme é a simulação FD por faixa de liga, e
+só uma base com OVR por jogador (as listadas no fim da rodada 12)
+resolve cada clube.
+
+**Quedas entre temporadas:** 1.761 versões caíram ≥ 5 pontos de
+2025/26 para 2026/27 no mesmo clube, mas só 13 ainda estão FD-v0.2 em
+2026/27 — e as 13 são 75 → 66 com o valor de 2025/26 também simulado
+(FD-v0.2), ou seja, duas simulações de faixas de liga diferentes (ex.:
+Pisa, Metz, Nantes, Heidenheim, Mallorca, Girona, West Ham), não uma
+queda real sem explicação. As outras 1.748 quedas são correções da
+simulação pela evidência calibrada em 2026/27 (ex.: jovens/reservas
+que a simulação punha em 73 e o FC26/27 põe em 48–52, como Lim Jun-sub
+no FC Seoul 73 → 48). Nenhuma queda inexplicável com evidência
+contrária foi encontrada; nada foi alterado aqui.
+
 ## Como reproduzir
 
 ```sh
