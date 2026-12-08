@@ -20,11 +20,24 @@
     "dataset": "eFootball (Konami) standard base cards, via efootballdb.com team pages",
     "url": "https://efootballdb.com/teams/profile?id=1247",
     "file": "raw/efootball_base.csv",
-    "rows": 418,
-    "clubs": 14,
+    "rows": 469,
+    "clubs": 21,
     "collected": "2026-12-08",
     "used_for": "OVR calibration only, for leagues missing from FC 26/27 (Brasileirao first). Base cards only, never POTM/special/event cards. Converted, never copied directly: FD_OVR = round(-21.78 + 1.329 * eFoot_base), clamped to [48, 94] (trimmed OLS on 56 players present in both FC 26 and eFootball, R2=0.815, MAE 1.50; fit range efoot 71-85).",
-    "excluded": "Palmeiras, Cruzeiro, Botafogo, Coritiba, Internacional and RB Bragantino serve stale efootballdb snapshots (crawled 2026-11-16/17, OVRs ~10 below the fresh scale); Remo's eFootball squad is fictional (fake names), so no real player can match. Santos, Fluminense and Athletico Paranaense values come from search-index snippets of the verbatim efootballdb team URLs, not fresh page opens — re-verify on next refresh. pesmaster team pages were not used (OVRs ~3-4 above efootballdb base).",
+    "excluded": "Vissel Kobe legacy duplicate id=158 (stale crawl, OVRs ~5 above the fresh id=16542 page) is never used. Remo's eFootball squad is fictional (fake names such as 'Batatinha Delfim'), so no real player can match. Santos, Fluminense and Athletico Paranaense values come from search-index snippets of the verbatim efootballdb team URLs, not fresh page opens — re-verify on next refresh. pesmaster team pages were not used (OVRs ~3-4 above efootballdb base for J-League, ~7-9 above for Coritiba).",
+    "round5_teams": "Kashiwa Reysol 16533, Kashima Antlers 16530, Vissel Kobe 16542, Kawasaki Frontale 163, Urawa Red Diamonds 147, Sanfrecce Hiroshima 159, Coritiba 1931 (fresh crawl, 10 days old, real names — replaces the stale pesdb snapshot for that club).",
+    "sha256": null
+  },
+  "pesdb": {
+    "dataset": "eFootball (Konami) standard base cards, via pesdb.net team pages, club slices and player pages",
+    "url": "https://pesdb.net/efootball/?all=1&featured=0&club_team=\"FC Tokyo\"&sort=pos&order=a",
+    "file": "raw/pesdb_base.csv",
+    "rows": 373,
+    "clubs": 21,
+    "collected": "2026-12-08",
+    "used_for": "OVR calibration only, for leagues missing from FC 26/27 (J-League first, then the stale-Brasileirao clubs). Base (Standard) cards only, never POTM/special/event cards. Same scale as efootballdb base (±1-2) and same conversion FD_OVR = round(-21.78 + 1.329 * pesdb_base), clamped to [48, 94]. Tried only when eFootball finds no match.",
+    "collection_rules": "R1 player-page Standard OVR is gold; R2 team-page (featured=0) single row per player is the base list; R3 global-list rows: use the LOWEST non-special OVR across the most recent crawls, freshest crawl wins on disagreement; R4 specials (>=78 with Trending/POTM/Epic/Highlight markers, or 83-93 for a mid-tier player) are never used; R5 one row per (player, club). Snapshots are ~Feb-Jul 2026 crawls (ages ~1 year lower, OVR drift ±1-2, within the conversion MAE 1.50).",
+    "excluded": "Fake-name rows from the old 'Brazilian League' snapshots (Palmeiras, Cruzeiro) are never mapped to real players by inference — only real-name rows are used. Single-snapshot unverified values left pending: Gamba Okunuki LMF 75, Kishimoto RB 75; Avispa Nagaishi GK 76, Murakami GK 76, Iwasaki LMF 75/76, Wellington CF 75; Kashiwa Sugioka LB 78, Tezuka CMF 75; Machida Nakayama CB 75; V-Varen Pituca CMF 73. Botafogo and Coritiba (pesdb) surfaced no usable Standard OVRs in search snippets. Remo's pesdb squad is fictional (fake names, OVR 55-57 filler) — same as efootballdb.",
     "sha256": null
   },
   "note": "FC 26/FC 27 never replace the FD base (OpenFootball/Reep). They only calibrate OVR and add PlayStyles where a safe unique name+club+position match exists. Raw files are git-ignored (raw/); this manifest pins URL + sha256 for reproducibility."

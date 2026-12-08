@@ -79,6 +79,60 @@ their OVRs run ~3-4 above efootballdb base for the same players.
   overallRating). The 8 attributes are recomputed with the existing
   ratings.estimate_target(pos, ovr) formula, and versions.method records
   the calibration. Special cards (method != FD-v0.2) are never touched.
+
+Calibration round 5 (same script, 2026-12-08): J-League + the six
+stale-Brasileirao clubs, via pesdb.net Standard base cards.
+- J-League (20 clubs): pesdb team pages / club slices are the single
+  collection source (pesdb = eFootball base cards, same scale as
+  efootballdb base +/-1-2, Standard only; rules R1-R5 in CALIBRATION.md),
+  because efootballdb snippets are truncated/unindexed for several
+  clubs and full-page fetches fail. efootballdb rows already collected
+  (Kashiwa 16533, Kashima 16530, Vissel 16542, Kawasaki 163, Urawa 147,
+  Sanfrecce 159) still fill gaps. Coritiba got a FRESH efootballdb team
+  page (id=1931, crawled 10 days ago) with real names — recorded in
+  raw/efootball_base.csv, not pesdb. Palmeiras/Cruzeiro/Botafogo/
+  Internacional/Bragantino got player-by-player pesdb Standard rows
+  (player pages, crawls 94-262d); the old fake-name snapshots are NOT
+  used and fake names are never mapped to real players by inference.
+  Botafogo and Coritiba (pesdb) surfaced no usable Standard OVRs in
+  search snippets — they stay pending. Remo stays 0: its eFootball
+  squad is fictional in BOTH efootballdb and pesdb (fake names, OVR
+  55-57 filler); see CALIBRATION.md for the proposed alternative.
+- Formula: the round-4 conversion is KEPT for round 5. Forward
+  identity-verified validation on the 21 FC26-vs-eFootball overlap
+  pairs (n=21, MAE 3.38, bias -3.19, max|res| 10) does not reproduce
+  the round-4 fit (n=56, MAE 1.50) and shows NO extra low-end
+  degradation (bias -3.33 below eFoot 71 vs -3.13 in range), so
+  refitting on n=21 would be fragile and break consistency with
+  round 4's 250 calibrations. Flagged in CALIBRATION.md: a future
+  larger identity-verified refit may shift eFootball-derived OVRs
+  down ~3.
+- Matcher extensions (match_short_source, shared by eFootball and
+  pesdb): (a) 1-letter initials are stripped from source names and a
+  reversed 2-token alias is added for efootballdb surname-first names
+  ('Koga Taiyo' <-> 'Taiyo Koga'); (b) initial-expansion: a source
+  name starting with a 1-letter initial matches an FD name whose
+  first token starts with that letter and whose remaining tokens are
+  equal ('J. Reshaun Sumiyoshi' -> FD 'Jelani Reshaun Sumiyoshi'),
+  guarded by FD-side uniqueness of (club, rest, initial); (c) Tier 4
+  first-token match: an FD full name whose FIRST token equals a
+  single-token source name at the same club, unique, compatible
+  position, guarded by FD-side uniqueness of (club, first token)
+  ('Sota' -> FD 'Sota Miura'); (d) Tier 5 suffix match: an FD full
+  name equal to the last tokens of a longer source name, unique at
+  the club ('Andres Hurtado' -> 'Jose Andres Hurtado'), guarded by
+  FD-side uniqueness of (club, suffix). Tiers 3/4/5 are cross-checked:
+  if they point at different rows the match is ambiguous and rejected.
+  pesdb names are western order, so no reversed alias is added there.
+- pesdb is tried only when eFootball finds no match, never overwrites
+  FC26-calibrated versions, and never double-counts. Its divergence
+  audit (pesdb_divergences) is separate from efootball_divergences.
+  Vissel Kobe legacy duplicate efootballdb id=158 (stale, higher OVRs)
+  is never used; only the fresh id=16542 is recorded.
+- Liga MX (394), Segunda (283), Primeira Liga (247), K League 1
+  (225) and Saudi (223) pending were NOT collected in this round;
+  the method (pesdb team-page query + rules R1-R5 + this matcher)
+  is documented so the next round can apply it mechanically.
 - PlayStyles: from FC 27 first (Kaggle dahipoomjj/ea-fc-27, includes
   PlayStyles and FC IQ), FC 26 as fallback. Only clear semantic EA -> FD
   mappings are used (EA_TO_FD); unmapped styles are listed, not guessed.
@@ -358,46 +412,108 @@ EFOOT_A=-21.78
 EFOOT_B=1.329
 def efoot_to_fd(ovr):
     return max(48,min(94,round(EFOOT_A+EFOOT_B*ovr)))
+def _source_name_forms(raw, reversed_alias):
+    """Canonical name forms for an eFootball/pesdb row.
+    - canonical: 1-letter tokens (initials like 'A.', 'J.', 'S.') dropped
+      ('A. Lopes' -> 'lopes', 'S. Gomez' -> 'gomez').
+    - reversed: if exactly 2 tokens remain and reversed_alias is set, the
+      surname-first order efootballdb uses for Japanese/Korean names
+      ('Koga Taiyo' <-> 'Taiyo Koga'). pesdb names are western order, so
+      no reversed alias there.
+    - initial: the dropped 1-letter first token, kept so the matcher can
+      expand it against the FD first name ('J. Reshaun Sumiyoshi' ->
+      FD 'Jelani Reshaun Sumiyoshi'). Returns (forms, initial, core)."""
+    nm=norm_name(raw)
+    toks=nm.split()
+    initial=toks[0] if toks and len(toks[0])==1 else ''
+    core=[t for t in toks if len(t)>1]
+    forms=set()
+    if core:
+        forms.add(' '.join(core))
+        if reversed_alias and len(core)==2:
+            forms.add(' '.join(reversed(core)))
+    elif nm:
+        forms.add(nm)
+    return forms, initial, ' '.join(core)
+def _short_row(raw_name, reversed_alias, club, pos, ovr, row_id, team_id, url, nat):
+    forms,initial,core=_source_name_forms(raw_name, reversed_alias)
+    toks=core.split()
+    return {'id':row_id,'names':forms,'first':toks[0] if toks else '',
+        'last':toks[-1] if toks else '','initial':initial,'rest':core,
+        'club':norm_club(club),'pos':pos,'ovr':ovr,'team_id':team_id,
+        'url':url,'nat':nat}
 def load_efootball(path):
     out=[]
     with open(path,encoding='utf-8') as f:
         for r in csv.DictReader(f):
-            nm=norm_name(r['player_name'])
-            out.append({'id':'efootballdb-team-'+r['efootballdb_team_id'],
-                'names':{nm},'first':nm.split()[0] if nm else '',
-                'last':nm.split()[-1] if nm else '',
-                'club':norm_club(r['club_fd']),'pos':EFOOT_BROAD.get((r['position'] or '').strip()),
-                'ovr':int(r['efoot_ovr']),'team_id':r['efootballdb_team_id'],
-                'url':r['source_url'],
-                'nat':normalize_code(r['nationality']) if r.get('nationality') else None})
+            out.append(_short_row(r['player_name'], True, r['club_fd'],
+                EFOOT_BROAD.get((r['position'] or '').strip()),
+                int(r['efoot_ovr']), 'efootballdb-team-'+r['efootballdb_team_id'],
+                r['efootballdb_team_id'], r['source_url'],
+                normalize_code(r['nationality']) if r.get('nationality') else None))
     return out
-def build_efoot_index(rows):
+def load_pesdb(path):
+    """pesdb.net Standard base cards (round 5). Same scale as efootballdb
+    base; columns: player_name,club_fd,position,pesdb_ovr,nationality,
+    pesdb_team_url,source_url. The fc_id is a deterministic slug of the
+    FD club title (pesdb has no numeric team id in the rows)."""
+    out=[]
+    with open(path,encoding='utf-8') as f:
+        for r in csv.DictReader(f):
+            slug=re.sub(r'[^a-z0-9]+','-',norm_club(r['club_fd'])).strip('-')
+            core=_source_name_forms(r['player_name'], False)[2]
+            out.append(_short_row(r['player_name'], False, r['club_fd'],
+                EFOOT_BROAD.get((r['position'] or '').strip()),
+                int(r['pesdb_ovr']), 'pesdb:'+slug+':'+core,
+                r['club_fd'], r.get('source_url') or r.get('pesdb_team_url',''),
+                normalize_code(r['nationality']) if r.get('nationality') else None))
+    return out
+def build_short_index(rows):
+    """(name, broad pos) -> rows; (club, first token) -> rows;
+    (club, single token) -> rows; (rest, initial letter) -> rows.
+    Shared by eFootball and pesdb (round 5)."""
     import collections
-    idx=collections.defaultdict(list)       # (name, broad pos) -> rows
-    first=collections.defaultdict(list)     # (club, first token) -> rows
-    single=collections.defaultdict(list)    # (club, single token) -> rows
+    idx=collections.defaultdict(list)
+    first=collections.defaultdict(list)
+    single=collections.defaultdict(list)
+    initial=collections.defaultdict(list)
     for r in rows:
         for n in r['names']:
             if n: idx[(n,r['pos'])].append(r)
         if r['club'] and r['first']: first[(r['club'],r['first'])].append(r)
         if len(r['names'])==1 and len(next(iter(r['names'])).split())==1:
             single[(r['club'],next(iter(r['names'])))].append(r)
-    return idx,first,single
-def match_efootball(fd, indexes):
-    """Safe eFootball match. Tier 1: exact normalized name + club +
-    broad/compatible position, unique. Tier 2 (FD name is a single token):
-    that token is the first token of exactly ONE eFootball player at the
-    same club, with compatible position (e.g. FD 'Gabriel' -> eFootball
-    'Gabriel Paulista'; rejected when the token is shared, e.g. FD 'Andre'
-    at Corinthians: Ramalho, Carrillo and Luis). Tier 3 (FD full name,
-    eFootball single-token name): the FD last token equals exactly ONE
-    single-token eFootball player at the same club, with compatible
-    position (e.g. FD 'Guilherme Arana' -> eFootball 'Arana'). Nationality
-    narrows ties when both sides know it and agree, never invents a
-    match. The CSV clubs are the exact FD titles, so the (club, token)
-    buckets use the same norm_club() as the FD side. Returns (row, key)
-    or (None, None)."""
-    idx,first,single=indexes
+        if r.get('initial') and r.get('rest'):
+            initial[(r['rest'],r['initial'])].append(r)
+    return idx,first,single,initial
+def build_efoot_index(rows):
+    return build_short_index(rows)
+def match_short_source(fd, indexes, counters, label):
+    """Safe short-source (eFootball/pesdb base cards) match. Tier 1:
+    exact normalized name + club + broad/compatible position, unique
+    (the names set already carries the reversed surname-first alias and
+    the initial-stripped form). Tier 1b: initial-expansion — a source
+    name whose first token was a 1-letter initial matches an FD name
+    whose first token starts with that letter and whose remaining
+    tokens equal the source rest, guarded by FD-side uniqueness of
+    (club, rest, initial). Tier 2 (FD name is a single token): that
+    token is the first token of exactly ONE source player at the same
+    club, with compatible position. Tier 3 (FD full name, source
+    single-token name): the FD last token equals exactly ONE
+    single-token source player at the same club, with compatible
+    position. Tier 4 (new, round 5): an FD full name whose FIRST token
+    equals a single-token source name at the same club, unique,
+    compatible position, guarded by FD-side uniqueness of (club,
+    first token) — efootballdb short names are often first names
+    ('Sota' -> FD 'Sota Miura'). Tier 5 (new, round 5): an FD full
+    name equal to the last tokens of a longer source name, unique at
+    the club ('Andres Hurtado' -> 'Jose Andres Hurtado'), guarded by
+    FD-side uniqueness of (club, suffix). Tiers 3/4/5 are cross-checked:
+    if they point at different rows the match is ambiguous and
+    rejected. Nationality narrows ties when both sides know it and
+    agree, never invents a match. Returns (row, key) or (None, None)."""
+    idx,first,single,initial=indexes
+    first_ctr,rest_ctr,suffix_ctr=counters or (None,None,None)
     def _pos_ok(p):
         return p==fd['pos'] or p in COMPAT_POSITIONS.get(fd['pos'],{fd['pos']})
     def _unique(cands):
@@ -417,9 +533,9 @@ def match_efootball(fd, indexes):
                 out.extend(idx.get((n,p),[]))
         return out
     m=_unique(_cands_for([fd['pos']]))
-    if m: return m,'name+club+position (eFootball base)'
+    if m: return m,'name+club+position (%s)'%label
     m=_unique(_cands_for(sorted(COMPAT_POSITIONS.get(fd['pos'],{fd['pos']})-{fd['pos']})))
-    if m: return m,'name+club+compatible_position (eFootball base)'
+    if m: return m,'name+club+compatible_position (%s)'%label
     fd_names=list(fd['names'])
     if len(fd_names)==1:
         toks=fd_names[0].split()
@@ -429,15 +545,46 @@ def match_efootball(fd, indexes):
             if len(cands)==1:
                 m=cands[0]
                 if not (fd.get('nat') and m.get('nat') and fd['nat']!=m['nat']):
-                    return m,'first-name+club+position (eFootball base; FD single-token name)'
+                    return m,'first-name+club+position (%s; FD single-token name)'%label
             return None, None
-        # Tier 3: FD full name, eFootball single-token name = FD last token.
+        # Tier 1b: initial-expansion.
+        if rest_ctr is not None:
+            rest=' '.join(toks[1:])
+            key=(fd['club'],rest,toks[0][0])
+            if rest_ctr.get(key,0)==1:
+                cands=[r for r in initial.get((rest,toks[0][0]),[]) if _pos_ok(r['pos'])]
+                m=_unique(cands)
+                if m: return m,'initial+club+position (%s; source initial expanded)'%label
+        # Tiers 3/4/5, cross-checked against each other.
+        found={}
+        # Tier 3: FD last token == unique single-token source name.
         cands=[r for r in single.get((fd['club'],toks[-1]),[]) if _pos_ok(r['pos'])]
-        if len(cands)==1:
-            m=cands[0]
-            if not (fd.get('nat') and m.get('nat') and fd['nat']!=m['nat']):
-                return m,'last-name+club+position (eFootball base; FD full name)'
+        m3=_unique(cands)
+        if m3: found[id(m3)]=(m3,'last-name+club+position (%s; FD full name)'%label)
+        # Tier 4: FD first token == unique single-token source name.
+        if first_ctr is not None and first_ctr.get((fd['club'],toks[0]),0)==1:
+            cands=[r for r in single.get((fd['club'],toks[0]),[]) if _pos_ok(r['pos'])]
+            m4=_unique(cands)
+            if m4: found[id(m4)]=(m4,'first-name+club+position (%s; FD full name)'%label)
+        # Tier 5: FD full name == trailing tokens of a longer source name.
+        if suffix_ctr is not None and suffix_ctr.get((fd['club'],tuple(toks)),0)==1:
+            cands=[]
+            for (n,p),rows in idx.items():
+                if p not in COMPAT_POSITIONS.get(fd['pos'],{fd['pos']}): continue
+                nt=n.split()
+                if len(nt)>len(toks) and tuple(nt[-len(toks):])==tuple(toks):
+                    cands.extend(rows)
+            m5=_unique(cands)
+            if m5: found[id(m5)]=(m5,'suffix+club+position (%s; FD full name is trailing tokens)'%label)
+        if len(found)==1:
+            return next(iter(found.values()))
+        if len(found)>1:
+            return None, None
     return None, None
+def match_efootball(fd, indexes, counters=None):
+    return match_short_source(fd, indexes, counters, 'eFootball base')
+def match_pesdb(fd, indexes, counters=None):
+    return match_short_source(fd, indexes, counters, 'pesdb base')
 
 def main():
     db=sqlite3.connect(ROOT/'fd_ratings.sqlite')
@@ -462,12 +609,21 @@ def main():
     # Round 4: eFootball base cards (optional — the script still runs the
     # FC rounds when the CSV is absent).
     efoot_rows=[]
-    efoot_idx=({}, {}, {})
+    efoot_idx=({}, {}, {}, {})
     if 'efootball' in sources:
         efoot_path=ROOT/sources['efootball']['file']
         if (ROOT/efoot_path).exists():
             efoot_rows=load_efootball(ROOT/efoot_path)
-            efoot_idx=build_efoot_index(efoot_rows)
+            efoot_idx=build_short_index(efoot_rows)
+    # Round 5: pesdb.net Standard base cards (J-League + stale Brasileirao
+    # clubs), tried only when eFootball finds no match.
+    pesdb_rows=[]
+    pesdb_idx=({}, {}, {}, {})
+    if 'pesdb' in sources:
+        pesdb_path=ROOT/sources['pesdb']['file']
+        if (ROOT/pesdb_path).exists():
+            pesdb_rows=load_pesdb(ROOT/pesdb_path)
+            pesdb_idx=build_short_index(pesdb_rows)
     # Cumulative totals BEFORE this run (the report must stay cumulative:
     # earlier runs already calibrated 3,258 versions; this run only touches
     # versions still marked FD-v0.2).
@@ -485,7 +641,10 @@ def main():
         'pending_ovr_75plus':[],'ambiguous_names':[],
         'efootball_rows':len(efoot_rows),'efootball_matched':0,'efootball_changed':0,
         'efootball_unchanged':0,'efootball_matches':[],'efootball_single_token_matches':[],
-        'efootball_divergences':[],'efootball_by_club':[]}
+        'efootball_divergences':[],'efootball_by_club':[],
+        'pesdb_rows':len(pesdb_rows),'pesdb_matched':0,'pesdb_changed':0,
+        'pesdb_unchanged':0,'pesdb_matches':[],'pesdb_single_token_matches':[],
+        'pesdb_divergences':[],'pesdb_by_club':[]}
     all_versions=list(db.execute("""SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.method,
         p.name,c.title,s.nationality,bp.birth_date FROM versions v
         JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
@@ -493,10 +652,29 @@ def main():
         LEFT JOIN base.people bp ON bp.id=v.person_id
         WHERE v.season='2026/27'"""))
     report['versions_total']=len(all_versions)
+    # Round 5 FD-side uniqueness guards for the short-source tiers:
+    # (club, first token), (club, rest tokens, first initial) and
+    # (club, trailing-token suffix) over ALL 2026/27 FD versions, so a
+    # short name shared by two players at one club can never match.
+    import collections
+    fd_first_ctr=collections.Counter()
+    fd_rest_ctr=collections.Counter()
+    fd_suffix_ctr=collections.Counter()
+    for _vid,_pid,_club,_pos,_ovr,_method,_name,_title,_nat,_bdate in all_versions:
+        _toks=norm_name(_name).split()
+        _clubn=norm_club(_title)
+        if _toks:
+            fd_first_ctr[(_clubn,_toks[0])]+=1
+            if len(_toks)>=2:
+                fd_rest_ctr[(_clubn,' '.join(_toks[1:]),_toks[0][0])]+=1
+                for _k in range(2,len(_toks)+1):
+                    fd_suffix_ctr[(_clubn,tuple(_toks[-_k:]))]+=1
+    short_counters=(fd_first_ctr,fd_rest_ctr,fd_suffix_ctr)
     versions=[v for v in all_versions if v[5]=='FD-v0.2']
     import collections
     pending_by_club=collections.Counter()
     efoot_by_club=collections.Counter()
+    pesdb_by_club=collections.Counter()
     corinthians={'total':0,'calibrated_this_run':0,'still_unmatched':0,'players':[]}
     for vid,pid,club,pos,ovr,method,name,title,nat,bdate in all_versions:
         if title=='SC Corinthians Paulista':
@@ -546,7 +724,8 @@ def main():
             # Round 4: eFootball base cards, only for versions FC 26/27
             # could not match. Converted OVR (never the raw base OVR) is
             # the target; FC-calibrated versions never reach this branch.
-            m_ef,ef_key=match_efootball(fd,efoot_idx)
+            m_ef,ef_key=match_efootball(fd,efoot_idx,short_counters)
+            short_matched=False
             if m_ef:
                 converted=efoot_to_fd(m_ef['ovr'])
                 report['efootball_matched']+=1
@@ -568,8 +747,38 @@ def main():
                     report['efootball_matches'].append([name,title,pos,ovr,new_ovr,m_ef['ovr'],ef_key])
                 if ef_key.startswith('first-name') or ef_key.startswith('last-name'):
                     report['efootball_single_token_matches'].append([name,title,pos,ovr,new_ovr,m_ef['ovr'],ef_key])
+                short_matched=True
             else:
-                # distinguish ambiguous (several candidates) from no candidate
+                # Round 5: pesdb Standard base cards, only when eFootball
+                # found nothing. Same conversion, same guards; FC-calibrated
+                # versions never reach this branch.
+                m_pb,pb_key=match_pesdb(fd,pesdb_idx,short_counters)
+                if m_pb:
+                    converted=efoot_to_fd(m_pb['ovr'])
+                    report['pesdb_matched']+=1
+                    pesdb_by_club[title]+=1
+                    changed=1 if converted!=ovr else 0
+                    new_ovr=ovr
+                    if changed:
+                        new_ovr,values=ratings.estimate_target(pos,converted)
+                        db.execute('UPDATE versions SET overall=?,method=? WHERE id=?',(new_ovr,'pesdb-calibrated',vid))
+                        for a,v in zip(ratings.ATTR,values):
+                            db.execute('UPDATE attributes SET value=? WHERE version_id=? AND attribute=?',(v,vid,a))
+                        report['pesdb_changed']+=1
+                    else: report['pesdb_unchanged']+=1
+                    pesdb_slug=re.sub(r'[^a-z0-9]+','-',norm_club(title)).strip('-')
+                    db.execute('INSERT OR REPLACE INTO version_calibration VALUES (?,?,?,?,?,?,?,?,?,?)',
+                        (vid,'pesdb','pesdb-team-'+pesdb_slug,converted,new_ovr,ovr,None,m_pb['club'],pb_key+' (base %d)'%m_pb['ovr'],changed))
+                    if title=='SC Corinthians Paulista':
+                        corinthians['calibrated_this_run']+=1
+                    if len(report['pesdb_matches'])<400:
+                        report['pesdb_matches'].append([name,title,pos,ovr,new_ovr,m_pb['ovr'],pb_key])
+                    if pb_key.startswith('first-name') or pb_key.startswith('last-name'):
+                        report['pesdb_single_token_matches'].append([name,title,pos,ovr,new_ovr,m_pb['ovr'],pb_key])
+                    short_matched=True
+            if not short_matched:
+                # Neither short source matched: distinguish ambiguous (several
+                # candidates) from no candidate.
                 cand=[]
                 for n in fd['names']:
                     cand.extend(idx26.get((n,pos),[]))
@@ -605,6 +814,7 @@ def main():
         WHERE v.season='2026/27' AND v.method='FD-v0.2' AND v.overall>=75""")]
     report['pending_by_club']=[[t,n] for t,n in pending_by_club.most_common(30)]
     report['efootball_by_club']=[[t,n] for t,n in efoot_by_club.most_common()]
+    report['pesdb_by_club']=[[t,n] for t,n in pesdb_by_club.most_common()]
     # FC-vs-eFootball divergences (audit only, never overwritten): versions
     # already FC26-calibrated at a club the eFootball CSV also covers.
     # Same name+club match as the calibration; a different converted OVR
@@ -617,11 +827,22 @@ def main():
             JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
             WHERE v.season='2026/27' AND EXISTS (SELECT 1 FROM version_calibration vc2 WHERE vc2.version_id=v.id AND vc2.source='FC26')"""):
             _fd={'names':{norm_name(_name)},'club':norm_club(_title),'pos':_pos,'nat':None,'birth_year':None}
-            _m,_k=match_efootball(_fd,efoot_idx)
+            _m,_k=match_efootball(_fd,efoot_idx,short_counters)
             if _m:
                 _conv=efoot_to_fd(_m['ovr'])
                 if _conv!=_ovr:
                     report['efootball_divergences'].append([_name,_title,_pos,_ovr,_conv,_m['ovr'],_k])
+    # Round 5: same audit for pesdb (audit only, never overwritten).
+    if pesdb_rows:
+        for _vid,_pid,_club,_pos,_ovr,_method,_name,_title in db.execute("""SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.method,p.name,c.title FROM versions v
+            JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
+            WHERE v.season='2026/27' AND EXISTS (SELECT 1 FROM version_calibration vc2 WHERE vc2.version_id=v.id AND vc2.source='FC26')"""):
+            _fd={'names':{norm_name(_name)},'club':norm_club(_title),'pos':_pos,'nat':None,'birth_year':None}
+            _m,_k=match_pesdb(_fd,pesdb_idx,short_counters)
+            if _m:
+                _conv=efoot_to_fd(_m['ovr'])
+                if _conv!=_ovr:
+                    report['pesdb_divergences'].append([_name,_title,_pos,_ovr,_conv,_m['ovr'],_k])
     # still_unmatched: Corinthians versions still FD-v0.2 after this run
     corinthians['still_unmatched']=db.execute("""SELECT count(*) FROM versions v JOIN history.clubs c ON c.id=v.club_id
         WHERE v.season='2026/27' AND c.title='SC Corinthians Paulista' AND v.method='FD-v0.2'""").fetchone()[0]
@@ -641,8 +862,11 @@ def main():
         'styles_inserted_this_run':report['styles_inserted'],
         'efootball_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='eFootball'").fetchone()[0],
         'fc26_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='FC26'").fetchone()[0],
+        'pesdb_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='pesdb'").fetchone()[0],
         'efootball_matched_this_run':report['efootball_matched'],
         'efootball_changed_this_run':report['efootball_changed'],
+        'pesdb_matched_this_run':report['pesdb_matched'],
+        'pesdb_changed_this_run':report['pesdb_changed'],
         'still_fd_v02':db.execute("SELECT count(*) FROM versions WHERE season='2026/27' AND method='FD-v0.2'").fetchone()[0]}
     report['club_aliases_applied']=sorted(CLUB_CANON.items())
     deltas=[r[0]-r[1] for r in db.execute("SELECT fc_overall,old_overall FROM version_calibration WHERE source='FC26'")]
@@ -653,13 +877,20 @@ def main():
     if deltas_ef:
         import statistics
         report['ovr_delta_efootball_minus_fd']={'mean':round(statistics.mean(deltas_ef),2),'median':statistics.median(deltas_ef),'min':min(deltas_ef),'max':max(deltas_ef)}
+    deltas_pb=[r[0]-r[1] for r in db.execute("SELECT fc_overall,old_overall FROM version_calibration WHERE source='pesdb'")]
+    if deltas_pb:
+        import statistics
+        report['ovr_delta_pesdb_minus_fd']={'mean':round(statistics.mean(deltas_pb),2),'median':statistics.median(deltas_pb),'min':min(deltas_pb),'max':max(deltas_pb)}
     db.commit(); db.close()
     (ROOT/'calibration_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-    print(json.dumps({k:v for k,v in report.items() if k not in ('pending_ovr_75plus','ambiguous_names','club_aliases_applied','pending_by_club','efootball_matches','efootball_single_token_matches','efootball_divergences','efootball_by_club')},ensure_ascii=False,indent=2))
+    print(json.dumps({k:v for k,v in report.items() if k not in ('pending_ovr_75plus','ambiguous_names','club_aliases_applied','pending_by_club','efootball_matches','efootball_single_token_matches','efootball_divergences','efootball_by_club','pesdb_matches','pesdb_single_token_matches','pesdb_divergences','pesdb_by_club')},ensure_ascii=False,indent=2))
     print('pending_ovr_75plus:',len(report['pending_ovr_75plus']),'ambiguous:',len(report['ambiguous_names']))
     print('pending_by_club top10:', report['pending_by_club'][:10])
     print('efootball_by_club:', report['efootball_by_club'])
     print('efootball_single_token_matches:', report['efootball_single_token_matches'])
     print('efootball_divergences:', report['efootball_divergences'])
+    print('pesdb_by_club:', report['pesdb_by_club'])
+    print('pesdb_single_token_matches:', report['pesdb_single_token_matches'])
+    print('pesdb_divergences:', report['pesdb_divergences'])
     print('corinthians:', corinthians)
 if __name__=='__main__': main()

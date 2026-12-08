@@ -400,6 +400,166 @@ Kashiwa Reysol (41), Vissel Kobe (38), Mamelodi Sundowns (36), Al
 Ahly (33), Gamba Osaka (33), JEF United Chiba (32), Machida Zelvia
 (32), RB Bragantino (31).
 
+## Calibração 5 — J-League + brasileiros de snapshot obsoleto (2026-12-08)
+
+**Resultado: 373 versões casadas nesta rodada (332 com OVR alterado,
+41 com OVR convertido igual ao FD 73 — o método fica FD-v0.2, mas a
+linha de calibração registra a evidência).** FD-v0.2 em 2026/27:
+13.397 → 13.065; sem correspondência: 12.813 → 12.461. Nenhum valor
+FC foi sobrescrito; nenhuma carta especial, facecard, README, formação
+ou pack foi tocado. Testes: 61/61 passando; auditoria
+(`audit_catalog.py --season 2026/27`) com integridade ok e 0 erros de
+chave estrangeira em base/history/ratings/performance. Totais
+acumulados: 9.437 FC26 + 307 eFootball + 295 pesdb = 10.039 de 22.499.
+
+**Por liga (casados / com OVR alterado).**
+- J-League: **303 casados, 285 com OVR alterado** (572 pendentes →
+  287). Por clube (alterados): Tokyo Verdy 23, Avispa Fukuoka 21,
+  Kashima Antlers 20, Kyoto Sanga 19, Shimizu S-Pulse 18, JEF United
+  Chiba 17, Fagiano Okayama 17, FC Tokyo 16, Nagoya Grampus 16, Gamba
+  Osaka 15, Mito HollyHock 15, Cerezo Osaka 15, Kashiwa Reysol 14,
+  Vissel Kobe 12, Yokohama F. Marinos 11, FC Machida Zelvia 9,
+  Kawasaki Frontale 9, V-Varen Nagasaki 8, Sanfrecce Hiroshima 6,
+  Urawa Red Diamonds 4.
+- Brasileiros de snapshot obsoleto: **40 casados, 38 com OVR
+  alterado** — Coritiba 14 (página fresca do efootballdb, id=1931),
+  RB Bragantino 9, Internacional 8, Palmeiras 5, Cruzeiro 4,
+  Botafogo 0. Restam pendentes: Remo 45, Cruzeiro 26, Bragantino 23,
+  Palmeiras 20, Botafogo 20, Internacional 15, Coritiba 15.
+- Bônus dos novos tiers do matcher: **9 calibrações novas em clubes
+  da rodada 4** que a rodada 4 não tinha casado por causa dos nomes
+  curtos — Max Alves (Chapecoense, base 69), Jamerson Bahia (Vitória,
+  72), Andrés Gómez (Vasco, 74, sufixo), Evertton Araújo (Flamengo,
+  72), Nicolas Bosshardt (São Paulo, 65), Rubens Ricoldi (Chapecoense,
+  68), Marlon Xavier (Grêmio, 73), Kevin Viveros (Athletico-PR, 74,
+  expansão de inicial) e Edu Ribeiro (Vitória, 68). As outras 21
+  linhas eFootball nesses clubes são re-confirmações de linhas da
+  rodada 4 com OVR convertido igual a 73 (método continua FD-v0.2).
+
+**Fonte.** pesdb.net (cartas Standard) virou a fonte única da
+J-League: pesdb é carta base do eFootball, mesma escala do
+efootballdb base (±1–2), e os snippets do efootballdb estavam
+truncados/sem índice para vários clubes. `raw/pesdb_base.csv`: 373
+linhas, 21 clubes. `raw/efootball_base.csv`: 469 linhas, 21 clubes
+(+51: 37 da J-League e 14 do Coritiba). Regras de coleta R1–R5 (ver
+`fc_sources.json`): R1 OVR da página do jogador Standard é ouro; R2
+a página do time (featured=0) é a lista base; R3 em listas globais
+vale o MENOR OVR não-especial nos crawls mais recentes (o mais
+recente vence em divergência); R4 especiais (≥78 com marcador
+Trending/POTM/Epic/Highlight, ou 83–93 num jogador mediano) nunca
+são usados; R5 uma linha por (jogador, clube). Os snapshots do pesdb
+são crawls de ~fev–jul/2026 (idades ~1 ano menores, deriva de OVR
+±1–2, dentro do MAE 1,50 da conversão). Páginas de time verbatim
+usadas: FC Tokyo, Cerezo Osaka, Kashima Antlers, Mito HollyHock,
+Shimizu S-Pulse, Tokyo Verdy, Yokohama F. Marinos, Fagiano Okayama,
+JEF United Chiba, Kyoto Sanga FC (ver `pesdb_team_url` no CSV).
+
+**Fórmula: a da rodada 4 foi MANTIDA.** Validação direta
+(identidade verificada, mesma lógica da auditoria de divergências):
+n=21 pares FC26 × eFootball, MAE 3,38, viés −3,19, max|res| 10,
+eFoot 68–77. Não reproduz o ajuste da rodada 4 (n=56, MAE 1,50) e
+não há degradação extra na faixa baixa (viés −3,33 abaixo de eFoot
+71 vs −3,13 na faixa 71–85), então reajustar com n=21 seria frágil
+e quebraria a consistência com as 250 calibrações da rodada 4. Os 21
+pares SÃO as 21 divergências — a lista de divergências é a
+sobreposição completa, não um subconjunto. **Aviso ao Augusto:** um
+futuro reajuste com uma amostra maior, verificada por identidade,
+pode deslocar os OVRs derivados do eFootball em ~−3.
+
+**Matcher (rodada 5, `match_short_source`, compartilhado por
+eFootball e pesdb).** (a) Iniciais de 1 letra são removidas
+("A. Lopes" → "lopes") e nomes de 2 tokens ganham o alias invertido
+("Koga Taiyo" ↔ "Taiyo Koga", ordem sobrenome-primeiro do
+efootballdb; sem alias invertido no pesdb, que já usa ordem
+ocidental). (b) Expansão de inicial: fonte "J. Reshaun Sumiyoshi"
+casa com FD "Jelani Reshaun Sumiyoshi" (primeira letra + resto
+iguais), com guarda de unicidade FD de (clube, resto, inicial).
+(c) Tier 4, first-token: nome curto da fonte igual ao PRIMEIRO token
+do nome FD ("Sota" → "Sota Miura", "Kento" → "Kento Tachibanada",
+"Yasuto" → "Yasuto Wakizaka", "Shuto"/"Naoto"/"Shunki"/"Hayao"/
+"Akito" no Sanfrecce), com guarda de unicidade FD de (clube,
+primeiro token). (d) Tier 5, sufixo: nome FD igual aos últimos tokens
+de um nome mais longo da fonte ("Andrés Hurtado" → "José Andrés
+Hurtado"), com guarda de unicidade FD de (clube, sufixo). Os tiers
+3/4/5 são cruzados: se apontarem linhas diferentes, o casamento é
+rejeitado como ambíguo. Exemplos que casaram: Taiyo Koga 72 (alias
+invertido), Sota Miura 66, Kento Tachibanada 63, Yasuto Wakizaka 70,
+Shuto Nakano 68, Naoto Arai 68, Shunki Higashi 68, Hayao Kawabe 67,
+Akito Suzuki 65, Keisuke Ōsako 66 (Tier 3), Sumiyoshi 69 e Appiah
+Tawiah 69 (expansão de inicial), Hurtado 71 (sufixo), Erik Lima 70
+(Tier 2), Gabriel 73 e Fabinho 69 (Bragantino, Tier 2).
+
+**Palmeiras/Cruzeiro — nomes falsos NÃO usados.** Os snapshots
+antigos do pesdb ("Brazilian League") trazem nomes inventados
+(Palmeiras: Cesarino Branco, Otavio Valente, Weldon Dâmaso, Filomeno
+Chaves, Octavio Nogueira, Adelmiro Tendler; Cruzeiro: Belmiro Almada,
+Jorge Aboim, Silvio Lerner, Franz Chantecaille, etc.). O mapeamento
+falso→real é decodificável por idade/altura/posição/nacionalidade
+(ex.: Cesarino Branco RB 73, 33 anos, 178cm = Mayke), mas NÃO foi
+usado: a regra é nome+clube+posição+nacionalidade/DOB, e nome falso
+não passa no teste de nome. Só linhas de nome real entraram:
+Palmeiras — Vitor Roque CF 76, Piquerez LB 75, Jefté LB 71, Lucas
+Evangelista CMF 76, Lomba GK 73; Cruzeiro — Kaio Jorge CF 76, Cássio
+GK 76, Matheus Pereira AMF 77, Fabrício Bruno CB 76. O resto dos dois
+elencos segue pendente (a carta Standard existe no pesdb, mas o OVR
+não apareceu nos snippets de busca — falta buscar a página do
+jogador; o índice de time é `pesdb.net/efootball/players/?team_id=274`
+para o Cruzeiro).
+
+**Botafogo 0 e Coritiba (pesdb) 0.** Nenhum OVR Standard utilizável
+apareceu nos snippets: Botafogo só trouxe Cristian Medina CMF 75 e
+Newton CMF 70 (que NÃO estão no elenco FD 2026/27 do Botafogo —
+possível lacuna de elenco do FD, só anotada) e especiais (Mateo Ponte
+Trending 91, Igor Jesus Highlight 82). Os OVRs FC27 do Botafogo
+(Danilo 78/79, Telles 76, Vitinho 76/75, Cabral 75/74) NÃO foram
+usados: FC27 só entra para PlayStyles. Coritiba (pesdb) só trouxe
+Lucas Barbosa RMF 69 (que não está no FD Coritiba) — mas o Coritiba
+foi resolvido pelo efootballdb fresco (id=1931, crawl de 10 dias,
+nomes reais): Maicon 62, Cóser 59, Bruno Melo 66, Tinga 66, Felipe
+Jonatan 68, Thiago Santos 65, S. Gómez 68, Breno Lopes 69, Pedro
+Rocha 68, Josué 69, Gustavo 67, Lucas Ronier 70, Keno 69, Lavega 65.
+
+**Valores não registrados (um só snapshot, sem corroboração).**
+Gamba Okunuki LMF 75, Kishimoto RB 75; Avispa Nagaishi GK 76,
+Murakami GK 76, Iwasaki LMF 75/76, Wellington CF 75; Kashiwa Sugioka
+LB 78, Tezuka CMF 75; Machida Nakayama CB 75; V-Varen Pituca CMF 73.
+**Conflitos de posição (registrados, não casam):** Naruse RB 66 vs FD
+FW, Nagato LWF 68 vs FD DF, Sato LB 61 vs FD FW, Haruto Matsumoto RB
+61 vs FD FW. **Lacunas de nome (registrados, não casam):** FD
+"Alexandre Pisano" vs pesdb "Kouto Horio Pisano" (mesmo goleiro do
+Nagoya, DOB 2006 — falta alias de nome); FD "Temmu Matsumoto" vs
+pesdb "Tenmu Matsumoto" (variante de transliteração); FD "Yoon
+Sung-jun" casa, mas o FD diz nacionalidade JPN e o pesdb diz Korea
+Republic (mesmo jogador, CMF 60, 18 anos — divergência de
+nacionalidade anotada, não bloqueou o casamento).
+
+**Remo: 0, elenco fictício confirmado nas DUAS fontes.** O
+efootballdb tem técnico falso ("Orynko Vlahović", croata) e o pesdb
+traz só nomes inventados com OVR 55–57 (Batatinha Delfim, Martim
+Turco, Diguinho Brígido, Cidinho Nassom, Gilton Henal, Jocinei
+Tamandare, Saymom Lago, Alagoano Rezende). Nada calibrado.
+**Proposta de fonte alternativa:** Sofifa FC25 (o download do Kaggle
+precisa do login do Augusto — já sinalizado antes) ou avaliação do
+próprio Augusto para os 45 jogadores; Transfermarkt tem valores de
+mercado mas não OVR (exigiria um mapeamento valor→OVR não validado);
+pesmaster está descartado (OVRs inflados, +7/+9 no Coritiba).
+
+**Divergências (só auditoria — valor FC mantido).** eFootball: 23
+(eram 21; +Takuma Asano, Sanfrecce, FC 75 × eFootball 67; +Miki
+Yamane, Urawa, FC 72 × eFootball 77). pesdb: 1 (Hayato Inamura, FC
+Tokyo, FC 66 × pesdb 69). Corinthians segue com 12 pendentes (os 3
+casados via eFootball nesta rodada tinham OVR convertido igual a 73,
+então o método ficou FD-v0.2).
+
+**Não feito nesta rodada (1.372 pendentes).** Liga MX 394, Segunda
+División 283, Primeira Liga 247, K League 1 225 e Saudita 223 não
+foram coletados — a coleta por clube é ~1 busca + transcrição por
+clube e a J-League + os 6 brasileiros preencheram a rodada. O método
+está documentado (consulta de página de time do pesdb + regras
+R1–R5 + o matcher estendido) para a próxima rodada aplicar
+mecanicamente. O Vissel Kobe id=158 (duplicata legada do efootballdb,
+OVRs ~5 acima da página fresca id=16542) nunca foi usado.
+
 ## Como reproduzir
 
 ```sh

@@ -6,7 +6,7 @@
   "ovr_changed": 0,
   "ovr_unchanged": 563,
   "ovr_ambiguous": 0,
-  "ovr_unmatched": 12813,
+  "ovr_unmatched": 12461,
   "styles_from_fc27": 1318,
   "styles_from_fc26_fallback": 209,
   "styles_inserted": 0,
@@ -4804,73 +4804,19 @@
     ]
   ],
   "ambiguous_names": [],
-  "efootball_rows": 418,
-  "efootball_matched": 250,
-  "efootball_changed": 229,
-  "efootball_unchanged": 21,
+  "efootball_rows": 469,
+  "efootball_matched": 78,
+  "efootball_changed": 55,
+  "efootball_unchanged": 23,
   "efootball_matches": [
     [
-      "Bruno Matias",
-      "Associação Chapecoense de Futebol",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Bruno Pacheco",
-      "Associação Chapecoense de Futebol",
-      "DF",
-      73,
-      73,
-      71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Camilo",
-      "Associação Chapecoense de Futebol",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "David Antunes",
-      "Associação Chapecoense de Futebol",
-      "MF",
-      73,
-      66,
-      66,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Eduardo Doma",
-      "Associação Chapecoense de Futebol",
-      "DF",
-      73,
-      73,
-      71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Everton",
-      "Associação Chapecoense de Futebol",
-      "DF",
+      "Breno Lopes",
+      "Coritiba Foot Ball Club",
+      "FW",
       73,
       70,
       69,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Fernando",
-      "Associação Chapecoense de Futebol",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+compatible_position (eFootball base)"
+      "name+club+position (eFootball base)"
     ],
     [
       "Giovanni Augusto",
@@ -4882,291 +4828,66 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Kauan Faria",
-      "Associação Chapecoense de Futebol",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Mancha",
-      "Associação Chapecoense de Futebol",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Maurício Garcez",
-      "Associação Chapecoense de Futebol",
-      "FW",
-      73,
-      70,
-      69,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Miguel Carvalho",
-      "Associação Chapecoense de Futebol",
+      "Kento Tachibanada",
+      "Kawasaki Frontale",
       "MF",
       73,
-      67,
-      67,
-      "name+club+compatible_position (eFootball base)"
+      62,
+      63,
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Rafael Carvalheira",
-      "Associação Chapecoense de Futebol",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Rafael Thyere",
-      "Associação Chapecoense de Futebol",
-      "DF",
+      "Tomoki Hayakawa",
+      "Kashima Antlers",
+      "GK",
       73,
       74,
       72,
       "name+club+position (eFootball base)"
     ],
     [
-      "Victor Caetano",
-      "Associação Chapecoense de Futebol",
+      "Tiago Cóser",
+      "Coritiba Foot Ball Club",
       "DF",
       73,
-      69,
-      68,
-      "name+club+position (eFootball base)"
+      57,
+      59,
+      "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Vinicius Balieiro",
+      "Gustavo Silva",
+      "Coritiba Foot Ball Club",
+      "MF",
+      73,
+      67,
+      67,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Max Alves",
       "Associação Chapecoense de Futebol",
       "MF",
       73,
+      70,
       69,
-      68,
-      "name+club+position (eFootball base)"
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Vinicius Eduardo",
-      "Associação Chapecoense de Futebol",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Yago Felipe",
-      "Associação Chapecoense de Futebol",
-      "MF",
+      "Gabriel Grando",
+      "Grêmio FBPA",
+      "GK",
       73,
       73,
       71,
       "name+club+position (eFootball base)"
     ],
     [
-      "Agustín Rossi",
-      "CR Flamengo",
-      "GK",
-      73,
-      79,
-      76,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Alex Sandro",
-      "CR Flamengo",
-      "DF",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Andrew",
-      "CR Flamengo",
-      "GK",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Ayrton Lucas",
-      "CR Flamengo",
-      "DF",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Bruno Henrique",
-      "CR Flamengo",
-      "FW",
-      73,
-      79,
-      76,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Danilo",
-      "CR Flamengo",
-      "DF",
-      73,
-      82,
-      78,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Dyogo Alves",
-      "CR Flamengo",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Emerson",
-      "CR Flamengo",
-      "DF",
-      73,
-      78,
-      75,
-      "first-name+club+position (eFootball base; FD single-token name)"
-    ],
-    [
-      "Erick Pulgar",
-      "CR Flamengo",
-      "MF",
-      73,
-      78,
-      75,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Giorgian de Arrascaeta",
-      "CR Flamengo",
-      "MF",
-      73,
-      82,
-      78,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Gonzalo Plata",
-      "CR Flamengo",
-      "FW",
-      73,
-      77,
-      74,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Guillermo Varela",
-      "CR Flamengo",
+      "Danilo Boza",
+      "Urawa Red Diamonds",
       "DF",
       73,
       75,
       73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Joaquín Freitas",
-      "CR Flamengo",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Jorge Carrascal",
-      "CR Flamengo",
-      "MF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Jorginho",
-      "CR Flamengo",
-      "MF",
-      73,
-      79,
-      76,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Luiz Araujo",
-      "CR Flamengo",
-      "FW",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Léo Ortiz",
-      "CR Flamengo",
-      "DF",
-      73,
-      81,
-      77,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Léo Pereira",
-      "CR Flamengo",
-      "DF",
-      73,
-      81,
-      77,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Pedro",
-      "CR Flamengo",
-      "FW",
-      73,
-      81,
-      77,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Samuel Lino",
-      "CR Flamengo",
-      "FW",
-      73,
-      81,
-      77,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Saúl",
-      "CR Flamengo",
-      "MF",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Vitão",
-      "CR Flamengo",
-      "DF",
-      73,
-      77,
-      74,
       "name+club+position (eFootball base)"
     ],
     [
@@ -5179,75 +4900,84 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Brenner",
+      "Joaquín Lavega",
+      "Coritiba Foot Ball Club",
+      "FW",
+      73,
+      65,
+      65,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Reon Yamahara",
+      "Kawasaki Frontale",
+      "DF",
+      73,
+      67,
+      67,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Naomichi Ueda",
+      "Kashima Antlers",
+      "DF",
+      73,
+      75,
+      73,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Akito Suzuki",
+      "Sanfrecce Hiroshima",
+      "FW",
+      73,
+      65,
+      65,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Shuto Nakano",
+      "Sanfrecce Hiroshima",
+      "DF",
+      73,
+      69,
+      68,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Sota Miura",
+      "Kawasaki Frontale",
+      "DF",
+      73,
+      66,
+      66,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Jamerson Bahia",
+      "Esporte Clube Vitória",
+      "DF",
+      73,
+      74,
+      72,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Andrés Gómez",
       "CR Vasco da Gama",
       "FW",
       73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Bruno Duarte",
-      "CR Vasco da Gama",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Carlos Cuesta",
-      "CR Vasco da Gama",
-      "DF",
-      73,
       77,
       74,
-      "name+club+position (eFootball base)"
+      "suffix+club+position (eFootball base; FD full name is trailing tokens)"
     ],
     [
-      "Cauan Barros",
-      "CR Vasco da Gama",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Cuiabano",
-      "CR Vasco da Gama",
-      "DF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Daniel Fuzato",
-      "CR Vasco da Gama",
+      "Mycael",
+      "Club Athletico Paranaense",
       "GK",
       73,
       73,
       71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "David",
-      "CR Vasco da Gama",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Jair",
-      "CR Vasco da Gama",
-      "MF",
-      73,
-      75,
-      73,
       "name+club+position (eFootball base)"
     ],
     [
@@ -5260,12 +4990,21 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "José Luis Rodríguez",
-      "CR Vasco da Gama",
+      "Lucas Ronier",
+      "Coritiba Foot Ball Club",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Eduardo Doma",
+      "Associação Chapecoense de Futebol",
       "DF",
       73,
-      74,
-      72,
+      73,
+      71,
       "name+club+position (eFootball base)"
     ],
     [
@@ -5278,557 +5017,53 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Lucas Piton",
-      "CR Vasco da Gama",
-      "DF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Léo Jardim",
-      "CR Vasco da Gama",
-      "GK",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Nuno Moreira",
-      "CR Vasco da Gama",
-      "FW",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Paulo Henrique",
-      "CR Vasco da Gama",
-      "DF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Robert Renan",
-      "CR Vasco da Gama",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Santiago Sosa",
-      "CR Vasco da Gama",
+      "Evertton Araújo",
+      "CR Flamengo",
       "MF",
-      73,
-      81,
-      77,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Tchê Tchê",
-      "CR Vasco da Gama",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Thiago Mendes",
-      "CR Vasco da Gama",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Arthur Dias",
-      "Club Athletico Paranaense",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Bruno Zapelli",
-      "Club Athletico Paranaense",
-      "MF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Carlos Terán",
-      "Club Athletico Paranaense",
-      "DF",
       73,
       74,
       72,
-      "name+club+position (eFootball base)"
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Claudinho",
-      "Club Athletico Paranaense",
+      "Nicolas Bosshardt",
+      "São Paulo FC",
       "DF",
       73,
       65,
       65,
-      "name+club+compatible_position (eFootball base)"
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Dudu Kogitzki",
-      "Club Athletico Paranaense",
-      "MF",
-      73,
-      69,
-      68,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Felipe Chiqueti",
-      "Club Athletico Paranaense",
-      "FW",
-      73,
-      67,
-      67,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Felipinho",
-      "Club Athletico Paranaense",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gastón Benavídez",
-      "Club Athletico Paranaense",
-      "DF",
-      73,
-      77,
-      74,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Gilberto",
-      "Club Athletico Paranaense",
-      "DF",
-      73,
-      67,
-      67,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Jadson",
-      "Club Athletico Paranaense",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "João Cruz",
-      "Club Athletico Paranaense",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Juan Felipe Aguirre",
-      "Club Athletico Paranaense",
-      "DF",
-      73,
-      73,
-      71,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Leozinho",
-      "Club Athletico Paranaense",
+      "Rubens Ricoldi",
+      "Associação Chapecoense de Futebol",
       "FW",
       73,
       69,
       68,
-      "name+club+compatible_position (eFootball base)"
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Lucas Esquivel",
-      "Club Athletico Paranaense",
-      "DF",
+      "Yoshinori Mutō",
+      "Vissel Kobe",
+      "FW",
       73,
-      75,
-      73,
+      70,
+      69,
       "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Luiz Gustavo",
-      "Club Athletico Paranaense",
+      "Hayao Kawabe",
+      "Sanfrecce Hiroshima",
       "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Léo",
-      "Club Athletico Paranaense",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Léo Derik",
-      "Club Athletico Paranaense",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Mycael",
-      "Club Athletico Paranaense",
-      "GK",
-      73,
-      73,
-      71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Renan Peixoto",
-      "Club Athletico Paranaense",
-      "FW",
-      73,
-      70,
-      69,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Santos",
-      "Club Athletico Paranaense",
-      "GK",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Stiven Mendoza",
-      "Club Athletico Paranaense",
-      "FW",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Alan Franco",
-      "Clube Atlético Mineiro",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gabriel Delfim",
-      "Clube Atlético Mineiro",
-      "GK",
-      73,
-      69,
-      68,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Igor Gomes",
-      "Clube Atlético Mineiro",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Lyanco",
-      "Clube Atlético Mineiro",
-      "DF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Natanael",
-      "Clube Atlético Mineiro",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Tomás Cuello",
-      "Clube Atlético Mineiro",
-      "FW",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Ademir",
-      "Esporte Clube Bahia",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Caio Alexandre",
-      "Esporte Clube Bahia",
-      "MF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Cristian Olivera",
-      "Esporte Clube Bahia",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "David Duarte",
-      "Esporte Clube Bahia",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Dell",
-      "Esporte Clube Bahia",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Erick",
-      "Esporte Clube Bahia",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Erick Pulga",
-      "Esporte Clube Bahia",
-      "FW",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Everaldo",
-      "Esporte Clube Bahia",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gabriel Xavier",
-      "Esporte Clube Bahia",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gilberto",
-      "Esporte Clube Bahia",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Jean Lucas",
-      "Esporte Clube Bahia",
-      "MF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Kanu",
-      "Esporte Clube Bahia",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Luiz Gustavo",
-      "Esporte Clube Bahia",
-      "DF",
-      73,
-      70,
-      69,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Marcos Victor",
-      "Esporte Clube Bahia",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Mateo Sanabria",
-      "Esporte Clube Bahia",
-      "FW",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Michel Araújo",
-      "Esporte Clube Bahia",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Nicolás Acevedo",
-      "Esporte Clube Bahia",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Rodrigo Nestor",
-      "Esporte Clube Bahia",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Ronaldo",
-      "Esporte Clube Bahia",
-      "GK",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Ruan Pablo",
-      "Esporte Clube Bahia",
-      "FW",
-      73,
-      62,
-      63,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Willian José",
-      "Esporte Clube Bahia",
-      "FW",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Éverton Ribeiro",
-      "Esporte Clube Bahia",
-      "MF",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Camutanga",
-      "Esporte Clube Vitória",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Caíque Gonçalves",
-      "Esporte Clube Vitória",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Dudu",
-      "Esporte Clube Vitória",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Edenilson",
-      "Esporte Clube Vitória",
-      "DF",
       73,
       67,
       67,
-      "name+club+position (eFootball base)"
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Emmanuel Martínez",
-      "Esporte Clube Vitória",
+      "Samuel Gustafson",
+      "Urawa Red Diamonds",
       "MF",
       73,
       73,
@@ -5836,381 +5071,30 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Erick",
-      "Esporte Clube Vitória",
+      "Keno",
+      "Coritiba Foot Ball Club",
       "FW",
       73,
-      73,
-      71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gabriel Baralhas",
-      "Esporte Clube Vitória",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Lucas Arcanjo",
-      "Esporte Clube Vitória",
-      "GK",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Marinho",
-      "Esporte Clube Vitória",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Osvaldo",
-      "Esporte Clube Vitória",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Renato Kayzer",
-      "Esporte Clube Vitória",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Yuri Sena",
-      "Esporte Clube Vitória",
-      "GK",
-      73,
-      65,
-      65,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Agustín Canobbio",
-      "Fluminense FC",
-      "FW",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Alisson",
-      "Fluminense FC",
-      "MF",
-      73,
-      73,
-      71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Fábio",
-      "Fluminense FC",
-      "GK",
-      73,
-      79,
-      76,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Germán Cano",
-      "Fluminense FC",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Guga",
-      "Fluminense FC",
-      "DF",
-      73,
-      73,
-      71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Guilherme Arana",
-      "Fluminense FC",
-      "DF",
-      73,
-      77,
-      74,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Hulk",
-      "Fluminense FC",
-      "FW",
-      73,
-      79,
-      76,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Hércules",
-      "Fluminense FC",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Ignácio",
-      "Fluminense FC",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Igor Rabello",
-      "Fluminense FC",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Jefferson Savarino",
-      "Fluminense FC",
-      "MF",
-      73,
-      78,
-      75,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Jemmes",
-      "Fluminense FC",
-      "DF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "John Kennedy",
-      "Fluminense FC",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Juan Pablo Freytes",
-      "Fluminense FC",
-      "DF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Júlio Fidelis",
-      "Fluminense FC",
-      "DF",
-      73,
-      63,
-      64,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Kevin Serna",
-      "Fluminense FC",
-      "FW",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Luciano Acosta",
-      "Fluminense FC",
-      "MF",
-      73,
-      78,
-      75,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Marcelo Pitaluga",
-      "Fluminense FC",
-      "GK",
-      73,
+      70,
       69,
-      68,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Matheus Martinelli",
-      "Fluminense FC",
-      "MF",
-      73,
-      78,
-      75,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Nonato",
-      "Fluminense FC",
-      "MF",
-      73,
-      74,
-      72,
       "name+club+position (eFootball base)"
     ],
     [
-      "Otávio",
-      "Fluminense FC",
-      "MF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Paulo Henrique Ganso",
-      "Fluminense FC",
-      "MF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Renê",
-      "Fluminense FC",
-      "DF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Riquelme",
-      "Fluminense FC",
+      "Anderson Lopes",
+      "Vissel Kobe",
       "FW",
+      73,
+      67,
+      67,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Tinga",
+      "Coritiba Foot Ball Club",
+      "DF",
       73,
       66,
       66,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Samuel Xavier",
-      "Fluminense FC",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Thiago Silva",
-      "Fluminense FC",
-      "DF",
-      73,
-      82,
-      78,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Vitor Eudes",
-      "Fluminense FC",
-      "GK",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Yeferson Soteldo",
-      "Fluminense FC",
-      "FW",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Carlos Vinícius",
-      "Grêmio FBPA",
-      "FW",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Cristian Pavón",
-      "Grêmio FBPA",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Dodi",
-      "Grêmio FBPA",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Erick Noriega",
-      "Grêmio FBPA",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Fabián Balbuena",
-      "Grêmio FBPA",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gabriel Grando",
-      "Grêmio FBPA",
-      "GK",
-      73,
-      73,
-      71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gustavo Martins",
-      "Grêmio FBPA",
-      "DF",
-      73,
-      75,
-      73,
       "name+club+position (eFootball base)"
     ],
     [
@@ -6223,211 +5107,103 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Luis Eduardo",
-      "Grêmio FBPA",
-      "DF",
+      "Yūya Ōsako",
+      "Vissel Kobe",
+      "FW",
       73,
       65,
       65,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Yago Felipe",
+      "Associação Chapecoense de Futebol",
+      "MF",
+      73,
+      73,
+      71,
       "name+club+position (eFootball base)"
     ],
     [
-      "Marcos Rocha",
-      "Grêmio FBPA",
-      "DF",
+      "Matheus Sávio",
+      "Urawa Red Diamonds",
+      "MF",
       73,
       74,
       72,
       "name+club+position (eFootball base)"
     ],
     [
-      "Martin Braithwaite",
-      "Grêmio FBPA",
+      "Pedro Rocha",
+      "Coritiba Foot Ball Club",
       "FW",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Mathías Villasanti",
-      "Grêmio FBPA",
-      "MF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Riquelme",
-      "Grêmio FBPA",
-      "MF",
-      73,
-      66,
-      66,
-      "first-name+club+position (eFootball base; FD single-token name)"
-    ],
-    [
-      "Wagner Leonardo",
-      "Grêmio FBPA",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Walter Kannemann",
-      "Grêmio FBPA",
-      "DF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Weverton",
-      "Grêmio FBPA",
-      "GK",
-      73,
-      79,
-      76,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Alesson",
-      "Mirassol Futebol Clube",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Alex Muralha",
-      "Mirassol Futebol Clube",
-      "GK",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Carlos Eduardo",
-      "Mirassol Futebol Clube",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Carlos Eduardo",
-      "Mirassol Futebol Clube",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Chico Kim",
-      "Mirassol Futebol Clube",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Daniel Borges",
-      "Mirassol Futebol Clube",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Denilson",
-      "Mirassol Futebol Clube",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Edson Carioca",
-      "Mirassol Futebol Clube",
-      "FW",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "José Aldo",
-      "Mirassol Futebol Clube",
-      "MF",
       73,
       69,
       68,
       "name+club+position (eFootball base)"
     ],
     [
-      "João Victor",
-      "Mirassol Futebol Clube",
+      "Tatsuya Ito",
+      "Kawasaki Frontale",
+      "FW",
+      73,
+      66,
+      66,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Thiago Santos",
+      "Coritiba Foot Ball Club",
       "DF",
+      73,
+      65,
+      65,
+      "name+club+compatible_position (eFootball base)"
+    ],
+    [
+      "Emmanuel Martínez",
+      "Esporte Clube Vitória",
+      "MF",
+      73,
+      73,
+      71,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Marlon Xavier",
+      "Grêmio FBPA",
+      "DF",
+      73,
+      75,
+      73,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Léo Ceará",
+      "Kashima Antlers",
+      "FW",
       73,
       77,
       74,
       "name+club+position (eFootball base)"
     ],
     [
-      "Lucas Oliveira",
-      "Mirassol Futebol Clube",
-      "DF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Negueba",
-      "Mirassol Futebol Clube",
+      "Yuki Kakita",
+      "Kashiwa Reysol",
       "FW",
       73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Neto Moura",
-      "Mirassol Futebol Clube",
-      "MF",
       73,
       71,
-      70,
       "name+club+position (eFootball base)"
     ],
     [
-      "Shaylon",
-      "Mirassol Futebol Clube",
+      "Josué",
+      "Coritiba Foot Ball Club",
       "MF",
       73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Walter",
-      "Mirassol Futebol Clube",
-      "GK",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
+      70,
+      69,
+      "name+club+compatible_position (eFootball base)"
     ],
     [
       "Alex Santana",
@@ -6439,252 +5215,9 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Allan",
-      "SC Corinthians Paulista",
-      "MF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "André Carrillo",
-      "SC Corinthians Paulista",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "André Ramalho",
-      "SC Corinthians Paulista",
+      "Taiyo Koga",
+      "Kashiwa Reysol",
       "DF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Breno Bidon",
-      "SC Corinthians Paulista",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Charles",
-      "SC Corinthians Paulista",
-      "MF",
-      73,
-      71,
-      70,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Fabrizio Angileri",
-      "SC Corinthians Paulista",
-      "DF",
-      73,
-      73,
-      71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Felipe Longo",
-      "SC Corinthians Paulista",
-      "GK",
-      73,
-      69,
-      68,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gabriel",
-      "SC Corinthians Paulista",
-      "DF",
-      73,
-      77,
-      74,
-      "first-name+club+position (eFootball base; FD single-token name)"
-    ],
-    [
-      "Gustavo Henrique",
-      "SC Corinthians Paulista",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Hugo",
-      "SC Corinthians Paulista",
-      "DF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Hugo Souza",
-      "SC Corinthians Paulista",
-      "GK",
-      73,
-      79,
-      76,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Matheus Bidu",
-      "SC Corinthians Paulista",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Matheuzinho",
-      "SC Corinthians Paulista",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Memphis Depay",
-      "SC Corinthians Paulista",
-      "FW",
-      73,
-      81,
-      77,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Pedro Raul",
-      "SC Corinthians Paulista",
-      "FW",
-      73,
-      73,
-      71,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Raniele",
-      "SC Corinthians Paulista",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Rodrigo Garro",
-      "SC Corinthians Paulista",
-      "MF",
-      73,
-      79,
-      76,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Vitinho",
-      "SC Corinthians Paulista",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Yuri Alberto",
-      "SC Corinthians Paulista",
-      "FW",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Adonis Frías",
-      "Santos FC",
-      "DF",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Arthur",
-      "Santos FC",
-      "MF",
-      73,
-      79,
-      76,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Benjamín Rollheiser",
-      "Santos FC",
-      "MF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Diógenes",
-      "Santos FC",
-      "GK",
-      73,
-      67,
-      67,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Everton",
-      "Santos FC",
-      "FW",
-      73,
-      78,
-      75,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Fernando Pradella",
-      "Santos FC",
-      "FW",
-      73,
-      62,
-      63,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gabriel Bontempo",
-      "Santos FC",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gabriel Brazão",
-      "Santos FC",
-      "GK",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Gabriel Menino",
-      "Santos FC",
-      "MF",
       73,
       74,
       72,
@@ -6700,31 +5233,49 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "Gustavo Henrique",
-      "Santos FC",
+      "Fabrizio Angileri",
+      "SC Corinthians Paulista",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Svend Brodersen",
+      "Kawasaki Frontale",
+      "GK",
+      73,
+      63,
+      64,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Keisuke Ōsako",
+      "Sanfrecce Hiroshima",
+      "GK",
+      73,
+      66,
+      66,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Yasuto Wakizaka",
+      "Kawasaki Frontale",
       "MF",
       73,
       71,
       70,
-      "name+club+compatible_position (eFootball base)"
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Igor Vinícius",
-      "Santos FC",
+      "Bruno Pacheco",
+      "Associação Chapecoense de Futebol",
       "DF",
       73,
-      75,
       73,
+      71,
       "name+club+position (eFootball base)"
-    ],
-    [
-      "João Ananias",
-      "Santos FC",
-      "DF",
-      73,
-      65,
-      65,
-      "name+club+compatible_position (eFootball base)"
     ],
     [
       "João Paulo",
@@ -6736,334 +5287,352 @@
       "name+club+position (eFootball base)"
     ],
     [
-      "João Schmidt",
-      "Santos FC",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Luan Peres",
-      "Santos FC",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Lucas Veríssimo",
-      "Santos FC",
-      "DF",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Mateus Xavier",
-      "Santos FC",
-      "FW",
-      73,
-      66,
-      66,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Mayke",
-      "Santos FC",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Miguel Terceros",
-      "Santos FC",
-      "MF",
-      73,
-      70,
-      69,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Nadson",
-      "Santos FC",
-      "FW",
-      73,
-      63,
-      64,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Neymar",
-      "Santos FC",
-      "MF",
-      73,
-      81,
-      77,
-      "first-name+club+position (eFootball base; FD single-token name)"
-    ],
-    [
-      "Pedro Assis",
-      "Santos FC",
-      "FW",
-      73,
-      62,
-      63,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Pepê Fermino",
-      "Santos FC",
-      "MF",
-      73,
-      63,
-      64,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Rodinei",
-      "Santos FC",
-      "DF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Rony",
-      "Santos FC",
-      "FW",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Thaciano",
-      "Santos FC",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Tomás Rincón",
-      "Santos FC",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Vinicius Lira",
-      "Santos FC",
-      "DF",
-      73,
-      66,
-      66,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Willian Arão",
-      "Santos FC",
-      "MF",
-      73,
-      75,
-      73,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Álvaro Barreal",
-      "Santos FC",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "André Silva",
-      "São Paulo FC",
+      "Kevin Viveros",
+      "Club Athletico Paranaense",
       "FW",
       73,
       77,
       74,
-      "name+club+position (eFootball base)"
+      "initial+club+position (eFootball base; source initial expanded)"
     ],
     [
-      "Cauly",
-      "São Paulo FC",
+      "Daiju Sasaki",
+      "Vissel Kobe",
       "MF",
       73,
       74,
       72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Damián Bobadilla",
-      "São Paulo FC",
-      "MF",
-      73,
-      75,
-      73,
       "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Danielzinho",
-      "São Paulo FC",
+      "Alisson",
+      "Fluminense FC",
       "MF",
       73,
-      74,
-      72,
+      73,
+      71,
       "name+club+position (eFootball base)"
     ],
     [
-      "Djhordney",
-      "São Paulo FC",
-      "MF",
+      "Juan Felipe Aguirre",
+      "Club Athletico Paranaense",
+      "DF",
       73,
-      66,
-      66,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Ferreira",
-      "São Paulo FC",
-      "FW",
       73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Jonathan Calleri",
-      "São Paulo FC",
-      "FW",
-      73,
-      77,
-      74,
+      71,
       "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Lucas Moura",
-      "São Paulo FC",
-      "FW",
-      73,
-      78,
-      75,
-      "name+club+compatible_position (eFootball base)"
-    ],
-    [
-      "Lucas Ramon",
-      "São Paulo FC",
+      "Guga",
+      "Fluminense FC",
       "DF",
       73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Lucca Marques",
-      "São Paulo FC",
-      "FW",
       73,
-      65,
-      65,
+      71,
       "name+club+position (eFootball base)"
     ],
     [
-      "Luciano",
-      "São Paulo FC",
-      "FW",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Marcos Antônio",
-      "São Paulo FC",
-      "MF",
-      73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Pablo Maia",
-      "São Paulo FC",
-      "MF",
-      73,
-      74,
-      72,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Rafael",
-      "São Paulo FC",
+      "Shūichi Gonda",
+      "Vissel Kobe",
       "GK",
       73,
-      77,
-      74,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Rafael Toloi",
-      "São Paulo FC",
-      "DF",
-      73,
-      78,
-      75,
-      "name+club+position (eFootball base)"
-    ],
-    [
-      "Robert Arboleda",
-      "São Paulo FC",
-      "DF",
-      73,
-      79,
-      76,
+      63,
+      64,
       "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Ryan Francisco",
-      "São Paulo FC",
+      "Shusaku Nishikawa",
+      "Urawa Red Diamonds",
+      "GK",
+      73,
+      71,
+      70,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Daniel Fuzato",
+      "CR Vasco da Gama",
+      "GK",
+      73,
+      73,
+      71,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Maicon",
+      "Coritiba Foot Ball Club",
+      "DF",
+      73,
+      61,
+      62,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Erick",
+      "Esporte Clube Vitória",
       "FW",
+      73,
+      73,
+      71,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Shunki Higashi",
+      "Sanfrecce Hiroshima",
+      "MF",
+      73,
+      69,
+      68,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Felipe Jonatan",
+      "Coritiba Foot Ball Club",
+      "DF",
       73,
       69,
       68,
       "name+club+position (eFootball base)"
     ],
     [
-      "Sabino",
-      "São Paulo FC",
-      "DF",
+      "Yan",
+      "Kashima Antlers",
+      "FW",
       73,
       75,
       73,
+      "first-name+club+position (eFootball base; FD single-token name)"
+    ],
+    [
+      "Sebastián Gómez",
+      "Coritiba Foot Ball Club",
+      "MF",
+      73,
+      69,
+      68,
+      "initial+club+position (eFootball base; source initial expanded)"
+    ],
+    [
+      "Bruno Melo",
+      "Coritiba Foot Ball Club",
+      "DF",
+      73,
+      66,
+      66,
       "name+club+position (eFootball base)"
     ],
     [
-      "Wendell",
-      "São Paulo FC",
+      "Naoto Arai",
+      "Sanfrecce Hiroshima",
       "DF",
       73,
-      79,
-      76,
+      69,
+      68,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Marcinho",
+      "Kawasaki Frontale",
+      "FW",
+      73,
+      67,
+      67,
       "name+club+position (eFootball base)"
+    ],
+    [
+      "Élber",
+      "Kashima Antlers",
+      "FW",
+      73,
+      74,
+      72,
+      "name+club+compatible_position (eFootball base)"
+    ],
+    [
+      "Matheus Bueno",
+      "Kashima Antlers",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Pedro Raul",
+      "SC Corinthians Paulista",
+      "FW",
+      73,
+      73,
+      71,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Takuro Kaneko",
+      "Urawa Red Diamonds",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+compatible_position (eFootball base)"
+    ],
+    [
+      "Yuki Yamamoto",
+      "Kawasaki Frontale",
+      "MF",
+      73,
+      62,
+      63,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Derik Lacerda",
+      "Kawasaki Frontale",
+      "FW",
+      73,
+      63,
+      64,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Kim Tae-hyeon",
+      "Kashima Antlers",
+      "DF",
+      73,
+      74,
+      72,
+      "name+club+position (eFootball base)"
+    ],
+    [
+      "Edu Ribeiro",
+      "Esporte Clube Vitória",
+      "DF",
+      73,
+      69,
+      68,
+      "first-name+club+position (eFootball base; FD full name)"
     ]
   ],
   "efootball_single_token_matches": [
     [
-      "Maurício Garcez",
+      "Kento Tachibanada",
+      "Kawasaki Frontale",
+      "MF",
+      73,
+      62,
+      63,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Tiago Cóser",
+      "Coritiba Foot Ball Club",
+      "DF",
+      73,
+      57,
+      59,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Gustavo Silva",
+      "Coritiba Foot Ball Club",
+      "MF",
+      73,
+      67,
+      67,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Max Alves",
       "Associação Chapecoense de Futebol",
+      "MF",
+      73,
+      70,
+      69,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Joaquín Lavega",
+      "Coritiba Foot Ball Club",
+      "FW",
+      73,
+      65,
+      65,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Reon Yamahara",
+      "Kawasaki Frontale",
+      "DF",
+      73,
+      67,
+      67,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Akito Suzuki",
+      "Sanfrecce Hiroshima",
+      "FW",
+      73,
+      65,
+      65,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Shuto Nakano",
+      "Sanfrecce Hiroshima",
+      "DF",
+      73,
+      69,
+      68,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Sota Miura",
+      "Kawasaki Frontale",
+      "DF",
+      73,
+      66,
+      66,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Jamerson Bahia",
+      "Esporte Clube Vitória",
+      "DF",
+      73,
+      74,
+      72,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Evertton Araújo",
+      "CR Flamengo",
+      "MF",
+      73,
+      74,
+      72,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Nicolas Bosshardt",
+      "São Paulo FC",
+      "DF",
+      73,
+      65,
+      65,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Rubens Ricoldi",
+      "Associação Chapecoense de Futebol",
+      "FW",
+      73,
+      69,
+      68,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Yoshinori Mutō",
+      "Vissel Kobe",
       "FW",
       73,
       70,
@@ -7071,93 +5640,84 @@
       "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Agustín Rossi",
-      "CR Flamengo",
+      "Hayao Kawabe",
+      "Sanfrecce Hiroshima",
+      "MF",
+      73,
+      67,
+      67,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Anderson Lopes",
+      "Vissel Kobe",
+      "FW",
+      73,
+      67,
+      67,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Yūya Ōsako",
+      "Vissel Kobe",
+      "FW",
+      73,
+      65,
+      65,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Tatsuya Ito",
+      "Kawasaki Frontale",
+      "FW",
+      73,
+      66,
+      66,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Marlon Xavier",
+      "Grêmio FBPA",
+      "DF",
+      73,
+      75,
+      73,
+      "first-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Svend Brodersen",
+      "Kawasaki Frontale",
       "GK",
       73,
-      79,
-      76,
+      63,
+      64,
       "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Emerson",
-      "CR Flamengo",
-      "DF",
+      "Keisuke Ōsako",
+      "Sanfrecce Hiroshima",
+      "GK",
       73,
-      78,
-      75,
-      "first-name+club+position (eFootball base; FD single-token name)"
+      66,
+      66,
+      "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Erick Pulgar",
-      "CR Flamengo",
+      "Yasuto Wakizaka",
+      "Kawasaki Frontale",
       "MF",
       73,
-      78,
-      75,
-      "last-name+club+position (eFootball base; FD full name)"
+      71,
+      70,
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Giorgian de Arrascaeta",
-      "CR Flamengo",
+      "Daiju Sasaki",
+      "Vissel Kobe",
       "MF",
       73,
-      82,
-      78,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Gonzalo Plata",
-      "CR Flamengo",
-      "FW",
-      73,
-      77,
       74,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Guillermo Varela",
-      "CR Flamengo",
-      "DF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Jorge Carrascal",
-      "CR Flamengo",
-      "MF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Bruno Zapelli",
-      "Club Athletico Paranaense",
-      "MF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Felipe Chiqueti",
-      "Club Athletico Paranaense",
-      "FW",
-      73,
-      67,
-      67,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Gastón Benavídez",
-      "Club Athletico Paranaense",
-      "DF",
-      73,
-      77,
-      74,
+      72,
       "last-name+club+position (eFootball base; FD full name)"
     ],
     [
@@ -7170,157 +5730,58 @@
       "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Lucas Esquivel",
-      "Club Athletico Paranaense",
-      "DF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Stiven Mendoza",
-      "Club Athletico Paranaense",
-      "FW",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Agustín Canobbio",
-      "Fluminense FC",
-      "FW",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Guilherme Arana",
-      "Fluminense FC",
-      "DF",
-      73,
-      77,
-      74,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Jefferson Savarino",
-      "Fluminense FC",
-      "MF",
-      73,
-      78,
-      75,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Juan Pablo Freytes",
-      "Fluminense FC",
-      "DF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Luciano Acosta",
-      "Fluminense FC",
-      "MF",
-      73,
-      78,
-      75,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Marcelo Pitaluga",
-      "Fluminense FC",
+      "Shūichi Gonda",
+      "Vissel Kobe",
       "GK",
+      73,
+      63,
+      64,
+      "last-name+club+position (eFootball base; FD full name)"
+    ],
+    [
+      "Shunki Higashi",
+      "Sanfrecce Hiroshima",
+      "MF",
       73,
       69,
       68,
-      "last-name+club+position (eFootball base; FD full name)"
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Matheus Martinelli",
-      "Fluminense FC",
-      "MF",
-      73,
-      78,
-      75,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Paulo Henrique Ganso",
-      "Fluminense FC",
-      "MF",
-      73,
-      75,
-      73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Yeferson Soteldo",
-      "Fluminense FC",
+      "Yan",
+      "Kashima Antlers",
       "FW",
       73,
       75,
       73,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Riquelme",
-      "Grêmio FBPA",
-      "MF",
-      73,
-      66,
-      66,
       "first-name+club+position (eFootball base; FD single-token name)"
     ],
     [
-      "Gabriel",
-      "SC Corinthians Paulista",
+      "Naoto Arai",
+      "Sanfrecce Hiroshima",
       "DF",
       73,
-      77,
-      74,
-      "first-name+club+position (eFootball base; FD single-token name)"
+      69,
+      68,
+      "first-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Neymar",
-      "Santos FC",
+      "Yuki Yamamoto",
+      "Kawasaki Frontale",
       "MF",
       73,
-      81,
-      77,
-      "first-name+club+position (eFootball base; FD single-token name)"
-    ],
-    [
-      "Damián Bobadilla",
-      "São Paulo FC",
-      "MF",
-      73,
-      75,
-      73,
+      62,
+      63,
       "last-name+club+position (eFootball base; FD full name)"
     ],
     [
-      "Jonathan Calleri",
-      "São Paulo FC",
-      "FW",
-      73,
-      77,
-      74,
-      "last-name+club+position (eFootball base; FD full name)"
-    ],
-    [
-      "Robert Arboleda",
-      "São Paulo FC",
+      "Edu Ribeiro",
+      "Esporte Clube Vitória",
       "DF",
       73,
-      79,
-      76,
-      "last-name+club+position (eFootball base; FD full name)"
+      69,
+      68,
+      "first-name+club+position (eFootball base; FD full name)"
     ]
   ],
   "efootball_divergences": [
@@ -7350,6 +5811,15 @@
       71,
       70,
       "name+club+position (eFootball base)"
+    ],
+    [
+      "Takuma Asano",
+      "Sanfrecce Hiroshima",
+      "FW",
+      75,
+      67,
+      67,
+      "last-name+club+position (eFootball base; FD full name)"
     ],
     [
       "Kaio César",
@@ -7442,6 +5912,15 @@
       "name+club+compatible_position (eFootball base)"
     ],
     [
+      "Miki Yamane",
+      "Urawa Red Diamonds",
+      "DF",
+      72,
+      77,
+      74,
+      "name+club+position (eFootball base)"
+    ],
+    [
       "Claudio Spinelli",
       "CR Vasco da Gama",
       "FW",
@@ -7516,56 +5995,2850 @@
   ],
   "efootball_by_club": [
     [
-      "Santos FC",
-      31
+      "Coritiba Foot Ball Club",
+      14
     ],
     [
-      "Fluminense FC",
-      28
+      "Kawasaki Frontale",
+      9
     ],
     [
-      "CR Flamengo",
-      22
-    ],
-    [
-      "Esporte Clube Bahia",
-      22
-    ],
-    [
-      "Club Athletico Paranaense",
-      21
-    ],
-    [
-      "CR Vasco da Gama",
-      20
-    ],
-    [
-      "SC Corinthians Paulista",
-      20
-    ],
-    [
-      "São Paulo FC",
-      19
+      "Kashima Antlers",
+      7
     ],
     [
       "Associação Chapecoense de Futebol",
-      18
+      6
     ],
     [
-      "Grêmio FBPA",
-      16
+      "Sanfrecce Hiroshima",
+      6
     ],
     [
-      "Mirassol Futebol Clube",
-      15
+      "Urawa Red Diamonds",
+      5
+    ],
+    [
+      "CR Vasco da Gama",
+      5
+    ],
+    [
+      "Vissel Kobe",
+      5
     ],
     [
       "Esporte Clube Vitória",
+      4
+    ],
+    [
+      "Grêmio FBPA",
+      3
+    ],
+    [
+      "Club Athletico Paranaense",
+      3
+    ],
+    [
+      "SC Corinthians Paulista",
+      3
+    ],
+    [
+      "Kashiwa Reysol",
+      2
+    ],
+    [
+      "Santos FC",
+      2
+    ],
+    [
+      "Fluminense FC",
+      2
+    ],
+    [
+      "CR Flamengo",
+      1
+    ],
+    [
+      "São Paulo FC",
+      1
+    ]
+  ],
+  "pesdb_rows": 373,
+  "pesdb_matched": 295,
+  "pesdb_changed": 277,
+  "pesdb_unchanged": 18,
+  "pesdb_matches": [
+    [
+      "Ryotaro Tsunoda",
+      "Yokohama F. Marinos",
+      "DF",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Masaya Shibayama",
+      "Cerezo Osaka",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Eduardo Santos",
+      "Red Bull Bragantino",
+      "DF",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Thiago Andrade",
+      "Cerezo Osaka",
+      "FW",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yota Sato",
+      "Nagoya Grampus",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shuto Tanabe",
+      "Tokyo Verdy",
+      "DF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hiroki Akino",
+      "Avispa Fukuoka",
+      "MF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Rikuto Hashimoto",
+      "Vissel Kobe",
+      "MF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takaya Kimura",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Tomoaki Ōkubo",
+      "Kashiwa Reysol",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Chihiro Kato",
+      "Mito HollyHock",
+      "MF",
+      73,
+      63,
+      64,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kayky",
+      "SC Internacional",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Naohiro Sugiyama",
+      "JEF United Chiba",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Maaya Sako",
+      "Tokyo Verdy",
+      "DF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Naoki Hayashi",
+      "Tokyo Verdy",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Andrés Hurtado",
+      "Red Bull Bragantino",
+      "DF",
+      73,
+      73,
+      71,
+      "suffix+club+position (pesdb base; FD full name is trailing tokens)"
+    ],
+    [
+      "Konosuke Nishikawa",
+      "Mito HollyHock",
+      "GK",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Mateus Brunetti",
+      "Shimizu S-Pulse",
+      "DF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Haruki Arai",
+      "Kyoto Sanga FC",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hiroto Yamami",
+      "Tokyo Verdy",
+      "FW",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Fabinho",
+      "Red Bull Bragantino",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Taichi Kikuchi",
+      "Nagoya Grampus",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Eiji Miyamoto",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuto Yamashita",
+      "Mito HollyHock",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kaina Tanimura",
+      "Yokohama F. Marinos",
+      "FW",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Welton Felipe",
+      "Gamba Osaka",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shuhei Matsubara",
+      "Mito HollyHock",
+      "GK",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Marcelo Ryan",
+      "FC Tokyo",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yudai Kimura",
+      "Nagoya Grampus",
+      "FW",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Taishi Semba",
+      "Mito HollyHock",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Haruka Motoyama",
+      "Fagiano Okayama",
+      "DF",
+      73,
+      66,
+      66,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Riku Yamane",
+      "Yokohama F. Marinos",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuta Ueda",
+      "JEF United Chiba",
+      "DF",
+      73,
+      65,
+      65,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Vitor Roque",
+      "SE Palmeiras",
+      "FW",
+      73,
+      79,
+      76,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hayate Tanaka",
+      "FC Tokyo",
+      "GK",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Genta Miura",
+      "Gamba Osaka",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "George Onaiwu",
+      "Yokohama F. Marinos",
+      "FW",
+      73,
+      65,
+      65,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Gakuji Ōta",
+      "Kyoto Sanga FC",
+      "GK",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Sei Muroya",
+      "FC Tokyo",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kazuki Kozuka",
+      "Shimizu S-Pulse",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Alexander Scholz",
+      "FC Tokyo",
+      "DF",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Motoki Nagakura",
+      "FC Tokyo",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kyohei Noborizato",
+      "Cerezo Osaka",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Masaya Matsumoto",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kento Hashimoto",
+      "FC Tokyo",
+      "MF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kengo Nagai",
+      "Kashiwa Reysol",
+      "GK",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ibuki Fujita",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryota Suzuki",
+      "JEF United Chiba",
+      "GK",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kōta Tawaratsumida",
+      "FC Tokyo",
+      "FW",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Keisuke Tsukui",
+      "Kashima Antlers",
+      "DF",
+      73,
+      63,
+      64,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Reiju Tsuruno",
+      "Avispa Fukuoka",
+      "FW",
+      73,
+      63,
+      64,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Masato Shigemi",
+      "Avispa Fukuoka",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shinnosuke Fukuda",
+      "Kyoto Sanga FC",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Sen Takagi",
+      "Shimizu S-Pulse",
+      "DF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Justin Homma",
+      "Vissel Kobe",
+      "DF",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Gaku Nawata",
+      "Gamba Osaka",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Gakuto Kawamura",
+      "Tokyo Verdy",
+      "MF",
+      73,
+      58,
+      60,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Kein Satō",
+      "FC Tokyo",
+      "FW",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryota Kuboniwa",
+      "JEF United Chiba",
+      "DF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryosuke Shirai",
+      "Tokyo Verdy",
+      "FW",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Jefté",
+      "SE Palmeiras",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Wataru Goto",
+      "FC Tokyo",
+      "GK",
+      73,
+      61,
+      62,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shosei Usui",
+      "Avispa Fukuoka",
+      "FW",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yui Inokoshi",
+      "Shimizu S-Pulse",
+      "GK",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shioki Takayama",
+      "Vissel Kobe",
+      "GK",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Alix Vinicius",
+      "Red Bull Bragantino",
+      "DF",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Koki Kumasaka",
+      "Kashiwa Reysol",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Joi Yamamoto",
+      "Tokyo Verdy",
+      "MF",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Rin Mito",
+      "Gamba Osaka",
+      "MF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kiichi Yamazaki",
+      "Mito HollyHock",
+      "MF",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Keisuke Nakamura",
+      "Tokyo Verdy",
+      "GK",
+      73,
+      62,
+      63,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kosei Suwama",
+      "Yokohama F. Marinos",
+      "DF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yu Hashimoto",
+      "Avispa Fukuoka",
+      "DF",
+      73,
+      65,
+      65,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "João Pedro",
+      "Kyoto Sanga FC",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Homare Tokuda",
+      "Kashima Antlers",
+      "FW",
+      73,
+      61,
+      62,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takuji Yonemoto",
+      "Kyoto Sanga FC",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yugo Okawa",
+      "Kashima Antlers",
+      "DF",
+      73,
+      61,
+      62,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Minato Yoshida",
+      "Kashima Antlers",
+      "FW",
+      73,
+      59,
+      61,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Yusei Yamanouchi",
+      "Kashiwa Reysol",
+      "DF",
+      73,
+      62,
+      63,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yosuke Uchida",
+      "Tokyo Verdy",
+      "DF",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Issei Kumatoriya",
+      "Tokyo Verdy",
+      "FW",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shungo Sugiura",
+      "Nagoya Grampus",
+      "FW",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yoon Sung-jun",
+      "Kyoto Sanga FC",
+      "MF",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ken Isibor",
+      "Cerezo Osaka",
+      "GK",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kaito Yamada",
+      "Vissel Kobe",
+      "DF",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Minato Kamiyama",
+      "Mito HollyHock",
+      "GK",
+      73,
+      62,
+      63,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hayata Yamamoto",
+      "Mito HollyHock",
+      "MF",
+      73,
+      65,
+      65,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Kenta Itakura",
+      "Mito HollyHock",
+      "DF",
+      73,
+      65,
+      65,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yudai Shimamoto",
+      "Shimizu S-Pulse",
+      "MF",
+      73,
+      62,
+      63,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ichika Maeda",
+      "Avispa Fukuoka",
+      "FW",
+      73,
+      63,
+      64,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Travis Takahashi",
+      "Cerezo Osaka",
+      "DF",
+      73,
+      63,
+      64,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Keisuke Tada",
+      "Mito HollyHock",
+      "FW",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Tomotaro Sasaki",
+      "Shimizu S-Pulse",
+      "GK",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kanshiro Suemune",
+      "Fagiano Okayama",
+      "FW",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryo Senda",
+      "Fagiano Okayama",
+      "DF",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Makoto Himeno",
+      "JEF United Chiba",
+      "MF",
+      73,
+      59,
+      61,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Sota Ofuji",
+      "Tokyo Verdy",
+      "FW",
+      73,
+      57,
+      59,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shun Matsuda",
+      "Fagiano Okayama",
+      "GK",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Alex Souza",
+      "Kyoto Sanga FC",
+      "FW",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shota Yamashita",
+      "Mito HollyHock",
+      "MF",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takato Yamamoto",
+      "Gamba Osaka",
+      "FW",
+      73,
+      58,
+      60,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Keigo Suzuki",
+      "Shimizu S-Pulse",
+      "MF",
+      73,
+      57,
+      59,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Lucas Evangelista",
+      "SE Palmeiras",
+      "MF",
+      73,
+      79,
+      76,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Gabriel",
+      "Red Bull Bragantino",
+      "MF",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shinji Kagawa",
+      "Cerezo Osaka",
+      "MF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Matheus Pereira",
+      "Cruzeiro EC",
+      "MF",
+      73,
+      81,
+      77,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Koki Anzai",
+      "Kashima Antlers",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yosuke Ideguchi",
+      "Vissel Kobe",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kentaro Kakoi",
+      "Kyoto Sanga FC",
+      "GK",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuji Kajikawa",
+      "Kashima Antlers",
+      "GK",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yūsuke Kobayashi",
+      "JEF United Chiba",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takashi Sawada",
+      "V-Varen Nagasaki",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Hokuto Shimoda",
+      "FC Machida Zelvia",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Koya Yuruki",
+      "Kashiwa Reysol",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kazuya Miyahara",
+      "Tokyo Verdy",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shinnosuke Hatanaka",
+      "Cerezo Osaka",
+      "DF",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hiroyuki Mae",
+      "FC Machida Zelvia",
+      "MF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryogo Yamasaki",
+      "V-Varen Nagasaki",
+      "FW",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shinnosuke Nakatani",
+      "Gamba Osaka",
+      "DF",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kento Misao",
+      "Kashima Antlers",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Mateus Castro",
+      "Nagoya Grampus",
+      "FW",
+      73,
+      74,
+      72,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Erik",
+      "FC Machida Zelvia",
+      "FW",
+      73,
+      71,
+      70,
+      "first-name+club+position (pesdb base; FD single-token name)"
+    ],
+    [
+      "Dion Cools",
+      "Cerezo Osaka",
+      "DF",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Jun Ichimori",
+      "Gamba Osaka",
+      "GK",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Masaya Okugawa",
+      "Kyoto Sanga FC",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takuma Nishimura",
+      "FC Machida Zelvia",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryoya Ogawa",
+      "Kashima Antlers",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "José Aurelio Suárez",
+      "JEF United Chiba",
+      "GK",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yoshinori Suzuki",
+      "Kyoto Sanga FC",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryuta Koike",
+      "Kashima Antlers",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Gaku Shibasaki",
+      "Kashima Antlers",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yohei Takeda",
+      "Nagoya Grampus",
+      "GK",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Teruhito Nakagawa",
+      "FC Tokyo",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ataru Esaka",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Agustín Sant'Anna",
+      "Red Bull Bragantino",
+      "DF",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Koya Kitagawa",
+      "Shimizu S-Pulse",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Thomas Deng",
+      "Yokohama F. Marinos",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Juninho",
+      "SC Internacional",
+      "DF",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Masaaki Murakami",
+      "Kyoto Sanga FC",
+      "GK",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hiroto Goya",
+      "JEF United Chiba",
+      "FW",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Oh Se-hun",
+      "Shimizu S-Pulse",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Masato Yuzawa",
+      "Avispa Fukuoka",
+      "DF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Rikito Inoue",
+      "Cerezo Osaka",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Jordy Croux",
+      "Yokohama F. Marinos",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryuji Izumi",
+      "Nagoya Grampus",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Matheus Vidotto",
+      "Tokyo Verdy",
+      "GK",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Issam Jebali",
+      "Gamba Osaka",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Neta Lavi",
+      "FC Machida Zelvia",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Dean David",
+      "Yokohama F. Marinos",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Mitsuki Saito",
+      "Kyoto Sanga FC",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Mizuki Arai",
+      "Mito HollyHock",
+      "MF",
+      73,
+      66,
+      66,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Masaya Tashiro",
+      "Avispa Fukuoka",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yūta Kamiya",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yusuke Segawa",
+      "Kashiwa Reysol",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Tsukasa Morishima",
+      "Nagoya Grampus",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Lucas Fernandes",
+      "Cerezo Osaka",
+      "MF",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ibrahim Drešević",
+      "FC Machida Zelvia",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takahiro Ko",
+      "FC Tokyo",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Masato Morishige",
+      "FC Tokyo",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ikki Arai",
+      "V-Varen Nagasaki",
+      "DF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Rei Hirakawa",
+      "Tokyo Verdy",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Keiya Shiihashi",
+      "Avispa Fukuoka",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Manato Shinada",
+      "JEF United Chiba",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takuya Uchida",
+      "Nagoya Grampus",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Sodai Hasukawa",
+      "Shimizu S-Pulse",
+      "DF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yudai Konishi",
+      "Kashiwa Reysol",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuya Yamagishi",
+      "Nagoya Grampus",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Daichi Tagami",
+      "Fagiano Okayama",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Satoki Uejō",
+      "Cerezo Osaka",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Yota Maejima",
+      "Avispa Fukuoka",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Keiya Sento",
+      "FC Machida Zelvia",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuto Nagatomo",
+      "FC Tokyo",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Fabrício Bruno",
+      "Cruzeiro EC",
+      "DF",
+      73,
+      79,
+      76,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kosuke Saito",
+      "Tokyo Verdy",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hijiri Onaga",
+      "V-Varen Nagasaki",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Teruki Hara",
+      "Nagoya Grampus",
+      "DF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kyosuke Tagawa",
+      "Kashima Antlers",
+      "FW",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuri Araujo",
+      "Yokohama F. Marinos",
+      "FW",
+      73,
+      69,
+      68,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Félix Torres",
+      "SC Internacional",
+      "DF",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takumi Nagura",
+      "V-Varen Nagasaki",
+      "MF",
+      73,
+      65,
+      65,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kaito Chida",
+      "Kashima Antlers",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Akira Fantini",
+      "Kyoto Sanga FC",
+      "GK",
+      73,
+      65,
+      65,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryo Miyaichi",
+      "Yokohama F. Marinos",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takayuki Mae",
+      "JEF United Chiba",
+      "DF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Koki Yonekura",
+      "JEF United Chiba",
+      "MF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Joaquín Piquerez",
+      "SE Palmeiras",
+      "DF",
+      73,
+      78,
+      75,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takashi Usami",
+      "Gamba Osaka",
+      "MF",
+      73,
+      79,
+      76,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hiroki Mawatari",
+      "Tokyo Verdy",
+      "GK",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Temma Matsuda",
+      "Kyoto Sanga FC",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Daiki Miya",
+      "Avispa Fukuoka",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kosei Tani",
+      "FC Machida Zelvia",
+      "GK",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kazuki Tanaka",
+      "JEF United Chiba",
+      "FW",
+      73,
+      67,
+      67,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Jean Patric",
+      "Vissel Kobe",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuya Oki",
+      "Shimizu S-Pulse",
+      "GK",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Haruki Saruta",
+      "Kashiwa Reysol",
+      "GK",
+      73,
+      65,
+      65,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Naoki Tsubaki",
+      "JEF United Chiba",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Ren Komatsu",
+      "Vissel Kobe",
+      "FW",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuya Fukuda",
+      "Tokyo Verdy",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shimpei Fukuoka",
+      "Kyoto Sanga FC",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Arata Watanabe",
+      "Mito HollyHock",
+      "FW",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Sachiro Toshima",
+      "Kashiwa Reysol",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Togo Umeda",
+      "Shimizu S-Pulse",
+      "GK",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kohei Okuno",
+      "Avispa Fukuoka",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Koji Toriumi",
+      "JEF United Chiba",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Masaru Hidaka",
+      "JEF United Chiba",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Juninho Capixaba",
+      "Red Bull Bragantino",
+      "DF",
+      73,
+      78,
+      75,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Aleksandar Čavrić",
+      "Kashima Antlers",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Henrique Trevisan",
+      "Kyoto Sanga FC",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Bruno Henrique",
+      "SC Internacional",
+      "MF",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shunya Yoneda",
+      "V-Varen Nagasaki",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shuhei Tokumoto",
+      "Nagoya Grampus",
+      "DF",
+      73,
+      69,
+      68,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Eduardo Sasha",
+      "Red Bull Bragantino",
+      "FW",
+      73,
+      77,
+      74,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Rafael Elias",
+      "Kyoto Sanga FC",
+      "FW",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Riku Matsuda",
+      "Tokyo Verdy",
+      "DF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Gen Shoji",
+      "FC Machida Zelvia",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shintaro Nago",
+      "Avispa Fukuoka",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Goro Kawanami",
+      "Fagiano Okayama",
+      "GK",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Gōtoku Sakai",
+      "Vissel Kobe",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kensuke Nagai",
+      "Nagoya Grampus",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Marco Túlio",
+      "Kyoto Sanga FC",
+      "FW",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takumi Kamijima",
+      "Avispa Fukuoka",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuki Soma",
+      "FC Machida Zelvia",
+      "FW",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ikuma Sekigawa",
+      "Kashima Antlers",
+      "DF",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kaio Jorge",
+      "Cruzeiro EC",
+      "FW",
+      73,
+      79,
+      76,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryosuke Kojima",
+      "Kashiwa Reysol",
+      "GK",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Tokuma Suzuki",
+      "Gamba Osaka",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Capixaba",
+      "Shimizu S-Pulse",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shōta Fujio",
+      "FC Machida Zelvia",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Koki Morita",
+      "Tokyo Verdy",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Johan Carbonero",
+      "SC Internacional",
+      "FW",
+      73,
+      77,
+      74,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kazuki Fujita",
+      "Avispa Fukuoka",
+      "GK",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryuho Kikuchi",
+      "FC Machida Zelvia",
+      "MF",
+      73,
+      73,
+      71,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Takumi Nakamura",
+      "Cerezo Osaka",
+      "DF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Keita Takahata",
+      "V-Varen Nagasaki",
+      "DF",
+      73,
+      67,
+      67,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Shogo Sasaki",
+      "Gamba Osaka",
+      "DF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Taishi Taguchi",
+      "JEF United Chiba",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Daihachi Okamura",
+      "FC Machida Zelvia",
+      "DF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuya Nagasawa",
+      "Tokyo Verdy",
+      "GK",
+      73,
+      65,
+      65,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Katsuhiro Nakayama",
+      "Nagoya Grampus",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Masahito Ono",
+      "Nagoya Grampus",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Rui Sueyoshi",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuto Yamada",
+      "Kashiwa Reysol",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yusei Egawa",
+      "V-Varen Nagasaki",
+      "DF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuji Kitajima",
+      "Avispa Fukuoka",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Noah Kenshin Browne",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Mao Hosoya",
+      "Kashiwa Reysol",
+      "FW",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Jun Nishikawa",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Riku Handa",
+      "Gamba Osaka",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kim Seung-gyu",
+      "FC Tokyo",
+      "GK",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hiroki Iikura",
+      "Yokohama F. Marinos",
+      "GK",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Rio Omori",
+      "FC Tokyo",
+      "DF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hayato Okuda",
+      "Cerezo Osaka",
+      "DF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kyota Tokiwa",
+      "FC Tokyo",
+      "MF",
+      73,
+      58,
+      60,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shuto Abe",
+      "Gamba Osaka",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Teppei Oka",
+      "Avispa Fukuoka",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuki Nogami",
+      "Nagoya Grampus",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Tomoya Miki",
+      "Avispa Fukuoka",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Hisashi Jogo",
+      "Avispa Fukuoka",
+      "FW",
+      73,
+      63,
+      64,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Eduardo",
+      "JEF United Chiba",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Lucão",
+      "Fagiano Okayama",
+      "FW",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Marcelo Lomba",
+      "SE Palmeiras",
+      "GK",
+      73,
+      75,
+      73,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Powell Obinna Obi",
+      "Avispa Fukuoka",
+      "GK",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shunta Tanaka",
+      "Cerezo Osaka",
+      "MF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Alexandro Bernabei",
+      "SC Internacional",
+      "DF",
+      73,
+      77,
+      74,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Shoji Toyama",
+      "Gamba Osaka",
+      "FW",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Zain Issaka",
+      "JEF United Chiba",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryō Takeuchi",
+      "Fagiano Okayama",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ryōhei Shirasaki",
+      "FC Machida Zelvia",
+      "MF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takuya Kida",
+      "Yokohama F. Marinos",
+      "MF",
+      73,
+      73,
+      71,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yutaka Yoshida",
+      "Shimizu S-Pulse",
+      "DF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kaito Suzuki",
+      "Tokyo Verdy",
+      "DF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Tomoya Inukai",
+      "Kashiwa Reysol",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuji Takahashi",
+      "Shimizu S-Pulse",
+      "DF",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yūta Matsumura",
+      "Kashima Antlers",
+      "MF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kai Matsuzaki",
+      "Shimizu S-Pulse",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuma Obata",
+      "Avispa Fukuoka",
+      "GK",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Asahi Uenaka",
+      "Gamba Osaka",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Ayumu Ōhata",
+      "Cerezo Osaka",
+      "DF",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Paulinho",
+      "SC Internacional",
+      "MF",
+      73,
+      74,
+      72,
+      "first-name+club+position (pesdb base; FD single-token name)"
+    ],
+    [
+      "Kenta Matsumoto",
+      "Kashiwa Reysol",
+      "GK",
+      73,
+      70,
+      69,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Yuan Matsuhashi",
+      "Tokyo Verdy",
+      "MF",
+      73,
+      66,
+      66,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Jelani Reshaun Sumiyoshi",
+      "Shimizu S-Pulse",
+      "DF",
+      73,
+      70,
+      69,
+      "initial+club+position (pesdb base; source initial expanded)"
+    ],
+    [
+      "Ryoya Yamashita",
+      "Gamba Osaka",
+      "FW",
+      73,
+      71,
+      70,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Fuki Yamada",
+      "FC Tokyo",
+      "FW",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Cássio",
+      "Cruzeiro EC",
+      "GK",
+      73,
+      79,
+      76,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Alan Patrick",
+      "SC Internacional",
+      "MF",
+      73,
+      79,
+      76,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Itsuki Someno",
+      "Tokyo Verdy",
+      "FW",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Takumi Mase",
+      "Mito HollyHock",
+      "DF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kenta Inoue",
+      "Shimizu S-Pulse",
+      "MF",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kento Hashimoto",
+      "FC Tokyo",
+      "DF",
+      73,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Kazuki Fujimoto",
+      "Avispa Fukuoka",
+      "FW",
+      73,
+      70,
+      69,
+      "name+club+compatible_position (pesdb base)"
+    ],
+    [
+      "Hisashi Appiah Tawiah",
+      "Kyoto Sanga FC",
+      "DF",
+      73,
+      70,
+      69,
+      "initial+club+position (pesdb base; source initial expanded)"
+    ],
+    [
+      "Ryō Nemoto",
+      "Mito HollyHock",
+      "FW",
+      73,
+      67,
+      67,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Isidro Pitta",
+      "Red Bull Bragantino",
+      "FW",
+      73,
+      74,
+      72,
+      "name+club+position (pesdb base)"
+    ],
+    [
+      "Go Kambayashi",
+      "Cerezo Osaka",
+      "GK",
+      73,
+      61,
+      62,
+      "name+club+position (pesdb base)"
+    ]
+  ],
+  "pesdb_single_token_matches": [
+    [
+      "Erik",
+      "FC Machida Zelvia",
+      "FW",
+      73,
+      71,
+      70,
+      "first-name+club+position (pesdb base; FD single-token name)"
+    ],
+    [
+      "Paulinho",
+      "SC Internacional",
+      "MF",
+      73,
+      74,
+      72,
+      "first-name+club+position (pesdb base; FD single-token name)"
+    ]
+  ],
+  "pesdb_divergences": [
+    [
+      "Hayato Inamura",
+      "FC Tokyo",
+      "DF",
+      66,
+      69,
+      68,
+      "name+club+position (pesdb base)"
+    ]
+  ],
+  "pesdb_by_club": [
+    [
+      "Tokyo Verdy",
+      23
+    ],
+    [
+      "Avispa Fukuoka",
+      22
+    ],
+    [
+      "Kyoto Sanga FC",
+      19
+    ],
+    [
+      "JEF United Chiba",
+      18
+    ],
+    [
+      "Shimizu S-Pulse",
+      18
+    ],
+    [
+      "FC Tokyo",
+      18
+    ],
+    [
+      "Fagiano Okayama",
+      17
+    ],
+    [
+      "Cerezo Osaka",
+      16
+    ],
+    [
+      "Nagoya Grampus",
+      16
+    ],
+    [
+      "Gamba Osaka",
+      16
+    ],
+    [
+      "Mito HollyHock",
+      15
+    ],
+    [
+      "Kashima Antlers",
+      15
+    ],
+    [
+      "Kashiwa Reysol",
+      14
+    ],
+    [
+      "FC Machida Zelvia",
+      14
+    ],
+    [
+      "Yokohama F. Marinos",
       12
     ],
     [
-      "Clube Atlético Mineiro",
-      6
+      "Red Bull Bragantino",
+      9
+    ],
+    [
+      "Vissel Kobe",
+      8
+    ],
+    [
+      "SC Internacional",
+      8
+    ],
+    [
+      "V-Varen Nagasaki",
+      8
+    ],
+    [
+      "SE Palmeiras",
+      5
+    ],
+    [
+      "Cruzeiro EC",
+      4
     ]
   ],
   "ovr_fallback_matches": 244,
@@ -7757,36 +9030,12 @@
       45
     ],
     [
-      "Kashiwa Reysol",
-      41
-    ],
-    [
-      "Vissel Kobe",
-      38
-    ],
-    [
       "Mamelodi Sundowns F.C.",
       36
     ],
     [
       "Al Ahly SC",
       33
-    ],
-    [
-      "Gamba Osaka",
-      33
-    ],
-    [
-      "JEF United Chiba",
-      32
-    ],
-    [
-      "FC Machida Zelvia",
-      32
-    ],
-    [
-      "Red Bull Bragantino",
-      31
     ],
     [
       "FC Orenburg",
@@ -7797,43 +9046,11 @@
       31
     ],
     [
-      "Kawasaki Frontale",
-      31
-    ],
-    [
-      "Cruzeiro EC",
-      30
-    ],
-    [
-      "Shimizu S-Pulse",
-      30
-    ],
-    [
-      "Coritiba Foot Ball Club",
-      29
-    ],
-    [
       "Port F.C.",
       29
     ],
     [
-      "Tokyo Verdy",
-      29
-    ],
-    [
-      "Avispa Fukuoka",
-      29
-    ],
-    [
-      "Kashima Antlers",
-      29
-    ],
-    [
       "Ratchaburi F.C.",
-      28
-    ],
-    [
-      "Fagiano Okayama",
       28
     ],
     [
@@ -7846,10 +9063,6 @@
     ],
     [
       "Tigres UANL",
-      27
-    ],
-    [
-      "Yokohama F. Marinos",
       27
     ],
     [
@@ -7867,11 +9080,71 @@
     [
       "FC Lokomotiv Moscow",
       27
+    ],
+    [
+      "FC Akron Tolyatti",
+      27
+    ],
+    [
+      "FC Seoul",
+      27
+    ],
+    [
+      "Buriram United F.C.",
+      27
+    ],
+    [
+      "PFC Krylia Sovetov Samara",
+      27
+    ],
+    [
+      "Hanoi FC",
+      27
+    ],
+    [
+      "Orlando Pirates F.C.",
+      26
+    ],
+    [
+      "FC Baltika Kaliningrad",
+      26
+    ],
+    [
+      "ŠK Slovan Bratislava",
+      26
+    ],
+    [
+      "FC Dynamo Makhachkala",
+      26
+    ],
+    [
+      "Huachipato FC",
+      26
+    ],
+    [
+      "Thể Công–Viettel FC",
+      26
+    ],
+    [
+      "Cruzeiro EC",
+      26
+    ],
+    [
+      "Cruz Azul",
+      26
+    ],
+    [
+      "Red Star Belgrade",
+      26
+    ],
+    [
+      "PFC CSKA Moscow",
+      26
     ]
   ],
   "corinthians": {
     "total": 33,
-    "calibrated_this_run": 21,
+    "calibrated_this_run": 4,
     "still_unmatched": 12,
     "players": [
       "Raniele",
@@ -7910,18 +9183,21 @@
     ]
   },
   "cumulative": {
-    "ovr_matched_total": 9687,
-    "ovr_matched_before_this_run": 9437,
+    "ovr_matched_total": 10039,
+    "ovr_matched_before_this_run": 9687,
     "ovr_matched_this_run": 563,
     "ovr_changed_this_run": 0,
     "approved_playstyle_links_total": 16796,
     "approved_playstyle_links_before_this_run": 16796,
     "styles_inserted_this_run": 0,
-    "efootball_matched_total": 250,
+    "efootball_matched_total": 307,
     "fc26_matched_total": 9437,
-    "efootball_matched_this_run": 250,
-    "efootball_changed_this_run": 229,
-    "still_fd_v02": 13397
+    "pesdb_matched_total": 295,
+    "efootball_matched_this_run": 78,
+    "efootball_changed_this_run": 55,
+    "pesdb_matched_this_run": 295,
+    "pesdb_changed_this_run": 277,
+    "still_fd_v02": 13065
   },
   "club_aliases_applied": [
     [
@@ -8532,9 +9808,15 @@
     "max": 20
   },
   "ovr_delta_efootball_minus_fd": {
-    "mean": 0.78,
-    "median": 1.0,
-    "min": -11,
+    "mean": -0.06,
+    "median": 1,
+    "min": -16,
     "max": 9
+  },
+  "ovr_delta_pesdb_minus_fd": {
+    "mean": -4.32,
+    "median": -4,
+    "min": -16,
+    "max": 8
   }
 }
