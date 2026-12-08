@@ -970,6 +970,1302 @@
       "birth_date": "2001-11-28",
       "method": "dob_verified",
       "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140596534",
+      "catalog_id": "reep_pf16b693b",
+      "name": "Ewan Hatfout",
+      "birth_date": "2000-04-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q137593748",
+      "catalog_id": "reep_p62f061a5",
+      "name": "Sam Waller",
+      "birth_date": "2003-09-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141329787",
+      "catalog_id": "reep_pd8eece07",
+      "name": "Karlen Hovhannisyan",
+      "birth_date": "2005-04-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139923266",
+      "catalog_id": "reep_p1e645811",
+      "name": "Leonardo Colombo",
+      "birth_date": "2005-06-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q124827238",
+      "catalog_id": "reep_p899cc388",
+      "name": "Konstantinos Tanoulis",
+      "birth_date": "2005-03-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q131195829",
+      "catalog_id": "reep_p28b0d2e0",
+      "name": "Finley Thorndike",
+      "birth_date": "2002-03-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141496695",
+      "catalog_id": "reep_p48e2933a",
+      "name": "Édouard Soumah-Abbad",
+      "birth_date": "2003-03-31",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141158839",
+      "catalog_id": "reep_p257e249f",
+      "name": "Oscar Häggström",
+      "birth_date": "2004-04-24",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q126918476",
+      "catalog_id": "reep_p088a7b8d",
+      "name": "Jeremiah Chilokoa-Mullen",
+      "birth_date": "2004-06-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139892632",
+      "catalog_id": "reep_pf5a6818b",
+      "name": "Joe Wormleighton",
+      "birth_date": "2003-12-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138915536",
+      "catalog_id": "reep_p87aac2e6",
+      "name": "Mamadou Diagne",
+      "birth_date": "2003-09-14",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141637267",
+      "catalog_id": "reep_p012b5575",
+      "name": "Matteo Fiorenza",
+      "birth_date": "2003-06-15",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q131786157",
+      "catalog_id": "reep_pe130f84e",
+      "name": "Tommy Backwell",
+      "birth_date": "2003-06-22",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141048992",
+      "catalog_id": "reep_p21d49594",
+      "name": "Paul Walters",
+      "birth_date": "2004-04-11",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139556130",
+      "catalog_id": "reep_pa07a86c7",
+      "name": "Mackenzie Maltby",
+      "birth_date": "2004-12-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q133502709",
+      "catalog_id": "reep_p7ec0a5f6",
+      "name": "Kobei Moore",
+      "birth_date": "2004-11-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139437003",
+      "catalog_id": "reep_pbe8ba10b",
+      "name": "Greg Sandiford",
+      "birth_date": "2005-05-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q134269334",
+      "catalog_id": "reep_p7da57c75",
+      "name": "Enzo Genton",
+      "birth_date": "2006-03-31",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q142084284",
+      "catalog_id": "reep_pb520de80",
+      "name": "Grenik Petrosyan",
+      "birth_date": "2001-12-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139827585",
+      "catalog_id": "reep_pe1f64f5b",
+      "name": "Elijah Odede",
+      "birth_date": "2007-01-12",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141462161",
+      "catalog_id": "reep_p6720ca68",
+      "name": "Gideon Uche Goodlad",
+      "birth_date": "2005-01-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q142342499",
+      "catalog_id": "reep_pd99f91e5",
+      "name": "Guilherme Henrique",
+      "birth_date": "2006-12-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q128601742",
+      "catalog_id": "reep_p21107c96",
+      "name": "Alfie Taylor",
+      "birth_date": "2004-02-22",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141520314",
+      "catalog_id": "reep_pc526cf17",
+      "name": "Malibongwe Khoza",
+      "birth_date": "2004-03-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q129262893",
+      "catalog_id": "reep_p8716fc1b",
+      "name": "Alfie Massey",
+      "birth_date": "2006-01-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140453756",
+      "catalog_id": "reep_pdb43d30e",
+      "name": "Alex Almansa",
+      "birth_date": "2003-11-08",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141505174",
+      "catalog_id": "reep_pc3ec3b67",
+      "name": "Pietro Candelari",
+      "birth_date": "2005-01-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q129033718",
+      "catalog_id": "reep_p6c9b2aec",
+      "name": "Jaden Dixon",
+      "birth_date": "2007-05-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q124987920",
+      "catalog_id": "reep_p1060e591",
+      "name": "Nathaniel Edwards",
+      "birth_date": "2002-10-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141162758",
+      "catalog_id": "reep_p401e16c2",
+      "name": "Per van Loon",
+      "birth_date": "2004-12-31",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140633147",
+      "catalog_id": "reep_p0e6aa243",
+      "name": "Mamoudou Cissokho",
+      "birth_date": "2007-12-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139894233",
+      "catalog_id": "reep_p1e21f772",
+      "name": "Ryan White",
+      "birth_date": "2005-08-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q137570377",
+      "catalog_id": "reep_pee6c5012",
+      "name": "George Hemmings",
+      "birth_date": "2007-03-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q129084705",
+      "catalog_id": "reep_pe6eaf54c",
+      "name": "Mason Cotcher",
+      "birth_date": "2006-09-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139666472",
+      "catalog_id": "reep_p5bd8eec9",
+      "name": "Iker Luque",
+      "birth_date": "2005-06-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138982855",
+      "catalog_id": "reep_p41d883fe",
+      "name": "James Hilton",
+      "birth_date": "2002-09-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141321234",
+      "catalog_id": "reep_p1f5d941c",
+      "name": "Fritz Fleck",
+      "birth_date": "2007-05-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140939191",
+      "catalog_id": "reep_p547f2b44",
+      "name": "Conor McManus",
+      "birth_date": "2004-06-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139374528",
+      "catalog_id": "reep_p43001e6e",
+      "name": "Seb Naylor",
+      "birth_date": "2005-09-10",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q135934493",
+      "catalog_id": "reep_p720b3833",
+      "name": "Diego Konincks",
+      "birth_date": "2000-11-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141496692",
+      "catalog_id": "reep_pfcad8aea",
+      "name": "Leonardo Graziani",
+      "birth_date": "2005-05-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141494242",
+      "catalog_id": "reep_peec2c024",
+      "name": "Giorgi Gvasalia",
+      "birth_date": "2007-09-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141495828",
+      "catalog_id": "reep_p8267d08f",
+      "name": "Albert Dabiqaj",
+      "birth_date": "1996-07-10",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138849819",
+      "catalog_id": "reep_p440bfa3a",
+      "name": "Sander Tovstik",
+      "birth_date": "2006-03-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138328476",
+      "catalog_id": "reep_p3ece4fd9",
+      "name": "Valmir Matoshi",
+      "birth_date": "2003-07-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138853876",
+      "catalog_id": "reep_p2cebf2a4",
+      "name": "Tanel Tammik",
+      "birth_date": "2002-06-14",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138332553",
+      "catalog_id": "reep_pbecda75a",
+      "name": "Vuk Boškan",
+      "birth_date": "2006-02-08",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138337675",
+      "catalog_id": "reep_pdf8dff91",
+      "name": "Damjan Đokanović",
+      "birth_date": "2008-01-31",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141315971",
+      "catalog_id": "reep_pf2c969f2",
+      "name": "Jerayno Schaken",
+      "birth_date": "2009-06-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138917509",
+      "catalog_id": "reep_p11c5d390",
+      "name": "Jivayno Zinhagel",
+      "birth_date": "2009-04-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138483446",
+      "catalog_id": "reep_p7834d1f8",
+      "name": "Ed McCarthy",
+      "birth_date": "2001-04-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141495847",
+      "catalog_id": "reep_pf82f2157",
+      "name": "Samuel Krasniqi",
+      "birth_date": "2005-01-03",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141582852",
+      "catalog_id": "reep_pcce2c916",
+      "name": "Itay Hazut",
+      "birth_date": "2006-09-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140596530",
+      "catalog_id": "reep_paf1ec196",
+      "name": "Isaac Cossier",
+      "birth_date": "2006-11-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139778443",
+      "catalog_id": "reep_pbea440a7",
+      "name": "Erwan Colas",
+      "birth_date": "1997-04-22",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140466945",
+      "catalog_id": "reep_p70c499f3",
+      "name": "Jan Leszczyński",
+      "birth_date": "2007-04-12",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138296785",
+      "catalog_id": "reep_p2750c19a",
+      "name": "David Jackuliak",
+      "birth_date": "2003-08-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138870938",
+      "catalog_id": "reep_p011bb9d9",
+      "name": "Luke Vickery",
+      "birth_date": "2005-10-25",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141470293",
+      "catalog_id": "reep_pc35ca37f",
+      "name": "Tommaso Marras",
+      "birth_date": "2004-02-23",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140626548",
+      "catalog_id": "reep_pcf61e2dc",
+      "name": "Cruz Ibeh",
+      "birth_date": "2008-10-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139846137",
+      "catalog_id": "reep_p97a8314a",
+      "name": "Andrei Florea",
+      "birth_date": "2005-05-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141496683",
+      "catalog_id": "reep_p37e11c6c",
+      "name": "Filip Taraba",
+      "birth_date": "2006-06-29",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139743144",
+      "catalog_id": "reep_p382c5ee7",
+      "name": "Ange Lago",
+      "birth_date": "2004-12-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140986989",
+      "catalog_id": "reep_p2478c1a3",
+      "name": "Jules Ahoka",
+      "birth_date": "2006-05-08",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139572302",
+      "catalog_id": "reep_pd9d77c2c",
+      "name": "Luca Ulrich",
+      "birth_date": "2003-03-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139784780",
+      "catalog_id": "reep_p5823ba21",
+      "name": "João Ananias",
+      "birth_date": "2007-02-12",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q137693570",
+      "catalog_id": "reep_p244bf828",
+      "name": "Devlan Moses",
+      "birth_date": "2005-10-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139413917",
+      "catalog_id": "reep_pe2652877",
+      "name": "Raphael-Pijus Otegbayo",
+      "birth_date": "2007-08-22",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139464119",
+      "catalog_id": "reep_p68cda9ac",
+      "name": "Naïme Saïd Mchindra",
+      "birth_date": "2005-05-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140046722",
+      "catalog_id": "reep_pd40e8c97",
+      "name": "Giovanni Daffara",
+      "birth_date": "2004-12-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139731622",
+      "catalog_id": "reep_pd62b5a8f",
+      "name": "Ahmed Sidibé",
+      "birth_date": "2002-02-10",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139839188",
+      "catalog_id": "reep_p8104f48a",
+      "name": "Ilane Touré",
+      "birth_date": "2006-08-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140046822",
+      "catalog_id": "reep_p59e358fd",
+      "name": "Ayoub Mouloua",
+      "birth_date": "2002-09-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q136108839",
+      "catalog_id": "reep_p8d8c3232",
+      "name": "Findlay Marshall",
+      "birth_date": "2006-04-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140855390",
+      "catalog_id": "reep_p091720da",
+      "name": "Rúben Pereira",
+      "birth_date": "1998-04-19",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141493532",
+      "catalog_id": "reep_pa6d907de",
+      "name": "Sabri Dahal",
+      "birth_date": "2008-02-29",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140633732",
+      "catalog_id": "reep_p95ed674e",
+      "name": "Maël Gernigon",
+      "birth_date": "2009-10-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141494241",
+      "catalog_id": "reep_pab8971c1",
+      "name": "Javison Idele",
+      "birth_date": "2007-01-23",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139807232",
+      "catalog_id": "reep_p66370652",
+      "name": "Paulo Ramírez",
+      "birth_date": "2002-10-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139267264",
+      "catalog_id": "reep_p37d17e31",
+      "name": "Abdoulaye Doumbia",
+      "birth_date": "2007-10-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q142208473",
+      "catalog_id": "reep_p8cec8d06",
+      "name": "Zane Myers",
+      "birth_date": "2005-08-11",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139459602",
+      "catalog_id": "reep_p4f29b290",
+      "name": "Oskar Fenger",
+      "birth_date": "2008-03-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140600228",
+      "catalog_id": "reep_paf71c001",
+      "name": "Genar Fornés",
+      "birth_date": "2000-01-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140680568",
+      "catalog_id": "reep_pf737fb7e",
+      "name": "Kaiser",
+      "birth_date": "1996-04-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141505296",
+      "catalog_id": "reep_p513fd832",
+      "name": "Lorenzo Romani",
+      "birth_date": "2005-02-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139823608",
+      "catalog_id": "reep_p7e1a3d41",
+      "name": "Will Cleary",
+      "birth_date": "2003-02-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141404831",
+      "catalog_id": "reep_p9f9d76c6",
+      "name": "Vitão",
+      "birth_date": "2008-03-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138008277",
+      "catalog_id": "reep_p47207c01",
+      "name": "Donavan Phillip",
+      "birth_date": "2005-04-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q142022022",
+      "catalog_id": "reep_p1dc6f0bb",
+      "name": "Matteo Papaccioli",
+      "birth_date": "2008-05-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141737193",
+      "catalog_id": "reep_p6de2967f",
+      "name": "Oscar Avilez",
+      "birth_date": "2010-03-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141505288",
+      "catalog_id": "reep_pf2606b85",
+      "name": "Carlos Rojas",
+      "birth_date": "2004-01-23",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q132454703",
+      "catalog_id": "reep_p6d997631",
+      "name": "Jack Moorhouse",
+      "birth_date": "2005-11-29",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140435636",
+      "catalog_id": "reep_p53128b40",
+      "name": "Malik Pimpong",
+      "birth_date": "2008-01-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141217815",
+      "catalog_id": "reep_p9e3cbc9f",
+      "name": "Jeremiaha Maluze",
+      "birth_date": "2004-11-11",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138877177",
+      "catalog_id": "reep_p9dbfdeab",
+      "name": "Denis Popenkov",
+      "birth_date": "2006-10-03",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140550716",
+      "catalog_id": "reep_pe6af1f67",
+      "name": "Tim Schnitzer",
+      "birth_date": "2008-02-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141496789",
+      "catalog_id": "reep_pe4113d35",
+      "name": "Diar Vokrri",
+      "birth_date": "2004-06-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140520108",
+      "catalog_id": "reep_pa6e90b3c",
+      "name": "Nika Kalandarishvili",
+      "birth_date": "1998-09-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139737184",
+      "catalog_id": "reep_pbb7d2b95",
+      "name": "Nikita Karabashev",
+      "birth_date": "2002-06-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139769564",
+      "catalog_id": "reep_pbc1cc065",
+      "name": "Ryan Metu",
+      "birth_date": "2008-08-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139971286",
+      "catalog_id": "reep_p2a15a0d9",
+      "name": "Said Godínez",
+      "birth_date": "2004-10-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141496079",
+      "catalog_id": "reep_p8b25f128",
+      "name": "Fran Tomek",
+      "birth_date": "2002-06-25",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140633136",
+      "catalog_id": "reep_pefcdc5b5",
+      "name": "Mamadou Koné",
+      "birth_date": "2006-11-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141278361",
+      "catalog_id": "reep_p6c7bfa63",
+      "name": "Julius Emefile",
+      "birth_date": "2007-04-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141669597",
+      "catalog_id": "reep_p1c50e6ff",
+      "name": "Petru Popescu",
+      "birth_date": "2002-03-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141446423",
+      "catalog_id": "reep_p8c8b06df",
+      "name": "Nikita Babakin",
+      "birth_date": "2006-01-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140472062",
+      "catalog_id": "reep_p1cf19e04",
+      "name": "Ferdinand Pohl",
+      "birth_date": "2007-02-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q142172220",
+      "catalog_id": "reep_p9d782da7",
+      "name": "Lutfi Dalipi",
+      "birth_date": "2006-05-23",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140007173",
+      "catalog_id": "reep_p120a7c2d",
+      "name": "Mladen Jurkas",
+      "birth_date": "2007-10-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141505230",
+      "catalog_id": "reep_p42bdf939",
+      "name": "Gauthier Mankenda",
+      "birth_date": "1997-07-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140033862",
+      "catalog_id": "reep_p2870dc61",
+      "name": "Azer Omeragikj",
+      "birth_date": "2002-07-14",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140855461",
+      "catalog_id": "reep_p8a850925",
+      "name": "Ismael Sierra",
+      "birth_date": "2003-03-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140289154",
+      "catalog_id": "reep_pb7bf1265",
+      "name": "Takato Yamamoto",
+      "birth_date": "2007-08-24",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141961937",
+      "catalog_id": "reep_p80b4cb87",
+      "name": "Dani Tijman",
+      "birth_date": "2006-06-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141494284",
+      "catalog_id": "reep_p6b67c409",
+      "name": "Nesta Zahui",
+      "birth_date": "2003-03-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139769601",
+      "catalog_id": "reep_p9bdc67de",
+      "name": "Medin Gashi",
+      "birth_date": "2006-02-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q142102076",
+      "catalog_id": "reep_p500bcb59",
+      "name": "Alexander Shaw",
+      "birth_date": "2008-04-03",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139717559",
+      "catalog_id": "reep_p8002cded",
+      "name": "Vitor Meer",
+      "birth_date": "2004-06-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140450258",
+      "catalog_id": "reep_p44a85607",
+      "name": "Zachary Zalewski",
+      "birth_date": "2009-01-03",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140265080",
+      "catalog_id": "reep_pd5f2f1c1",
+      "name": "Augusto Owusu",
+      "birth_date": "2005-01-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141734906",
+      "catalog_id": "reep_pe51151e8",
+      "name": "Anes Meliqi",
+      "birth_date": "2006-01-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141494289",
+      "catalog_id": "reep_p731bc3bf",
+      "name": "Rudy Kohon",
+      "birth_date": "2004-05-23",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138925610",
+      "catalog_id": "reep_p42ee26ae",
+      "name": "Brahima Magassa",
+      "birth_date": "1997-04-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141494239",
+      "catalog_id": "reep_p583b2c1a",
+      "name": "Ido Cohen",
+      "birth_date": "2005-02-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139889492",
+      "catalog_id": "reep_p80bb990e",
+      "name": "Floyd Samba",
+      "birth_date": "2009-01-15",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q135995816",
+      "catalog_id": "reep_p24496554",
+      "name": "Andrea Cassar",
+      "birth_date": "1992-12-19",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140289052",
+      "catalog_id": "reep_pd7c398d6",
+      "name": "Shota Yamashita",
+      "birth_date": "2008-02-29",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138808975",
+      "catalog_id": "reep_pb6b6e44f",
+      "name": "Gerónimo Govea",
+      "birth_date": "2008-04-10",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q137576953",
+      "catalog_id": "reep_p30a45232",
+      "name": "Tiago Andrade",
+      "birth_date": "2005-10-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140855208",
+      "catalog_id": "reep_p5f333cb7",
+      "name": "Yassin Moslih",
+      "birth_date": "2007-07-24",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138573131",
+      "catalog_id": "reep_paad73513",
+      "name": "Papa Daniel",
+      "birth_date": "2002-01-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139800265",
+      "catalog_id": "reep_p5672db52",
+      "name": "Kevin Pierre",
+      "birth_date": "2003-06-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140041656",
+      "catalog_id": "reep_pbe448064",
+      "name": "Joel Bertolissio",
+      "birth_date": "2003-05-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140311510",
+      "catalog_id": "reep_p1986e70d",
+      "name": "Oscar Fryer",
+      "birth_date": "2006-04-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140287749",
+      "catalog_id": "reep_pfbb6f1ec",
+      "name": "Jordan Baylis",
+      "birth_date": "2005-10-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139536168",
+      "catalog_id": "reep_p7288899e",
+      "name": "Bernardo Rhein",
+      "birth_date": "2007-09-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141505200",
+      "catalog_id": "reep_pa64d3fb3",
+      "name": "Masindi Nemtajela",
+      "birth_date": "2001-08-23",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141159398",
+      "catalog_id": "reep_p6e6bf8bd",
+      "name": "Simphiwe Selepe",
+      "birth_date": "2005-02-19",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q137441719",
+      "catalog_id": "reep_p74b29c56",
+      "name": "Kamogelo Sebelebele",
+      "birth_date": "2002-07-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141496773",
+      "catalog_id": "reep_pe3d778f7",
+      "name": "Diego Esteban",
+      "birth_date": "2000-04-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140200758",
+      "catalog_id": "reep_p9be4b31d",
+      "name": "Juan Robles",
+      "birth_date": "2003-09-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139819278",
+      "catalog_id": "reep_pba753888",
+      "name": "Jean-Baptiste Bosey",
+      "birth_date": "2008-02-15",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q142076750",
+      "catalog_id": "reep_p5274afb0",
+      "name": "Farid Ikene",
+      "birth_date": "2000-12-15",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140667852",
+      "catalog_id": "reep_pba84551d",
+      "name": "Antonio Verinac",
+      "birth_date": "2004-12-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140664880",
+      "catalog_id": "reep_pf52b1376",
+      "name": "Odhrán Casey",
+      "birth_date": "2002-04-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q142102223",
+      "catalog_id": "reep_pff53aba8",
+      "name": "Rodrigo Dias",
+      "birth_date": "2005-07-12",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141169620",
+      "catalog_id": "reep_p168cc87c",
+      "name": "Mathis Lainé",
+      "birth_date": "2007-03-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141539103",
+      "catalog_id": "reep_pb1bd4b39",
+      "name": "Tiago Parente",
+      "birth_date": "2006-06-12",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139821864",
+      "catalog_id": "reep_p8da8adc8",
+      "name": "Akol Akon",
+      "birth_date": "2009-05-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q133876098",
+      "catalog_id": "reep_p0c5bf00c",
+      "name": "Wataru Kamijo",
+      "birth_date": "2006-04-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141554345",
+      "catalog_id": "reep_pacfed1ab",
+      "name": "Mathias Macallister",
+      "birth_date": "2007-04-12",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q136400569",
+      "catalog_id": "reep_p5de672bd",
+      "name": "Magnus Dalpiaz",
+      "birth_date": "2007-02-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141106382",
+      "catalog_id": "reep_p39f5d4fc",
+      "name": "Elías Romero",
+      "birth_date": "2004-05-11",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141496139",
+      "catalog_id": "reep_pc5537a21",
+      "name": "Aurélien Platret",
+      "birth_date": "2003-02-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141058309",
+      "catalog_id": "reep_pbd6d3afd",
+      "name": "Nicolás Ferreyra",
+      "birth_date": "1996-11-11",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140703264",
+      "catalog_id": "reep_p2728048b",
+      "name": "Philip Keller",
+      "birth_date": "2008-01-22",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141321261",
+      "catalog_id": "reep_pc42580f8",
+      "name": "Lucas Furtado",
+      "birth_date": "2005-03-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q139668779",
+      "catalog_id": "reep_pedf7b346",
+      "name": "Philip Bonde",
+      "birth_date": "2003-12-08",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q138915554",
+      "catalog_id": "reep_pa7d3ea07",
+      "name": "Finlay Herrick",
+      "birth_date": "2006-01-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q140968932",
+      "catalog_id": "reep_p7c9589b1",
+      "name": "Joshua Ajala",
+      "birth_date": "2006-11-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141833835",
+      "catalog_id": "reep_p7ddd0267",
+      "name": "Awan Lual",
+      "birth_date": "2006-12-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
+    },
+    {
+      "history_id": "Q141170487",
+      "catalog_id": "reep_pe37cb6c2",
+      "name": "Alaat Abdul-Rahman",
+      "birth_date": "2007-04-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 (day precision) for history QID; exact name match; single candidate"
     }
   ],
   "duplicate_qid_review": [

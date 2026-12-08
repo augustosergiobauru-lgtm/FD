@@ -35,7 +35,7 @@
     "performance_rows_unverified": 5356,
     "award_supported": 0,
     "approved_playstyle_links": 17086,
-    "missing_nationality": 100
+    "missing_nationality": 62
   },
   "quality": {
     "orphan_person_versions": 0,
@@ -43,7 +43,7 @@
     "versions_without_eight_attributes": 0,
     "coach_profiles_with_formation": 0,
     "facecard_paths_present": 0,
-    "history_people_unlinked": 1126
+    "history_people_unlinked": 964
   },
   "release_ready": false,
   "note": "Integrity is not factual completeness. Performance source unverified; 9645 FC26-calibrated, 314 eFootball-calibrated, 295 pesdb-calibrated, 719 FC25-calibrated and 818 FC27-calibrated of 22,499 season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."

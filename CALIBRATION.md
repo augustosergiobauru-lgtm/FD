@@ -725,6 +725,64 @@ Borrero (Chapecoense 64→73).
 (eFootball −2, menor), Lingard 74 (+1), Milans 70 (+1), e Inamura 66
 (pesdb +3, dentro do ruído).
 
+## Calibração 9 — nacionalidades pendentes via Wikidata P27 (2026-12-08)
+
+**Resultado: 38 das 100 resolvidas; restam 62.** Script
+`resolve_nationality.py`; evidência em `wikidata_nationality_evidence.json`
+(P27 por pessoa); testes em `test_wikidata_resolutions.py`. As 38 foram
+preenchidas nas linhas de elenco 2026/27 com `nationality_source`
+`wikidata` (33 via P27) ou `wikidata-p19` (5 via local de nascimento,
+abaixo). Testes: 81; auditoria: `missing_nationality` 100 → **62**.
+
+**Regra:** P27 (país de cidadania) só resolve quando normaliza para um
+único código (`nation_codes.normalize_code`; 'United Kingdom' → None,
+ambíguo por definição). Nos 30 casos de conflito (histórico × base ou
+entre temporadas), o P27 só resolve quando concorda com um dos lados.
+Dupla nacionalidade fica pendente, como o usuário determinou.
+
+**Os 5 'United Kingdom' resolvidos via P19 (local de nascimento),
+cadeia P131 verificada até o país constituinte:** Henry Fieldson ENG
+(North Shields → North Tyneside → Tyne and Wear → England Q21), Jonah
+Ayunga ENG (Beaminster → West Dorset → Dorset → South West England),
+Dan Happe ENG (Tower Hamlets → Greater London → England Q21), Chris
+Mochrie SCO (Dundee → Dundee City → Scotland Q22), Jordan Obita ENG
+(Oxford → Oxfordshire → England Q21).
+
+**Ainda pendentes (62):** 42 sem P27 no Wikidata (ex.: Lachlan Rose,
+Daniel Castro — sem cidadania registrada no item) e 20 com dupla/múltipla
+cidadania (ex.: Sami Jalal DNK/MAR/TUN; Théo Zidane DZA/ESP/FRA;
+Brooklyn Ezeh DEU/NGA — o P27 confirma os dois lados do conflito e a
+nacionalidade esportiva fica sem decidir). O que resolveria: P27
+preenchido no Wikidata (edição no item) ou uma fonte oficial do clube/
+federação indicando a nacionalidade esportiva de cada um.
+
+## Calibração 10 — links de histórico via Wikidata P569 (2026-12-08)
+
+**Resultado: 162 dos 1.126 vinculados; restam 964.** Script
+`resolve_history_links.py`; links novos acrescentados a
+`history_link_evidence.json` (121 → 283) e aplicados a `fd_history.sqlite`
+(`catalog_id`, `link_source='dob_verified'`). Testes: 81; auditoria:
+`history_people_unlinked` 1.126 → **964**.
+
+**Regra (a mesma do passo 2b de `enrich.py`):** P569 do item do histórico
+com precisão de dia (11) igual à `birth_date` da pessoa da base Reep,
+nome exatamente igual, um único candidato qualificado. Não foi usada
+comparação P569 × P569 (Wikidata contra Wikidata) — esse é o padrão de
+item duplicado da revisão do Chatzigiovanis.
+
+**Por que os outros não vincularam:** 149 com DOB que difere (pessoas
+diferentes com o mesmo nome — corretamente não vinculadas), 95 sem P569
+de dia (83 sem P569, 10 só com ano, 2 só com século), 5 ainda ambíguos
+depois do DOB, 714 sem nenhum candidato na base pelo nome (pessoas
+ausentes da base Reep ou com nome variante/apelido — ex.: 'Cribari'),
+e 1 revisão de QID duplicado (Anastasios Chatzigiovanis,
+Q140224155 × Q28474392, mesmo DOB 1997-05-31 — só vincula com fusão
+dos itens no Wikidata). Além disso, 339 candidatos tinham `wikidata` na
+base apontando para um QID diferente do histórico (item duplicado) e
+foram bloqueados pela mesma trava do `enrich.py`. O que resolveria cada
+grupo: P569 de dia no Wikidata (95), fusão de itens duplicados no
+Wikidata (339 + 1), ou revisão manual de variantes de nome para os 714.
+
 ## Como reproduzir
 
 ```sh
