@@ -1,5 +1,5 @@
 """FD v0.1: transparent simulation estimates, never real measured attributes."""
-import sqlite3, pathlib, json, hashlib, duckdb
+import sqlite3, pathlib, json, hashlib
 from collections import Counter
 ROOT=pathlib.Path(__file__).resolve().parent
 ATTR=('pace','finishing','passing','dribbling','defending','physical','mentality','goalkeeping')
@@ -34,6 +34,7 @@ def build(history,out,raw):
     CREATE INDEX version_person ON versions(person_id,season);
     CREATE INDEX version_club ON versions(club_id,season,overall DESC);
     """)
+    import duckdb
     d=duckdb.connect()
     awards={(q,y):r for q,y,r in d.execute("SELECT player_qid,year,min(rank) FROM read_parquet(?) WHERE award='BALLON_DOR' AND player_qid IS NOT NULL AND rank>0 GROUP BY 1,2",[str(raw/'award/*.parquet')]).fetchall()}
     # Domestic league only where code follows country-Ln convention; avoid cups inflating quality.
