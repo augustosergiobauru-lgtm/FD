@@ -7,7 +7,7 @@ func _initialize():
 	assert(live.aerial_strength(strong)>live.aerial_strength(weak))
 	live.spatial_positions={"1:a":Vector2(0.1,0.7),"1:b":Vector2(0.5,0.5)}
 	assert(live.lane_defender(Vector2(0.1,0.5),Vector2(0.9,0.5),[weak,strong],1).id=="b")
-	var totals := {"save":0,"rebound":0,"aerial_duel":0}
+	var totals := {"save":0,"rebound":0,"aerial_duel":0,"block":0}
 	for seed_value in range(40):
 		live = preload("res://live_controls.gd").new()
 		var team: Array = []
