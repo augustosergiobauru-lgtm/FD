@@ -297,6 +297,11 @@ func spatial_step(chances: Array) -> void:
 		update_spatial_positions()
 		return
 	var pass_prob := trait_odds(clampf(0.78+0.12*clampf(nearest/0.25,0,1)-0.20*origin.distance_to(destination)+(skill(carrier,"passing")-skill(defender,"defending"))/250.0,0.2,0.95),carrier,style_id)
+	# A defender near the passing segment, rather than the passer, contests the ball.
+	defender = lane_defender(origin,destination,defenders,1-possession_side)
+	if pass_kind=="cross":
+		pass_prob = clampf(pass_prob+(aerial_strength(receiver)-aerial_strength(defender))/300.0,0.15,0.96)
+		events.append({"minute":minute,"event":"aerial_duel","side":possession_side,"player_id":receiver.id,"defender_id":defender.id})
 	var duel_kind := "tackle" if pass_kind=="short" else "intercept"
 	var tackle_prob := trait_odds(1.0-pass_prob,defender,duel_kind)
 	if random.randf()<tackle_prob:
@@ -342,6 +347,7 @@ func update_spatial_positions() -> void:
 				elif role!="GK" and possession_side!=side:
 					var press := float(tactics.get("pressing",50)) if side==0 else 50.0
 					y = clampf(lerpf(lerpf(y,0.5,0.18),reference_ball.y,0.12+press/500.0+style_level(p,"mark")*0.02),0.06,0.94)
+				if role=="GK": y = clampf(lerpf(0.5,reference_ball.y,0.35+skill(p,"goalkeeping")/500.0),0.32,0.68)
 				var pt := Vector2(clampf(x if side==0 else 1.0-x,0.04,0.96),y)
 				var key := str(side)+":"+str(p.id)
 				if previous.has(key):
@@ -394,20 +400,48 @@ func resolve_open_shot(shooter: Dictionary, rival: Array, kind: String, assist_i
 	var base := 0.32 if kind=="close" else (0.16 if kind=="long" else 0.24)
 	var style_id: String = {"close":"clinical","long":"distance","header":"header"}[kind]
 	var ability := skill(shooter,"finishing")
-	if kind=="header": ability = (ability+skill(shooter,"physical"))/2.0
+	if kind=="header": ability = (ability+aerial_strength(shooter))/2.0
 	var conversion := trait_odds(clampf(base+(ability-skill(keeper,"goalkeeping"))/300.0,0.03,0.65),shooter,style_id)
 	conversion = 1.0-trait_odds(1.0-conversion,keeper,"reach" if kind=="long" else "reflex")
+	var from: Vector2 = spatial_positions.get(str(possession_side)+":"+str(shooter.id),Vector2(0.5,0.5))
+	var keeper_point: Vector2 = spatial_positions.get(str(1-possession_side)+":"+str(keeper.id),Vector2(0.5,0.5))
+	var goal_point := Vector2(0.99 if possession_side==0 else 0.01,0.5+random.randf_range(-0.08,0.08))
+	conversion = clampf(conversion+(absf(goal_point.y-keeper_point.y)-0.07)*0.30,0.02,0.70)
 	var goal := random.randf()<conversion
 	var outcome := "goal" if goal else ("save" if random.randf()<clampf(0.4+skill(keeper,"goalkeeping")/200.0,0.4,0.9) else "miss")
-	events.append({"minute":minute,"event":"shot","side":possession_side,"player_id":shooter.id,"kind":kind,"outcome":outcome})
+	events.append({"minute":minute,"event":"shot","side":possession_side,"player_id":shooter.id,"kind":kind,"outcome":outcome,"from":from,"target":goal_point})
 	if goal:
 		score[possession_side]+=1
 		events.append({"minute":minute,"event":"goal","side":possession_side,"score":score.duplicate(),"player_id":shooter.id,"owned_index":shooter.get("owned_index",-1),"assist_id":assist_id,"assist_index":assist_index})
+	if outcome=="save":
+		events.append({"minute":minute,"event":"save","side":1-possession_side,"player_id":keeper.id})
+		if random.randf()<clampf(0.30-skill(keeper,"goalkeeping")/500.0,0.05,0.30):
+			var rebound_team: Array = starters if possession_side==0 else opponent
+			var rebound_candidates := rebound_team.filter(func(p): return p.position!="GK" and not p.get("sent_off",false) and not p.get("injured",false))
+			if not rebound_candidates.is_empty():
+				var winner := lane_defender(goal_point,from,rebound_candidates,possession_side)
+				carrier_id = str(winner.id)
+				events.append({"minute":minute,"event":"rebound","side":possession_side,"player_id":winner.id})
+				advance_run = 0.0
+				return
 	possession_side = 1-possession_side
 	carrier_id = ""
 	advance_run = 0.0
 	transition_left = 0
 
+func aerial_strength(p: Dictionary) -> float:
+	return clampf(skill(p,"physical")*0.65+skill(p,"mentality")*0.35+4.0*style_level(p,"header"),0,100)
+
+func lane_defender(origin: Vector2,destination: Vector2, candidates: Array,side: int) -> Dictionary:
+	var best: Dictionary = candidates[0]
+	var best_distance := INF
+	for p in candidates:
+		var pt: Vector2 = spatial_positions.get(str(side)+":"+str(p.id),Vector2(0.5,0.5))
+		var distance := pt.distance_to(Geometry2D.get_closest_point_to_segment(pt,origin,destination))
+		if distance < best_distance:
+			best_distance = distance
+			best = p
+	return best
 
 func receiver_score(carrier: Dictionary, candidate: Dictionary, defenders: Array, side: int) -> float:
 	var origin: Vector2 = spatial_positions.get(str(side)+":"+str(carrier.id),Vector2(0.5,0.5))
