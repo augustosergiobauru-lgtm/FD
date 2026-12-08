@@ -16,5 +16,13 @@ func _initialize():
 	assert(counts[2].shoot>counts[0].shoot)
 	assert(live.action_weights(finisher,Vector2(0.55,0.5),0,0.2).shoot>0)
 	assert(live.action_weights(ordinary,Vector2(0.55,0.5),0,0.2).shoot==0)
-	print("AI action counts: ",counts)
+	var carrier := {"id":"c","ovr":75}
+	var marked := {"id":"m","ovr":75}
+	var free := {"id":"f","ovr":75}
+	var defender := {"id":"d","ovr":75}
+	live.spatial_positions={"0:c":Vector2(0.3,0.5),"0:m":Vector2(0.6,0.5),"0:f":Vector2(0.6,0.8),"1:d":Vector2(0.59,0.5)}
+	assert(live.choose_receiver(carrier,[marked,free],[defender],0).id=="f")
+	live.spatial_positions["1:d"]=Vector2(0.59,0.8)
+	assert(live.choose_receiver(carrier,[marked,free],[defender],0).id=="m")
+	print("AI action counts and open passing lane: ",counts)
 	quit(0)
