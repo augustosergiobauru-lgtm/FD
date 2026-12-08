@@ -97,6 +97,8 @@ func team_strength(team: Array) -> float:
 
 func simulate_minute() -> bool:
 	if opponent.size() != 11 or not advance_minute(): return false
+	for p in starters:
+		if not p.get("sent_off",false): p["minutes"] = int(p.get("minutes",0))+1
 	discipline_step(starters,0)
 	discipline_step(opponent,1)
 	var h := team_strength(starters)
@@ -113,8 +115,10 @@ func simulate_minute() -> bool:
 		if weather_rain: chance *= 0.9
 		if random.randf() < clampf(chance,0.002,0.12):
 			score[side] += 1
-			var scorer := select_attacker(starters if side == 0 else opponent)
-			events.append({"minute":minute,"event":"goal","side":side,"score":score.duplicate(),"player_id":scorer.get("id",""),"owned_index":scorer.get("owned_index",-1)})
+			var team: Array = starters if side == 0 else opponent
+			var scorer := select_attacker(team)
+			var helper := select_assist(team,scorer)
+			events.append({"minute":minute,"event":"goal","side":side,"score":score.duplicate(),"player_id":scorer.get("id",""),"owned_index":scorer.get("owned_index",-1),"assist_index":helper.get("owned_index",-1)})
 	set_piece_step()
 	for p in starters:
 		p["energy"] = maxf(0.0,float(p.get("energy",100))-(0.12+0.0015*pressing+0.0008*tempo))
@@ -131,7 +135,7 @@ func tick() -> int:
 
 func result() -> Dictionary:
 	if not finished or opponent.size() != 11: return {}
-	return {"goals_for":score[0],"goals_against":score[1],"events":events.duplicate(true),"players":starters.duplicate(true)+departed.duplicate(true)}
+	return {"goals_for":score[0],"goals_against":score[1],"events":events.duplicate(true),"players":starters.duplicate(true)+departed.duplicate(true),"performance":performance()}
 
 func discipline_step(team: Array, side: int) -> void:
 	for p in team:
@@ -195,3 +199,43 @@ func select_attacker(team: Array) -> Dictionary:
 	for i in range(pool.size()):
 		if roll <= weights[i]: return pool[i]
 	return pool.back()
+
+func select_assist(team: Array, scorer: Dictionary) -> Dictionary:
+	if scorer.is_empty() or random.randf() > 0.72: return {}
+	var pool: Array = team.filter(func(p): return p.id != scorer.id and not p.get("sent_off",false) and not p.get("injured",false) and p.position != "GK")
+	if pool.is_empty(): return {}
+	var total := 0.0
+	for p in pool: total += maxf(1,float(p.get("attributes",{}).get("passing",50)))
+	var roll := random.randf()*total
+	for p in pool:
+		roll -= maxf(1,float(p.get("attributes",{}).get("passing",50)))
+		if roll <= 0: return p
+	return pool.back()
+
+func performance() -> Dictionary:
+	var rows: Array = []
+	for p in starters+departed:
+		var index := int(p.owned_index)
+		var mins := int(p.get("minutes",0))
+		var goals := 0
+		var assists := 0
+		var rating := 6.0
+		for e in events:
+			if int(e.get("side",-1)) != 0: continue
+			if e.event == "goal":
+				if int(e.get("owned_index",-1)) == index: goals += 1
+				if int(e.get("assist_index",-1)) == index: assists += 1
+			if int(e.get("owned_index",-1)) == index:
+				if e.event == "yellow": rating -= 0.3
+				if e.event == "red": rating -= 1.5
+		rating += goals*0.85+assists*0.55
+		if score[0]>score[1]: rating += 0.3*mins/90.0
+		if score[1]==0 and p.position in ["GK","DF"]: rating += 0.6*mins/90.0
+		rows.append({"owned_index":index,"minutes":mins,"goals":goals,"assists":assists,"rating":snappedf(clampf(rating,1,10),0.1)})
+	rows.sort_custom(func(a,b): return a.rating>b.rating if a.rating!=b.rating else a.minutes>b.minutes)
+	var best := -1
+	for row in rows:
+		if row.minutes>=15:
+			best = row.owned_index
+			break
+	return {"players":rows,"man_of_match":best}
