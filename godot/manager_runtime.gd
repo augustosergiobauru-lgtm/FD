@@ -1007,7 +1007,7 @@ func begin_live_match(match_id: String, club: String, home: bool, seed_value: in
 		p["energy"] = condition.energy
 		p["injured"] = condition.injured
 	for p in sheet.starters:
-		if p.injured: return false
+		if p.injured or int(state.get("suspensions",{}).get(str(p.owned_index),0)) > 0: return false
 	var rival: Array = []
 	var seen: Dictionary = {}
 	for role in ROLES:
@@ -1018,6 +1018,7 @@ func begin_live_match(match_id: String, club: String, home: bool, seed_value: in
 		if best.is_empty(): return false
 		seen[best.person_id] = true
 		rival.append(best)
+	sheet.bench = sheet.bench.filter(func(p): return int(state.get("suspensions",{}).get(str(p.owned_index),0)) == 0)
 	var controller = preload("res://live_controls.gd").new()
 	if not controller.setup(sheet) or not controller.configure_opponent(rival,seed_value,home,rain): return false
 	live_session = controller
@@ -1074,6 +1075,7 @@ func finish_live_league() -> Dictionary:
 			break
 	if not persist(next): return {}
 	var completed := simulate_league_round(int(f.round))
+	if completed: completed = update_round_conditions(id)
 	return {"match":saved,"round":int(f.round),"opponents_completed":completed,"table":league_table()}
 
 func resume_pending_rounds() -> bool:
@@ -1081,4 +1083,35 @@ func resume_pending_rounds() -> bool:
 	for f in state.league.fixtures.duplicate(true):
 		if f.hg >= 0 and (f.home == "FD_USER" or f.away == "FD_USER"):
 			if not simulate_league_round(int(f.round)): return false
+			if not update_round_conditions(league_match_id(f)): return false
 	return true
+
+# Apply once per completed league fixture, including recovery after a restart.
+func update_round_conditions(id: String) -> bool:
+	if state.get("round_condition_claims",{}).has(id): return true
+	var match_result: Dictionary = state.get("matches",{}).get(id,{})
+	if match_result.is_empty(): return false
+	var next := state.duplicate(true)
+	var suspensions: Dictionary = next.get("suspensions",{})
+	for key in suspensions.keys():
+		suspensions[key] = maxi(0,int(suspensions[key])-1)
+	var played: Dictionary = {}
+	for p in lineup(): played[int(p.owned_index)] = true
+	for event in match_result.get("events",[]):
+		if event.event == "substitution":
+			played[int(event["in"])] = true
+			played[int(event["out"])] = true
+		if event.event == "red" and int(event.get("side",-1)) == 0:
+			for index in played:
+				if str(cards[next.owned[index]].id) == str(event.get("player_id","")):
+					suspensions[str(index)] = 1
+	var conditions: Dictionary = next.get("conditions",{})
+	for i in range(next.owned.size()):
+		if played.has(i) or next.get("consumed_cards",{}).has(str(i)): continue
+		var key := str(i)
+		if conditions.has(key): conditions[key].energy = minf(100.0,float(conditions[key].energy)+25.0)
+	next["conditions"] = conditions
+	next["suspensions"] = suspensions
+	next["round_condition_claims"] = next.get("round_condition_claims",{})
+	next.round_condition_claims[id] = true
+	return persist(next)
