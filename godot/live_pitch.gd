@@ -42,10 +42,12 @@ func update_match(live) -> void:
 			for i in range(group.size()):
 				var p: Dictionary = group[i]
 				var x: float = {"GK":0.07,"DF":0.19,"MF":0.32,"FW":0.44}[role]
-				players.append({"point":live.spatial_positions.get(str(side)+":"+str(p.id),Vector2(x if side==0 else 1.0-x,float(i+1)/float(group.size()+1))),"side":side,"out":p.get("sent_off",false),"injured":p.get("injured",false),"id":p.get("id","")})
+				players.append({"point":live.spatial_positions.get(str(side)+":"+str(p.id),Vector2(x if side==0 else 1.0-x,float(i+1)/float(group.size()+1))),"side":side,"role":role,"out":p.get("sent_off",false),"injured":p.get("injured",false),"id":p.get("id","")})
 	frozen = live.paused and not live.finished
 	for e in live.events.slice(seen_events):
-		if e.event == "goal": goal_queue.append(e.duplicate())
+		if e.event == "goal" and not e.has("set_piece"): goal_queue.append(e.duplicate())
+		if e.event in ["corner","free_kick","penalty"] and (e.get("goal",false) or goal_queue.size()<8):
+			goal_queue.append(e.duplicate())
 		if e.event=="shot" and e.get("outcome","") in ["save","blocked","miss"] and goal_queue.size()<8:
 			var replay: Dictionary = e.duplicate()
 			replay["contact"] = e.get("target",Vector2(0.99 if int(e.side)==0 else 0.01,0.5))
@@ -82,7 +84,11 @@ func next_goal() -> void:
 		if from.x < 0: continue
 		var helper := actor_point(str(e.get("assist_id","")),int(e.side))
 		animation = {"start":from,"assist":helper,"end":Vector2(0.99 if int(e.side)==0 else 0.01,0.5)}
-		if e.event=="shot":
+		if e.event in ["corner","free_kick","penalty"]:
+			animation = set_piece_animation(e)
+			if e.get("goal",false):
+				last_goal = {"side":e.side,"player_id":e.get("receiver_id",e.player_id)}
+		elif e.event=="shot":
 			var contact: Vector2 = e.get("contact",animation.end)
 			if contact.x<0: contact = animation.end
 			animation["end"] = contact
@@ -95,6 +101,33 @@ func next_goal() -> void:
 		progress = 0.0
 		break
 
+func set_piece_animation(e: Dictionary) -> Dictionary:
+	var side := int(e.side)
+	var direction := 1.0 if side==0 else -1.0
+	var goal_x := 0.99 if side==0 else 0.01
+	var start := Vector2(goal_x-direction*0.22,0.5)
+	if e.event=="corner": start = Vector2(goal_x,0.03)
+	elif e.event=="penalty": start = Vector2(goal_x-direction*0.11,0.5)
+	var receiver := Vector2(goal_x-direction*0.09,0.5)
+	var positions := {}
+	for p in players:
+		if p.out: continue
+		var key := str(p.side)+":"+str(p.id)
+		if p.side==side and str(p.id)==str(e.player_id):
+			positions[key] = start
+		elif e.event=="corner" and p.side==side and str(p.id)==str(e.get("receiver_id","")):
+			positions[key] = receiver
+		elif p.role=="GK" and p.side!=side:
+			positions[key] = Vector2(goal_x-direction*0.025,0.5)
+		elif e.event=="free_kick" and p.side!=side and p.role=="DF":
+			positions[key] = Vector2(start.x+direction*0.09,0.38+0.24*p.point.y)
+		elif e.event=="corner" and p.role!="GK":
+			positions[key] = Vector2(goal_x-direction*(0.07+0.12*p.point.x),0.25+0.5*p.point.y)
+		elif e.event=="penalty" and p.role!="GK":
+			positions[key] = Vector2(goal_x-direction*0.20,0.15+0.70*p.point.y)
+	var end := Vector2(goal_x,0.5 if e.get("goal",false) else 0.72)
+	return {"piece":e.event,"start":start,"assist":Vector2(-1,-1),"receiver":receiver,"end":end,"positions":positions}
+
 func _process(delta: float) -> void:
 	if frozen: return
 	motion_progress = minf(1.0,motion_progress+delta/motion_duration)
@@ -104,7 +137,7 @@ func _process(delta: float) -> void:
 		displayed_players[key] = from.lerp(p.point,motion_progress)
 	displayed_ball = ball_start.lerp(field_ball,ball_travel_fraction(motion_progress))
 	if not animation.is_empty():
-		progress += delta / 0.8
+		progress += delta / (1.2 if animation.has("piece") else 0.8)
 		if progress >= 1.0: next_goal()
 	queue_redraw()
 
@@ -114,10 +147,20 @@ func ball_travel_fraction(t: float) -> float:
 	return t*(1.6-0.6*t) if rolling_pass else t
 
 func ball_height() -> float:
+	if animation.get("piece","")=="corner" and progress>=0.25 and progress<0.7375:
+		var t := (progress-0.25)/0.4875
+		return 0.14*4.0*t*(1.0-t)
 	return 4.0*motion_progress*(1.0-motion_progress)*flight_height if animation.is_empty() else 0.0
 
 func ball_point() -> Vector2:
 	if animation.is_empty(): return displayed_ball
+	if animation.has("piece"):
+		if progress<0.25: return animation.start
+		var t := clampf((progress-0.25)/0.75,0,1)
+		if animation.piece=="corner":
+			if t<0.65: return animation.start.lerp(animation.receiver,t/0.65)
+			return animation.receiver.lerp(animation.end,(t-0.65)/0.35)
+		return animation.start.lerp(animation.end,t)
 	if animation.has("outcome"):
 		if progress<0.65: return animation.start.lerp(animation.end,progress/0.65)
 		return animation.end.lerp(animation.exit,(progress-0.65)/0.35)
@@ -139,7 +182,11 @@ func _draw():
 		draw_rect(Rect2(x,pitch.position.y+pitch.size.y*0.25,pitch.size.x*0.15,pitch.size.y*0.5),Color.WHITE,false,1)
 	for p in players:
 		if p.out: continue
-		var at: Vector2 = (pitch.position+displayed_players.get(str(p.side)+":"+str(p.id),p.point)*pitch.size).round()
+		var key := str(p.side)+":"+str(p.id)
+		var point: Vector2 = displayed_players.get(key,p.point)
+		if animation.has("positions") and animation.positions.has(key):
+			point = point.lerp(animation.positions[key],clampf(progress/0.25,0,1))
+		var at: Vector2 = (pitch.position+point*pitch.size).round()
 		var color := Color("#68aaff") if p.side==0 else Color("#f2c45c")
 		if animation.get("defender_id","")==str(p.id) and animation.get("defender_side",-1)==p.side and progress>=0.45:
 			var reach := Vector2(0,signf(animation.start.y-p.point.y)*5)
