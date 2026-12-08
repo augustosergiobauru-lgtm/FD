@@ -185,6 +185,7 @@
   "approved_crests": 0,
   "historical_candidates": 197,
   "icon_nominations": 6,
+  "pending_special_candidates": 194,
   "approved_special_cards": 9,
   "approved_special_by_kind": {
     "hero": 1,

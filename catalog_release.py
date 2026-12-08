@@ -62,20 +62,13 @@ def run(root, season, output, as_of="2026-12-08"):
         catalog.close()
     crests=queue(history,season)
     legends=historical_review(ratings,history,root/"fd.sqlite")
+    total_historical=len(legends['cards'])
+    total_icon_nominations=len(legends['nominations'])
     specials=build_special(root,legends['cards'])
     approved_versions={c.get('source_version_id'):c for c in specials if c.get('source_version_id')}
     approved_icons={c['person_id']:c for c in specials if c['kind']=='icon'}
-    for item in legends['cards']:
-        approved=approved_versions.get(item['source_version_id'])
-        if approved:
-            item.update(approved=True,kind=approved['kind'],review_status='approved_text_only',
-                        review_source=approved['evidence'],facecard=None)
-    for item in legends['nominations']:
-        approved=approved_icons.get(item['person_id'])
-        if approved:
-            item.update(approved=True,ovr=approved['ovr'],season=approved['era'],
-                        review_status='approved_text_only',review_source=approved['evidence'],
-                        facecard=None)
+    legends['cards']=[item for item in legends['cards'] if item['source_version_id'] not in approved_versions]
+    legends['nominations']=[item for item in legends['nominations'] if item['person_id'] not in approved_icons]
     legends['approved_cards']=specials
     legends['review_only']=False
     individual=review(root,season,as_of)
@@ -83,8 +76,9 @@ def run(root, season, output, as_of="2026-12-08"):
             "coach_review_candidates":len(individual["coach_candidates"]),
             "scoring_review_candidates":len(individual["scoring_candidates"]),
             "crest_review_entries":len(crests["entries"]),
-            "approved_crests":0,"historical_candidates":len(legends["cards"]),
-            "icon_nominations":len(legends["nominations"]),
+            "approved_crests":0,"historical_candidates":total_historical,
+            "icon_nominations":total_icon_nominations,
+            "pending_special_candidates":len(legends['cards'])+len(legends['nominations']),
             "approved_special_cards":len(specials),
             "approved_special_by_kind":dict(sorted(Counter(c['kind'] for c in specials).items())),
             "release_ready":False,
