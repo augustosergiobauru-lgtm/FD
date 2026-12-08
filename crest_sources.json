@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "club", "id": "Q1422", "name": "Juventus FC",
+    "source": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg",
+    "from_year": 2020, "to_year": null,
+    "status": "pending_download_and_rights_review",
+    "note": "Source describes main logo since 2020; verify current use and individual license."
+  },
+  {
+    "kind": "club", "id": "Q499616", "name": "Club Nacional de Football",
+    "source": "https://commons.wikimedia.org/wiki/File:Club_Nacional_de_Football%27s_logo.png",
+    "status": "pending_download_and_rights_review",
+    "note": "Commons claims public domain for simple logo; period of use and trademark restrictions require review."
+  },
+  {
+    "kind": "club", "id": "Q8682", "name": "Real Madrid CF",
+    "source": "https://commons.wikimedia.org/wiki/File:Real_de_Madrid_football_1902-1908_logo.svg",
+    "from_year": 1902, "to_year": 1908,
+    "status": "pending_download_and_rights_review",
+    "note": "Commons claims public domain for historic simple crest."
+  }
+]
