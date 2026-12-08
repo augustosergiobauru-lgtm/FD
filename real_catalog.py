@@ -36,11 +36,12 @@ class RealCatalog:
         SELECT person_id,club_id,season,
         CASE WHEN count(DISTINCT CASE WHEN c.level IN (1,2) AND c.country NOT IN ('AFR','ASI','EUR','SAM','WLD') THEN s.competition END)=1
              THEN min(CASE WHEN c.level IN (1,2) AND c.country NOT IN ('AFR','ASI','EUR','SAM','WLD') THEN s.competition END) END league,
-        CASE WHEN count(DISTINCT fd_nation(nationality))=1 THEN min(fd_nation(nationality)) END nation
+        CASE WHEN count(DISTINCT fd_nation(nationality))=1 THEN min(fd_nation(nationality)) END nation,
+        count(DISTINCT fd_nation(nationality)) nation_count
         FROM history.squads s JOIN history.competitions c ON c.code=s.competition
         WHERE season=? GROUP BY person_id,club_id,season)
         SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.confidence,p.name,
-        m.league,m.nation,a.attribute,a.value
+        m.league,m.nation,m.nation_count,a.attribute,a.value
         FROM versions v JOIN history.people p ON p.id=v.person_id
         JOIN attributes a ON a.version_id=v.id
         LEFT JOIN membership m ON m.person_id=v.person_id AND m.club_id=v.club_id AND m.season=v.season
@@ -48,9 +49,21 @@ class RealCatalog:
         args=[season,season]
         if club is not None:sql+=' AND v.club_id=?';args.append(club)
         cards={}
-        for vid,pid,cid,pos,ovr,confidence,name,league,nation,key,value in self.db.execute(sql,args):
-            c=cards.setdefault(vid,dict(id=vid,person_id=pid,club=cid,position=pos,ovr=ovr,confidence=confidence,name=name,league=league,nation=nation,attributes={},styles={}))
+        for vid,pid,cid,pos,ovr,confidence,name,league,nation,nation_count,key,value in self.db.execute(sql,args):
+            c=cards.setdefault(vid,dict(id=vid,person_id=pid,club=cid,position=pos,ovr=ovr,confidence=confidence,name=name,league=league,nation=nation,nation_source='season_roster' if nation else ('conflicting' if nation_count else 'missing'),attributes={},styles={}))
             c['attributes'][key]=value
+        # Only fill absent evidence, never override conflicting current records.
+        # A prior-season record is a provisional chemistry label, not proof of current nationality.
+        if len(season)==7 and season[:4].isdigit() and season[4]=='/':
+            year=int(season[:4])
+            previous=[f"{y}/{(y+1)%100:02d}" for y in (year-1,year-2)]
+            prior=dict(self.db.execute("""SELECT person_id,min(fd_nation(nationality))
+                FROM history.squads WHERE season IN (?,?)
+                GROUP BY person_id HAVING count(DISTINCT fd_nation(nationality))=1""",previous))
+            for card in cards.values():
+                if card['nation_source']=='missing' and card['person_id'] in prior:
+                    card['nation']=prior[card['person_id']]
+                    card['nation_source']='prior_two_seasons'
         if self.db.execute("SELECT 1 FROM sqlite_master WHERE name='version_playstyles' AND type='table'").fetchone():
             for vid,style,level in self.db.execute('SELECT version_id,style_id,level FROM version_playstyles WHERE approved=1'):
                 if vid in cards:cards[vid]['styles'][style]=level
