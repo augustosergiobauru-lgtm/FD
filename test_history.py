@@ -11,7 +11,12 @@ class History(unittest.TestCase):
     def test_provenance(self):
         self.assertEqual(self.db.execute("SELECT count(*) FROM squads WHERE source_revid IS NULL OR source_title IS NULL OR source_lang IS NULL").fetchone()[0],0)
     def test_links(self):
-        self.assertEqual(self.db.execute('SELECT count(*) FROM main.people p LEFT JOIN catalog.people c ON p.catalog_id=c.id WHERE p.catalog_id IS NOT NULL AND (c.id IS NULL OR c.wikidata<>p.id)').fetchone()[0],0)
+        # A link is valid when the catalog person has the same Wikidata QID,
+        # or when the catalog row has no Wikidata QID and the link was
+        # verified by date of birth (see history_link_evidence.json).
+        self.assertEqual(self.db.execute('SELECT count(*) FROM main.people p LEFT JOIN catalog.people c ON p.catalog_id=c.id WHERE p.catalog_id IS NOT NULL AND NOT (c.wikidata=p.id OR (c.wikidata IS NULL AND p.link_source=\'dob_verified\'))').fetchone()[0],0)
+    def test_link_sources(self):
+        self.assertEqual(self.db.execute("SELECT count(*) FROM main.people WHERE link_source IS NOT NULL AND link_source<>'dob_verified'").fetchone()[0],0)
     def test_scope(self):
         self.assertEqual(self.db.execute('SELECT count(distinct season) FROM squads').fetchone()[0],27)
         self.assertGreater(self.db.execute('SELECT count(*) FROM coach_tenures').fetchone()[0],0)

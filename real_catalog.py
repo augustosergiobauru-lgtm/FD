@@ -1,5 +1,5 @@
 """Read-only adapter for attributed season data and provisional ratings."""
-import sqlite3
+import json, sqlite3
 from pathlib import Path
 from match import FORMATIONS, Player, Team, Tactics
 # Explicit football-nationality synonyms, not citizenship guesses.
@@ -65,8 +65,10 @@ class RealCatalog:
                     card['nation']=prior[card['person_id']]
                     card['nation_source']='prior_two_seasons'
         if self.db.execute("SELECT 1 FROM sqlite_master WHERE name='version_playstyles' AND type='table'").fetchone():
-            for vid,style,level in self.db.execute('SELECT version_id,style_id,level FROM version_playstyles WHERE approved=1'):
-                if vid in cards:cards[vid]['styles'][style]=level
+            for vid,style,level,evidence in self.db.execute('SELECT version_id,style_id,level,evidence FROM version_playstyles WHERE approved=1'):
+                if vid in cards:
+                    cards[vid]['styles'][style]=level
+                    cards[vid].setdefault('style_provenance',{})[style]=json.loads(evidence)
         return [c for c in cards.values() if set(c['attributes'])==ATTR]
     def team(self,club,season,tactics):
         if not isinstance(tactics,Tactics):raise ValueError('explicit tactics required')
