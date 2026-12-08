@@ -121,7 +121,7 @@ func simulate_minute() -> bool:
 			var team: Array = starters if side == 0 else opponent
 			var scorer := select_attacker(team)
 			var helper := select_assist(team,scorer)
-			events.append({"minute":minute,"event":"goal","side":side,"score":score.duplicate(),"player_id":scorer.get("id",""),"owned_index":scorer.get("owned_index",-1),"assist_index":helper.get("owned_index",-1)})
+			events.append({"minute":minute,"event":"goal","side":side,"score":score.duplicate(),"player_id":scorer.get("id",""),"owned_index":scorer.get("owned_index",-1),"assist_index":helper.get("owned_index",-1),"assist_id":helper.get("id","")})
 	set_piece_step()
 	for p in starters:
 		p["energy"] = maxf(0.0,float(p.get("energy",100))-(0.12+0.0015*pressing+0.0008*tempo))
@@ -242,3 +242,4 @@ func performance() -> Dictionary:
 			best = row.owned_index
 			break
 	return {"players":rows,"man_of_match":best}
+
