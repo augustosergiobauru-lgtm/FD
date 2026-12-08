@@ -1271,3 +1271,51 @@ func draft_chemistry_preview(candidate: String = "") -> Dictionary:
 		total += points
 		slots.append(points)
 	return {"total":total,"maximum":33,"slots":slots}
+
+# Select a real club with a complete positional roster, without changing the main squad.
+func draft_opponent() -> Dictionary:
+	if not state.has("draft"): return {}
+	var d: Dictionary = state.draft
+	if d.finished or d.picked.size() != 23 or not d.has("coach"): return {}
+	var round_no: int = int(d.wins)+1
+	if round_no < 1 or round_no > 4: return {}
+	var previous: Dictionary = d.get("opponents",{})
+	if previous.has(str(round_no)): return previous[str(round_no)].duplicate(true)
+	var clubs: Dictionary = {}
+	for card in cards.values():
+		var club: String = str(card.get("club",""))
+		if club == "" or club == "<null>": continue
+		if not clubs.has(club): clubs[club] = []
+		clubs[club].append(card)
+	var ranked: Array = []
+	for club in clubs:
+		var pool: Array = clubs[club]
+		pool.sort_custom(func(a,b): return float(a.ovr)>float(b.ovr))
+		var used: Dictionary = {}
+		var roster: Array = []
+		var total: float = 0.0
+		for role in ROLES:
+			for card in pool:
+				if card.position == role and not used.has(card.person_id):
+					used[card.person_id] = true
+					roster.append(card.id)
+					total += float(card.ovr)
+					break
+		if roster.size() == 11:
+			ranked.append({"club":club,"roster":roster,"ovr":total/11.0})
+	ranked.sort_custom(func(a,b): return a.ovr < b.ovr if a.ovr != b.ovr else a.club < b.club)
+	var eligible: Array = []
+	for item in ranked:
+		var already_used: bool = false
+		for old in previous.values():
+			if old.club == item.club or float(item.ovr) < float(old.ovr): already_used = true
+		if not already_used: eligible.append(item)
+	if eligible.is_empty(): return {}
+	var percentile: float = [0.45,0.65,0.82,1.0][round_no-1]
+	var index: int = clampi(roundi((eligible.size()-1)*percentile),0,eligible.size()-1)
+	var selected: Dictionary = eligible[index].duplicate(true)
+	selected["round"] = round_no
+	var next := state.duplicate(true)
+	next.draft["opponents"] = previous.duplicate(true)
+	next.draft.opponents[str(round_no)] = selected
+	return selected if persist(next) else {}
