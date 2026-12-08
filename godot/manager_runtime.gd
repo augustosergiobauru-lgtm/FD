@@ -434,7 +434,7 @@ func start_season(clubs: Array) -> bool:
 			fixtures.append({"round":r+20,"home":b,"away":a,"hg":-1,"ag":-1})
 		ring.insert(1,ring.pop_back())
 	var next := state.duplicate(true)
-	next["league"] = {"fixtures":fixtures,"division":5}
+	next["league"] = {"fixtures":fixtures,"division":int(state.get("division",5)),"number":int(state.get("season_number",1))}
 	return persist(next)
 
 func next_league_fixture() -> Dictionary:
@@ -476,7 +476,7 @@ func league_table() -> Array:
 func play_league_fixture() -> Dictionary:
 	var f := next_league_fixture()
 	if f.is_empty(): return {}
-	var id := "season1:round:"+str(int(f.round))
+	var id := "season"+str(int(state.league.get("number",1)))+":round:"+str(int(f.round))
 	var home: bool = f.home == "FD_USER"
 	var result: Dictionary = state.get("matches",{}).get(id,{})
 	if result.is_empty():
@@ -488,4 +488,59 @@ func play_league_fixture() -> Dictionary:
 			fixture.hg = result.goals_for if home else result.goals_against
 			fixture.ag = result.goals_against if home else result.goals_for
 			break
+	return result if persist(next) else {}
+
+# Simulate AI fixtures only after the user's result has been recorded.
+func simulate_league_round(round_no: int) -> bool:
+	if not state.has("league") or round_no < 1 or round_no > 38: return false
+	var next := state.duplicate(true)
+	var strengths: Dictionary = {}
+	for card in cards.values():
+		var club = card.get("club")
+		if club == null: continue
+		if not strengths.has(club): strengths[club] = []
+		strengths[club].append(float(card.ovr))
+	for club in strengths:
+		var values: Array = strengths[club]
+		values.sort()
+		var total := 0.0
+		for i in range(maxi(0,values.size()-11),values.size()): total += values[i]
+		strengths[club] = total / minf(11.0,values.size())
+	for f in next.league.fixtures:
+		if int(f.round) == round_no and (f.home == "FD_USER" or f.away == "FD_USER") and f.hg < 0: return false
+	for f in next.league.fixtures:
+		if int(f.round) != round_no or f.hg >= 0: continue
+		if not strengths.has(f.home) or not strengths.has(f.away): return false
+		var h: float = strengths[f.home]*1.03
+		var a: float = strengths[f.away]
+		f.hg = 0
+		f.ag = 0
+		for minute in range(90):
+			if rng.randf() < clampf(0.018*pow(h/maxf(a,1.0),2),0.002,0.12): f.hg += 1
+			if rng.randf() < clampf(0.018*pow(a/maxf(h,1.0),2),0.002,0.12): f.ag += 1
+	return persist(next)
+
+func finish_season() -> Dictionary:
+	if not state.has("league"): return {}
+	for f in state.league.fixtures:
+		if f.hg < 0 or f.ag < 0: return {}
+	var rows := league_table()
+	var rank := 0
+	for i in range(rows.size()):
+		if rows[i].club == "FD_USER": rank = i+1
+	if rank == 0 or rows.size() != 20: return {}
+	var division := int(state.league.division)
+	var target := division
+	if rank <= 3: target = maxi(1,division-1)
+	elif rank >= 18: target = mini(5,division+1)
+	var base: int = {1:10000,2:7500,3:5000,4:3500,5:2000}[division]
+	var reward := base if rank == 1 else (int(base/2.0) if rank <= 3 else int(base/5.0))
+	var next := state.duplicate(true)
+	var result := {"rank":rank,"division":division,"next_division":target,"coins":reward,"number":int(state.league.get("number",1))}
+	next["season_history"] = next.get("season_history",[])
+	next.season_history.append(result)
+	next["division"] = target
+	next["season_number"] = result.number+1
+	next.coins += reward
+	next.erase("league")
 	return result if persist(next) else {}
