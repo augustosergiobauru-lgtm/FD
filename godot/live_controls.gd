@@ -182,10 +182,10 @@ func set_piece_step() -> void:
 					if aerial_strength(p)>aerial_strength(scorer): scorer = p
 				chance *= clampf(0.65+aerial_strength(scorer)/200.0,0.65,1.15)
 		var goal := random.randf() < trait_odds(chance,taker,"specialist")
-		events.append({"minute":minute,"side":side,"event":kind,"player_id":str(taker.get("id","")),"goal":goal})
+		events.append({"minute":minute,"side":side,"event":kind,"player_id":str(taker.get("id","")),"receiver_id":str(scorer.id),"goal":goal})
 		if goal:
 			score[side] += 1
-			events.append({"minute":minute,"side":side,"event":"goal","score":score.duplicate(),"player_id":scorer.get("id",""),"owned_index":scorer.get("owned_index",-1),"assist_id":taker.id if scorer.id!=taker.id else "","assist_index":taker.get("owned_index",-1) if scorer.id!=taker.id else -1})
+			events.append({"minute":minute,"side":side,"event":"goal","score":score.duplicate(),"player_id":scorer.get("id",""),"set_piece":kind,"owned_index":scorer.get("owned_index",-1),"assist_id":taker.id if scorer.id!=taker.id else "","assist_index":taker.get("owned_index",-1) if scorer.id!=taker.id else -1})
 
 var departed: Array = []
 
