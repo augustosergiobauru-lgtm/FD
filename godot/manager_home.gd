@@ -11,6 +11,8 @@ var runtime = preload("res://manager_runtime.gd").new()
 @export var save_path := "user://manager.json"
 var loaded := false
 var notice := ""
+var sbc_challenge := ""
+var sbc_preview: Dictionary = {}
 
 func _ready():
 	var background = ColorRect.new()
@@ -55,6 +57,7 @@ func _ready():
 	show_page("Início")
 
 func show_page(page: String):
+	if page != "SBC": sbc_preview.clear()
 	balance.text = "Moedas: %d" % int(runtime.state.get("coins",0)) if loaded else "Moedas: —"
 	for child in content.get_children():
 		content.remove_child(child)
@@ -75,6 +78,8 @@ func show_page(page: String):
 			tile.custom_minimum_size = Vector2(220, 76)
 			tile.pressed.connect(show_page.bind(item))
 			grid.add_child(tile)
+	elif page in ["Draft","SBC"]:
+		show_manager_data(page)
 	elif page in ["Elenco","Coleção","Packs","Competições","Desafio diário"]:
 		show_manager_data(page)
 	else:
@@ -95,11 +100,20 @@ func show_manager_data(page: String) -> void:
 	if str(runtime.state.get("coach","")).is_empty():
 		add_text("Aguardando treinador inicial aprovado.")
 		return
+	if page == "Draft":
+		show_draft()
+		return
+	if page == "SBC":
+		show_sbc()
+		return
 	if page == "Competições" or page == "Desafio diário":
 		show_competition(page)
 		return
 	if page == "Packs":
 		if not notice.is_empty(): add_text(notice)
+		for kind in runtime.earned_pack_inventory():
+			var count: int = int(runtime.earned_pack_inventory()[kind])
+			if count > 0: action("Abrir prêmio %s (%d)" % [kind,count],open_earned.bind(kind))
 		for kind in ["bronze","silver","gold"]:
 			var button := Button.new()
 			button.text = "Pack %s · %d moedas" % [kind,int(runtime.PACKS[kind][0])]
@@ -217,3 +231,131 @@ func play_daily(club: String) -> void:
 	var result: Dictionary = runtime.daily_today(club)
 	notice = "Desafio indisponível." if result.is_empty() else "%d x %d · %s" % [int(result.goals_for),int(result.goals_against),"Concluído" if result.get("completed",false) else "Tente novamente"]
 	show_page("Desafio diário")
+
+func open_earned(kind: String) -> void:
+	var drawn: Array = runtime.open_earned_special() if kind == "special" else runtime.open_pack(kind,true)
+	notice = "Prêmio indisponível; pack preservado." if drawn.is_empty() else "%d cartas adicionadas." % drawn.size()
+	show_page("Packs")
+
+func draft_ready() -> bool:
+	if not runtime.draft_catalog_ready(): return false
+	for formation in runtime.FORMATION_ROLES:
+		var count := 0
+		for item in runtime.asset_catalog.values():
+			if item.get("kind") == "coach" and item.get("approved",false) and item.get("formation") == formation: count += 1
+		if count < 5: return false
+	return true
+
+func card_label(id: String) -> String:
+	var card: Dictionary = runtime.cards[id]
+	return "%s | %s | OVR %d" % [card.get("name",id),card.position,int(card.ovr)]
+
+func show_draft() -> void:
+	if not notice.is_empty(): add_text(notice)
+	var entry: Dictionary = runtime.draft_entry_options()
+	if not entry.active:
+		var ready := draft_ready()
+		if not ready: add_text("Aguardando catálogo forte e treinadores aprovados.")
+		action("Entrar · %d moedas" % int(entry.price),enter_draft.bind(false),not ready or entry.coins < entry.price)
+		action("Usar ficha (%d)" % int(entry.tokens),enter_draft.bind(true),not ready or entry.tokens < 1)
+		return
+	var d: Dictionary = runtime.state.draft
+	if d.finished:
+		add_text("Vitórias: %d/4" % int(d.wins))
+		action("Receber recompensas",claim_draft_ui)
+	elif d.formation == "":
+		for formation in d.formation_options: action(formation,draft_formation.bind(formation))
+	elif d.picked.size() < 23:
+		add_text("Formação %s · %d/23 · Química %d/33" % [d.formation,d.picked.size()+int(d.has("captain")),int(runtime.draft_chemistry_preview().get("total",0))])
+		if not d.has("captain"): add_text("Escolha o capitão")
+		var offers: Array = runtime.draft_options()
+		if offers.is_empty(): add_text("Sem opções disponíveis.")
+		for id in offers:
+			action(card_label(id)+" · Q %d" % int(runtime.draft_chemistry_preview(id).get("total",0)),draft_player.bind(id))
+	elif not d.has("coach"):
+		add_text("Selecione o treinador")
+		var coaches: Array = runtime.draft_coach_options()
+		if coaches.is_empty(): add_text("Aguardando treinadores aprovados.")
+		for id in coaches: action(str(runtime.asset_catalog[id].get("name",id)),draft_coach.bind(id))
+	else:
+		add_text("Vitórias: %d/4 · Química %d/33" % [int(d.wins),int(runtime.draft_chemistry_preview().get("total",0))])
+		action("Simular próxima partida",draft_play)
+
+func enter_draft(token: bool) -> void:
+	notice = "Draft iniciado." if draft_ready() and runtime.start_draft(token) else "Entrada indisponível; saldo preservado."
+	show_page("Draft")
+
+func draft_formation(formation: String) -> void:
+	notice = "" if runtime.draft_choose_formation(formation) else "Formação indisponível."
+	show_page("Draft")
+
+func draft_player(id: String) -> void:
+	notice = "" if runtime.draft_pick(id) else "Escolha indisponível."
+	show_page("Draft")
+
+func draft_coach(id: String) -> void:
+	notice = "" if runtime.draft_choose_coach(id) else "Treinador indisponível."
+	show_page("Draft")
+
+func draft_play() -> void:
+	var live = runtime.draft_live
+	if live == null:
+		live = runtime.begin_draft_match()
+		if live != null:
+			live.set_paused(false)
+			for i in range(90): live.simulate_minute()
+	var result: Dictionary = runtime.finish_draft_match()
+	notice = "Partida indisponível." if result.is_empty() else "%d x %d · %s" % [int(result.goals_for),int(result.goals_against),"Vitória" if int(result.decision.winner)==0 else "Derrota"]
+	show_page("Draft")
+
+func claim_draft_ui() -> void:
+	var reward: Dictionary = runtime.claim_draft_rewards()
+	notice = "Prêmio indisponível." if reward.is_empty() else "%d moedas · Packs: %s" % [int(reward.coins),str(reward.packs)]
+	show_page("Draft")
+
+func show_sbc() -> void:
+	if not notice.is_empty(): add_text(notice)
+	if sbc_preview.is_empty():
+		for kind in runtime.SBC_RULES:
+			var rule: Dictionary = runtime.SBC_RULES[kind]
+			var claimed: bool = runtime.state.get("sbc_claims",{}).has(kind)
+			action("Troca %s · média %d · prêmio %d+" % [kind,int(rule.minimum),int(rule.reward)],preview_sbc.bind(kind),claimed)
+		return
+	add_text("Média %.1f · Prêmio %d+" % [sbc_preview.average,int(sbc_preview.reward_minimum)])
+	add_text("Confirme a troca definitiva das 11 cartas:")
+	action("Confirmar troca",confirm_sbc)
+	action("Cancelar",cancel_sbc)
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	content.add_child(scroll)
+	var rows := VBoxContainer.new()
+	scroll.add_child(rows)
+	for index in sbc_preview.indices:
+		var label := Label.new()
+		label.text = card_label(runtime.state.owned[index])
+		rows.add_child(label)
+
+func preview_sbc(kind: String) -> void:
+	sbc_challenge = kind
+	sbc_preview = runtime.quick_sbc(kind)
+	var available := false
+	if not sbc_preview.is_empty():
+		for card in runtime.cards.values():
+			if not runtime.is_special_card(card) and card.ovr >= sbc_preview.reward_minimum:
+				available = true
+				break
+	if not available: sbc_preview.clear()
+	notice = "Troca indisponível; nenhuma carta consumida." if sbc_preview.is_empty() else ""
+	show_page("SBC")
+
+func cancel_sbc() -> void:
+	sbc_preview.clear()
+	notice = "Troca cancelada."
+	show_page("SBC")
+
+func confirm_sbc() -> void:
+	if sbc_preview.is_empty(): return
+	var reward: Dictionary = runtime.submit_sbc(sbc_challenge,sbc_preview.indices)
+	sbc_preview.clear()
+	notice = "Troca recusada; cartas preservadas." if reward.is_empty() else "Recompensa: "+card_label(reward.card)
+	show_page("SBC")
