@@ -113,7 +113,8 @@ func simulate_minute() -> bool:
 		if weather_rain: chance *= 0.9
 		if random.randf() < clampf(chance,0.002,0.12):
 			score[side] += 1
-			events.append({"minute":minute,"event":"goal","side":side,"score":score.duplicate()})
+			var scorer := select_attacker(starters if side == 0 else opponent)
+			events.append({"minute":minute,"event":"goal","side":side,"score":score.duplicate(),"player_id":scorer.get("id",""),"owned_index":scorer.get("owned_index",-1)})
 	set_piece_step()
 	for p in starters:
 		p["energy"] = maxf(0.0,float(p.get("energy",100))-(0.12+0.0015*pressing+0.0008*tempo))
@@ -140,10 +141,10 @@ func discipline_step(team: Array, side: int) -> void:
 			p["yellow"] = int(p.get("yellow",0))+1
 			var red: bool = p.yellow >= 2
 			p["sent_off"] = red
-			events.append({"minute":minute,"side":side,"event":"red" if red else "yellow","player_id":id})
+			events.append({"minute":minute,"side":side,"event":"red" if red else "yellow","player_id":id,"owned_index":p.get("owned_index",-1)})
 		if not p.get("injured",false) and random.randf() < 0.00025*(2.0-float(p.get("energy",100))/100.0):
 			p["injured"] = true
-			events.append({"minute":minute,"side":side,"event":"injury","player_id":id})
+			events.append({"minute":minute,"side":side,"event":"injury","player_id":id,"owned_index":p.get("owned_index",-1)})
 
 func captain_factor() -> float:
 	for p in starters:
@@ -176,6 +177,21 @@ func set_piece_step() -> void:
 		events.append({"minute":minute,"side":side,"event":kind,"player_id":str(taker.get("id","")),"goal":goal})
 		if goal:
 			score[side] += 1
-			events.append({"minute":minute,"side":side,"event":"goal","score":score.duplicate()})
+			events.append({"minute":minute,"side":side,"event":"goal","score":score.duplicate(),"player_id":taker.get("id",""),"owned_index":taker.get("owned_index",-1)})
 
 var departed: Array = []
+
+func select_attacker(team: Array) -> Dictionary:
+	var pool: Array = []
+	var weights: Array = []
+	var total := 0.0
+	for p in team:
+		if p.get("sent_off",false) or p.get("injured",false) or p.position == "GK": continue
+		total += maxf(1.0,float(p.get("attributes",{}).get("finishing",p.get("ovr",50))))*float({"DF":0.15,"MF":0.55,"FW":1.0}.get(p.position,0.2))
+		pool.append(p)
+		weights.append(total)
+	if pool.is_empty(): return {}
+	var roll := random.randf()*total
+	for i in range(pool.size()):
+		if roll <= weights[i]: return pool[i]
+	return pool.back()
