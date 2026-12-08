@@ -565,19 +565,34 @@ func finish_season() -> Dictionary:
 func start_draft() -> bool:
 	if state.get("coach","") == "" or state.has("draft"): return false
 	var next := state.duplicate(true)
-	next["draft"] = {"picked":[],"offers":[],"wins":0,"finished":false}
+	var formations: Array = FORMATION_ROLES.keys()
+	var options: Array = []
+	while options.size() < 5:
+		options.append(formations.pop_at(rng.randi_range(0,formations.size()-1)))
+	next["draft"] = {"picked":[],"offers":[],"wins":0,"finished":false,"formation_options":options,"formation":""}
+	return persist(next)
+
+func draft_choose_formation(formation: String) -> bool:
+	if not state.has("draft"): return false
+	var d: Dictionary = state.draft
+	if d.get("formation","") != "" or not d.get("formation_options",[]).has(formation) or not d.picked.is_empty(): return false
+	var next := state.duplicate(true)
+	next.draft.formation = formation
 	return persist(next)
 
 func draft_options() -> Array:
 	if not state.has("draft"): return []
 	var d: Dictionary = state.draft
 	if d.finished or d.picked.size() >= 11: return []
+	var formation: String = d.get("formation","4-4-2")
+	if not FORMATION_ROLES.has(formation): return []
+	var roles: Array = FORMATION_ROLES[formation]
 	if not d.offers.is_empty(): return d.offers.duplicate()
 	var people: Dictionary = {}
 	for id in d.picked: people[cards[id].person_id] = true
 	var pool: Array = []
 	for card in cards.values():
-		if card.position == ROLES[d.picked.size()] and not people.has(card.person_id):
+		if card.position == roles[d.picked.size()] and not people.has(card.person_id):
 			pool.append(card.id)
 	var offers: Array = []
 	while not pool.is_empty() and offers.size() < 5:
