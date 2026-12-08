@@ -279,7 +279,7 @@ func spatial_step(chances: Array) -> void:
 			defender = candidate
 	var action := choose_action(carrier,origin,possession_side,nearest)
 	if action=="dribble":
-		var probability := trait_odds(clampf(0.55+(skill(carrier,"dribbling")+skill(carrier,"pace")+skill(carrier,"physical")-3*skill(defender,"defending"))/300.0,0.15,0.9),carrier,"dribbler")
+		var probability := trait_odds(clampf(0.67+0.18*clampf(nearest/0.25,0,1)+(skill(carrier,"dribbling")+skill(carrier,"pace")+skill(carrier,"physical")-3*skill(defender,"defending"))/300.0,0.15,0.9),carrier,"dribbler")
 		var successful := random.randf()<probability
 		events.append({"minute":minute,"event":"dribble","side":possession_side,"player_id":carrier.id,"success":successful})
 		if successful:
@@ -296,7 +296,7 @@ func spatial_step(chances: Array) -> void:
 		resolve_open_shot(carrier,rival,shot_kind(carrier,origin,possession_side),"",-1)
 		update_spatial_positions()
 		return
-	var pass_prob := trait_odds(clampf(0.65+(skill(carrier,"passing")-skill(defender,"defending"))/200.0,0.2,0.95),carrier,style_id)
+	var pass_prob := trait_odds(clampf(0.78+0.12*clampf(nearest/0.25,0,1)-0.20*origin.distance_to(destination)+(skill(carrier,"passing")-skill(defender,"defending"))/250.0,0.2,0.95),carrier,style_id)
 	var duel_kind := "tackle" if pass_kind=="short" else "intercept"
 	var tackle_prob := trait_odds(1.0-pass_prob,defender,duel_kind)
 	if random.randf()<tackle_prob:
@@ -306,10 +306,10 @@ func spatial_step(chances: Array) -> void:
 		events.append({"minute":minute,"event":duel_kind,"side":possession_side,"player_id":carrier_id})
 	else:
 		carrier_id = str(receiver.id)
-		advance_run *= 0.5
+		advance_run = clampf(advance_run*0.65 + maxf(0.0,(destination.x-origin.x)*(1.0 if possession_side==0 else -1.0))*0.25,0,0.16)
 		if receiver.id!=carrier.id:
 			events.append({"minute":minute,"event":"pass","side":possession_side,"player_id":carrier.id,"receiver_id":receiver.id,"kind":pass_kind})
-		var chance := clampf(float(chances[possession_side])*8.0*shot_appetite(receiver),0.01,0.40)
+		var chance := clampf(float(chances[possession_side])*6.7*shot_appetite(receiver),0.01,0.40)
 		if weather_rain: chance *= 0.9
 		if random.randf()<chance:
 			var kind := "header" if pass_kind=="cross" and skill(receiver,"physical")>=65 else shot_kind(receiver,destination,possession_side)
@@ -317,6 +317,8 @@ func spatial_step(chances: Array) -> void:
 	update_spatial_positions()
 
 func update_spatial_positions() -> void:
+	var previous := spatial_positions.duplicate()
+	var reference_ball := spatial_ball
 	spatial_positions.clear()
 	for side in range(2):
 		var team: Array = starters if side==0 else opponent
@@ -339,9 +341,13 @@ func update_spatial_positions() -> void:
 					y = clampf(y+(0.5-y)*0.10,0.06,0.94)
 				elif role!="GK" and possession_side!=side:
 					var press := float(tactics.get("pressing",50)) if side==0 else 50.0
-					y = clampf(lerpf(y,spatial_ball.y,0.08+press/500.0+style_level(p,"mark")*0.02),0.06,0.94)
+					y = clampf(lerpf(lerpf(y,0.5,0.18),reference_ball.y,0.12+press/500.0+style_level(p,"mark")*0.02),0.06,0.94)
 				var pt := Vector2(clampf(x if side==0 else 1.0-x,0.04,0.96),y)
-				spatial_positions[str(side)+":"+str(p.id)] = pt
+				var key := str(side)+":"+str(p.id)
+				if previous.has(key):
+					var old: Vector2 = previous[key]
+					pt = old.move_toward(pt,0.045+0.0012*skill(p,"pace")+0.008*style_level(p,"burst"))
+				spatial_positions[key] = pt
 				if side==possession_side and str(p.id)==carrier_id: spatial_ball=pt
 	if carrier_id.is_empty(): spatial_ball=Vector2(0.5,0.5)
 
