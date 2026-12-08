@@ -202,6 +202,81 @@ Haaland 94, Mbappé 94, Yamal 82, Messi 87; nenhum OVR acima de 94 no
 catálogo. O teste `test_offline_catalog.py` foi atualizado de 99/98
 para 94/94 com esse comentário.
 
+## Calibração 3 — posições compatíveis (08/12/2026, mesma branch)
+
+O teste do Augusto mostrou o sintoma: **Michael Olise 75 em 2026/27
+no Bayern, mas 80 em 2024/25** — caiu sem motivo. A investigação
+achou a causa no `calibrate_ratings.py`: a correspondência usava a
+chave (nome, posição ampla), e o Olise está como **FW** no FD e como
+**MF** (RM) no FC 26 (OVR 86). Pontas e alas vivem na fronteira
+MF/FW e laterais na DF/MF, então a posição travava o encontro da
+mesma pessoa. O problema era sistêmico, não só do Olise: a
+distribuição de OVR 2026/27 tinha picos em 64 (6.571 versões) e 73
+(6.695) — o alvo da simulação por banda de liga — e 192 clubes com
+11+ versões tinham **todas** o mesmo OVR (ex.: Corinthians todo 73,
+Kashiwa Reysol 41 jogadores todos 73). Ao todo, 13.924 quedas de
+≥5 pontos entre temporadas consecutivas no banco inteiro, quase
+todas por mudança de banda de liga na simulação (ex.: 75 → 66 ao
+cair de liga top para segunda divisão), não por queda real do
+jogador.
+
+Correção em `calibrate_ratings.py` (nada de nota inventada):
+
+- `match_idx()`: se a posição exata não acha correspondência única
+  de clube, tenta posições compatíveis (DF↔MF, MF↔FW; GK só GK),
+  com desempate por nacionalidade. A origem fica em
+  `version_calibration.match_key='name+club+compatible_position'`.
+- `match_fallback()`: a busca por nome agora varre todas as posições
+  (antes só a do FD), mantidas as travas — nome completo único,
+  nacionalidade concordando e ano de nascimento igual quando
+  conhecidos. Chave registrada como
+  `name+nationality+DOB (club/position differ)`.
+- OVR continua vindo só do FC 26; a posição só serve para achar a
+  mesma pessoa, nunca para inventar nota.
+
+Resultado desta rodada (temporada 2026/27, 22.499 versões):
+
+| | Antes (calib. 2) | Depois (calib. 3) |
+|---|---|---:|
+| OVR com correspondência FC 26 | 8.262 (36,7%) | **9.437 (41,9%)** |
+| OVR alterado nesta rodada | — | **1.105** (+563 já iguais) |
+| Links de PlayStyle aprovados | 14.648 | **16.796** (+2.148) |
+| Ainda sem correspondência (FD-v0.2) | 14.731 | **13.626** |
+| Pendentes com OVR ≥ 75 | 908 | **683** |
+| Clubes uniformes (11+ versões, mesmo OVR) | 192 | **180** |
+
+Olise: **75 → 86** em 2026/27 (Bayern, FW), FC 26 OVR 86, chave
+`name+club+compatible_position`. A queda 80 (2024/25) → 75 era da
+simulação por banda; o 80 de 2024/25 vinha de boost de premiação
+naquela temporada. As temporadas antigas continuam sendo estimativas
+FD por banda de liga — o FC 26 é um retrato atual e não pode calibrar
+o passado sem anacronismo; a calibração cobre a temporada jogável
+2026/27.
+
+Casos corrigidos nesta rodada (top 20 por |novo − antigo|): David
+Vazquez 73→49, Gbato Seloh Samuel 73→49, Gustavo Caraballo 73→50,
+Connor Allan 73→52, Eric Klein 73→53, Riyad Mahrez 64→84, Julian
+Hall 73→54, Kaito Matsuzawa 73→55, Mykhi Joyner 73→55, Orseer Achihi
+73→55, Mohamed Salah 73→91, Saif Rajab 73→56, Jarrod Bowen 66→83,
+Anderson Talisca 64→81, Calvin Harris 73→57, Kristian Fletcher
+73→57, Taha Habroune 73→57, Tristan Brown 73→57, Finn Yeats 73→57,
+Ruben Müller 75→59. Os três nomes grandes (Salah, Mahrez, Talisca)
+foram conferidos: mesmo nome, mesma nacionalidade e mesma data de
+nascimento nos dois lados — é a mesma pessoa num clube diferente
+entre os dois retratos (o elenco FD 2026/27 traz Salah no Trabzonspor,
+Mahrez no Al-Shamal e Talisca no Al Jazira). Ao todo, 1.379 versões
+têm correção ≥10 pontos e 4.654 têm correção ≥5 (acumulado).
+
+Ainda pendente: **13.626 versões sem correspondência**, quase todas de
+ligas ausentes do FC 26/27 — Brasileirão (Corinthians segue com 29 de
+33 em 73), J-League, e outras. A base FC 25 do Sofifa tem o
+Brasileirão, mas o download no Kaggle exige login do Augusto
+(tentativa sem login retorna 302 para a página de login) — sem isso,
+não há como calibrar esses jogadores sem inventar nota. Clubes mais
+afetados: Johor Darul Ta'zim (58), Santos (49), Remo (45), Kashiwa
+Reysol (41), Vissel Kobe (38), Mamelodi Sundowns (36), Al Ahly (33),
+Vitória (33), Gamba Osaka (33), JEF United Chiba (32).
+
 ## Como reproduzir
 
 ```sh
