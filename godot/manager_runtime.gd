@@ -583,10 +583,11 @@ func draft_choose_formation(formation: String) -> bool:
 func draft_options() -> Array:
 	if not state.has("draft"): return []
 	var d: Dictionary = state.draft
-	if d.finished or d.picked.size() >= 11: return []
+	if d.finished or d.picked.size() >= 23: return []
 	var formation: String = d.get("formation","4-4-2")
 	if not FORMATION_ROLES.has(formation): return []
-	var roles: Array = FORMATION_ROLES[formation]
+	var roles: Array = FORMATION_ROLES[formation].duplicate()
+	roles.append_array(["GK","DF","DF","MF","MF","FW","FW","DF","MF","FW","MF","FW"])
 	if not d.offers.is_empty(): return d.offers.duplicate()
 	var people: Dictionary = {}
 	for id in d.picked: people[cards[id].person_id] = true
@@ -637,7 +638,7 @@ func draft_pick(id: String) -> bool:
 func settle_draft_round(round_no: int, won: bool) -> bool:
 	if not state.has("draft"): return false
 	var d: Dictionary = state.draft
-	if d.finished or d.picked.size() != 11 or round_no != int(d.wins)+1: return false
+	if d.finished or d.picked.size() != 23 or round_no != int(d.wins)+1: return false
 	var next := state.duplicate(true)
 	if won: next.draft.wins = int(d.wins)+1
 	next.draft.finished = not won or next.draft.wins == 4
