@@ -173,11 +173,19 @@ func set_piece_step() -> void:
 		if taker.is_empty(): continue
 		var quality := clampf(float(taker.get("attributes",{}).get(key,taker.get("ovr",50)))/100.0,0,1)
 		var chance := 0.45+0.4*quality if kind == "penalty" else (0.025+0.09*quality)
+		var scorer := taker
+		if kind=="corner":
+			var candidates := team.filter(func(p): return p.position!="GK" and p.id!=taker.id and not p.get("sent_off",false) and not p.get("injured",false))
+			if not candidates.is_empty():
+				scorer = candidates[0]
+				for p in candidates:
+					if aerial_strength(p)>aerial_strength(scorer): scorer = p
+				chance *= clampf(0.65+aerial_strength(scorer)/200.0,0.65,1.15)
 		var goal := random.randf() < trait_odds(chance,taker,"specialist")
 		events.append({"minute":minute,"side":side,"event":kind,"player_id":str(taker.get("id","")),"goal":goal})
 		if goal:
 			score[side] += 1
-			events.append({"minute":minute,"side":side,"event":"goal","score":score.duplicate(),"player_id":taker.get("id",""),"owned_index":taker.get("owned_index",-1)})
+			events.append({"minute":minute,"side":side,"event":"goal","score":score.duplicate(),"player_id":scorer.get("id",""),"owned_index":scorer.get("owned_index",-1),"assist_id":taker.id if scorer.id!=taker.id else "","assist_index":taker.get("owned_index",-1) if scorer.id!=taker.id else -1})
 
 var departed: Array = []
 
@@ -409,17 +417,34 @@ func resolve_open_shot(shooter: Dictionary, rival: Array, kind: String, assist_i
 	conversion = clampf(conversion+(absf(goal_point.y-keeper_point.y)-0.07)*0.30,0.02,0.70)
 	var goal := random.randf()<conversion
 	var outcome := "goal" if goal else ("save" if random.randf()<clampf(0.4+skill(keeper,"goalkeeping")/200.0,0.4,0.9) else "miss")
+	var blockers := rival.filter(func(p): return p.position!="GK" and not p.get("sent_off",false) and not p.get("injured",false))
+	var blocker: Dictionary = {}
+	if not goal and not blockers.is_empty():
+		blocker = lane_defender(from,goal_point,blockers,1-possession_side)
+		var point: Vector2 = spatial_positions.get(str(1-possession_side)+":"+str(blocker.id),Vector2(0.5,0.5))
+		if random.randf()<block_probability(blocker,point,from,goal_point):
+			outcome = "blocked"
 	events.append({"minute":minute,"event":"shot","side":possession_side,"player_id":shooter.id,"kind":kind,"outcome":outcome,"from":from,"target":goal_point})
 	if goal:
 		score[possession_side]+=1
 		events.append({"minute":minute,"event":"goal","side":possession_side,"score":score.duplicate(),"player_id":shooter.id,"owned_index":shooter.get("owned_index",-1),"assist_id":assist_id,"assist_index":assist_index})
+	if outcome=="blocked":
+		events.append({"minute":minute,"event":"block","side":1-possession_side,"player_id":blocker.id})
+		recover_possession(blocker)
+		return
 	if outcome=="save":
 		events.append({"minute":minute,"event":"save","side":1-possession_side,"player_id":keeper.id})
 		if random.randf()<clampf(0.30-skill(keeper,"goalkeeping")/500.0,0.05,0.30):
 			var rebound_team: Array = starters if possession_side==0 else opponent
 			var rebound_candidates := rebound_team.filter(func(p): return p.position!="GK" and not p.get("sent_off",false) and not p.get("injured",false))
 			if not rebound_candidates.is_empty():
-				var winner := lane_defender(goal_point,from,rebound_candidates,possession_side)
+				var loose_point := keeper_point.lerp(from,0.35)
+				var winner := rebound_winner(loose_point,rebound_candidates,possession_side)
+				if not blockers.is_empty():
+					var defender := rebound_winner(loose_point,blockers,1-possession_side)
+					if rebound_cost(defender,loose_point,1-possession_side)<rebound_cost(winner,loose_point,possession_side):
+						winner = defender
+						possession_side = 1-possession_side
 				carrier_id = str(winner.id)
 				events.append({"minute":minute,"event":"rebound","side":possession_side,"player_id":winner.id})
 				advance_run = 0.0
@@ -428,6 +453,21 @@ func resolve_open_shot(shooter: Dictionary, rival: Array, kind: String, assist_i
 	carrier_id = ""
 	advance_run = 0.0
 	transition_left = 0
+
+func block_probability(p: Dictionary, point: Vector2, origin: Vector2, target: Vector2) -> float:
+	var closest := Geometry2D.get_closest_point_to_segment(point,origin,target)
+	if point.distance_to(closest)>0.07 or closest.distance_to(origin)<0.025: return 0.0
+	return trait_odds(clampf(0.16+skill(p,"defending")/350.0-point.distance_to(closest)*3.0,0.0,0.55),p,"intercept")
+
+func rebound_cost(p: Dictionary, point: Vector2, side: int) -> float:
+	var at: Vector2 = spatial_positions.get(str(side)+":"+str(p.id),Vector2(0.5,0.5))
+	return at.distance_to(point)/(0.65+skill(p,"pace")/100.0+skill(p,"mentality")/200.0)
+
+func rebound_winner(point: Vector2, candidates: Array, side: int) -> Dictionary:
+	var best: Dictionary = candidates[0]
+	for p in candidates:
+		if rebound_cost(p,point,side)<rebound_cost(best,point,side): best = p
+	return best
 
 func aerial_strength(p: Dictionary) -> float:
 	return clampf(skill(p,"physical")*0.65+skill(p,"mentality")*0.35+4.0*style_level(p,"header"),0,100)
