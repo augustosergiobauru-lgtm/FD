@@ -3,6 +3,7 @@ import csv
 import hashlib
 import json
 import re
+from datetime import date
 from collections import defaultdict
 from pathlib import Path
 
@@ -22,6 +23,11 @@ def apply_profiles(cards, source, manifest):
         for row in csv.DictReader(f):
             qid=row["key_wikidata"]
             if qid not in ids or not re.fullmatch(r"Q[0-9]+",qid): continue
+            born=row.get("date_of_birth","").strip()
+            try:
+                if re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}",born):
+                    date.fromisoformat(born); evidence[qid]["birth_date"].add(born)
+            except ValueError: pass
             h=row["height_cm"].strip()
             if re.fullmatch(r"[0-9]+(?:\.0+)?",h) and 140<=float(h)<=220: evidence[qid]["height_cm"].add(int(float(h)))
             pos=row["position_detail"].strip()
@@ -30,6 +36,8 @@ def apply_profiles(cards, source, manifest):
     for card in cards:
         fields=evidence.get(card["person_id"],{})
         profile={}
+        births=fields.get("birth_date",set())
+        if len(births)==1: profile["birth_date"]=next(iter(births))
         heights=fields.get("height_cm",set())
         if len(heights)==1:
             profile["height_cm"]=next(iter(heights));counts["height_cm"]+=1
