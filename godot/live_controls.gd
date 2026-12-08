@@ -11,6 +11,7 @@ var roles: Dictionary = {}
 var events: Array = []
 var finished: bool = false
 var initialized: bool = false
+var chemistry_points: int = 0
 
 func setup(sheet: Dictionary) -> bool:
 	if initialized or sheet.get("starters",[]).size() != 11: return false
@@ -18,6 +19,7 @@ func setup(sheet: Dictionary) -> bool:
 	bench = sheet.get("bench",[]).duplicate(true)
 	tactics = sheet.get("tactics",{}).duplicate(true)
 	roles = sheet.get("roles",{}).duplicate(true)
+	chemistry_points = clampi(int(sheet.get("chemistry",0)),0,33)
 	initialized = true
 	return true
 
@@ -104,6 +106,7 @@ func simulate_minute() -> bool:
 	var h := team_strength(starters)
 	var a := team_strength(opponent)
 	h *= captain_factor()
+	h *= 1.0 + 0.06 * float(chemistry_points)/33.0
 	if home: h *= 1.03
 	else: a *= 1.03
 	var pressing := clampf(float(tactics.get("pressing",50)),0,100)
