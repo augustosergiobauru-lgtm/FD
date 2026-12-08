@@ -263,7 +263,7 @@ func spatial_step(chances: Array) -> void:
 	for p in available:
 		if str(p.id)==carrier_id: carrier = p
 	var targets := available.filter(func(p): return p.id!=carrier.id)
-	var receiver: Dictionary = carrier if targets.is_empty() else targets[random.randi_range(0,targets.size()-1)]
+	var receiver: Dictionary = choose_receiver(carrier,targets,defenders,possession_side)
 	var origin: Vector2 = spatial_positions.get(str(possession_side)+":"+str(carrier.id),Vector2(0.5,0.5))
 	var destination: Vector2 = spatial_positions.get(str(possession_side)+":"+str(receiver.id),origin)
 	var pass_kind := classify_pass(origin,destination)
@@ -329,6 +329,12 @@ func update_spatial_positions() -> void:
 					if possession_side==side and str(p.id)==carrier_id: x += advance_run
 					if side==0: x += (float(tactics.get("mentality",50))-50)/500.0
 				var y := float(i+1)/float(group.size()+1)
+				if role!="GK" and possession_side==side and str(p.id)!=carrier_id and carrier_id!="":
+					x += (skill(p,"pace")/100.0*0.035+style_level(p,"teamwork")*0.012)*(1.0 if role in ["FW","MF"] else 0.35)
+					y = clampf(y+(0.5-y)*0.10,0.06,0.94)
+				elif role!="GK" and possession_side!=side:
+					var press := float(tactics.get("pressing",50)) if side==0 else 50.0
+					y = clampf(lerpf(y,spatial_ball.y,0.08+press/500.0+style_level(p,"mark")*0.02),0.06,0.94)
 				var pt := Vector2(clampf(x if side==0 else 1.0-x,0.04,0.96),y)
 				spatial_positions[str(side)+":"+str(p.id)] = pt
 				if side==possession_side and str(p.id)==carrier_id: spatial_ball=pt
@@ -389,3 +395,28 @@ func resolve_open_shot(shooter: Dictionary, rival: Array, kind: String, assist_i
 	possession_side = 1-possession_side
 	carrier_id = ""
 	advance_run = 0.0
+
+
+func receiver_score(carrier: Dictionary, candidate: Dictionary, defenders: Array, side: int) -> float:
+	var origin: Vector2 = spatial_positions.get(str(side)+":"+str(carrier.id),Vector2(0.5,0.5))
+	var target: Vector2 = spatial_positions.get(str(side)+":"+str(candidate.id),origin)
+	var space := 1.0
+	var lane := 1.0
+	for defender in defenders:
+		var point: Vector2 = spatial_positions.get(str(1-side)+":"+str(defender.id),Vector2(0.5,0.5))
+		space = minf(space,target.distance_to(point))
+		lane = minf(lane,point.distance_to(Geometry2D.get_closest_point_to_segment(point,origin,target)))
+	var forward := (target.x-origin.x)*(1.0 if side==0 else -1.0)
+	var vision := skill(carrier,"passing")/100.0+0.05*style_level(carrier,"vision")
+	return 3.0*space+2.0*lane+forward*vision-0.6*origin.distance_to(target)+0.10*skill(candidate,"mentality")/100.0+0.025*style_level(candidate,"teamwork")
+
+func choose_receiver(carrier: Dictionary, targets: Array, defenders: Array, side: int) -> Dictionary:
+	if targets.is_empty(): return carrier
+	var best: Dictionary = targets[0]
+	var best_score := -INF
+	for candidate in targets:
+		var value := receiver_score(carrier,candidate,defenders,side)
+		if value>best_score:
+			best_score=value
+			best=candidate
+	return best
