@@ -15,3 +15,4 @@ jobs:
           unzip -q /tmp/godot.zip -d /tmp
           chmod +x /tmp/Godot_v4.4.1-stable_linux.x86_64
           /tmp/Godot_v4.4.1-stable_linux.x86_64 --headless --path godot --script res://test_live_controls.gd
+          /tmp/Godot_v4.4.1-stable_linux.x86_64 --headless --path godot --script res://test_native_economy.gd
