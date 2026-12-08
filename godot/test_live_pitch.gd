@@ -56,5 +56,18 @@ func run():
 	pitch.rolling_pass = true
 	assert(pitch.ball_travel_fraction(0.5)>0.5)
 	assert(is_equal_approx(pitch.ball_travel_fraction(1.0),1.0))
+	live.minute += 1
+	live.events.append({"event":"shot","minute":live.minute,"side":0,"player_id":"1","outcome":"save","from":Vector2(0.6,0.5),"target":Vector2(0.99,0.5)})
+	live.events.append({"event":"save","minute":live.minute,"side":1,"player_id":"0"})
+	pitch.update_match(live)
+	assert(pitch.animation.outcome=="save")
+	assert(pitch.animation.defender_id=="0")
+	assert(pitch.ball_point()==Vector2(0.6,0.5))
+	pitch._process(0.52)
+	assert(pitch.ball_point().distance_to(pitch.actor_point("0",1))<0.001)
+	pitch._process(0.16)
+	assert(pitch.ball_point().distance_to(pitch.actor_point("0",1))>0.001)
+	pitch._process(0.2)
+	assert(pitch.animation.is_empty())
 	print("Goal visualization queue, assist, pause and deduplication passed")
 	quit(0)
