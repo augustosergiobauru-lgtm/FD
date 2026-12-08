@@ -1000,7 +1000,7 @@ func choose_scorer(team: Array) -> String:
 	for p in team:
 		if p.position == "GK": continue
 		var a: Dictionary = p.get("attributes",{})
-		var weight := float(a.get("finishing",p.ovr))*({"DF":0.15,"MF":0.55,"FW":1.0}.get(p.position,0.2))
+		var weight: float = float(a.get("finishing",p.ovr))*({"DF":0.15,"MF":0.55,"FW":1.0}.get(p.position,0.2))
 		var styles = p.get("styles",{})
 		if styles is Dictionary:
 			weight *= 1.0+0.04*clampf(float(styles.get("clinical",0)),0,3)
@@ -1332,9 +1332,9 @@ func draft_opponent() -> Dictionary:
 		for old in previous.values():
 			if old.club == item.club or float(item.ovr) < float(old.ovr): already_used = true
 		if not already_used: eligible.append(item)
-	if eligible.is_empty(): return {}
+	if eligible.size() < 5-round_no: return {}
 	var percentile: float = [0.45,0.65,0.82,1.0][round_no-1]
-	var index: int = clampi(roundi((eligible.size()-1)*percentile),0,eligible.size()-1)
+	var index: int = clampi(roundi((eligible.size()-1)*percentile),0,eligible.size()-(5-round_no))
 	var selected: Dictionary = eligible[index].duplicate(true)
 	selected["round"] = round_no
 	var next := state.duplicate(true)
@@ -1402,3 +1402,4 @@ func finish_draft_match() -> Dictionary:
 	draft_live = null
 	draft_live_round = 0
 	return result
+
