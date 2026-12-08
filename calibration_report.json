@@ -2,39 +2,25 @@
   "fc26_rows": 16228,
   "fc27_rows": 9962,
   "versions_total": 22499,
-  "ovr_matched": 3566,
-  "ovr_changed": 3072,
-  "ovr_unchanged": 494,
+  "ovr_matched": 1668,
+  "ovr_changed": 1105,
+  "ovr_unchanged": 563,
   "ovr_ambiguous": 0,
-  "ovr_unmatched": 14237,
-  "styles_from_fc27": 2578,
-  "styles_from_fc26_fallback": 1961,
-  "styles_inserted": 1552,
+  "ovr_unmatched": 13063,
+  "styles_from_fc27": 1961,
+  "styles_from_fc26_fallback": 674,
+  "styles_inserted": 2148,
   "styles_skipped_unmapped": {
-    "Far Throw": 203,
-    "Footwork": 271,
-    "Enforcer": 131,
-    "Pinged Pass": 301,
-    "Slide Tackle": 220,
-    "Long Throw": 118
+    "Slide Tackle": 99,
+    "Pinged Pass": 182,
+    "Long Throw": 76,
+    "Footwork": 107,
+    "Far Throw": 85,
+    "Enforcer": 47
   },
-  "styles_skipped_position": 316,
-  "styles_versions": 3145,
+  "styles_skipped_position": 153,
+  "styles_versions": 2163,
   "pending_ovr_75plus": [
-    [
-      "Q100144493",
-      "Miguel Rodríguez",
-      "Deportivo Alavés",
-      "MF",
-      75
-    ],
-    [
-      "Q100300095",
-      "Ilias Akhomach",
-      "Villarreal CF",
-      "FW",
-      75
-    ],
     [
       "Q100529585",
       "Sergio Carreira",
@@ -43,31 +29,10 @@
       75
     ],
     [
-      "Q100792937",
-      "Josué Casimir",
-      "AJ Auxerre",
-      "FW",
-      75
-    ],
-    [
-      "Q100792975",
-      "Wilfried Gnonto",
-      "ACF Fiorentina",
-      "FW",
-      75
-    ],
-    [
       "Q100894027",
       "Leopold Querfeld",
       "1. FC Union Berlin",
       "DF",
-      75
-    ],
-    [
-      "Q100999415",
-      "Abdallah Sima",
-      "RC Lens",
-      "FW",
       75
     ],
     [
@@ -85,13 +50,6 @@
       75
     ],
     [
-      "Q101310788",
-      "Anis Mehmeti",
-      "Ipswich Town F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q102156391",
       "Emanuele Valeri",
       "Parma FC",
@@ -106,20 +64,6 @@
       75
     ],
     [
-      "Q103417114",
-      "Jaidon Anthony",
-      "Brentford F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q103845834",
-      "Kevin Schade",
-      "Brentford F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q103979811",
       "Yasin Ayari",
       "Brighton & Hove Albion F.C.",
@@ -127,23 +71,9 @@
       75
     ],
     [
-      "Q104035264",
-      "Ansgar Knauff",
-      "Eintracht Frankfurt",
-      "FW",
-      75
-    ],
-    [
       "Q104215027",
       "Elye Wahi",
       "OGC Nice",
-      "FW",
-      75
-    ],
-    [
-      "Q104414736",
-      "Nico Williams",
-      "Athletic Bilbao",
       "FW",
       75
     ],
@@ -162,24 +92,10 @@
       75
     ],
     [
-      "Q104717349",
-      "Tiago Morais",
-      "Lille OSC",
-      "FW",
-      75
-    ],
-    [
       "Q104733764",
       "Kaine Kesler",
       "Coventry City F.C.",
       "DF",
-      75
-    ],
-    [
-      "Q104759578",
-      "Alfon",
-      "Sevilla FC",
-      "FW",
       75
     ],
     [
@@ -211,24 +127,10 @@
       75
     ],
     [
-      "Q105268643",
-      "Romano Floriani Mussolini",
-      "SS Lazio",
-      "DF",
-      75
-    ],
-    [
       "Q105477902",
       "Josh Wilson-Esbrand",
       "Manchester City F.C.",
       "DF",
-      75
-    ],
-    [
-      "Q105482087",
-      "Sorba Thomas",
-      "Hull City A.F.C.",
-      "FW",
       75
     ],
     [
@@ -246,37 +148,9 @@
       75
     ],
     [
-      "Q105812639",
-      "Abdul Fatawu",
-      "Ipswich Town F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q105955048",
-      "Richie Sagrado",
-      "Venezia F.C.",
-      "DF",
-      75
-    ],
-    [
       "Q105955387",
       "Lucas Stassin",
       "Sevilla FC",
-      "FW",
-      75
-    ],
-    [
-      "Q105955422",
-      "Samuel Mbangula",
-      "Bologna FC 1909",
-      "FW",
-      75
-    ],
-    [
-      "Q105956269",
-      "Iliman Ndiaye",
-      "Manchester City F.C.",
       "FW",
       75
     ],
@@ -299,13 +173,6 @@
       "Nico González",
       "Newcastle United F.C.",
       "MF",
-      75
-    ],
-    [
-      "Q106644525",
-      "Nico Serrano",
-      "Athletic Bilbao",
-      "FW",
       75
     ],
     [
@@ -351,27 +218,6 @@
       75
     ],
     [
-      "Q107075915",
-      "Matías Soulé",
-      "AS Roma",
-      "FW",
-      75
-    ],
-    [
-      "Q107294602",
-      "Mohamed Belloumi",
-      "Hull City A.F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q107357509",
-      "Antonio Nusa",
-      "RB Leipzig",
-      "FW",
-      75
-    ],
-    [
       "Q107542811",
       "Valentín Barco",
       "Chelsea F.C.",
@@ -383,13 +229,6 @@
       "José Manuel Copete",
       "Valencia CF",
       "DF",
-      75
-    ],
-    [
-      "Q108000402",
-      "Dango Ouattara",
-      "Brentford F.C.",
-      "FW",
       75
     ],
     [
@@ -435,13 +274,6 @@
       75
     ],
     [
-      "Q108312337",
-      "Matteo Cancellieri",
-      "SS Lazio",
-      "FW",
-      75
-    ],
-    [
       "Q108649628",
       "Yoan Koré",
       "Paris FC",
@@ -449,59 +281,10 @@
       75
     ],
     [
-      "Q108653498",
-      "James McAtee",
-      "Nottingham Forest F.C.",
-      "MF",
-      75
-    ],
-    [
       "Q108665573",
       "CJ Egan-Riley",
       "Olympique de Marseille",
       "DF",
-      75
-    ],
-    [
-      "Q108669013",
-      "Riccardo Ciervo",
-      "Cagliari Calcio",
-      "FW",
-      75
-    ],
-    [
-      "Q108703725",
-      "Loum Tchaouna",
-      "Coventry City F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q108855242",
-      "Isak Jensen",
-      "FC Lorient",
-      "FW",
-      75
-    ],
-    [
-      "Q108910786",
-      "Maghnes Akliouche",
-      "Paris Saint-Germain F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q109250855",
-      "Hugo Álvarez",
-      "Celta de Vigo",
-      "FW",
-      75
-    ],
-    [
-      "Q109301509",
-      "Nilson Angulo",
-      "Sunderland A.F.C.",
-      "FW",
       75
     ],
     [
@@ -526,24 +309,10 @@
       75
     ],
     [
-      "Q109659531",
-      "Roony Bardghji",
-      "FC Barcelona",
-      "FW",
-      75
-    ],
-    [
       "Q109719273",
       "Flávio Nazinho",
       "AS Monaco FC",
       "DF",
-      75
-    ],
-    [
-      "Q109853508",
-      "Bryan Zaragoza",
-      "RCD Espanyol",
-      "FW",
       75
     ],
     [
@@ -554,23 +323,9 @@
       75
     ],
     [
-      "Q110062672",
-      "Benjamín Domínguez",
-      "U.S. Sassuolo Calcio",
-      "FW",
-      75
-    ],
-    [
       "Q110070377",
       "Ferran Jutglà",
       "Celta de Vigo",
-      "FW",
-      75
-    ],
-    [
-      "Q110086287",
-      "Kasey McAteer",
-      "Ipswich Town F.C.",
       "FW",
       75
     ],
@@ -610,13 +365,6 @@
       75
     ],
     [
-      "Q110292960",
-      "Luismi Cruz",
-      "Deportivo de La Coruña",
-      "FW",
-      75
-    ],
-    [
       "Q110320890",
       "Jonathan Rowe",
       "Atalanta BC",
@@ -652,27 +400,6 @@
       75
     ],
     [
-      "Q110494907",
-      "Anouar El Azzouzi",
-      "Frosinone Calcio",
-      "DF",
-      75
-    ],
-    [
-      "Q110611871",
-      "Gabriel Vidović",
-      "SC Paderborn 07",
-      "FW",
-      75
-    ],
-    [
-      "Q110654763",
-      "Brooke Norton-Cuffy",
-      "Hull City A.F.C.",
-      "DF",
-      75
-    ],
-    [
       "Q110739094",
       "Ben Gannon-Doak",
       "AFC Bournemouth",
@@ -701,13 +428,6 @@
       75
     ],
     [
-      "Q111366053",
-      "Alejandro Garnacho",
-      "Aston Villa F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q111420673",
       "Dermane Karim",
       "Troyes AC",
@@ -725,13 +445,6 @@
       "Q111584129",
       "Ernest Nuamah",
       "Olympique Lyonnais",
-      "FW",
-      75
-    ],
-    [
-      "Q111627959",
-      "Jamie Gittens",
-      "Chelsea F.C.",
       "FW",
       75
     ],
@@ -761,20 +474,6 @@
       "Alejandro Primo",
       "Levante UD",
       "GK",
-      75
-    ],
-    [
-      "Q112112991",
-      "Julien Duranville",
-      "Olympique Lyonnais",
-      "FW",
-      75
-    ],
-    [
-      "Q112130343",
-      "Luca Koleosho",
-      "Paris FC",
-      "FW",
       75
     ],
     [
@@ -820,13 +519,6 @@
       75
     ],
     [
-      "Q112731441",
-      "Başar Önal",
-      "Lille OSC",
-      "FW",
-      75
-    ],
-    [
       "Q112791108",
       "Luke Chambers",
       "Liverpool F.C.",
@@ -858,20 +550,6 @@
       "Q113028093",
       "Facundo Buonanotte",
       "Elche CF",
-      "FW",
-      75
-    ],
-    [
-      "Q113133054",
-      "Malick Fofana",
-      "Sunderland A.F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q113184832",
-      "Kenan Yıldız",
-      "Juventus FC",
       "FW",
       75
     ],
@@ -918,27 +596,6 @@
       75
     ],
     [
-      "Q113506942",
-      "Eliesse Ben Seghir",
-      "Bayer 04 Leverkusen",
-      "FW",
-      75
-    ],
-    [
-      "Q113510254",
-      "Chemsdine Talbi",
-      "Sunderland A.F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q113557117",
-      "Jayden Addai",
-      "Como 1907",
-      "FW",
-      75
-    ],
-    [
       "Q113559374",
       "Abdoulaye Ndiaye",
       "Parma FC",
@@ -946,38 +603,10 @@
       75
     ],
     [
-      "Q113574233",
-      "Jones El-Abdellaoui",
-      "Celta de Vigo",
-      "FW",
-      75
-    ],
-    [
       "Q113576903",
       "Abel Bretones",
       "CA Osasuna",
       "DF",
-      75
-    ],
-    [
-      "Q113586419",
-      "Martial Godo",
-      "Racing Club de Strasbourg Alsace",
-      "FW",
-      75
-    ],
-    [
-      "Q113648535",
-      "Diego López",
-      "Valencia CF",
-      "FW",
-      75
-    ],
-    [
-      "Q113651023",
-      "Pathé Mboup",
-      "Stade Brestois 29",
-      "FW",
       75
     ],
     [
@@ -995,31 +624,10 @@
       75
     ],
     [
-      "Q113690540",
-      "Fran Pérez",
-      "Rayo Vallecano",
-      "FW",
-      75
-    ],
-    [
-      "Q113704154",
-      "Lamine Yamal",
-      "FC Barcelona",
-      "FW",
-      75
-    ],
-    [
       "Q113894431",
       "Kike Salas",
       "Sevilla FC",
       "DF",
-      75
-    ],
-    [
-      "Q114027518",
-      "Ethan Nwaneri",
-      "Borussia Dortmund",
-      "MF",
       75
     ],
     [
@@ -1034,13 +642,6 @@
       "Jorge Herrando",
       "CA Osasuna",
       "DF",
-      75
-    ],
-    [
-      "Q114356315",
-      "Santiago Hidalgo",
-      "Toulouse FC",
-      "FW",
       75
     ],
     [
@@ -1093,27 +694,6 @@
       75
     ],
     [
-      "Q115332579",
-      "Estêvão",
-      "Chelsea F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q115466263",
-      "Pablo Pagis",
-      "Paris FC",
-      "FW",
-      75
-    ],
-    [
-      "Q115677993",
-      "Dembo Sylla",
-      "FC Lorient",
-      "DF",
-      75
-    ],
-    [
       "Q115814681",
       "Rory Wilson",
       "Aston Villa F.C.",
@@ -1138,13 +718,6 @@
       "Q115937989",
       "Rayan",
       "AFC Bournemouth",
-      "FW",
-      75
-    ],
-    [
-      "Q115973966",
-      "Tyler Dibling",
-      "Everton F.C.",
       "FW",
       75
     ],
@@ -1174,13 +747,6 @@
       "Roy Revivo",
       "Elche CF",
       "DF",
-      75
-    ],
-    [
-      "Q116294228",
-      "Justin Diehl",
-      "VfB Stuttgart",
-      "FW",
       75
     ],
     [
@@ -1275,20 +841,6 @@
       75
     ],
     [
-      "Q117789805",
-      "Elliot Stroud",
-      "Hull City A.F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q117830854",
-      "Niko Sigur",
-      "Toulouse FC",
-      "MF",
-      75
-    ],
-    [
       "Q117847874",
       "Adrián Niño",
       "Málaga CF",
@@ -1300,13 +852,6 @@
       "Timur Tutierov",
       "Sunderland A.F.C.",
       "FW",
-      75
-    ],
-    [
-      "Q118206666",
-      "Anan Khalaili",
-      "Crystal Palace F.C.",
-      "DF",
       75
     ],
     [
@@ -1331,27 +876,6 @@
       75
     ],
     [
-      "Q118571844",
-      "Myles Lewis-Skelly",
-      "Arsenal F.C.",
-      "MF",
-      75
-    ],
-    [
-      "Q118611120",
-      "Tidiam Gomis",
-      "RB Leipzig",
-      "FW",
-      75
-    ],
-    [
-      "Q118611564",
-      "Jarzinho Malanga",
-      "VfB Stuttgart",
-      "FW",
-      75
-    ],
-    [
       "Q118645205",
       "David Mella",
       "Deportivo de La Coruña",
@@ -1359,22 +883,8 @@
       75
     ],
     [
-      "Q118645253",
-      "Nico O'Reilly",
-      "Manchester City F.C.",
-      "MF",
-      75
-    ],
-    [
       "Q118724922",
       "Jayden Danns",
-      "Liverpool F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q118725657",
-      "Lewis Koumas",
       "Liverpool F.C.",
       "FW",
       75
@@ -1391,13 +901,6 @@
       "Jack Hinshelwood",
       "Brighton & Hove Albion F.C.",
       "MF",
-      75
-    ],
-    [
-      "Q118799181",
-      "Can Uzun",
-      "Eintracht Frankfurt",
-      "FW",
       75
     ],
     [
@@ -1443,66 +946,10 @@
       75
     ],
     [
-      "Q119700600",
-      "Mikey Moore",
-      "1. FC Köln",
-      "MF",
-      75
-    ],
-    [
       "Q120491938",
       "Luis Hasa",
       "Frosinone Calcio",
       "MF",
-      75
-    ],
-    [
-      "Q120509822",
-      "Assane Diao",
-      "Como 1907",
-      "FW",
-      75
-    ],
-    [
-      "Q121032001",
-      "Omari Forson",
-      "A.C. Monza",
-      "FW",
-      75
-    ],
-    [
-      "Q121032499",
-      "Romaine Mundle",
-      "Sunderland A.F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q121086658",
-      "Lazar Jovanović",
-      "Udinese Calcio",
-      "FW",
-      75
-    ],
-    [
-      "Q121093987",
-      "Kandet Diawara",
-      "Troyes AC",
-      "FW",
-      75
-    ],
-    [
-      "Q121243464",
-      "Livan Burcu",
-      "1. FC Union Berlin",
-      "FW",
-      75
-    ],
-    [
-      "Q121423143",
-      "Afonso Moreira",
-      "Bayer 04 Leverkusen",
-      "FW",
       75
     ],
     [
@@ -1517,13 +964,6 @@
       "Hugo González",
       "Celta de Vigo",
       "FW",
-      75
-    ],
-    [
-      "Q121818389",
-      "Mattia Liberali",
-      "Como 1907",
-      "MF",
       75
     ],
     [
@@ -1555,13 +995,6 @@
       75
     ],
     [
-      "Q122260202",
-      "Andrija Maksimović",
-      "RB Leipzig",
-      "MF",
-      75
-    ],
-    [
       "Q122417337",
       "Asier Osambela",
       "CA Osasuna",
@@ -1590,13 +1023,6 @@
       75
     ],
     [
-      "Q123002942",
-      "Tyrique George",
-      "Everton F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q123150301",
       "Veljko Milosavljević",
       "AFC Bournemouth",
@@ -1604,30 +1030,9 @@
       75
     ],
     [
-      "Q123176679",
-      "Seydou Fini",
-      "Frosinone Calcio",
-      "FW",
-      75
-    ],
-    [
       "Q123240891",
       "Otto Ruoppi",
       "FSV Mainz 05",
-      "MF",
-      75
-    ],
-    [
-      "Q123289726",
-      "Franco Mastantuono",
-      "ACF Fiorentina",
-      "FW",
-      75
-    ],
-    [
-      "Q123349896",
-      "Adam Boayar",
-      "Elche CF",
       "MF",
       75
     ],
@@ -1639,24 +1044,10 @@
       75
     ],
     [
-      "Q123409527",
-      "Bambasé Conté",
-      "TSG 1899 Hoffenheim",
-      "MF",
-      75
-    ],
-    [
       "Q123479947",
       "El Hadji Malick Diouf",
       "Brentford F.C.",
       "DF",
-      75
-    ],
-    [
-      "Q123499230",
-      "Geovany Quenda",
-      "Chelsea F.C.",
-      "FW",
       75
     ],
     [
@@ -1726,20 +1117,6 @@
       "Q123825008",
       "Peio Canales",
       "Athletic Bilbao",
-      "MF",
-      75
-    ],
-    [
-      "Q123825412",
-      "Marco Palestra",
-      "Chelsea F.C.",
-      "DF",
-      75
-    ],
-    [
-      "Q123906707",
-      "Sadibou Sané",
-      "AS Monaco FC",
       "MF",
       75
     ],
@@ -1849,37 +1226,9 @@
       75
     ],
     [
-      "Q125179502",
-      "Gustavo Nunes",
-      "Brentford F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q125179618",
       "Paco Esteban",
       "US Lecce",
-      "FW",
-      75
-    ],
-    [
-      "Q125271014",
-      "Thiago Fernández",
-      "Levante UD",
-      "FW",
-      75
-    ],
-    [
-      "Q125520705",
-      "Keyliane Abdallah",
-      "Olympique de Marseille",
-      "FW",
-      75
-    ],
-    [
-      "Q125549770",
-      "Said El Mala",
-      "1. FC Köln",
       "FW",
       75
     ],
@@ -1894,13 +1243,6 @@
       "Q125676489",
       "Aidan Dausch",
       "Coventry City F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q125805788",
-      "Bazoumana Touré",
-      "Newcastle United F.C.",
       "FW",
       75
     ],
@@ -1923,13 +1265,6 @@
       "Rafel Bauzà",
       "RCD Espanyol",
       "MF",
-      75
-    ],
-    [
-      "Q125940002",
-      "Noah Edjouma",
-      "Stade Brestois 29",
-      "FW",
       75
     ],
     [
@@ -2024,13 +1359,6 @@
       75
     ],
     [
-      "Q128809546",
-      "Jesús Rodríguez",
-      "Como 1907",
-      "FW",
-      75
-    ],
-    [
       "Q129084705",
       "Mason Cotcher",
       "Aston Villa F.C.",
@@ -2066,13 +1394,6 @@
       75
     ],
     [
-      "Q12984",
-      "Stephan El Shaarawy",
-      "Genoa CFC",
-      "FW",
-      75
-    ],
-    [
       "Q130223651",
       "Chuki",
       "SV Werder Bremen",
@@ -2087,13 +1408,6 @@
       75
     ],
     [
-      "Q130235399",
-      "Javi Hernández",
-      "RCD Espanyol",
-      "FW",
-      75
-    ],
-    [
       "Q130260178",
       "Ousmane Diallo",
       "Parma FC",
@@ -2105,13 +1419,6 @@
       "James Wright",
       "Aston Villa F.C.",
       "GK",
-      75
-    ],
-    [
-      "Q130295509",
-      "Costantino Favasuli",
-      "SSC Napoli",
-      "DF",
       75
     ],
     [
@@ -2220,13 +1527,6 @@
       75
     ],
     [
-      "Q131308358",
-      "Axel Tape",
-      "Levante UD",
-      "MF",
-      75
-    ],
-    [
       "Q131309598",
       "Job Ochieng",
       "Real Sociedad",
@@ -2241,13 +1541,6 @@
       75
     ],
     [
-      "Q131366878",
-      "Abdoul Ouattara",
-      "Ipswich Town F.C.",
-      "DF",
-      75
-    ],
-    [
       "Q131395989",
       "Aitor Mañas",
       "Deportivo Alavés",
@@ -2258,13 +1551,6 @@
       "Q131401860",
       "Faik Sakar",
       "FC Augsburg",
-      "FW",
-      75
-    ],
-    [
-      "Q131466230",
-      "Rio Ngumoha",
-      "Liverpool F.C.",
       "FW",
       75
     ],
@@ -2318,13 +1604,6 @@
       75
     ],
     [
-      "Q132126910",
-      "Rafik Messali",
-      "Toulouse FC",
-      "MF",
-      75
-    ],
-    [
       "Q132130306",
       "Patrick Zabi",
       "Paris FC",
@@ -2374,13 +1653,6 @@
       75
     ],
     [
-      "Q133698867",
-      "Yan Diomande",
-      "Real Madrid CF",
-      "FW",
-      75
-    ],
-    [
       "Q133701998",
       "Iker Monreal",
       "Athletic Bilbao",
@@ -2392,20 +1664,6 @@
       "Viery",
       "ACF Fiorentina",
       "DF",
-      75
-    ],
-    [
-      "Q133801107",
-      "Kornel Lisman",
-      "Venezia F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q133808438",
-      "Cyriaque Irié",
-      "SC Freiburg",
-      "FW",
       75
     ],
     [
@@ -2633,13 +1891,6 @@
       75
     ],
     [
-      "Q135336407",
-      "Antonio Vergara",
-      "SSC Napoli",
-      "MF",
-      75
-    ],
-    [
       "Q135395465",
       "Alexsandro Amorim",
       "Genoa CFC",
@@ -2650,20 +1901,6 @@
       "Q135401352",
       "Marius Louër",
       "Angers SCO",
-      "DF",
-      75
-    ],
-    [
-      "Q135401604",
-      "Anthony Bermont",
-      "Angers SCO",
-      "FW",
-      75
-    ],
-    [
-      "Q135402289",
-      "Niccolò Fortini",
-      "Torino F.C.",
       "DF",
       75
     ],
@@ -3382,13 +2619,6 @@
       75
     ],
     [
-      "Q139990258",
-      "Ruben Müller",
-      "SC Paderborn 07",
-      "DF",
-      75
-    ],
-    [
       "Q140048541",
       "Simone Lontani",
       "Parma FC",
@@ -3767,20 +2997,6 @@
       75
     ],
     [
-      "Q151838",
-      "Axel Witsel",
-      "OGC Nice",
-      "MF",
-      75
-    ],
-    [
-      "Q15220993",
-      "Federico Bernardeschi",
-      "Bologna FC 1909",
-      "FW",
-      75
-    ],
-    [
       "Q15221199",
       "Adama Traoré",
       "Deportivo de La Coruña",
@@ -3830,20 +3046,6 @@
       75
     ],
     [
-      "Q15900645",
-      "Moses Simon",
-      "Paris FC",
-      "FW",
-      75
-    ],
-    [
-      "Q15901932",
-      "Kenan Karaman",
-      "FC Schalke 04",
-      "FW",
-      75
-    ],
-    [
       "Q15964494",
       "Roberto Gagliardini",
       "Cagliari Calcio",
@@ -3879,20 +3081,6 @@
       75
     ],
     [
-      "Q16300824",
-      "Jefferson Lerma",
-      "Crystal Palace F.C.",
-      "DF",
-      75
-    ],
-    [
-      "Q166317",
-      "Paulo Dybala",
-      "AS Roma",
-      "FW",
-      75
-    ],
-    [
       "Q16633144",
       "Jesper Karlström",
       "Udinese Calcio",
@@ -3925,13 +3113,6 @@
       "Ulisses Garcia",
       "Olympique de Marseille",
       "DF",
-      75
-    ],
-    [
-      "Q18022026",
-      "Álex Berenguer",
-      "Athletic Bilbao",
-      "FW",
       75
     ],
     [
@@ -3984,23 +3165,9 @@
       75
     ],
     [
-      "Q18608497",
-      "Iñaki Williams",
-      "Athletic Bilbao",
-      "FW",
-      75
-    ],
-    [
       "Q18637930",
       "Fabián",
       "Paris Saint-Germain F.C.",
-      "MF",
-      75
-    ],
-    [
-      "Q18670270",
-      "Konrad Laimer",
-      "FC Bayern Munich",
       "MF",
       75
     ],
@@ -4033,13 +3200,6 @@
       75
     ],
     [
-      "Q19831784",
-      "Luca Waldschmidt",
-      "1. FC Köln",
-      "FW",
-      75
-    ],
-    [
       "Q19862001",
       "Sandi Lovrić",
       "Udinese Calcio",
@@ -4065,13 +3225,6 @@
       "Josip Juranović",
       "1. FC Union Berlin",
       "DF",
-      75
-    ],
-    [
-      "Q19973701",
-      "Robert Skov",
-      "1. FC Union Berlin",
-      "MF",
       75
     ],
     [
@@ -4106,27 +3259,6 @@
       "Q20492762",
       "Asier Villalibre",
       "Racing de Santander",
-      "FW",
-      75
-    ],
-    [
-      "Q20630956",
-      "Ritsu Dōan",
-      "Eintracht Frankfurt",
-      "FW",
-      75
-    ],
-    [
-      "Q20641306",
-      "Nicolas Pépé",
-      "Villarreal CF",
-      "FW",
-      75
-    ],
-    [
-      "Q20666686",
-      "Jonathan Ikoné",
-      "Paris FC",
       "FW",
       75
     ],
@@ -4166,13 +3298,6 @@
       75
     ],
     [
-      "Q20977918",
-      "Sergi Canós",
-      "Valencia CF",
-      "FW",
-      75
-    ],
-    [
       "Q20994118",
       "Rodrigo Hernández",
       "FC Barcelona",
@@ -4183,27 +3308,6 @@
       "Q21039587",
       "André-Frank Zambo Anguissa",
       "SSC Napoli",
-      "MF",
-      75
-    ],
-    [
-      "Q21091691",
-      "Alex Iwobi",
-      "Fulham F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q21130285",
-      "Marcos Llorente",
-      "Atlético Madrid",
-      "MF",
-      75
-    ],
-    [
-      "Q21146090",
-      "Tim Skarke",
-      "1. FC Union Berlin",
       "MF",
       75
     ],
@@ -4236,13 +3340,6 @@
       75
     ],
     [
-      "Q21693199",
-      "Christopher Nkunku",
-      "RB Leipzig",
-      "FW",
-      75
-    ],
-    [
       "Q22001795",
       "Arnaut Danjuma",
       "Valencia CF",
@@ -4257,13 +3354,6 @@
       75
     ],
     [
-      "Q22279773",
-      "Christian Pulisic",
-      "AC Milan",
-      "MF",
-      75
-    ],
-    [
       "Q22675674",
       "Bernardo",
       "TSG 1899 Hoffenheim",
@@ -4275,13 +3365,6 @@
       "Kiko Femenía",
       "Getafe CF",
       "DF",
-      75
-    ],
-    [
-      "Q22951255",
-      "Marcus Rashford",
-      "Manchester United F.C.",
-      "FW",
       75
     ],
     [
@@ -4341,13 +3424,6 @@
       75
     ],
     [
-      "Q24084301",
-      "Donyell Malen",
-      "AS Roma",
-      "FW",
-      75
-    ],
-    [
       "Q24258613",
       "Carlos Benavídez",
       "Deportivo Alavés",
@@ -4369,23 +3445,9 @@
       75
     ],
     [
-      "Q24577799",
-      "Bakery Jatta",
-      "Hamburger SV",
-      "MF",
-      75
-    ],
-    [
       "Q24701050",
       "Jesper Karlsson",
       "Bologna FC 1909",
-      "FW",
-      75
-    ],
-    [
-      "Q2476368",
-      "Harry Wilson",
-      "Leeds United F.C.",
       "FW",
       75
     ],
@@ -4411,31 +3473,10 @@
       75
     ],
     [
-      "Q26250324",
-      "Ethan Ampadu",
-      "Leeds United F.C.",
-      "MF",
-      75
-    ],
-    [
-      "Q26251603",
-      "Jens Odgaard",
-      "Bologna FC 1909",
-      "FW",
-      75
-    ],
-    [
       "Q26704452",
       "André Almeida",
       "Racing de Santander",
       "MF",
-      75
-    ],
-    [
-      "Q26704703",
-      "Federico Chiesa",
-      "Liverpool F.C.",
-      "FW",
       75
     ],
     [
@@ -4453,34 +3494,6 @@
       75
     ],
     [
-      "Q26924482",
-      "Ismaïla Sarr",
-      "Crystal Palace F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q26934107",
-      "Justin Kluivert",
-      "AFC Bournemouth",
-      "FW",
-      75
-    ],
-    [
-      "Q26973015",
-      "Brahim",
-      "Real Madrid CF",
-      "FW",
-      75
-    ],
-    [
-      "Q27015963",
-      "Gauthier Hein",
-      "OGC Nice",
-      "FW",
-      75
-    ],
-    [
       "Q27019988",
       "Axel Tuanzebe",
       "AJ Auxerre",
@@ -4495,31 +3508,10 @@
       75
     ],
     [
-      "Q27049316",
-      "Arnaud Nordin",
-      "Stade Rennais F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q27067753",
-      "Takefusa Kubo",
-      "Real Sociedad",
-      "FW",
-      75
-    ],
-    [
       "Q27107103",
       "Ohis Felix Uduokhai",
       "1. FC Union Berlin",
       "DF",
-      75
-    ],
-    [
-      "Q27107132",
-      "Ephron Mason-Clark",
-      "Coventry City F.C.",
-      "FW",
       75
     ],
     [
@@ -4541,13 +3533,6 @@
       "Ben White",
       "Arsenal F.C.",
       "DF",
-      75
-    ],
-    [
-      "Q27881421",
-      "Riccardo Orsolini",
-      "Bologna FC 1909",
-      "FW",
       75
     ],
     [
@@ -4614,13 +3599,6 @@
       75
     ],
     [
-      "Q28531111",
-      "Luis Díaz",
-      "FC Bayern Munich",
-      "FW",
-      75
-    ],
-    [
       "Q28542599",
       "Sean Longstaff",
       "Leeds United F.C.",
@@ -4649,20 +3627,6 @@
       75
     ],
     [
-      "Q28801927",
-      "Cody Gakpo",
-      "Liverpool F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q28861547",
-      "Raphinha",
-      "FC Barcelona",
-      "FW",
-      75
-    ],
-    [
       "Q28966437",
       "Jon Guridi",
       "Sevilla FC",
@@ -4670,23 +3634,9 @@
       75
     ],
     [
-      "Q28968068",
-      "Mattia Zaccagni",
-      "SS Lazio",
-      "FW",
-      75
-    ],
-    [
       "Q28973866",
       "Vinícius Júnior",
       "Real Madrid CF",
-      "FW",
-      75
-    ],
-    [
-      "Q28974273",
-      "Nicolò Zaniolo",
-      "Udinese Calcio",
       "FW",
       75
     ],
@@ -4705,13 +3655,6 @@
       75
     ],
     [
-      "Q30036972",
-      "Pedro Neto",
-      "Chelsea F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q30330390",
       "Leo Skiri Østigård",
       "Genoa CFC",
@@ -4726,13 +3669,6 @@
       75
     ],
     [
-      "Q30729096",
-      "Phil Foden",
-      "Manchester City F.C.",
-      "MF",
-      75
-    ],
-    [
       "Q3077818",
       "Pedro Bigas",
       "Elche CF",
@@ -4744,20 +3680,6 @@
       "Jack Butland",
       "Hull City A.F.C.",
       "GK",
-      75
-    ],
-    [
-      "Q31871265",
-      "Timothy Weah",
-      "Olympique de Marseille",
-      "DF",
-      75
-    ],
-    [
-      "Q32236556",
-      "Kike Barja",
-      "CA Osasuna",
-      "FW",
       75
     ],
     [
@@ -4803,13 +3725,6 @@
       75
     ],
     [
-      "Q35831063",
-      "Matheus Cunha",
-      "Manchester United F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q36318897",
       "Justin Bijlow",
       "Genoa CFC",
@@ -4824,31 +3739,10 @@
       75
     ],
     [
-      "Q36641637",
-      "Giorgi Chakvetadze",
-      "Udinese Calcio",
-      "DF",
-      75
-    ],
-    [
       "Q36696872",
       "Josh Dasilva",
       "Brentford F.C.",
       "MF",
-      75
-    ],
-    [
-      "Q37518060",
-      "Tete Morente",
-      "Elche CF",
-      "FW",
-      75
-    ],
-    [
-      "Q37850911",
-      "Chidera Ejuke",
-      "Sevilla FC",
-      "FW",
       75
     ],
     [
@@ -4936,27 +3830,6 @@
       75
     ],
     [
-      "Q42303279",
-      "Alessio Castro-Montes",
-      "1. FC Köln",
-      "DF",
-      75
-    ],
-    [
-      "Q42303600",
-      "Edon Zhegrova",
-      "Juventus FC",
-      "FW",
-      75
-    ],
-    [
-      "Q42332999",
-      "Dani Raba",
-      "Valencia CF",
-      "FW",
-      75
-    ],
-    [
       "Q42393774",
       "Jens Cajuste",
       "Málaga CF",
@@ -4964,24 +3837,10 @@
       75
     ],
     [
-      "Q42396622",
-      "Callum Hudson-Odoi",
-      "Nottingham Forest F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q43381082",
       "Nicolás González",
       "Juventus FC",
       "MF",
-      75
-    ],
-    [
-      "Q43559571",
-      "Hamed Junior Traorè",
-      "Genoa CFC",
-      "FW",
       75
     ],
     [
@@ -4999,13 +3858,6 @@
       75
     ],
     [
-      "Q45819496",
-      "Keito Nakamura",
-      "Olympique Lyonnais",
-      "FW",
-      75
-    ],
-    [
       "Q46126025",
       "Bote Baku",
       "RB Leipzig",
@@ -5017,13 +3869,6 @@
       "Albert Sambi Lokonga",
       "Hamburger SV",
       "MF",
-      75
-    ],
-    [
-      "Q46748781",
-      "Aitor Ruibal",
-      "Real Betis",
-      "FW",
       75
     ],
     [
@@ -5062,23 +3907,9 @@
       75
     ],
     [
-      "Q502898",
-      "Andrej Kramarić",
-      "TSG 1899 Hoffenheim",
-      "FW",
-      75
-    ],
-    [
       "Q51339710",
       "Vakoun Bayo",
       "Udinese Calcio",
-      "FW",
-      75
-    ],
-    [
-      "Q51855361",
-      "Moussa Diaby",
-      "Bayer 04 Leverkusen",
       "FW",
       75
     ],
@@ -5104,13 +3935,6 @@
       75
     ],
     [
-      "Q52990659",
-      "Antoine Semenyo",
-      "Manchester City F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q53280628",
       "Ozan Kabak",
       "TSG 1899 Hoffenheim",
@@ -5122,13 +3946,6 @@
       "Alessio Cacciamani",
       "Torino F.C.",
       "MF",
-      75
-    ],
-    [
-      "Q53652291",
-      "Dwight McNeil",
-      "Crystal Palace F.C.",
-      "FW",
       75
     ],
     [
@@ -5188,30 +4005,9 @@
       75
     ],
     [
-      "Q56033749",
-      "Sofiane Diop",
-      "OGC Nice",
-      "MF",
-      75
-    ],
-    [
       "Q56198582",
       "Javi Puado",
       "RCD Espanyol",
-      "FW",
-      75
-    ],
-    [
-      "Q56223006",
-      "Carlos Augusto",
-      "Inter Milan",
-      "MF",
-      75
-    ],
-    [
-      "Q56223387",
-      "Luis Rioja",
-      "Valencia CF",
       "FW",
       75
     ],
@@ -5220,13 +4016,6 @@
       "Jayden Bogle",
       "Leeds United F.C.",
       "DF",
-      75
-    ],
-    [
-      "Q56289593",
-      "Pedro Gonçalves",
-      "ACF Fiorentina",
-      "FW",
       75
     ],
     [
@@ -5244,30 +4033,9 @@
       75
     ],
     [
-      "Q56424307",
-      "Karim Adeyemi",
-      "FC Barcelona",
-      "FW",
-      75
-    ],
-    [
-      "Q56599951",
-      "Andrés Martín",
-      "Racing de Santander",
-      "FW",
-      75
-    ],
-    [
       "Q56600183",
       "Abdel Abqar",
       "Getafe CF",
-      "DF",
-      75
-    ],
-    [
-      "Q56604038",
-      "Víctor García",
-      "Levante UD",
       "DF",
       75
     ],
@@ -5279,24 +4047,10 @@
       75
     ],
     [
-      "Q56752774",
-      "Harvey Elliott",
-      "Valencia CF",
-      "FW",
-      75
-    ],
-    [
       "Q56761319",
       "Grady Diangana",
       "Elche CF",
       "MF",
-      75
-    ],
-    [
-      "Q57078908",
-      "Jack Clarke",
-      "Ipswich Town F.C.",
-      "FW",
       75
     ],
     [
@@ -5370,27 +4124,6 @@
       75
     ],
     [
-      "Q58767078",
-      "Mats Wieffer",
-      "Brighton & Hove Albion F.C.",
-      "DF",
-      75
-    ],
-    [
-      "Q59352209",
-      "Cyril Ngonge",
-      "A.C. Monza",
-      "FW",
-      75
-    ],
-    [
-      "Q59490",
-      "Serge Gnabry",
-      "FC Bayern Munich",
-      "FW",
-      75
-    ],
-    [
       "Q59655998",
       "Randal Kolo",
       "Juventus FC",
@@ -5401,20 +4134,6 @@
       "Q5981954",
       "Lucas Vázquez",
       "Bayer 04 Leverkusen",
-      "DF",
-      75
-    ],
-    [
-      "Q59823403",
-      "Ander Barrenetxea",
-      "Real Sociedad",
-      "FW",
-      75
-    ],
-    [
-      "Q59914100",
-      "Raoul Bellanova",
-      "Atalanta BC",
       "DF",
       75
     ],
@@ -5433,24 +4152,10 @@
       75
     ],
     [
-      "Q60050053",
-      "Robert Navarro",
-      "Athletic Bilbao",
-      "FW",
-      75
-    ],
-    [
       "Q6006605",
       "Matías Dituro",
       "Elche CF",
       "GK",
-      75
-    ],
-    [
-      "Q60286885",
-      "Romain Faivre",
-      "AJ Auxerre",
-      "FW",
       75
     ],
     [
@@ -5468,31 +4173,10 @@
       75
     ],
     [
-      "Q60734883",
-      "Alessio Zerbin",
-      "Frosinone Calcio",
-      "FW",
-      75
-    ],
-    [
-      "Q60791975",
-      "Bartol Franjić",
-      "Venezia F.C.",
-      "DF",
-      75
-    ],
-    [
       "Q60842316",
       "Franco Israel",
       "Torino F.C.",
       "GK",
-      75
-    ],
-    [
-      "Q61439485",
-      "Dan Ndoye",
-      "Nottingham Forest F.C.",
-      "FW",
       75
     ],
     [
@@ -5531,27 +4215,6 @@
       75
     ],
     [
-      "Q62006510",
-      "Alexander Prass",
-      "TSG 1899 Hoffenheim",
-      "MF",
-      75
-    ],
-    [
-      "Q62050484",
-      "Michael Olise",
-      "FC Bayern Munich",
-      "FW",
-      75
-    ],
-    [
-      "Q62056421",
-      "Konan N’Dri",
-      "US Lecce",
-      "FW",
-      75
-    ],
-    [
       "Q62059870",
       "Akor Adams",
       "Venezia F.C.",
@@ -5566,52 +4229,10 @@
       75
     ],
     [
-      "Q62085112",
-      "Tatsuhiro Sakamoto",
-      "Coventry City F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q62209358",
-      "Joe Gelhardt",
-      "Hull City A.F.C.",
-      "MF",
-      75
-    ],
-    [
-      "Q62269289",
-      "Keane Lewis-Potter",
-      "Brentford F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q62467948",
-      "Jim Allevinah",
-      "Angers SCO",
-      "FW",
-      75
-    ],
-    [
       "Q62657",
       "Neto",
       "Juventus FC",
       "GK",
-      75
-    ],
-    [
-      "Q63111660",
-      "Santiago Pierotti",
-      "US Lecce",
-      "FW",
-      75
-    ],
-    [
-      "Q63170433",
-      "Alexandre Lauray",
-      "Le Mans FC",
-      "DF",
       75
     ],
     [
@@ -5699,20 +4320,6 @@
       75
     ],
     [
-      "Q644989",
-      "Nemanja Gudelj",
-      "Getafe CF",
-      "MF",
-      75
-    ],
-    [
-      "Q64736321",
-      "Rayan Cherki",
-      "Manchester City F.C.",
-      "MF",
-      75
-    ],
-    [
       "Q65159565",
       "Jorge de Frutos",
       "Rayo Vallecano",
@@ -5748,24 +4355,10 @@
       75
     ],
     [
-      "Q65548497",
-      "Igor Paixão",
-      "Olympique de Marseille",
-      "FW",
-      75
-    ],
-    [
       "Q65553869",
       "Michael Folorunsho",
       "A.C. Monza",
       "MF",
-      75
-    ],
-    [
-      "Q65675678",
-      "Lameck Banda",
-      "US Lecce",
-      "FW",
       75
     ],
     [
@@ -5853,13 +4446,6 @@
       75
     ],
     [
-      "Q66499365",
-      "Iker Losada",
-      "Real Betis",
-      "FW",
-      75
-    ],
-    [
       "Q66528894",
       "Jon Moncayola",
       "CA Osasuna",
@@ -5870,13 +4456,6 @@
       "Q66528969",
       "Ramón",
       "Málaga CF",
-      "MF",
-      75
-    ],
-    [
-      "Q66586702",
-      "Amine Adli",
-      "AFC Bournemouth",
       "MF",
       75
     ],
@@ -5930,27 +4509,6 @@
       75
     ],
     [
-      "Q68607008",
-      "Charles De Ketelaere",
-      "Atalanta BC",
-      "FW",
-      75
-    ],
-    [
-      "Q69408385",
-      "Nadir Zortea",
-      "Bologna FC 1909",
-      "DF",
-      75
-    ],
-    [
-      "Q69691627",
-      "Junior Messias",
-      "Genoa CFC",
-      "FW",
-      75
-    ],
-    [
       "Q699094",
       "Michael Gregoritsch",
       "SC Freiburg",
@@ -5965,31 +4523,10 @@
       75
     ],
     [
-      "Q70007561",
-      "Gustav Isaksen",
-      "SS Lazio",
-      "FW",
-      75
-    ],
-    [
       "Q70206730",
       "Derrick Köhn",
       "1. FC Union Berlin",
       "DF",
-      75
-    ],
-    [
-      "Q71735627",
-      "Exequiel Zeballos",
-      "A.C. Monza",
-      "FW",
-      75
-    ],
-    [
-      "Q724147",
-      "Geoffrey Kondogbia",
-      "Olympique de Marseille",
-      "MF",
       75
     ],
     [
@@ -6014,20 +4551,6 @@
       75
     ],
     [
-      "Q73456589",
-      "Issa Soumaré",
-      "Stade Rennais F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q74051767",
-      "Georginio Rutter",
-      "Brighton & Hove Albion F.C.",
-      "FW",
-      75
-    ],
-    [
       "Q75019636",
       "Giovanni Reyna",
       "Racing Club de Strasbourg Alsace",
@@ -6049,13 +4572,6 @@
       75
     ],
     [
-      "Q78494289",
-      "Jan Thielmann",
-      "1. FC Köln",
-      "FW",
-      75
-    ],
-    [
       "Q78515852",
       "Manu Sánchez",
       "Levante UD",
@@ -6063,24 +4579,10 @@
       75
     ],
     [
-      "Q80314837",
-      "Maximilian Beier",
-      "Borussia Dortmund",
-      "MF",
-      75
-    ],
-    [
       "Q80968148",
       "Germán Valera",
       "Elche CF",
       "MF",
-      75
-    ],
-    [
-      "Q81003636",
-      "Ricardo Mangas",
-      "A.C. Monza",
-      "DF",
       75
     ],
     [
@@ -6119,13 +4621,6 @@
       75
     ],
     [
-      "Q86269576",
-      "Kamaldeen Sulemana",
-      "Atalanta BC",
-      "FW",
-      75
-    ],
-    [
       "Q86312",
       "Rani Khedira",
       "1. FC Union Berlin",
@@ -6144,13 +4639,6 @@
       "Carlos Alcaraz",
       "Everton F.C.",
       "MF",
-      75
-    ],
-    [
-      "Q91964356",
-      "Alieu Fadera",
-      "Cagliari Calcio",
-      "FW",
       75
     ],
     [
@@ -6179,27 +4667,6 @@
       "Lazar Samardžić",
       "Atalanta BC",
       "MF",
-      75
-    ],
-    [
-      "Q96182871",
-      "Chrīstos Tzolīs",
-      "Arsenal F.C.",
-      "FW",
-      75
-    ],
-    [
-      "Q96464733",
-      "Nathan Tella",
-      "Bayer 04 Leverkusen",
-      "FW",
-      75
-    ],
-    [
-      "Q96679651",
-      "Osame Sahraoui",
-      "Lille OSC",
-      "FW",
       75
     ],
     [
@@ -6266,13 +4733,6 @@
       75
     ],
     [
-      "Q98479427",
-      "Albert Grønbæk",
-      "Hamburger SV",
-      "FW",
-      75
-    ],
-    [
       "Q98546080",
       "Ameen Al-Dakhil",
       "VfB Stuttgart",
@@ -6294,13 +4754,6 @@
       75
     ],
     [
-      "Q98754851",
-      "Tyrhys Dolan",
-      "RCD Espanyol",
-      "FW",
-      75
-    ],
-    [
       "Q98815421",
       "Daniel Cárdenas",
       "Rayo Vallecano",
@@ -6312,13 +4765,6 @@
       "David Larrubia",
       "Málaga CF",
       "MF",
-      75
-    ],
-    [
-      "Q99430844",
-      "Hugo Novoa",
-      "Deportivo Alavés",
-      "DF",
       75
     ],
     [
@@ -6336,24 +4782,10 @@
       75
     ],
     [
-      "Q99617367",
-      "Francisco Conceição",
-      "Juventus FC",
-      "FW",
-      75
-    ],
-    [
       "Q99659218",
       "Flavien Enzo Boyomo",
       "CA Osasuna",
       "DF",
-      75
-    ],
-    [
-      "Q99672568",
-      "Dilane Bakwa",
-      "Lille OSC",
-      "FW",
       75
     ],
     [
@@ -6369,193 +4801,186 @@
       "RCD Espanyol",
       "FW",
       75
-    ],
-    [
-      "Q99836889",
-      "Nicolò Cambiaghi",
-      "Bologna FC 1909",
-      "FW",
-      75
     ]
   ],
   "ambiguous_names": [],
-  "ovr_fallback_matches": 3279,
-  "ovr_fallback_dob_verified": 3260,
+  "ovr_fallback_matches": 738,
+  "ovr_fallback_dob_verified": 731,
   "fallback_sample": [
     [
-      "Kévin Boma",
-      "FC Red Bull Salzburg",
-      "DF",
-      "estoril praia",
-      69
-    ],
-    [
-      "Nicolas Jackson",
-      "Aston Villa F.C.",
-      "FW",
-      "bayern munich",
-      80
-    ],
-    [
-      "Hayden Cann",
-      "Waterford F.C.",
-      "DF",
-      "derry city",
-      58
-    ],
-    [
-      "Elkan Baggott",
-      "Millwall F.C.",
-      "DF",
-      "ipswich",
-      63
-    ],
-    [
-      "Bjarki Steinn Bjarkason",
-      "FC Südtirol",
+      "Miguel Rodríguez",
+      "Deportivo Alavés",
       "MF",
-      "venezia",
-      64
-    ],
-    [
-      "Mario Mitaj",
-      "Genoa CFC",
-      "DF",
-      "al ittihad",
-      68
-    ],
-    [
-      "Lukáš Horníček",
-      "Newcastle United F.C.",
-      "GK",
-      "braga",
-      72
-    ],
-    [
-      "Daniel Peretz",
-      "Southampton F.C.",
-      "GK",
-      "hamburger sv",
+      "utrecht",
       73
     ],
     [
-      "Íñigo Piña",
-      "Iraklis F.C. (Thessaloniki)",
-      "DF",
-      "sd huesca",
-      67
-    ],
-    [
-      "Imad Rondić",
-      "1. FC Köln",
+      "Álvaro Martín",
+      "CD Castellón",
       "FW",
-      "rakow",
-      66
-    ],
-    [
-      "Nico Maier",
-      "FC Thun",
-      "MF",
-      "blau weiss linz",
-      61
-    ],
-    [
-      "Guille Rosas",
-      "Sporting de Gijón",
-      "DF",
-      "r",
-      70
-    ],
-    [
-      "Armindo Sieb",
-      "Los Angeles FC",
-      "FW",
-      "fsv mainz",
-      71
-    ],
-    [
-      "Samuele Mulattieri",
-      "Hellas Verona F.C.",
-      "FW",
-      "rc deportivo",
-      71
-    ],
-    [
-      "Arne Engels",
-      "West Ham United F.C.",
-      "MF",
-      "celtic",
-      75
-    ],
-    [
-      "Dylan Tait",
-      "Dundee United F.C.",
-      "MF",
-      "falkirk",
-      60
-    ],
-    [
-      "Lyall Cameron",
-      "Dundee United F.C.",
-      "MF",
-      "rangers",
-      67
-    ],
-    [
-      "Max Anderson",
-      "Wellington Phoenix FC",
-      "MF",
-      "crawley town",
+      "andorra",
       62
     ],
     [
-      "Jamie Roche",
-      "KV Kortrijk",
+      "Kwadwo Opoku",
+      "Panetolikos F.C.",
       "MF",
-      "lausanne sport",
-      70
-    ],
-    [
-      "Martin Moormann",
-      "Motherwell F.C.",
-      "DF",
-      "blau weiss linz",
+      "montreal",
       66
     ],
     [
-      "Dan Nlundulu",
-      "FC Petrolul Ploiești",
-      "FW",
-      "st mirren",
-      61
+      "Rodrigo Gomes",
+      "Wolverhampton Wanderers F.C.",
+      "DF",
+      "wolves",
+      72
     ],
     [
-      "Fodé Doucouré",
-      "FC Nantes",
-      "DF",
-      "havre",
+      "Wilfried Gnonto",
+      "ACF Fiorentina",
+      "FW",
+      "leeds united",
+      74
+    ],
+    [
+      "Anthony Valencia",
+      "CR Flamengo",
+      "FW",
+      "royal antwerp",
+      67
+    ],
+    [
+      "Anis Mehmeti",
+      "Ipswich Town F.C.",
+      "FW",
+      "bristol city",
+      72
+    ],
+    [
+      "Octavian Popescu",
+      "Levadiakos F.C.",
+      "MF",
+      "fcsb",
       68
     ],
     [
-      "José Carabalí",
-      "LDU Quito",
-      "DF",
-      "universitario",
-      69
-    ],
-    [
-      "Gabriel Charpentier",
-      "FC Argeș Pitești",
+      "Norman Campbell",
+      "V-Varen Nagasaki",
       "FW",
-      "cracovia",
+      "randers",
       66
     ],
     [
-      "Nikola Vasić",
-      "GAIS",
+      "Marko Lazetić",
+      "FC Noah",
       "FW",
-      "hammarby if",
-      67
+      "aberdeen",
+      64
+    ],
+    [
+      "Jaidon Anthony",
+      "Brentford F.C.",
+      "FW",
+      "burnley",
+      74
+    ],
+    [
+      "Lucas Besozzi",
+      "Club Atlético Lanús",
+      "FW",
+      "central cordoba",
+      68
+    ],
+    [
+      "Diant Ramaj",
+      "F.C. Copenhagen",
+      "GK",
+      "heidenheim",
+      73
+    ],
+    [
+      "Prince Ampem",
+      "Shanghai Port F.C.",
+      "FW",
+      "eyupspor",
+      70
+    ],
+    [
+      "Myron van Brederode",
+      "KV Mechelen",
+      "FW",
+      "az",
+      70
+    ],
+    [
+      "Yaya Dukuly",
+      "NK Celje",
+      "FW",
+      "adelaide united",
+      59
+    ],
+    [
+      "Nicolas Milanovic",
+      "Western Sydney Wanderers FC",
+      "FW",
+      "aberdeen",
+      71
+    ],
+    [
+      "Jenson Seelt",
+      "Swansea City A.F.C.",
+      "DF",
+      "vfl wolfsburg",
+      66
+    ],
+    [
+      "Antoine Makoumbou",
+      "UC Sampdoria",
+      "FW",
+      "samsunspor",
+      73
+    ],
+    [
+      "Aurelio Oehlers",
+      "FC Luzern",
+      "FW",
+      "volendam",
+      63
+    ],
+    [
+      "Kyle Joseph",
+      "Middlesbrough F.C.",
+      "FW",
+      "hull city",
+      66
+    ],
+    [
+      "Marvin Pieringer",
+      "SC Paderborn 07",
+      "FW",
+      "heidenheim",
+      75
+    ],
+    [
+      "Tiago Morais",
+      "Lille OSC",
+      "FW",
+      "casa pia",
+      69
+    ],
+    [
+      "Giacomo Olzer",
+      "Modena FC 2018",
+      "FW",
+      "pescara",
+      64
+    ],
+    [
+      "Leandro Andrade",
+      "FC Polissya Zhytomyr",
+      "MF",
+      "qarabag fk",
+      72
     ]
   ],
   "pending_by_club": [
@@ -6584,28 +5009,16 @@
       36
     ],
     [
-      "Esporte Clube Vitória",
-      34
-    ],
-    [
-      "Gamba Osaka",
-      34
-    ],
-    [
       "Al Ahly SC",
       33
     ],
     [
-      "Associação Chapecoense de Futebol",
-      32
+      "Esporte Clube Vitória",
+      33
     ],
     [
-      "FC Orenburg",
-      32
-    ],
-    [
-      "Cruzeiro EC",
-      32
+      "Gamba Osaka",
+      33
     ],
     [
       "JEF United Chiba",
@@ -6620,7 +5033,15 @@
       32
     ],
     [
+      "Associação Chapecoense de Futebol",
+      31
+    ],
+    [
       "Red Bull Bragantino",
+      31
+    ],
+    [
+      "FC Orenburg",
       31
     ],
     [
@@ -6632,7 +5053,7 @@
       31
     ],
     [
-      "Coritiba Foot Ball Club",
+      "Cruzeiro EC",
       30
     ],
     [
@@ -6644,7 +5065,7 @@
       30
     ],
     [
-      "Ratchaburi F.C.",
+      "Coritiba Foot Ball Club",
       29
     ],
     [
@@ -6664,25 +5085,29 @@
       29
     ],
     [
+      "Ratchaburi F.C.",
+      28
+    ],
+    [
+      "Fagiano Okayama",
+      28
+    ],
+    [
+      "Fluminense FC",
+      28
+    ],
+    [
+      "Kuopion Palloseura",
+      28
+    ],
+    [
       "O'Higgins F.C.",
-      29
-    ],
-    [
-      "SC Corinthians Paulista",
-      29
-    ],
-    [
-      "FC Seoul",
-      29
-    ],
-    [
-      "Club Athletico Paranaense",
       28
     ]
   ],
   "corinthians": {
     "total": 33,
-    "calibrated_this_run": 4,
+    "calibrated_this_run": 1,
     "still_unmatched": 29,
     "players": [
       "Raniele",
@@ -6721,14 +5146,14 @@
     ]
   },
   "cumulative": {
-    "ovr_matched_total": 8262,
-    "ovr_matched_before_this_run": 4983,
-    "ovr_matched_this_run": 3566,
-    "ovr_changed_this_run": 3072,
-    "approved_playstyle_links_total": 14648,
-    "approved_playstyle_links_before_this_run": 13096,
-    "styles_inserted_this_run": 1552,
-    "still_fd_v02": 14731
+    "ovr_matched_total": 9437,
+    "ovr_matched_before_this_run": 8262,
+    "ovr_matched_this_run": 1668,
+    "ovr_changed_this_run": 1105,
+    "approved_playstyle_links_total": 16796,
+    "approved_playstyle_links_before_this_run": 14648,
+    "styles_inserted_this_run": 2148,
+    "still_fd_v02": 13626
   },
   "club_aliases_applied": [
     [
@@ -7333,9 +5758,9 @@
     ]
   ],
   "ovr_delta_fc26_minus_fd": {
-    "mean": -2.34,
-    "median": -2.0,
+    "mean": -2.28,
+    "median": -2,
     "min": -25,
-    "max": 16
+    "max": 20
   }
 }
