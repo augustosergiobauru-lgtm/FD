@@ -1,7 +1,12 @@
 extends Control
-## Tactical diagram only: the minute simulator does not produce ball coordinates.
+## Event visualization: illustrative trajectories for recorded goals, not tracking data.
 var players: Array = []
 var last_goal: Dictionary = {}
+var seen_events := 0
+var goal_queue: Array = []
+var animation: Dictionary = {}
+var progress := 0.0
+var frozen := true
 
 func _ready():
 	custom_minimum_size = Vector2(300,170)
@@ -18,11 +23,43 @@ func update_match(live) -> void:
 				var p: Dictionary = group[i]
 				var x: float = {"GK":0.07,"DF":0.19,"MF":0.32,"FW":0.44}[role]
 				players.append({"point":Vector2(x if side==0 else 1.0-x,float(i+1)/float(group.size()+1)),"side":side,"out":p.get("sent_off",false),"injured":p.get("injured",false),"id":p.get("id","")})
-	last_goal.clear()
-	for e in live.events:
-		if e.event == "goal" and int(e.minute)==live.minute:
-			last_goal = e.duplicate()
+	frozen = live.paused and not live.finished
+	for e in live.events.slice(seen_events):
+		if e.event == "goal": goal_queue.append(e.duplicate())
+	seen_events = live.events.size()
+	if animation.is_empty(): next_goal()
 	queue_redraw()
+
+func actor_point(id: String, side: int) -> Vector2:
+	for p in players:
+		if p.id == id and p.side == side: return p.point
+	return Vector2(-1,-1)
+
+func next_goal() -> void:
+	animation.clear()
+	last_goal.clear()
+	while not goal_queue.is_empty():
+		var e: Dictionary = goal_queue.pop_front()
+		var from := actor_point(str(e.get("player_id","")),int(e.side))
+		if from.x < 0: continue
+		var helper := actor_point(str(e.get("assist_id","")),int(e.side))
+		animation = {"start":from,"assist":helper,"end":Vector2(0.99 if int(e.side)==0 else 0.01,0.5)}
+		last_goal = e
+		progress = 0.0
+		break
+
+func _process(delta: float) -> void:
+	if frozen or animation.is_empty(): return
+	progress += delta / 0.8
+	if progress >= 1.0: next_goal()
+	queue_redraw()
+
+func ball_point() -> Vector2:
+	if animation.is_empty(): return Vector2(-1,-1)
+	if animation.assist.x >= 0 and progress < 0.4:
+		return animation.assist.lerp(animation.start,progress/0.4)
+	var t := (progress-0.4)/0.6 if animation.assist.x >= 0 else progress
+	return animation.start.lerp(animation.end,clampf(t,0,1))
 
 func _draw():
 	var pitch := Rect2(Vector2(8,8),size-Vector2(16,16))
@@ -46,3 +83,7 @@ func _draw():
 		if p.injured: draw_rect(Rect2(at+Vector2(5,-7),Vector2(3,3)),Color.RED)
 		if not last_goal.is_empty() and p.id==last_goal.get("player_id") and p.side==int(last_goal.side):
 			draw_rect(Rect2(at-Vector2(7,11),Vector2(14,22)),Color.WHITE,false,1)
+
+	var ball := ball_point()
+	if ball.x >= 0:
+		draw_circle((pitch.position+ball*pitch.size).round(),3,Color.WHITE)
