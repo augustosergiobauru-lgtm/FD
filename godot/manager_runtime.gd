@@ -562,9 +562,17 @@ func finish_season() -> Dictionary:
 	return result if persist(next) else {}
 
 # Draft cards are loans, never appended to the permanent collection.
-func start_draft() -> bool:
+const DRAFT_ENTRY_PRICE = 1500
+
+func start_draft(use_token: bool = false) -> bool:
 	if state.get("coach","") == "" or state.has("draft"): return false
 	var next := state.duplicate(true)
+	if use_token:
+		if int(next.get("draft_tokens",0)) < 1: return false
+		next["draft_tokens"] = int(next.draft_tokens)-1
+	else:
+		if int(next.coins) < DRAFT_ENTRY_PRICE: return false
+		next.coins -= DRAFT_ENTRY_PRICE
 	var formations: Array = FORMATION_ROLES.keys()
 	var options: Array = []
 	while options.size() < 5:
@@ -1328,3 +1336,6 @@ func draft_opponent() -> Dictionary:
 	next.draft["opponents"] = previous.duplicate(true)
 	next.draft.opponents[str(round_no)] = selected
 	return selected if persist(next) else {}
+
+func draft_entry_options() -> Dictionary:
+	return {"price":DRAFT_ENTRY_PRICE,"tokens":int(state.get("draft_tokens",0)),"coins":int(state.get("coins",0)),"active":state.has("draft")}
