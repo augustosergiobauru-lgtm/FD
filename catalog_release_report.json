@@ -1,0 +1,189 @@
+{
+  "season": "2026/27",
+  "as_of": "2026-12-08",
+  "comparison": "raw adapter vs enriched export (existing optional enrichment made reproducible)",
+  "before": {
+    "cards": 22499,
+    "distinct_players": 22139,
+    "nationality": {
+      "count": 22149,
+      "total": 22499,
+      "percent": 98.44
+    },
+    "league": {
+      "count": 22499,
+      "total": 22499,
+      "percent": 100.0
+    },
+    "birth_date": {
+      "count": 0,
+      "total": 22499,
+      "percent": 0.0
+    },
+    "height": {
+      "count": 0,
+      "total": 22499,
+      "percent": 0.0
+    },
+    "detailed_position": {
+      "count": 0,
+      "total": 22499,
+      "percent": 0.0
+    },
+    "performance_estimate": {
+      "count": 0,
+      "total": 22499,
+      "percent": 0.0
+    },
+    "award_estimate": {
+      "count": 0,
+      "total": 22499,
+      "percent": 0.0
+    },
+    "approved_styles": {
+      "count": 0,
+      "total": 22499,
+      "percent": 0.0
+    },
+    "clubs": 1174,
+    "competitions": 90,
+    "stadium_capacity": {
+      "count": 1002,
+      "total": 1174,
+      "percent": 85.35
+    },
+    "rarity_pools": {
+      "bronze": 5932,
+      "silver": 16567
+    },
+    "regular_packs": {
+      "bronze": {
+        "price": 400,
+        "quantity": 3,
+        "odds": {
+          "bronze": 90,
+          "silver": 10
+        },
+        "available": true
+      },
+      "silver": {
+        "price": 900,
+        "quantity": 3,
+        "odds": {
+          "bronze": 15,
+          "silver": 75,
+          "gold": 10
+        },
+        "available": false
+      },
+      "gold": {
+        "price": 2000,
+        "quantity": 3,
+        "odds": {
+          "silver": 25,
+          "gold": 70,
+          "elite": 5
+        },
+        "available": false
+      }
+    },
+    "special_pack_definitions": 3
+  },
+  "after": {
+    "cards": 22499,
+    "distinct_players": 22139,
+    "nationality": {
+      "count": 22149,
+      "total": 22499,
+      "percent": 98.44
+    },
+    "league": {
+      "count": 22499,
+      "total": 22499,
+      "percent": 100.0
+    },
+    "birth_date": {
+      "count": 21445,
+      "total": 22499,
+      "percent": 95.32
+    },
+    "height": {
+      "count": 12908,
+      "total": 22499,
+      "percent": 57.37
+    },
+    "detailed_position": {
+      "count": 14641,
+      "total": 22499,
+      "percent": 65.07
+    },
+    "performance_estimate": {
+      "count": 1928,
+      "total": 22499,
+      "percent": 8.57
+    },
+    "award_estimate": {
+      "count": 30,
+      "total": 22499,
+      "percent": 0.13
+    },
+    "approved_styles": {
+      "count": 0,
+      "total": 22499,
+      "percent": 0.0
+    },
+    "clubs": 1174,
+    "competitions": 90,
+    "stadium_capacity": {
+      "count": 1002,
+      "total": 1174,
+      "percent": 85.35
+    },
+    "rarity_pools": {
+      "bronze": 6162,
+      "gold": 28,
+      "silver": 16309
+    },
+    "regular_packs": {
+      "bronze": {
+        "price": 400,
+        "quantity": 3,
+        "odds": {
+          "bronze": 90,
+          "silver": 10
+        },
+        "available": true
+      },
+      "silver": {
+        "price": 900,
+        "quantity": 3,
+        "odds": {
+          "bronze": 15,
+          "silver": 75,
+          "gold": 10
+        },
+        "available": true
+      },
+      "gold": {
+        "price": 2000,
+        "quantity": 3,
+        "odds": {
+          "silver": 25,
+          "gold": 70,
+          "elite": 5
+        },
+        "available": false
+      }
+    },
+    "special_pack_definitions": 3
+  },
+  "coach_review_candidates": 537,
+  "scoring_review_candidates": 19,
+  "crest_review_entries": 1264,
+  "approved_crests": 0,
+  "historical_candidates": 333,
+  "icon_nominations": 6,
+  "approved_special_cards": 0,
+  "release_ready": false,
+  "note": "Provisional game ratings; no approved crest or special-card assets in this export."
+}
