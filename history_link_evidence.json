@@ -1,0 +1,989 @@
+{
+  "method": "dob_verified",
+  "description": "History people linked to a base catalog person ONLY when all of these hold: (1) exact or accent-normalized name match, (2) base position (broad) matches a history squad position, (3) base nationality (normalized) matches a history squad nationality, (4) Reep birth_date equals the history QID's Wikidata date of birth (P569, queried 2026-12-08). Name+position+nationality alone was proven unsafe: 37 candidates with those three matching had different birth dates and are different people. Links whose base row already has a different Wikidata QID are NOT linked here (see duplicate_qid_review).",
+  "source": "Wikidata SPARQL P569, queried 2026-12-08; Reep people.csv birth_date; OpenFootballBase squads",
+  "links": [
+    {
+      "history_id": "Q124820791",
+      "catalog_id": "reep_pdd360133",
+      "name": "Robert Santos",
+      "birth_date": "2003-07-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q126902086",
+      "catalog_id": "reep_pe09aa8eb",
+      "name": "Pablo",
+      "birth_date": "2003-08-03",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q126970594",
+      "catalog_id": "reep_pd74fe999",
+      "name": "Mateus Xavier",
+      "birth_date": "2007-06-29",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q127908296",
+      "catalog_id": "reep_pbb3f1b85",
+      "name": "Alexandr Bužek",
+      "birth_date": "2004-08-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q131745460",
+      "catalog_id": "reep_p451113b4",
+      "name": "Trevan Sanusi",
+      "birth_date": "2007-04-25",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q131910302",
+      "catalog_id": "reep_p1526c456",
+      "name": "Joe Westley",
+      "birth_date": "2004-10-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q133801098",
+      "catalog_id": "reep_p4c7aad6d",
+      "name": "Viery",
+      "birth_date": "2005-01-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q135769827",
+      "catalog_id": "reep_p4e0e46a1",
+      "name": "Robert Turdean",
+      "birth_date": "2010-01-14",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q136089619",
+      "catalog_id": "reep_p35781364",
+      "name": "Artúr Musák",
+      "birth_date": "2005-10-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q136309674",
+      "catalog_id": "reep_p080dba87",
+      "name": "Ryan Rodin",
+      "birth_date": "2006-03-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q137645356",
+      "catalog_id": "reep_p413f658f",
+      "name": "Niko Farkaš",
+      "birth_date": "2006-11-29",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q137766768",
+      "catalog_id": "reep_pbae4fee6",
+      "name": "Sammy Dudek",
+      "birth_date": "2008-04-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q137780508",
+      "catalog_id": "reep_p9d3e1fa4",
+      "name": "Victor Caetano",
+      "birth_date": "1997-10-19",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q137926908",
+      "catalog_id": "reep_p9b97f112",
+      "name": "Léo Derik",
+      "birth_date": "2005-07-24",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138000900",
+      "catalog_id": "reep_pd08ddcaf",
+      "name": "Matej Riznič",
+      "birth_date": "2004-06-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138091687",
+      "catalog_id": "reep_p2d3c0a33",
+      "name": "Tomás Aranda",
+      "birth_date": "2007-05-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138309691",
+      "catalog_id": "reep_pf2fe15b2",
+      "name": "Ángel Leyva",
+      "birth_date": "2006-10-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138328470",
+      "catalog_id": "reep_p87a640ae",
+      "name": "Tim Spycher",
+      "birth_date": "2004-04-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138333541",
+      "catalog_id": "reep_pc4988ebf",
+      "name": "Lucien Dähler",
+      "birth_date": "2001-03-22",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138340318",
+      "catalog_id": "reep_p42d0b93e",
+      "name": "Geovanni Pérez",
+      "birth_date": "2005-10-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138566591",
+      "catalog_id": "reep_p0f5b00ed",
+      "name": "Tiziano Perrotta",
+      "birth_date": "2006-11-25",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138590725",
+      "catalog_id": "reep_p3dd20a7c",
+      "name": "Mauro Zaleta",
+      "birth_date": "2002-04-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138757935",
+      "catalog_id": "reep_pf78c9e22",
+      "name": "Hugo Sochůrek",
+      "birth_date": "2008-06-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138975313",
+      "catalog_id": "reep_p14ae3f44",
+      "name": "Joaquín Freitas",
+      "birth_date": "2006-12-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q138979074",
+      "catalog_id": "reep_p7a341922",
+      "name": "Michael Parker",
+      "birth_date": "2004-12-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139268851",
+      "catalog_id": "reep_p356d66b4",
+      "name": "Luka Dajčer",
+      "birth_date": "2001-06-06",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139374609",
+      "catalog_id": "reep_p3f235243",
+      "name": "Cauã Soares",
+      "birth_date": "2008-06-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139374674",
+      "catalog_id": "reep_p5b95590b",
+      "name": "Oumar Pona",
+      "birth_date": "2006-06-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139408570",
+      "catalog_id": "reep_pbf9107b0",
+      "name": "Ricardo Rodríguez",
+      "birth_date": "2001-03-15",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139469420",
+      "catalog_id": "reep_p45c0962c",
+      "name": "Nicholas Simmonds",
+      "birth_date": "2006-12-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139564836",
+      "catalog_id": "reep_p6bef9131",
+      "name": "Nikola Djordjevic",
+      "birth_date": "2002-11-14",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139580725",
+      "catalog_id": "reep_p12608497",
+      "name": "Silas Huber",
+      "birth_date": "2005-07-10",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139619934",
+      "catalog_id": "reep_pbadb0abf",
+      "name": "Caleb Swann",
+      "birth_date": "2007-02-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139666481",
+      "catalog_id": "reep_p8838350c",
+      "name": "Jakub Vinarčík",
+      "birth_date": "2005-07-11",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139666519",
+      "catalog_id": "reep_p85df7c88",
+      "name": "Kauã Pascini",
+      "birth_date": "2008-03-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139710791",
+      "catalog_id": "reep_p431d4681",
+      "name": "Alex Souza",
+      "birth_date": "2001-03-24",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139731874",
+      "catalog_id": "reep_pd7bca279",
+      "name": "Nonso Adimabua",
+      "birth_date": "2000-09-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139731881",
+      "catalog_id": "reep_p7db748e2",
+      "name": "Charles-Emile Brunet",
+      "birth_date": "2003-11-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139770039",
+      "catalog_id": "reep_p198d7697",
+      "name": "Ayoub Al-Oui",
+      "birth_date": "2005-03-11",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139771768",
+      "catalog_id": "reep_p0344c36f",
+      "name": "Stefan Stanisavljević",
+      "birth_date": "2002-01-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139783331",
+      "catalog_id": "reep_pd0e64c5c",
+      "name": "Rodrigo Falcão",
+      "birth_date": "2005-03-23",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139813277",
+      "catalog_id": "reep_p81198316",
+      "name": "Nil Coch",
+      "birth_date": "1998-04-24",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139815184",
+      "catalog_id": "reep_p50d1a909",
+      "name": "Sabri Ben Hessen",
+      "birth_date": "1996-06-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139845105",
+      "catalog_id": "reep_p5a8a00c6",
+      "name": "Viktor Bender",
+      "birth_date": "2007-07-12",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139856170",
+      "catalog_id": "reep_pfc922688",
+      "name": "João Almeida",
+      "birth_date": "2006-01-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139891029",
+      "catalog_id": "reep_p346612c2",
+      "name": "Petar Petrović",
+      "birth_date": "2005-07-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139906915",
+      "catalog_id": "reep_pa9f311f0",
+      "name": "Cristiano Oliveira",
+      "birth_date": "2008-03-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q139946026",
+      "catalog_id": "reep_pe430bdff",
+      "name": "Alcides Benítez",
+      "birth_date": "2002-06-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140030949",
+      "catalog_id": "reep_p7c5fb8e1",
+      "name": "Thiago Beltrame",
+      "birth_date": "2003-07-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140031552",
+      "catalog_id": "reep_p6c2e88c1",
+      "name": "Gabriel Menegon",
+      "birth_date": "2008-10-14",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140033191",
+      "catalog_id": "reep_p9374429c",
+      "name": "Vinicius Eduardo",
+      "birth_date": "2005-02-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140088977",
+      "catalog_id": "reep_pba4ae514",
+      "name": "Sékou Fofana",
+      "birth_date": "2003-03-25",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140128813",
+      "catalog_id": "reep_p13ac3500",
+      "name": "Sergio Hernández",
+      "birth_date": "2004-05-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140128889",
+      "catalog_id": "reep_p41e54ebd",
+      "name": "Eduardo Navarro",
+      "birth_date": "2004-07-12",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140196639",
+      "catalog_id": "reep_p7c06a0cb",
+      "name": "Éder López",
+      "birth_date": "2006-01-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140218791",
+      "catalog_id": "reep_p9e1a9244",
+      "name": "Aldahir Pérez",
+      "birth_date": "2004-10-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140267349",
+      "catalog_id": "reep_p8284e602",
+      "name": "Michael Idowu",
+      "birth_date": "2006-08-23",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140321501",
+      "catalog_id": "reep_p8af0fd50",
+      "name": "Leonardo Flores",
+      "birth_date": "2003-04-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140330400",
+      "catalog_id": "reep_pb1249e9a",
+      "name": "Omar Jebali",
+      "birth_date": "2000-02-19",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140334288",
+      "catalog_id": "reep_pe45de7ee",
+      "name": "Adrián Alcaraz",
+      "birth_date": "1999-09-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140355178",
+      "catalog_id": "reep_pb0f96ee1",
+      "name": "Eric Hunal",
+      "birth_date": "2005-01-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140379157",
+      "catalog_id": "reep_p66cddd12",
+      "name": "Sebastian Gomez",
+      "birth_date": "2006-05-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140383613",
+      "catalog_id": "reep_pe08b5aa0",
+      "name": "Oskar Kubiak",
+      "birth_date": "2006-09-25",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140467958",
+      "catalog_id": "reep_p8ef00df0",
+      "name": "Bruno Alves",
+      "birth_date": "2005-08-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140472030",
+      "catalog_id": "reep_p0098bc65",
+      "name": "Georgios Kouraklis",
+      "birth_date": "2006-03-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140512027",
+      "catalog_id": "reep_p5e543945",
+      "name": "Benjamín Bosch",
+      "birth_date": "2005-06-15",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140523269",
+      "catalog_id": "reep_p32d6c487",
+      "name": "Anton Höög",
+      "birth_date": "2007-03-19",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140524504",
+      "catalog_id": "reep_pd18aa2d1",
+      "name": "Leo Radaković",
+      "birth_date": "2007-07-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140561604",
+      "catalog_id": "reep_p8bcda399",
+      "name": "Daniel Normann",
+      "birth_date": "2002-07-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140568103",
+      "catalog_id": "reep_p228e5f3d",
+      "name": "Ronan Wynne",
+      "birth_date": "2001-05-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140605972",
+      "catalog_id": "reep_pa3152e69",
+      "name": "Christos Almyras",
+      "birth_date": "2005-07-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140606422",
+      "catalog_id": "reep_p2b5adfa1",
+      "name": "Aleks Stojaković",
+      "birth_date": "2004-02-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140703361",
+      "catalog_id": "reep_p8a5ab405",
+      "name": "Ignacio Alastra",
+      "birth_date": "2007-10-29",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140707716",
+      "catalog_id": "reep_pb7686a45",
+      "name": "Adonija Ouanda",
+      "birth_date": "2005-04-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140796974",
+      "catalog_id": "reep_p47c491c5",
+      "name": "William Sonne-Schmidt",
+      "birth_date": "2007-04-12",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140799715",
+      "catalog_id": "reep_pf034fe1d",
+      "name": "Mihnea Toader",
+      "birth_date": "2006-07-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140985982",
+      "catalog_id": "reep_p3d06a6b8",
+      "name": "Kauan Faria",
+      "birth_date": "2003-04-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q140986699",
+      "catalog_id": "reep_p4ecebfea",
+      "name": "Storm Strand-Kolbjørnsen",
+      "birth_date": "2004-03-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141066667",
+      "catalog_id": "reep_p75b342d6",
+      "name": "Markus Wæhler",
+      "birth_date": "2007-09-19",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141120522",
+      "catalog_id": "reep_p4088ec5d",
+      "name": "Keigo Suzuki",
+      "birth_date": "2003-07-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141131522",
+      "catalog_id": "reep_p1c430a5f",
+      "name": "Hamza Khadhraoui",
+      "birth_date": "1999-01-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141138369",
+      "catalog_id": "reep_p6f3d4986",
+      "name": "Owen Anderson",
+      "birth_date": "2007-06-06",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141198263",
+      "catalog_id": "reep_pb464fd7b",
+      "name": "Van Parker",
+      "birth_date": "2009-01-29",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141237914",
+      "catalog_id": "reep_pf7040c80",
+      "name": "Connor Allan",
+      "birth_date": "2004-01-10",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141356592",
+      "catalog_id": "reep_p380f5103",
+      "name": "Riley Thomas",
+      "birth_date": "2002-03-15",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141390721",
+      "catalog_id": "reep_p2b831a7b",
+      "name": "Hady Reyad",
+      "birth_date": "1998-06-10",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141484984",
+      "catalog_id": "reep_p21ac2b4c",
+      "name": "Viggo Jeppsson",
+      "birth_date": "2006-03-24",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141493531",
+      "catalog_id": "reep_p898cb80a",
+      "name": "Cyrill May",
+      "birth_date": "2007-02-06",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141493533",
+      "catalog_id": "reep_p0810192a",
+      "name": "Nicolás Bolcato",
+      "birth_date": "2004-05-06",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141494171",
+      "catalog_id": "reep_pbad32ee2",
+      "name": "David Vujevic",
+      "birth_date": "2006-10-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141494173",
+      "catalog_id": "reep_p1cc27bfd",
+      "name": "Eugenio Raggio",
+      "birth_date": "2001-08-31",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141494200",
+      "catalog_id": "reep_p321585e4",
+      "name": "Mateo Pérez Curci",
+      "birth_date": "2006-01-24",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141494213",
+      "catalog_id": "reep_p756fa856",
+      "name": "Hervin Goyes",
+      "birth_date": "2006-06-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141494229",
+      "catalog_id": "reep_pab5fe05c",
+      "name": "Damian Kelvin",
+      "birth_date": "2002-06-15",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141494231",
+      "catalog_id": "reep_pf3d67f23",
+      "name": "Facundo Miño",
+      "birth_date": "1999-10-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141494245",
+      "catalog_id": "reep_p1845ddd2",
+      "name": "Néider Parra",
+      "birth_date": "2005-04-30",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141494392",
+      "catalog_id": "reep_p4485581b",
+      "name": "Foster Apetorgbor",
+      "birth_date": "2008-03-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141495841",
+      "catalog_id": "reep_p456377ff",
+      "name": "Mattheos Mountes",
+      "birth_date": "2003-11-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141495854",
+      "catalog_id": "reep_p578fe5c4",
+      "name": "Dorian Paloschi",
+      "birth_date": "2005-11-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141495930",
+      "catalog_id": "reep_p81cfc46f",
+      "name": "Pablo Monje",
+      "birth_date": "1997-02-06",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141496088",
+      "catalog_id": "reep_pfe339fdf",
+      "name": "Jorge Cardona",
+      "birth_date": "1999-02-23",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141496130",
+      "catalog_id": "reep_pda8496bc",
+      "name": "Aldair Zárate",
+      "birth_date": "1999-02-22",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141496145",
+      "catalog_id": "reep_pbefc9131",
+      "name": "Nolan Gillot",
+      "birth_date": "2002-10-31",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141496678",
+      "catalog_id": "reep_pe53192ee",
+      "name": "Samuel Marques",
+      "birth_date": "2005-02-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141496737",
+      "catalog_id": "reep_p467a43bb",
+      "name": "Sandro Wyss",
+      "birth_date": "2008-05-03",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141496769",
+      "catalog_id": "reep_p58363892",
+      "name": "Mateo Garavito",
+      "birth_date": "2000-10-24",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141496792",
+      "catalog_id": "reep_pf30430f7",
+      "name": "Héctor Bobadilla",
+      "birth_date": "2001-06-08",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141505196",
+      "catalog_id": "reep_pbdf6bfd1",
+      "name": "Luciano Paredes",
+      "birth_date": "2002-09-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141505198",
+      "catalog_id": "reep_pafc3e3d5",
+      "name": "Julián Ceballos",
+      "birth_date": "2004-09-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141511736",
+      "catalog_id": "reep_pfcc9bd9a",
+      "name": "Leart Kabashi",
+      "birth_date": "2007-11-29",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141610693",
+      "catalog_id": "reep_p7c3cf33a",
+      "name": "Samsy Keita",
+      "birth_date": "2009-07-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141649938",
+      "catalog_id": "reep_pb24f51b8",
+      "name": "Chinedu Cyprain Ononogbo",
+      "birth_date": "2007-08-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141686703",
+      "catalog_id": "reep_pba78b2bc",
+      "name": "Joseph Knowles",
+      "birth_date": "2004-11-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141717827",
+      "catalog_id": "reep_pc96c27a3",
+      "name": "Henrique Silva",
+      "birth_date": "2005-10-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141758747",
+      "catalog_id": "reep_p7bfa9a10",
+      "name": "Luis Jiménez",
+      "birth_date": "2004-08-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141775850",
+      "catalog_id": "reep_pbe7c7c8b",
+      "name": "Nino Weibel",
+      "birth_date": "2007-04-11",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141820239",
+      "catalog_id": "reep_p410debb5",
+      "name": "Bryan Gamboa",
+      "birth_date": "2002-03-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141974292",
+      "catalog_id": "reep_pc9c3766d",
+      "name": "Juan Valencia",
+      "birth_date": "2004-04-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q141979967",
+      "catalog_id": "reep_pf451fb78",
+      "name": "Kyrell Wilson",
+      "birth_date": "2004-12-01",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q142063292",
+      "catalog_id": "reep_pd5567c32",
+      "name": "Marios Balamotis",
+      "birth_date": "2005-05-06",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    },
+    {
+      "history_id": "Q142070098",
+      "catalog_id": "reep_pb42220dc",
+      "name": "David Kozel",
+      "birth_date": "2001-11-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date == Wikidata P569 for history QID; exact/normalized name + position + nationality corroborated in squads"
+    }
+  ],
+  "duplicate_qid_review": [
+    {
+      "history_id": "Q140224155",
+      "catalog_id": "Q28474392",
+      "name": "Anastasios Chatzigiovanis",
+      "birth_date": "1997-05-31",
+      "reason": "Both QIDs share name, birth date, position and nationality: likely duplicate Wikidata items. NOT linked: catalog_id would contradict the other QID. Needs a Wikidata merge review, not a code change."
+    }
+  ],
+  "rejected": {
+    "dob_differs": 37,
+    "dob_unknown": 31,
+    "note": "37 candidates matched on name+position+nationality but had different birth dates (different people, e.g. Laurent Pichon, Daniel Graf, Martin Fischer). 31 had no birth date on one side and could not be verified. All stay unlinked."
+  }
+}

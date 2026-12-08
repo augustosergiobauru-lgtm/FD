@@ -1,0 +1,20 @@
+{
+  "fc26": {
+    "dataset": "EA FC 26 player ratings (Hugging Face Kishohar/footballIQ)",
+    "url": "https://huggingface.co/datasets/Kishohar/footballIQ/resolve/main/ea_fc26_players.csv",
+    "file": "raw/fc26_players.csv",
+    "sha256": "fba15cea24f8635a1b8ef641e62640e2f2867a5b98647f842e30c3041c78a24f",
+    "rows": 16228,
+    "used_for": "OVR calibration only (overallRating)"
+  },
+  "fc27": {
+    "dataset": "EA FC 27 player ratings and detailed in-game stats (Kaggle dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats, data from FUT.GG 2026-10-24)",
+    "url": "https://www.kaggle.com/datasets/dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats",
+    "download": "kaggle datasets download -d dahipoomjj/ea-fc-27-player-ratings-and-detailed-in-game-stats",
+    "file": "raw/fc27_players_database.csv",
+    "sha256": "c472b9b3b9362cc6928ae3e9351b9a84418d396c49734017e03adb231e062ebe",
+    "rows": 9962,
+    "used_for": "PlayStyles only (playstyles_plus/playstyles_base); FC 26 is the fallback"
+  },
+  "note": "FC 26/FC 27 never replace the FD base (OpenFootball/Reep). They only calibrate OVR and add PlayStyles where a safe unique name+club+position match exists. Raw files are git-ignored (raw/); this manifest pins URL + sha256 for reproducibility."
+}
