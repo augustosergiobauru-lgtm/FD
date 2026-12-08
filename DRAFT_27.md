@@ -1,0 +1,3 @@
+# Draft FD
+Inspiracao: https://www.futwiz.com/guides/fc-27-fut-draft e https://fifauteam.com/draft-football-club-27/.
+Offline, elenco temporario de 23, cinco formacoes, capitao primeiro, cinco escolhas por vaga, cinco treinadores compativeis com formacao, quimica, quatro eliminatorias, recompensa mesmo na derrota inicial. Cartas especiais apenas aprovadas. OVR pesos 95-99:5, 90-94:20, 85-89:40, 80-84:30, 75-79:5; renormalizar bandas disponiveis, sem inventar ratings. Sem dinheiro real. Entrada em moedas ou token a balancear. Packs e moedas como premios; nao transferir elenco temporario para colecao. Implementacao inicial: sorteio ponderado; demais itens pendentes de integracao e testes.
