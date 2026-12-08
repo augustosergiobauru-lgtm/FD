@@ -259,26 +259,35 @@ func play_match(match_id: String, opponent_club: String, home: bool, rain: bool 
 		if condition.injured:
 			return {}
 		var fit := 1.0 if p.position == active_roles()[i] else 0.82
-		strengths[0] += float(p.ovr)*fit*(0.65+0.35*float(condition.energy)/100.0)
-		strengths[1] += float(rival[i].ovr)
+		strengths[0] += match_quality(p)*fit*(0.65+0.35*float(condition.energy)/100.0)
+		strengths[1] += match_quality(rival[i])
 	strengths[0] *= 0.94+0.06*chemistry()/33.0+0.05*bonding()
 	if home: strengths[0] *= 1.0+0.03*float(state.get("occupancy",0.5))
 	else: strengths[1] *= 1.03
+	var tactics: Dictionary = state.get("tactical_instructions",{})
+	var tempo := clampf(float(tactics.get("tempo",50)),0,100)
+	var pressing := clampf(float(tactics.get("pressing",50)),0,100)
+	var mentality := clampf(float(tactics.get("mentality",50)),0,100)
 	var goals := [0,0]
 	var events: Array = []
 	for minute in range(1,91):
 		for side in range(2):
 			var chance: float = 0.018*pow(strengths[side]/maxf(1.0,strengths[1-side]),2.0)
+			if side == 0:
+				chance *= 0.9+0.002*tempo+0.002*(mentality-50)
+			else:
+				chance *= 1.0+0.002*(mentality-50)-0.001*(pressing-50)
 			if rain: chance *= 0.9
 			if rng.randf() < clampf(chance,0.002,0.12):
 				goals[side] += 1
-				events.append({"minute":minute,"side":side,"event":"goal"})
+				var scorer := choose_scorer(players if side == 0 else rival)
+				events.append({"minute":minute,"side":side,"event":"goal","player_id":scorer})
 	if daily:
 		return {"goals_for":goals[0],"goals_against":goals[1],"events":events}
 	for p in players:
 		var key := str(p.owned_index)
 		var old: Dictionary = conditions.get(key,{"energy":100,"injured":false})
-		var energy := maxf(0.0,float(old.energy)-rng.randf_range(12.0,22.0))
+		var energy := maxf(0.0,float(old.energy)-rng.randf_range(12.0,22.0)*(0.75+0.005*pressing+0.002*tempo))
 		var injured := rng.randf() < (0.015+0.05*(1.0-energy/100.0))
 		conditions[key] = {"energy":energy,"injured":injured}
 		if injured:
@@ -900,3 +909,32 @@ func set_tactical_instructions(changes: Dictionary) -> bool:
 		instructions[key] = int(value)
 	next["tactical_instructions"] = instructions
 	return persist(next)
+
+func match_quality(card: Dictionary) -> float:
+	var a: Dictionary = card.get("attributes",{})
+	var fallback := float(card.ovr)
+	var weights: Dictionary = {"GK":{"goalkeeping":0.8,"mentality":0.2},"DF":{"defending":0.45,"physical":0.25,"pace":0.15,"passing":0.15},"MF":{"passing":0.35,"dribbling":0.25,"mentality":0.2,"physical":0.2},"FW":{"finishing":0.45,"pace":0.2,"dribbling":0.2,"mentality":0.15}}
+	var w: Dictionary = weights.get(card.position,weights.MF)
+	var value := 0.0
+	for key in w: value += clampf(float(a.get(key,fallback)),1,99)*float(w[key])
+	return value
+
+func choose_scorer(team: Array) -> String:
+	var pool: Array = []
+	var weights: Array = []
+	var total := 0.0
+	for p in team:
+		if p.position == "GK": continue
+		var a: Dictionary = p.get("attributes",{})
+		var weight := float(a.get("finishing",p.ovr))*({"DF":0.15,"MF":0.55,"FW":1.0}.get(p.position,0.2))
+		var styles = p.get("styles",{})
+		if styles is Dictionary:
+			weight *= 1.0+0.04*clampf(float(styles.get("clinical",0)),0,3)
+		total += weight
+		pool.append(p)
+		weights.append(total)
+	if pool.is_empty(): return ""
+	var roll := rng.randf()*total
+	for i in range(pool.size()):
+		if roll <= weights[i]: return str(pool[i].id)
+	return str(pool.back().id)
