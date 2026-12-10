@@ -1,0 +1,426 @@
+{
+  "applied": [
+    {
+      "person_id": "Q104884130",
+      "name": "Lachlan Rose",
+      "code": "AUS",
+      "kind": "single",
+      "codes": [
+        "AUS"
+      ],
+      "evidence": "Born Sydney, Australia, 10 May 1999; Australian",
+      "source_url": "https://en.wikipedia.org/wiki/Lachlan_Rose"
+    },
+    {
+      "person_id": "Q114222057",
+      "name": "Ibai Sanz",
+      "code": "ESP",
+      "kind": "single",
+      "codes": [
+        "ESP"
+      ],
+      "evidence": "Born Barakaldo, Spain, 13 Aug 2003; Spanish",
+      "source_url": "https://en.wikipedia.org/wiki/Ibai_Sanz"
+    },
+    {
+      "person_id": "Q120698312",
+      "name": "Álvaro Marín",
+      "code": "ESP",
+      "kind": "single",
+      "codes": [
+        "ESP"
+      ],
+      "evidence": "Born Cintruénigo, Spain, 1 May 2003; Spanish (Álvaro Marín Sesma)",
+      "source_url": "https://en.wikipedia.org/wiki/%C3%81lvaro_Mar%C3%ADn"
+    },
+    {
+      "person_id": "Q132531864",
+      "name": "Iker Ropero",
+      "code": "ESP",
+      "kind": "single",
+      "codes": [
+        "ESP"
+      ],
+      "evidence": "Born Alegia, Spain, 1 Jun 2006; Spain U17",
+      "source_url": "https://en.wikipedia.org/wiki/Iker_Ropero_Saizar"
+    },
+    {
+      "person_id": "Q136108839",
+      "name": "Findlay Marshall",
+      "code": "SCO",
+      "kind": "single",
+      "codes": [
+        "SCO"
+      ],
+      "evidence": "Born Stonehaven, Scotland, 17 Apr 2006; Scottish",
+      "source_url": "https://en.wikipedia.org/wiki/Findlay_Marshall"
+    },
+    {
+      "person_id": "Q137190681",
+      "name": "Adam Kleis-Kristoffersen",
+      "code": "DNK",
+      "kind": "single",
+      "codes": [
+        "DNK"
+      ],
+      "evidence": "Danish, Viborg, Denmark U19; born 14 Jul 2008",
+      "source_url": "https://en.wikipedia.org/wiki/Adam_Kleis-Kristoffersen"
+    },
+    {
+      "person_id": "Q137927542",
+      "name": "Fraser Taylor",
+      "code": "SCO",
+      "kind": "single",
+      "codes": [
+        "SCO"
+      ],
+      "evidence": "Born Johnstone, Scotland, 20 Feb 2003; Scottish",
+      "source_url": "https://en.wikipedia.org/wiki/Fraser_Taylor"
+    },
+    {
+      "person_id": "Q140046822",
+      "name": "Ayoub Mouloua",
+      "code": "MAR",
+      "kind": "single",
+      "codes": [
+        "MAR"
+      ],
+      "evidence": "Born Rabat, Morocco, 30 Sep 2002; Moroccan, Morocco caps",
+      "source_url": "https://en.wikipedia.org/wiki/Ayoub_Mouloua"
+    },
+    {
+      "person_id": "Q87531402",
+      "name": "Peter Urminský",
+      "code": "SVK",
+      "kind": "single",
+      "codes": [
+        "SVK"
+      ],
+      "evidence": "Slovak, born Slovakia 24 May 1999; Slovakia U19",
+      "source_url": "https://en.wikipedia.org/wiki/Peter_Urminsk%C3%BD"
+    },
+    {
+      "person_id": "Q99292026",
+      "name": "Jake Young",
+      "code": "ENG",
+      "kind": "single",
+      "codes": [
+        "ENG"
+      ],
+      "evidence": "Born Huddersfield, England, 22 Jul 2001; English",
+      "source_url": "https://en.wikipedia.org/wiki/Jake_Young_(footballer)"
+    },
+    {
+      "person_id": "Q135249892",
+      "name": "Eseosa Sule",
+      "code": "SCO",
+      "kind": "single",
+      "codes": [
+        "SCO"
+      ],
+      "evidence": "Born Glasgow, Scotland, 1 Apr 2006; Scottish, Scotland U21. Holds Nigerian citizenship / Nigeria-eligible, uncapped for Nigeria",
+      "source_url": "https://en.wikipedia.org/wiki/Eseosa_Sule"
+    },
+    {
+      "person_id": "Q130304859",
+      "name": "Ismeal Kabia",
+      "code": "NLD",
+      "kind": "single",
+      "codes": [
+        "NLD"
+      ],
+      "evidence": "Born Hengelo, Netherlands, 10 Dec 2005; Dutch. Eligible for Sierra Leone through parents, uncapped",
+      "source_url": "https://en.wikipedia.org/wiki/Ismeal_Kabia"
+    },
+    {
+      "person_id": "Q127377744",
+      "name": "Jalmaro Calvin",
+      "code": "JAM",
+      "kind": "single",
+      "codes": [
+        "JAM"
+      ],
+      "evidence": "Born Jamaica, 30 Jun 2003; Jamaican; represented Antigua and Barbuda then switched back to Jamaica",
+      "source_url": "https://en.wikipedia.org/wiki/Jalmaro_Calvin"
+    },
+    {
+      "person_id": "Q135441639",
+      "name": "Sami Jalal",
+      "code": "DNK",
+      "kind": "dual_sporting",
+      "codes": [
+        "DNK",
+        "MAR",
+        "TUN"
+      ],
+      "evidence": "Born Frederiksberg, Denmark, 8 Aug 2004; Denmark U21/U20; eligible for Morocco and Tunisia",
+      "source_url": null
+    },
+    {
+      "person_id": "Q138428379",
+      "name": "Henrick Do Marcolino",
+      "code": "GAB",
+      "kind": "dual_sporting",
+      "codes": [
+        "FRA",
+        "GAB"
+      ],
+      "evidence": "Born Vannes, France, 21 Mar 2006; dual French-Gabonese citizenship; Gabon senior debut 25 Sep 2026, 2 caps",
+      "source_url": null
+    },
+    {
+      "person_id": "Q106669328",
+      "name": "Roald Mitchell",
+      "code": "TTO",
+      "kind": "dual_sporting",
+      "codes": [
+        "TTO",
+        "USA"
+      ],
+      "evidence": "Born Montclair, NJ, USA, 13 Jan 2003; Trinidad and Tobago senior debut Nov 2025, 3 caps",
+      "source_url": null
+    },
+    {
+      "person_id": "Q112329906",
+      "name": "Théo Zidane",
+      "code": "FRA",
+      "kind": "dual_sporting",
+      "codes": [
+        "DZA",
+        "ESP",
+        "FRA"
+      ],
+      "evidence": "Born France (Aix-en-Provence/Marseille), 18 May 2002; France youth U16/U17/U20. Algeria senior claim appears only in low-quality net-worth sites, not trusted",
+      "source_url": null
+    },
+    {
+      "person_id": "Q112570858",
+      "name": "Noël Aséko Nkili",
+      "code": "DEU",
+      "kind": "dual_sporting",
+      "codes": [
+        "DEU",
+        "GNQ"
+      ],
+      "evidence": "Born Berlin, 22 Nov 2005; Germany U21; holds Equatorial Guinea nationality",
+      "source_url": null
+    },
+    {
+      "person_id": "Q113604834",
+      "name": "Killian Phillips",
+      "code": "IRL",
+      "kind": "dual_sporting",
+      "codes": [
+        "IRL",
+        "USA"
+      ],
+      "evidence": "Born San Diego, USA, 30 Mar 2002; Ireland senior debut 6 Jun 2025",
+      "source_url": null
+    },
+    {
+      "person_id": "Q113644456",
+      "name": "Samuel Gidi",
+      "code": "SVK",
+      "kind": "dual_sporting",
+      "codes": [
+        "GHA",
+        "SVK"
+      ],
+      "evidence": "Born Accra, Ghana, 15 Apr 2004; acquired Slovak citizenship Aug 2025; Slovakia U21, 6 caps",
+      "source_url": null
+    },
+    {
+      "person_id": "Q118134512",
+      "name": "Kevin Ciubotaru",
+      "code": "ROU",
+      "kind": "dual_sporting",
+      "codes": [
+        "ITA",
+        "ROU"
+      ],
+      "evidence": "Born Rome, Italy, 2 Feb 2004; Romania senior debut 9 Oct 2025 vs Moldova",
+      "source_url": null
+    },
+    {
+      "person_id": "Q27107074",
+      "name": "Jeremy Ebobisse",
+      "code": "USA",
+      "kind": "dual_sporting",
+      "codes": [
+        "FRA",
+        "USA"
+      ],
+      "evidence": "Born Paris, 14 Feb 1997; USA senior debut 27 Jan 2019",
+      "source_url": null
+    },
+    {
+      "person_id": "Q30389082",
+      "name": "Youssef Maziz",
+      "code": "FRA",
+      "kind": "dual_sporting",
+      "codes": [
+        "FRA",
+        "MAR"
+      ],
+      "evidence": "Born Thionville, France, 24 Jun 1998; France U16; dual French/Moroccan",
+      "source_url": null
+    },
+    {
+      "person_id": "Q64524162",
+      "name": "Maik Nawrocki",
+      "code": "POL",
+      "kind": "dual_sporting",
+      "codes": [
+        "DEU",
+        "POL"
+      ],
+      "evidence": "Born Bremen, Germany, 7 Feb 2001; Poland youth U15-U21",
+      "source_url": null
+    },
+    {
+      "person_id": "Q7859955",
+      "name": "Tyler Boyd",
+      "code": "USA",
+      "kind": "dual_sporting",
+      "codes": [
+        "NZL",
+        "USA"
+      ],
+      "evidence": "Born Tauranga, NZ, 30 Dec 1994; FIFA one-time switch to USA approved May 2019, 10 USA caps",
+      "source_url": null
+    },
+    {
+      "person_id": "Q106778770",
+      "name": "Obed Vargas",
+      "code": "MEX",
+      "kind": "dual_sporting",
+      "codes": [
+        "ESP",
+        "MEX",
+        "USA"
+      ],
+      "evidence": "Born Anchorage, Alaska, 5 Aug 2005; one-time switch USA to Mexico 21 May 2024; Mexico senior debut 15 Oct 2024; WC 2026 squad. Spanish citizenship expected during 2026 (mother holds it)",
+      "source_url": null
+    },
+    {
+      "person_id": "Q115803591",
+      "name": "Elias Saad",
+      "code": "TUN",
+      "kind": "dual_sporting",
+      "codes": [
+        "DEU",
+        "TUN"
+      ],
+      "evidence": "Born Hamburg, 27 Dec 1999; Tunisia debut 26 Mar 2024, 17 caps, WC 2026",
+      "source_url": null
+    },
+    {
+      "person_id": "Q126211413",
+      "name": "Georgi Minoungou",
+      "code": "BFA",
+      "kind": "dual_sporting",
+      "codes": [
+        "BFA",
+        "CIV"
+      ],
+      "evidence": "Born Batiebly-Douibly, Ivory Coast, 25 Jul 2002; Burkina Faso senior debut 5 Sep 2025",
+      "source_url": null
+    },
+    {
+      "person_id": "Q35009041",
+      "name": "Stephen Eustáquio",
+      "code": "CAN",
+      "kind": "dual_sporting",
+      "codes": [
+        "CAN",
+        "PRT"
+      ],
+      "evidence": "Born Leamington, Canada, 21 Dec 1996; Canada senior since Nov 2019, 64 caps; Portugal U21 earlier",
+      "source_url": null
+    },
+    {
+      "person_id": "Q62019307",
+      "name": "Timothy Tillman",
+      "code": "USA",
+      "kind": "dual_sporting",
+      "codes": [
+        "DEU",
+        "USA"
+      ],
+      "evidence": "Born Nuremberg, Germany; FIFA one-time switch approved May 2023; USA debut 20 Jan 2024",
+      "source_url": null
+    },
+    {
+      "person_id": "Q86422506",
+      "name": "Jonathan Bell",
+      "code": "JAM",
+      "kind": "dual_sporting",
+      "codes": [
+        "JAM",
+        "USA"
+      ],
+      "evidence": "Born Rockville, Maryland, 26 Aug 1997; Jamaica debut 11 Nov 2023",
+      "source_url": null
+    },
+    {
+      "person_id": "Q116158156",
+      "name": "Ryan Carr",
+      "code": "SCO",
+      "kind": "dual_sporting",
+      "codes": [
+        "ENG",
+        "SCO"
+      ],
+      "evidence": "Born Durham, England, 23 Sep 2004; Scotland U21, 4 caps; St Mirren site lists International: Scotland",
+      "source_url": null
+    },
+    {
+      "person_id": "Q131583623",
+      "name": "Louis Jackson",
+      "code": "SCO",
+      "kind": "dual_sporting",
+      "codes": [
+        "ENG",
+        "SCO"
+      ],
+      "evidence": "Born Oldham, England, 18 Sep 2005; Scotland U17/U18/U19",
+      "source_url": null
+    },
+    {
+      "person_id": "Q137570380",
+      "name": "Jacob Devaney",
+      "code": "IRL",
+      "kind": "dual_sporting",
+      "codes": [
+        "ENG",
+        "IRL"
+      ],
+      "evidence": "Born Barnsley, England, 11 Jun 2007; Republic of Ireland U19/U21",
+      "source_url": null
+    }
+  ],
+  "still_pending": [
+    {
+      "person_id": "Q141306669",
+      "name": "Víctor Sánchez",
+      "reason": "ambiguous_name",
+      "other_seasons": [],
+      "reep_base": null,
+      "note": "multiplos jogadores chamados Victor Sanchez; identidade QID nao corroborada"
+    },
+    {
+      "person_id": "Q106766052",
+      "name": "Brooklyn Ezeh",
+      "reason": "wikidata_dual",
+      "other_seasons": [
+        "DEU"
+      ],
+      "reep_base": "NGA",
+      "wikidata_codes": [
+        "DEU",
+        "NGA"
+      ],
+      "note": "dual confirmada, sem selecao (uncapped); nao ha nacionalidade esportiva para escolher"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+pendentes=1324 cands2021=161 coletados=214 fc26=16228 fc27full=19789
+
+===== 1) MATCHES PES2021 x PENDENTES =====
+total matches: 18
+- Heitor | FD Associação Chapecoense de Futebol DF b.2000-11-05 Brazil simOVR 73 | PES2021 67 RB @Internacional idade 20 [fallback/strong/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Éverson | FD Clube Atlético Mineiro GK b.1990-07-22 Brazil simOVR 73 | PES2021 77 GK @Atlético Mineiro idade 30 [fallback/strong/pesdb] | GUARDA: nenhuma evidencia FC
+- Keiller | FD Coritiba Foot Ball Club GK b.1996-10-29 Brazil simOVR 73 | PES2021 66 GK @Internacional idade 24 [fallback/strong/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Rodrigo Moledo | FD Coritiba Foot Ball Club DF b.1987-10-27 Brazil simOVR 73 | PES2021 78 CB @Internacional idade 33 [fallback/strong/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Gerson | FD Cruzeiro EC MF b.1997-05-20 Brazil simOVR 73 | PES2021 81 CMF @Flamengo idade 23 [fallback/strong/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- João Paulo | FD Esporte Clube Bahia GK b.1995-06-29 Brazil simOVR 73 | PES2021 75 GK @Santos idade 25 [fallback/strong/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Thiago Maia | FD SC Internacional MF b.1997-03-23 Brazil simOVR 73 | PES2021 76 DMF @Flamengo idade 23 [fallback/strong/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Andreas Pereira | FD SE Palmeiras MF b.1996-01-01 Brazil simOVR 73 | PES2021 78 AMF @Lazio idade 24 [fallback/strong/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Mohamed Fares | FD SS Lazio DF b.1996-02-15 Algeria simOVR 75 | PES2021 77 LMF @Lazio idade 24 [fallback/initial/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Diego Pituca | FD V-Varen Nagasaki MF b.1992-08-15 Brazil simOVR 73 | PES2021 74 CMF @Free Agents idade 28 [fallback/strong/pesdb] | GUARDA: nenhuma evidencia FC
+- Taiki Watanabe | FD Yokohama F. Marinos DF b.1999-04-22 Japan simOVR 73 | PES2021 69 CB @FC Tokyo idade 23 [fallback/initial/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Hotaka Nakamura | FD FC Machida Zelvia DF b.1997-08-12 Japan simOVR 73 | PES2021 67 RB @FC Tokyo idade 23 [same-club/initial/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Kashifu Bangunagande | FD FC Tokyo DF b.2001-09-24 Japan simOVR 73 | PES2021 63 LB @FC Tokyo idade 19 [same-club/initial/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Yoshitake Suzuki | FD Fagiano Okayama DF b.1998-07-06 Japan simOVR 73 | PES2021 63 DMF @FC Tokyo idade 22 [same-club/initial/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Ryō Hatsuse | FD Gamba Osaka DF b.1997-07-10 Japan simOVR 73 | PES2021 68 LB @Vissel Kobe idade 23 [same-club/initial/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Takuya Yasui | FD JEF United Chiba MF b.1998-11-21 Japan simOVR 73 | PES2021 63 AMF @Vissel Kobe idade 22 [same-club/initial/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Go Hatano | FD V-Varen Nagasaki GK b.1998-05-25 Japan simOVR 73 | PES2021 59 GK @FC Tokyo idade 22 [same-club/initial/pesmaster-console] | GUARDA: nenhuma evidencia FC
+- Hotaru Yamaguchi | FD V-Varen Nagasaki MF b.1990-10-06 Japan simOVR 73 | PES2021 73 DMF @Vissel Kobe idade 30 [same-club/initial/pesmaster-console] | GUARDA: nenhuma evidencia FC
+
+===== 2) PARES PES2021 x FC26 (ajuste) =====
+pares: 37
+  S. Kimura (FC Tokyo CB 59, 19a) -> FC26 59 CB @KVC Westerlo (b.2001)  diff=+0
+  A. Furlanetto (Lazio GK 59, 18a) -> FC26 61 GK @Latium (b.2002)  diff=+2
+  S. Czyż (Lazio CMF 62, 19a) -> FC26 63 CM @Widzew Łódź (b.2001)  diff=+1
+  Raul Moro (Lazio LWF 62, 18a) -> FC26 76 LW @Ajax (b.2002)  diff=+14
+  Otávio (Flamengo CB 63, 18a) -> FC26 75 CB @Paris FC (b.2002)  diff=+12
+  Marcos Leonardo (Santos CF 64, 17a) -> FC26 79 ST @Al Hilal (b.2003)  diff=+15
+  Gabriel Batista (Flamengo GK 65, 22a) -> FC26 73 GK @Santa Clara (b.1998)  diff=+8
+  Pedro Henrique (Internacional CB 65, 19a) -> FC26 72 LB @Shakhtar Donetsk (b.2002)  diff=+7
+  Matheus Jussa (Internacional CMF 65, 24a) -> FC26 71 CDM @Shanghai Port FC (b.1996)  diff=+6
+  Gabriel Pereira (Lazio GK 65, 18a) -> FC26 64 GK @APOEL FC (b.2002)  diff=-1
+  M. Adamonis (Lazio GK 65, 23a) -> FC26 68 GK @Südtirol (b.1997)  diff=+3
+  Peglow (Internacional LWF 67, 18a) -> FC26 64 LM @D.C. United (b.2002)  diff=-3
+  Johnny Cardoso (Internacional CMF 68, 19a) -> FC26 81 CDM @Atlético de Madrid (b.2001)  diff=+13
+  F. Maistro (Lazio CMF 68, 22a) -> FC26 68 CAM @SS Juve Stabia (b.1998)  diff=+0
+  T. Watanabe (FC Tokyo CB 69, 23a) -> FC26 75 CB @Feyenoord (b.1997)  diff=+6
+  Daniel (Internacional GK 71, 26a) -> FC26 73 GK @SJ Earthquakes (b.1994)  diff=+2
+  K. Furuhashi (Vissel Kobe LWF 71, 25a) -> FC26 75 ST @Birmingham City (b.1995)  diff=+4
+  P. Dziczek (Lazio DMF 71, 22a) -> FC26 68 CDM @Piast Gliwice (b.1998)  diff=-3
+  Sergi Samper (Vissel Kobe DMF 72, 25a) -> FC26 68 CDM @Motor Lublin (b.1995)  diff=-4
+  Rodinei (Flamengo RB 73, 28a) -> FC26 79 RB @Olympiacos FC (b.1992)  diff=+6
+  Rodinei (Internacional RB 73, 28a) -> FC26 79 RB @Olympiacos FC (b.1992)  diff=+6
+  L. Fernández (Internacional CF 74, 29a) -> FC26 73 ST @U. de Chile (b.1991)  diff=-1
+  D. Vavro (Lazio CB 75, 24a) -> FC26 78 CB @VfL Wolfsburg (b.1996)  diff=+3
+  M. Isla (Flamengo RB 76, 32a) -> FC26 71 RB @Colo-Colo (b.1988)  diff=-5
+  R. Piris Da Motta (Flamengo DMF 76, 26a) -> FC26 69 CDM @Cerro Porteño (b.1994)  diff=-7
+  D. Cataldi (Lazio CMF 76, 26a) -> FC26 77 CDM @Latium (b.1994)  diff=+1
+  Patric (Lazio CB 77, 27a) -> FC26 75 CB @Latium (b.1993)  diff=-2
+  A. Marušić (Lazio RMF 79, 28a) -> FC26 78 RB @Latium (b.1992)  diff=-1
+  V. Muriqi (Lazio CF 79, 26a) -> FC26 79 ST @RCD Mallorca (b.1994)  diff=+0
+  P. Guerrero (Internacional CF 80, 36a) -> FC26 72 ST @Alianza Lima (b.1984)  diff=-8
+  M. Lazzari (Lazio RMF 80, 27a) -> FC26 78 RB @Latium (b.1993)  diff=-2
+  F. Caicedo (Lazio CF 80, 32a) -> FC26 69 ST @Barcelona SC (b.1988)  diff=-11
+  V. Cuesta (Internacional CB 81, 32a) -> FC26 75 CB @Newell's (b.1988)  diff=-6
+  T. Strakosha (Lazio GK 83, 25a) -> FC26 74 GK @AEK Athens (b.1995)  diff=-9
+  F. Acerbi (Lazio CB 85, 32a) -> FC26 84 CB @Lombardia FC (b.1988)  diff=-1
+  S. Milinković-Savić (Lazio CMF 86, 25a) -> FC26 84 CM @Al Hilal (b.1995)  diff=-2
+  C. Immobile (Lazio CF 87, 30a) -> FC26 78 ST @Bologna (b.1990)  diff=-9
+
+OLS FC26 = 39.87 + 0.460 * PES2021  (n=37)
+vies medio (FC26-PES2021) = +0.92 | MAE direto = 4.97 | MAE OLS = 4.22 | MAE conv. eFootball = 6.81
+  idade<=25: n=21 vies medio=+3.43 min=-9 max=+15
+  idade>25: n=16 vies medio=-2.38 min=-11 max=+6
+  idade>=30: n=6 vies medio=-6.67 min=-11 max=-1
+
+===== 3) PENDENTES COM CLUBE 2020/21 AINDA NAO COBERTO =====
+  SE Palmeiras: 7
+  CR Flamengo: 5
+  Al Hilal SFC: 4
+  Santos FC: 4
+  Guangzhou F.C.: 4
+  SC Internacional: 4
+  SS Lazio: 3
+  FC Shakhtar Donetsk: 3
+  FC Barcelona: 3
+  Al-Nassr FC: 3
+  Ulsan HD FC: 3
+  Girona FC: 3
+  Moreirense F.C.: 2
+  Everton F.C.: 2
+  Wolverhampton Wanderers F.C.: 2
+  São Paulo FC: 2
+  Atlético Junior: 2
+  Beijing Guoan F.C.: 2
+  FC Krasnodar: 2
+  Rio Ave F.C.: 2
+  OGC Nice: 2
+  C.D. Santa Clara: 2
+  FC Augsburg: 2
+  Borussia Dortmund: 2
+  Malmö FF: 2
+  FC Porto: 2
+  FC Vaduz: 1
+  Los Angeles FC: 1
+  Genoa CFC: 1
+  Elche CF: 1
+  En Avant de Guingamp: 1
+  S.C. Braga: 1
+  América de Cali: 1
+  HNK Rijeka: 1
+  Real Madrid CF: 1
+  Al Duhail SC: 1
+  Erzurumspor F.K.: 1
+  ŠK Slovan Bratislava: 1
+  Nashville SC: 1
+  Seattle Sounders FC: 1
+  VfL Bochum: 1
+  Olympique Lyonnais: 1
+  Vancouver Whitecaps FC: 1
+  Sint-Truidense VV: 1
+  Udinese Calcio: 1
+  AC Milan: 1
+  Celta de Vigo: 1
+  PEC Zwolle: 1
+  Trabzonspor: 1
+  VVV-Venlo: 1
+  RC Lens: 1
+  FC Schalke 04: 1
+  S.C. Farense: 1
+  Club Atlético River Plate: 1
+  Granada CF: 1
+  Fulham F.C.: 1
+  FC Noah: 1
+  KAA Gent: 1
+  CD Tenerife: 1
+  VfL Wolfsburg: 1
+  Parma FC: 1
+  SD Ponferradina: 1
+  CD Lugo: 1
+  Feyenoord: 1
+  Southampton F.C.: 1
+  Sporting Kansas City: 1
+  MKE Ankaragücü: 1
+  Galatasaray S.K. (football): 1
+  S.P.A.L.: 1
+  FC Lokomotiv Moscow: 1
+  Bayer 04 Leverkusen: 1
+  CFR Cluj: 1
+  FC Lausanne-Sport: 1
+  Paris FC: 1
+  FC Dallas: 1
+  RSC Anderlecht: 1
+  Olympiacos F.C.: 1
+  Antalyaspor: 1
+  AS Nancy: 1
+  FC Sion: 1
+  CD Leganés: 1
+  1. FC Union Berlin: 1
+  Beşiktaş J.K.: 1
+  FC Twente: 1
+  Riga FC: 1
+  Kasımpaşa S.K.: 1
+  SV Sandhausen: 1
+  Leicester City F.C.: 1
+  Portland Timbers: 1
+  FC Red Bull Salzburg: 1
+  Dijon FCO: 1
+  PFC CSKA Moscow: 1
+  FC Bayern Munich: 1
+  Club Brugge KV: 1
+  FC Sochaux-Montbéliard: 1
+  AC Ajaccio: 1
+  HNK Hajduk Split: 1
+  Red Star Belgrade: 1
+  FC Seoul: 1
+  LA Galaxy: 1
+  Videoton FC Fehérvár: 1
+  SC Corinthians Paulista: 1
+  Manchester United F.C.: 1
+  CD Mirandés: 1
+  Maccabi Tel Aviv F.C.: 1
+total pendentes-cands sem cobertura: 153 de 161

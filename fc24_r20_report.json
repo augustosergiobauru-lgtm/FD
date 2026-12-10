@@ -1,0 +1,90 @@
+{
+ "matched": 4,
+ "changed": 4,
+ "unchanged": 0,
+ "by_club": {
+  "FC Seoul": 1,
+  "Al Fateh SC": 1,
+  "Jaguares de Córdoba": 1,
+  "Cúcuta Deportivo": 1
+ },
+ "by_source": {
+  "FC24": 4
+ },
+ "formula": "FD OVR = FC24 overall directly, clamp [48,94] (same EA scale; validated vs FC26 n=10560: mean +1.34, median +1, MAE 2.76; no shift)",
+ "skipped": [],
+ "held_back": [
+  [
+   "38896626b0938c7fb5d60e55",
+   "Efe Arda Koyuncu",
+   "İstanbul Başakşehir F.K.",
+   "268906",
+   "23",
+   56,
+   "only v23, age 16, OVR 56; no later edition, absent from FC26/FC27"
+  ],
+  [
+   "9c71396edc2b18e7ffc8343d",
+   "Jack Panayotou",
+   "New England Revolution",
+   "273555",
+   "24",
+   53,
+   "only v24, age 19, OVR 53; absent from FC26/FC27"
+  ]
+ ],
+ "matches": [
+  [
+   "913f212abe2bd78e63a8fe14",
+   "FC Seoul",
+   "FW",
+   73,
+   "244582",
+   "24",
+   71,
+   71,
+   71,
+   "FC24",
+   "name+club+position (FC24 v24, DOB+nat exact; trajectory v19-v24 70,69,70,70,67,71)"
+  ],
+  [
+   "6e90f018338e69988ccf1e03",
+   "Al Fateh SC",
+   "GK",
+   73,
+   "230765",
+   "21",
+   59,
+   59,
+   59,
+   "FC24",
+   "name-subseq+club+position (FC24 v21 at club, DOB+nat exact; later Al Hilal 60-61 corroborate)"
+  ],
+  [
+   "7a8eb392e05b13e56487c2b0",
+   "Jaguares de Córdoba",
+   "FW",
+   73,
+   "214445",
+   "20",
+   65,
+   65,
+   65,
+   "FC24",
+   "name-subseq+club+position (FC24 v20 at club, DOB+nat exact; trajectory v16-v20 63,63,66,65,65)"
+  ],
+  [
+   "c2cfccfbf85ef93fcc7404fa",
+   "Cúcuta Deportivo",
+   "DF",
+   73,
+   "214563",
+   "20",
+   68,
+   68,
+   68,
+   "FC24",
+   "name-subseq+club+position (FC24 v20 at club, DOB+nat exact; v21 Defensa y Justicia 69 corroborates)"
+  ]
+ ]
+}

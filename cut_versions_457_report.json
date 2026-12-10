@@ -1,0 +1,5383 @@
+{
+  "season": "2026/27",
+  "scope": "only 457 no-evidence versions in 2026/27",
+  "dry_run": false,
+  "per_club": {
+    "Santos FC": {
+      "club_id": "Q80955",
+      "removed": 11,
+      "calibrated_kept": 39,
+      "players": [
+        [
+          "Davizinho",
+          "DF",
+          73
+        ],
+        [
+          "Francisco Soares",
+          "FW",
+          73
+        ],
+        [
+          "João Alencar",
+          "DF",
+          73
+        ],
+        [
+          "João Othavio Basso",
+          "DF",
+          73
+        ],
+        [
+          "Kaio Ganga",
+          "FW",
+          73
+        ],
+        [
+          "Marcelo Torrez",
+          "DF",
+          73
+        ],
+        [
+          "Nicola Profeta",
+          "MF",
+          73
+        ],
+        [
+          "Rafael Freitas",
+          "FW",
+          73
+        ],
+        [
+          "Rafael Gonzaga",
+          "DF",
+          73
+        ],
+        [
+          "Rodrigo Falcão",
+          "GK",
+          73
+        ],
+        [
+          "Samuel Pierri",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Mirassol Futebol Clube": {
+      "club_id": "Q2622870",
+      "removed": 8,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Elias Lira Nogueira Júnior",
+          "DF",
+          73
+        ],
+        [
+          "Fernando José Marques Maciel",
+          "FW",
+          73
+        ],
+        [
+          "Gabriel",
+          "DF",
+          73
+        ],
+        [
+          "Georgemy Gonçalves",
+          "GK",
+          73
+        ],
+        [
+          "Gustavo Cazonatti",
+          "MF",
+          73
+        ],
+        [
+          "Gustavo Silva",
+          "FW",
+          73
+        ],
+        [
+          "Japa",
+          "MF",
+          73
+        ],
+        [
+          "Thomazella",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Grêmio FBPA": {
+      "club_id": "Q221695",
+      "removed": 6,
+      "calibrated_kept": 30,
+      "players": [
+        [
+          "Gabriel Menegon",
+          "GK",
+          73
+        ],
+        [
+          "Jeferson Forneck",
+          "MF",
+          73
+        ],
+        [
+          "Roger",
+          "FW",
+          73
+        ],
+        [
+          "Thiago Beltrame",
+          "GK",
+          73
+        ],
+        [
+          "Vitor Ramon",
+          "DF",
+          73
+        ],
+        [
+          "Zortea",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Sanfrecce Hiroshima": {
+      "club_id": "Q630279",
+      "removed": 6,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Aren Inoue",
+          "FW",
+          73
+        ],
+        [
+          "Cailen Hill",
+          "FW",
+          73
+        ],
+        [
+          "Kohei Hosoya",
+          "FW",
+          73
+        ],
+        [
+          "Motoki Ohara",
+          "FW",
+          73
+        ],
+        [
+          "Osamu Henry Iyoha",
+          "FW",
+          73
+        ],
+        [
+          "Takaaki Shichi",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Vissel Kobe": {
+      "club_id": "Q844271",
+      "removed": 6,
+      "calibrated_kept": 33,
+      "players": [
+        [
+          "Boniface Nduka",
+          "FW",
+          73
+        ],
+        [
+          "Haruka Motoyama",
+          "FW",
+          73
+        ],
+        [
+          "Makoto Mitsuta",
+          "MF",
+          73
+        ],
+        [
+          "Ryosuke Irie",
+          "DF",
+          73
+        ],
+        [
+          "Shogo Terasaka",
+          "FW",
+          73
+        ],
+        [
+          "Shuto Adachi",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Seattle Sounders FC": {
+      "club_id": "Q632511",
+      "removed": 5,
+      "calibrated_kept": 38,
+      "players": [
+        [
+          "Charlie Gaffney",
+          "MF",
+          73
+        ],
+        [
+          "Edson Carli",
+          "FW",
+          73
+        ],
+        [
+          "Gallatin Sandnes",
+          "DF",
+          73
+        ],
+        [
+          "Rafael Jauregui",
+          "MF",
+          73
+        ],
+        [
+          "Xavi Gnaulati",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Al Shabab Club": {
+      "club_id": "Q2636005",
+      "removed": 4,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Abdulaziz Masnom",
+          "FW",
+          73
+        ],
+        [
+          "Abdulrahman Al-Aboud",
+          "MF",
+          73
+        ],
+        [
+          "Ali Al Bulaihi",
+          "DF",
+          73
+        ],
+        [
+          "Mohammed Al-Mahasneh",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Aston Villa F.C.": {
+      "club_id": "Q18711",
+      "removed": 4,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "Fletcher Boyd",
+          "MF",
+          75
+        ],
+        [
+          "Mason Cotcher",
+          "FW",
+          75
+        ],
+        [
+          "Rory Wilson",
+          "FW",
+          75
+        ],
+        [
+          "Travis Patterson",
+          "DF",
+          75
+        ]
+      ]
+    },
+    "Atlanta United FC": {
+      "club_id": "Q16836317",
+      "removed": 4,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Cameron Dunbar",
+          "MF",
+          73
+        ],
+        [
+          "Daniel Chica",
+          "DF",
+          73
+        ],
+        [
+          "Enzo Dovlo",
+          "MF",
+          73
+        ],
+        [
+          "Ignacio Suarez",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Coritiba Foot Ball Club": {
+      "club_id": "Q478317",
+      "removed": 4,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Lucas Taverna",
+          "DF",
+          73
+        ],
+        [
+          "Renato Marques",
+          "FW",
+          73
+        ],
+        [
+          "Rodrigo Gelado",
+          "DF",
+          73
+        ],
+        [
+          "Vitor Tissi",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Cruz Azul": {
+      "club_id": "Q845859",
+      "removed": 4,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Bryan Gamboa",
+          "FW",
+          73
+        ],
+        [
+          "Cristian Jiménez",
+          "MF",
+          73
+        ],
+        [
+          "Ralph Orquin",
+          "DF",
+          73
+        ],
+        [
+          "Ricardo Rodríguez",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "FC Bayern Munich": {
+      "club_id": "Q15789",
+      "removed": 4,
+      "calibrated_kept": 31,
+      "players": [
+        [
+          "Bastian Assomo",
+          "FW",
+          75
+        ],
+        [
+          "Filip Pavić",
+          "DF",
+          75
+        ],
+        [
+          "Leonard Prescott",
+          "GK",
+          75
+        ],
+        [
+          "Vincent Manuba",
+          "DF",
+          75
+        ]
+      ]
+    },
+    "Kawasaki Frontale": {
+      "club_id": "Q874016",
+      "removed": 4,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Kaito Tsuchiya",
+          "FW",
+          73
+        ],
+        [
+          "Patrick Verhon",
+          "FW",
+          73
+        ],
+        [
+          "Ryota Kamihashi",
+          "FW",
+          73
+        ],
+        [
+          "Toya Myogan",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Newcastle Jets FC": {
+      "club_id": "Q732929",
+      "removed": 4,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Angus Reid",
+          "DF",
+          64
+        ],
+        [
+          "Ethan Debono",
+          "FW",
+          64
+        ],
+        [
+          "Oliver Cockle",
+          "FW",
+          64
+        ],
+        [
+          "Oscar Gonzalez",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Queens Park Rangers F.C.": {
+      "club_id": "Q18723",
+      "removed": 4,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Ashley Trujillo",
+          "FW",
+          66
+        ],
+        [
+          "Kalen Brunson",
+          "FW",
+          66
+        ],
+        [
+          "Leon Scarlett",
+          "FW",
+          66
+        ],
+        [
+          "Teddy Tarbotton",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "Yokohama F. Marinos": {
+      "club_id": "Q854932",
+      "removed": 4,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Hiroto Asada",
+          "FW",
+          73
+        ],
+        [
+          "Kosuke Matsumura",
+          "MF",
+          73
+        ],
+        [
+          "Reno Noguchi",
+          "FW",
+          73
+        ],
+        [
+          "Shin Miidera",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Al-Riyadh SC": {
+      "club_id": "Q2655899",
+      "removed": 3,
+      "calibrated_kept": 11,
+      "players": [
+        [
+          "Amin Abu Khalifa",
+          "MF",
+          73
+        ],
+        [
+          "Hussein Qassem",
+          "DF",
+          73
+        ],
+        [
+          "Leandro Antunes",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Cerezo Osaka": {
+      "club_id": "Q855809",
+      "removed": 3,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Koto Abe",
+          "GK",
+          73
+        ],
+        [
+          "Solomon Sakuragawa",
+          "FW",
+          73
+        ],
+        [
+          "Yota Komi",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Club América": {
+      "club_id": "Q459090",
+      "removed": 3,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Alejandro Cárdenas",
+          "FW",
+          73
+        ],
+        [
+          "César Lugo",
+          "GK",
+          73
+        ],
+        [
+          "Ícaro",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Club Athletico Paranaense": {
+      "club_id": "Q506832",
+      "removed": 3,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Dantas",
+          "DF",
+          73
+        ],
+        [
+          "Gilberto dos Santos",
+          "DF",
+          73
+        ],
+        [
+          "Jorge Rivaldo",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Club Necaxa": {
+      "club_id": "Q1280895",
+      "removed": 3,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Juan Valencia",
+          "FW",
+          73
+        ],
+        [
+          "Mauro Zaleta",
+          "DF",
+          73
+        ],
+        [
+          "Owen González",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Empoli F.C.": {
+      "club_id": "Q6703",
+      "removed": 3,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Danilo Busiello",
+          "FW",
+          66
+        ],
+        [
+          "Edoardo Biondini",
+          "MF",
+          66
+        ],
+        [
+          "Matteo Egan",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "Feyenoord": {
+      "club_id": "Q134241",
+      "removed": 3,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "Jerayno Schaken",
+          "FW",
+          73
+        ],
+        [
+          "Mika Mármol",
+          "DF",
+          73
+        ],
+        [
+          "Theodoros Delianidis",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Go Ahead Eagles": {
+      "club_id": "Q749589",
+      "removed": 3,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Dani Tijman",
+          "DF",
+          73
+        ],
+        [
+          "Thomas Hulleman",
+          "GK",
+          73
+        ],
+        [
+          "Tino Jukić",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Inter Miami CF": {
+      "club_id": "Q16844931",
+      "removed": 3,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Alexander Shaw",
+          "MF",
+          73
+        ],
+        [
+          "Lovend's Delinois",
+          "FW",
+          73
+        ],
+        [
+          "Preston Plambeck",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Manchester United F.C.": {
+      "club_id": "Q18656",
+      "removed": 3,
+      "calibrated_kept": 31,
+      "players": [
+        [
+          "Dan Armer",
+          "DF",
+          75
+        ],
+        [
+          "Jaydan Kamason",
+          "DF",
+          75
+        ],
+        [
+          "Tynan Thompson",
+          "FW",
+          75
+        ]
+      ]
+    },
+    "Neom SC": {
+      "club_id": "Q12247491",
+      "removed": 3,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Abdulmalik Al-Oyayari",
+          "MF",
+          73
+        ],
+        [
+          "Mohammed Al-Breik",
+          "DF",
+          73
+        ],
+        [
+          "Valentin Vada",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Real Sociedad B": {
+      "club_id": "Q1067750",
+      "removed": 3,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Iker Ropero",
+          "DF",
+          66
+        ],
+        [
+          "Javi Soroeta",
+          "FW",
+          66
+        ],
+        [
+          "Lander Olasagasti",
+          "GK",
+          66
+        ]
+      ]
+    },
+    "Shimizu S-Pulse": {
+      "club_id": "Q823384",
+      "removed": 3,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Diego",
+          "MF",
+          73
+        ],
+        [
+          "Kei Koizumi",
+          "MF",
+          73
+        ],
+        [
+          "Masaki Yumiba",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Sparta Rotterdam": {
+      "club_id": "Q209895",
+      "removed": 3,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Andrej Kostić",
+          "FW",
+          73
+        ],
+        [
+          "Diyae Jermoumi",
+          "DF",
+          73
+        ],
+        [
+          "Djomar Giersthove",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Wellington Phoenix FC": {
+      "club_id": "Q815890",
+      "removed": 3,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Dylan Gardiner",
+          "DF",
+          64
+        ],
+        [
+          "Luke Mitchell",
+          "MF",
+          64
+        ],
+        [
+          "Riley Bidois",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "1. FC Nürnberg": {
+      "club_id": "Q15786",
+      "removed": 2,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Khalid Abu El Haija",
+          "DF",
+          66
+        ],
+        [
+          "Marko SoldiÄ‡",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "Al-Ettifaq Club": {
+      "club_id": "Q72844",
+      "removed": 2,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Abdullah Al-Khateeb",
+          "DF",
+          73
+        ],
+        [
+          "Pedro Henrique Ribeiro Gonçalves",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Al-Kholood Club": {
+      "club_id": "Q12247459",
+      "removed": 2,
+      "calibrated_kept": 12,
+      "players": [
+        [
+          "Antoin Essomba",
+          "FW",
+          73
+        ],
+        [
+          "Mohammed Mazyad",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Arsenal F.C.": {
+      "club_id": "Q9617",
+      "removed": 2,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Marli Salmon",
+          "DF",
+          75
+        ],
+        [
+          "Max Dowman",
+          "FW",
+          75
+        ]
+      ]
+    },
+    "Ascoli Calcio 1898 FC": {
+      "club_id": "Q6630",
+      "removed": 2,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Manuel Alagna",
+          "DF",
+          66
+        ],
+        [
+          "Mohammed Chakir",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Atlas F.C.": {
+      "club_id": "Q1023532",
+      "removed": 2,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Adonis Frías",
+          "DF",
+          73
+        ],
+        [
+          "Luís Esteves",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Atlético Bucaramanga": {
+      "club_id": "Q757418",
+      "removed": 2,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Aldair Zárate",
+          "MF",
+          73
+        ],
+        [
+          "Carlos de las Salas",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Beşiktaş J.K.": {
+      "club_id": "Q172567",
+      "removed": 2,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Ozan Sevim",
+          "MF",
+          73
+        ],
+        [
+          "İlhan Fakılı",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Botafogo FR": {
+      "club_id": "Q80958",
+      "removed": 2,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Bartolomeu Jacinto Quissanga",
+          "DF",
+          73
+        ],
+        [
+          "Riquelme",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Bucheon FC 1995": {
+      "club_id": "Q4982682",
+      "removed": 2,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Gustavo Nescau",
+          "FW",
+          73
+        ],
+        [
+          "Jo Seong-joon",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "C.F. Pachuca": {
+      "club_id": "Q736937",
+      "removed": 2,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Andrés Arroyo",
+          "MF",
+          73
+        ],
+        [
+          "Pedro Budib",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "C.S. Marítimo": {
+      "club_id": "Q216503",
+      "removed": 2,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Francisco Gomes",
+          "FW",
+          73
+        ],
+        [
+          "José Melro",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Casa Pia A.C.": {
+      "club_id": "Q1046440",
+      "removed": 2,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "João Pedro Murilo de Paula Morais",
+          "MF",
+          73
+        ],
+        [
+          "Lipe",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Central Coast Mariners FC": {
+      "club_id": "Q762294",
+      "removed": 2,
+      "calibrated_kept": 13,
+      "players": [
+        [
+          "Chris Donnell",
+          "MF",
+          64
+        ],
+        [
+          "Presley Ortiz",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Cercle Brugge KSV": {
+      "club_id": "Q364698",
+      "removed": 2,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Erick Nunes",
+          "MF",
+          73
+        ],
+        [
+          "Jean Thierry Lazare",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Charlotte FC": {
+      "club_id": "Q78944434",
+      "removed": 2,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Rodolfo Aloko",
+          "FW",
+          73
+        ],
+        [
+          "Will Cleary",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Chelsea F.C.": {
+      "club_id": "Q9616",
+      "removed": 2,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Mahdi Nicoll-Jazuli",
+          "MF",
+          75
+        ],
+        [
+          "Reggie Watson",
+          "MF",
+          75
+        ]
+      ]
+    },
+    "Chicago Fire FC": {
+      "club_id": "Q308683",
+      "removed": 2,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Djé D'Avilla",
+          "MF",
+          73
+        ],
+        [
+          "Robert Turdean",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Clube Atlético Mineiro": {
+      "club_id": "Q270995",
+      "removed": 2,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Cauã Soares",
+          "FW",
+          73
+        ],
+        [
+          "Thiago Borbas",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Colorado Rapids": {
+      "club_id": "Q642408",
+      "removed": 2,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Mamadou Billo Diop",
+          "FW",
+          73
+        ],
+        [
+          "Sayed Abu Farchi",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Córdoba CF": {
+      "club_id": "Q10499",
+      "removed": 2,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Egoitz Muñoz",
+          "DF",
+          66
+        ],
+        [
+          "Ibai Sanz",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "D.C. United": {
+      "club_id": "Q238593",
+      "removed": 2,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Kimito Nōno",
+          "DF",
+          73
+        ],
+        [
+          "Oscar Avilez",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Deportivo Pereira": {
+      "club_id": "Q515178",
+      "removed": 2,
+      "calibrated_kept": 2,
+      "players": [
+        [
+          "Anderson Plata",
+          "MF",
+          73
+        ],
+        [
+          "Jordy Monroy",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Dijon FCO": {
+      "club_id": "Q503317",
+      "removed": 2,
+      "calibrated_kept": 9,
+      "players": [
+        [
+          "Ange Lago",
+          "FW",
+          66
+        ],
+        [
+          "Mickaël Barreto",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "Diriyah Club": {
+      "club_id": "Q7069287",
+      "removed": 2,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Adel Boulbina",
+          "FW",
+          73
+        ],
+        [
+          "Lovro Chelfi",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Eintracht Frankfurt": {
+      "club_id": "Q38245",
+      "removed": 2,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Eba Bekir İş",
+          "MF",
+          75
+        ],
+        [
+          "Niko Iličević",
+          "MF",
+          75
+        ]
+      ]
+    },
+    "Excelsior Rotterdam": {
+      "club_id": "Q370712",
+      "removed": 2,
+      "calibrated_kept": 16,
+      "players": [
+        [
+          "Ilano Silva Timas",
+          "FW",
+          73
+        ],
+        [
+          "Ágúst Orri Thorsteinsson",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "F.C. Copenhagen": {
+      "club_id": "Q188430",
+      "removed": 2,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Thapelo Maseko",
+          "FW",
+          73
+        ],
+        [
+          "Ákos Markgráf",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "FC Andorra": {
+      "club_id": "Q1386854",
+      "removed": 2,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Moró Sidibe",
+          "FW",
+          66
+        ],
+        [
+          "Stefan Golubović",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "FC Dallas": {
+      "club_id": "Q642291",
+      "removed": 2,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Benji Flowers",
+          "FW",
+          73
+        ],
+        [
+          "Clay Holstad",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "FC Dinamo București": {
+      "club_id": "Q204237",
+      "removed": 2,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Dean Zandbergen",
+          "FW",
+          64
+        ],
+        [
+          "Imran Fetai",
+          "DF",
+          64
+        ]
+      ]
+    },
+    "FC Groningen": {
+      "club_id": "Q24711",
+      "removed": 2,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Alvin Nordin",
+          "MF",
+          73
+        ],
+        [
+          "Nikolas Brandis",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "FC Juárez": {
+      "club_id": "Q20051399",
+      "removed": 2,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Juan Sigala",
+          "MF",
+          73
+        ],
+        [
+          "Said Godínez",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "FC Tokyo": {
+      "club_id": "Q856619",
+      "removed": 2,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Hirokazu Ishihara",
+          "DF",
+          73
+        ],
+        [
+          "Shion Honma",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Falkirk F.C.": {
+      "club_id": "Q219241",
+      "removed": 2,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Finley Barbrook",
+          "MF",
+          73
+        ],
+        [
+          "Joe Gardner",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "G.D. Estoril Praia": {
+      "club_id": "Q634829",
+      "removed": 2,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Jordan Arnolin",
+          "DF",
+          73
+        ],
+        [
+          "Samuel Amissah",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Gamba Osaka": {
+      "club_id": "Q738423",
+      "removed": 2,
+      "calibrated_kept": 32,
+      "players": [
+        [
+          "Soya Fujiwara",
+          "DF",
+          73
+        ],
+        [
+          "Tsuyoshi Ogashiwa",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Gil Vicente F.C.": {
+      "club_id": "Q926438",
+      "removed": 2,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Bassco Soyer",
+          "MF",
+          73
+        ],
+        [
+          "Guilherme Henrique Bernardineli Gomes",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Grenoble Foot 38": {
+      "club_id": "Q209509",
+      "removed": 2,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Jean-Guy Akpa Akpro",
+          "FW",
+          66
+        ],
+        [
+          "Zé Leite",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Henan F.C.": {
+      "club_id": "Q507444",
+      "removed": 2,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Du Changjie",
+          "MF",
+          64
+        ],
+        [
+          "Nebijan Muhmet",
+          "DF",
+          64
+        ]
+      ]
+    },
+    "Holstein Kiel": {
+      "club_id": "Q157828",
+      "removed": 2,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Niko Takahashi",
+          "DF",
+          66
+        ],
+        [
+          "Noah Madsen",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "IF Elfsborg": {
+      "club_id": "Q211753",
+      "removed": 2,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Gabríel Gunnarsson",
+          "FW",
+          73
+        ],
+        [
+          "Momoh Kamara",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "JEF United Chiba": {
+      "club_id": "Q646204",
+      "removed": 2,
+      "calibrated_kept": 32,
+      "players": [
+        [
+          "Daisuke Suzuki",
+          "DF",
+          73
+        ],
+        [
+          "Takahiro Iida",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Jaguares de Córdoba": {
+      "club_id": "Q5924752",
+      "removed": 2,
+      "calibrated_kept": 3,
+      "players": [
+        [
+          "Cristián Marcelo Álvarez",
+          "MF",
+          73
+        ],
+        [
+          "Esteban Beltrán",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Jeju SK FC": {
+      "club_id": "Q482617",
+      "removed": 2,
+      "calibrated_kept": 12,
+      "players": [
+        [
+          "Eraldo Çinari",
+          "FW",
+          73
+        ],
+        [
+          "Kim Dong-jun",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Juventus FC": {
+      "club_id": "Q1422",
+      "removed": 2,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "Augusto Owusu",
+          "MF",
+          75
+        ],
+        [
+          "Justin Oboavwoduo",
+          "FW",
+          75
+        ]
+      ]
+    },
+    "KAA Gent": {
+      "club_id": "Q18232",
+      "removed": 2,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Mamadou Diallo",
+          "MF",
+          73
+        ],
+        [
+          "Wout Asselman",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "KS Cracovia": {
+      "club_id": "Q24074158",
+      "removed": 2,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Mateusz Skoczylas",
+          "MF",
+          73
+        ],
+        [
+          "Siem Eyob-Abraha",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Kashima Antlers": {
+      "club_id": "Q16932",
+      "removed": 2,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Haruto Matsumoto",
+          "FW",
+          73
+        ],
+        [
+          "Mihiro Sato",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Kasımpaşa S.K.": {
+      "club_id": "Q138230",
+      "removed": 2,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Thiemoko Diarra",
+          "FW",
+          73
+        ],
+        [
+          "Ömer Bayram",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Kyoto Sanga FC": {
+      "club_id": "Q1047535",
+      "removed": 2,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Hiroto Morooka",
+          "MF",
+          73
+        ],
+        [
+          "Taiki Hirato",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Lillestrøm SK": {
+      "club_id": "Q214374",
+      "removed": 2,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Gustav Nordh",
+          "MF",
+          73
+        ],
+        [
+          "Linus Alperud",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Lommel SK": {
+      "club_id": "Q1668203",
+      "removed": 2,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Faniel Tewelde",
+          "FW",
+          73
+        ],
+        [
+          "Đorđe Gordić",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Macarthur FC": {
+      "club_id": "Q59773416",
+      "removed": 2,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Dylan Rose",
+          "MF",
+          64
+        ],
+        [
+          "James Hilton",
+          "GK",
+          64
+        ]
+      ]
+    },
+    "Melbourne Victory FC": {
+      "club_id": "Q316789",
+      "removed": 2,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Charles Nduka",
+          "FW",
+          64
+        ],
+        [
+          "Mikey Ghossaini",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Modena FC 2018": {
+      "club_id": "Q8408",
+      "removed": 2,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Pietro Arnaboldi",
+          "MF",
+          66
+        ],
+        [
+          "Tito Fabbri",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "Moreirense F.C.": {
+      "club_id": "Q1346314",
+      "removed": 2,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Francisco Domingues",
+          "DF",
+          73
+        ],
+        [
+          "Tiago Andrade",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "New England Revolution": {
+      "club_id": "Q309095",
+      "removed": 2,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Allan Oyirwoth",
+          "MF",
+          73
+        ],
+        [
+          "Jack Panayotou",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "New York City FC": {
+      "club_id": "Q13361030",
+      "removed": 2,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Arnau Farnós",
+          "FW",
+          73
+        ],
+        [
+          "Luighi",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Once Caldas": {
+      "club_id": "Q47533",
+      "removed": 2,
+      "calibrated_kept": 11,
+      "players": [
+        [
+          "Edwin Torres",
+          "FW",
+          73
+        ],
+        [
+          "Jorge Cardona",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Orlando City SC": {
+      "club_id": "Q15214308",
+      "removed": 2,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Bernardo Rhein",
+          "DF",
+          73
+        ],
+        [
+          "Iago Teodoro",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Oud-Heverlee Leuven": {
+      "club_id": "Q916199",
+      "removed": 2,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Kiany Vroman",
+          "GK",
+          73
+        ],
+        [
+          "Sebastian Murru",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Philadelphia Union": {
+      "club_id": "Q689874",
+      "removed": 2,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Malik Jakupović",
+          "FW",
+          73
+        ],
+        [
+          "Neil Pierre",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Portland Timbers": {
+      "club_id": "Q1031200",
+      "removed": 2,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Eric Izoita",
+          "MF",
+          73
+        ],
+        [
+          "José Caicedo",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Querétaro F.C.": {
+      "club_id": "Q606210",
+      "removed": 2,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Alex Alcala",
+          "MF",
+          73
+        ],
+        [
+          "Juan Carlos Martínez",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Radomiak Radom": {
+      "club_id": "Q2000763",
+      "removed": 2,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Guilherme Luiz",
+          "FW",
+          73
+        ],
+        [
+          "Tasos Donis",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "SC Heerenveen": {
+      "club_id": "Q200321",
+      "removed": 2,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Jimte Scholten",
+          "GK",
+          73
+        ],
+        [
+          "Sten Kremers",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "SK Rapid Wien": {
+      "club_id": "Q131215",
+      "removed": 2,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Daniel Nunoo",
+          "FW",
+          73
+        ],
+        [
+          "Martin Ndzie",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Samsunspor": {
+      "club_id": "Q430107",
+      "removed": 2,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Efe Yiğit Üstün",
+          "GK",
+          73
+        ],
+        [
+          "Strahinja Eraković",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Shanghai Port F.C.": {
+      "club_id": "Q564216",
+      "removed": 2,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Alex Yang",
+          "DF",
+          64
+        ],
+        [
+          "Miguel Ferreira Campos",
+          "DF",
+          64
+        ]
+      ]
+    },
+    "St Mirren F.C.": {
+      "club_id": "Q319136",
+      "removed": 2,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Henry Fieldson",
+          "DF",
+          73
+        ],
+        [
+          "Louis Jackson",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Stoke City F.C.": {
+      "club_id": "Q18736",
+      "removed": 2,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Laurence Giani",
+          "DF",
+          66
+        ],
+        [
+          "Tyler Martin",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Sunderland A.F.C.": {
+      "club_id": "Q18739",
+      "removed": 2,
+      "calibrated_kept": 30,
+      "players": [
+        [
+          "Felix Scott",
+          "FW",
+          75
+        ],
+        [
+          "Tom Proctor",
+          "MF",
+          75
+        ]
+      ]
+    },
+    "Sydney FC": {
+      "club_id": "Q330143",
+      "removed": 2,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "James Overy",
+          "DF",
+          64
+        ],
+        [
+          "Oriola Sunday",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Tokyo Verdy": {
+      "club_id": "Q620499",
+      "removed": 2,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Kai Shibato",
+          "MF",
+          73
+        ],
+        [
+          "Shuhei Mizoguchi",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Toronto FC": {
+      "club_id": "Q327238",
+      "removed": 2,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Antone Bossenberry",
+          "MF",
+          73
+        ],
+        [
+          "Jackson Gilman",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Tromsø IL": {
+      "club_id": "Q212490",
+      "removed": 2,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Musa Jatta",
+          "DF",
+          73
+        ],
+        [
+          "Nikolai Hristov",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "U.S. Cremonese": {
+      "club_id": "Q759482",
+      "removed": 2,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Adin Ličina",
+          "FW",
+          66
+        ],
+        [
+          "Adrian Lickūnas",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "US Catanzaro 1929": {
+      "club_id": "Q501372",
+      "removed": 2,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Andrej Pogačar",
+          "MF",
+          66
+        ],
+        [
+          "Solomon Loubao",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Ulsan HD FC": {
+      "club_id": "Q129673",
+      "removed": 2,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Choi Seok-hyeon",
+          "DF",
+          73
+        ],
+        [
+          "Kang Min-woo",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Virtus Entella": {
+      "club_id": "Q2276413",
+      "removed": 2,
+      "calibrated_kept": 16,
+      "players": [
+        [
+          "Lucas Felippe",
+          "MF",
+          66
+        ],
+        [
+          "Marwane Kritta",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "West Ham United F.C.": {
+      "club_id": "Q18747",
+      "removed": 2,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Finlay Herrick",
+          "GK",
+          66
+        ],
+        [
+          "Joshua Ajala",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "İstanbul Başakşehir F.K.": {
+      "club_id": "Q857938",
+      "removed": 2,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Efe Arda Koyuncu",
+          "DF",
+          73
+        ],
+        [
+          "Saba Kharebashvili",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Śląsk Wrocław": {
+      "club_id": "Q328655",
+      "removed": 2,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Ieltsin Camões",
+          "FW",
+          73
+        ],
+        [
+          "Jan Jurčec",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "1. FC Union Berlin": {
+      "club_id": "Q141971",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Linus Güther",
+          "MF",
+          75
+        ]
+      ]
+    },
+    "ACF Fiorentina": {
+      "club_id": "Q2052",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Federico Croci",
+          "FW",
+          75
+        ]
+      ]
+    },
+    "AJ Auxerre": {
+      "club_id": "Q182876",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Elyes Saïdi",
+          "MF",
+          75
+        ]
+      ]
+    },
+    "AS Monaco FC": {
+      "club_id": "Q180305",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Oumar Konaté",
+          "FW",
+          75
+        ]
+      ]
+    },
+    "AS Nancy": {
+      "club_id": "Q19523",
+      "removed": 1,
+      "calibrated_kept": 15,
+      "players": [
+        [
+          "El Hadary Raheriniaina",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Aalesunds FK": {
+      "club_id": "Q214992",
+      "removed": 1,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Tobias Leikanger",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Aarhus Gymnastikforening": {
+      "club_id": "Q301431",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Tómas Kristjánsson",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Académico de Viseu F.C.": {
+      "club_id": "Q2410944",
+      "removed": 1,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Andro Babić",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Al Faisaly FC": {
+      "club_id": "Q2829334",
+      "removed": 1,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Mohammed Al - Shankiti",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Al Fateh SC": {
+      "club_id": "Q2701659",
+      "removed": 1,
+      "calibrated_kept": 14,
+      "players": [
+        [
+          "Hossam Essadak",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Al-Khaleej FC": {
+      "club_id": "Q2027718",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Fawaz Al-Sqoor",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Alanyaspor": {
+      "club_id": "Q1636019",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Mahmut Can Kara",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Albacete Balompié": {
+      "club_id": "Q576285",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Antonio Puertas",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Amed S.F.K.": {
+      "club_id": "Q1231804",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Berat Perçin",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Atlético Madrid": {
+      "club_id": "Q8701",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Jorge Domínguez",
+          "DF",
+          75
+        ]
+      ]
+    },
+    "BSC Young Boys": {
+      "club_id": "Q190526",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Herba Guirassy",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Benevento Calcio": {
+      "club_id": "Q652516",
+      "removed": 1,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Alioune Sylla",
+          "GK",
+          66
+        ]
+      ]
+    },
+    "Blackburn Rovers F.C.": {
+      "club_id": "Q19446",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Harvey Higgins",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Brighton & Hove Albion F.C.": {
+      "club_id": "Q19453",
+      "removed": 1,
+      "calibrated_kept": 30,
+      "players": [
+        [
+          "Younes Ibrahim",
+          "MF",
+          75
+        ]
+      ]
+    },
+    "C.D. Guadalajara": {
+      "club_id": "Q503321",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Fernanda González",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "C.D. Santa Clara": {
+      "club_id": "Q740637",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Henrique Silva",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "C.F. Estrela da Amadora": {
+      "club_id": "Q838134",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Rodrigo Dudok",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "C.F. Monterrey": {
+      "club_id": "Q768253",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "César Bustos",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "CD Castellón": {
+      "club_id": "Q743557",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Matías Orozco",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "CF Montréal": {
+      "club_id": "Q167615",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Noah Streit",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "CR Flamengo": {
+      "club_id": "Q17479",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "João Victor",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "CR Vasco da Gama": {
+      "club_id": "Q5014111",
+      "removed": 1,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "Mateus Carvalho",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "CS Universitatea Craiova": {
+      "club_id": "Q16838020",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Alexandru Iamandache",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "Cardiff City F.C.": {
+      "club_id": "Q18662",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Noah Anyadike",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "Carrarese Calcio 1908": {
+      "club_id": "Q650365",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Nicolò Cudrig",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Celtic F.C.": {
+      "club_id": "Q19593",
+      "removed": 1,
+      "calibrated_kept": 30,
+      "players": [
+        [
+          "Landon Emenalo",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Charlton Athletic F.C.": {
+      "club_id": "Q19462",
+      "removed": 1,
+      "calibrated_kept": 31,
+      "players": [
+        [
+          "Otto Tiitinen",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "Club Atlético Banfield": {
+      "club_id": "Q692646",
+      "removed": 1,
+      "calibrated_kept": 13,
+      "players": [
+        [
+          "Manuel Arteaga",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Club Atlético Huracán": {
+      "club_id": "Q327172",
+      "removed": 1,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Thaiel Peralta",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Club Atlético River Plate": {
+      "club_id": "Q15799",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Jeremías Martinet",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Club Atlético Sarmiento": {
+      "club_id": "Q519966",
+      "removed": 1,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Jonathan Carlos Herrera",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Club Brugge KV": {
+      "club_id": "Q190916",
+      "removed": 1,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Wisdom Mike",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Club León": {
+      "club_id": "Q633223",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Santiago Londoño",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Columbus Crew": {
+      "club_id": "Q457163",
+      "removed": 1,
+      "calibrated_kept": 30,
+      "players": [
+        [
+          "Tarun Karumanchi",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Como 1907": {
+      "club_id": "Q1120838",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Riccardo Cassano",
+          "MF",
+          75
+        ]
+      ]
+    },
+    "Cruzeiro EC": {
+      "club_id": "Q188277",
+      "removed": 1,
+      "calibrated_kept": 31,
+      "players": [
+        [
+          "Rhuan Gabriel",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Cádiz CF": {
+      "club_id": "Q460448",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Beñat de Jesús",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "Dundee F.C.": {
+      "club_id": "Q335483",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Jack Moorhouse",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Elche CF": {
+      "club_id": "Q10512",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Javi Morcillo",
+          "MF",
+          75
+        ]
+      ]
+    },
+    "En Avant de Guingamp": {
+      "club_id": "Q459148",
+      "removed": 1,
+      "calibrated_kept": 13,
+      "players": [
+        [
+          "Florent da Silva",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "Esporte Clube Vitória": {
+      "club_id": "Q274465",
+      "removed": 1,
+      "calibrated_kept": 34,
+      "players": [
+        [
+          "Wendell Santos",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Estudiantes de La Plata": {
+      "club_id": "Q214940",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Miguel Monsalve",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Estudiantes de Río Cuarto": {
+      "club_id": "Q8206935",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Mauro Valiente",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Eyüpspor": {
+      "club_id": "Q118919",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Chandrel Massanga",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "F.C. Alverca": {
+      "club_id": "Q1386850",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Zé Rafael",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "F.C. Arouca": {
+      "club_id": "Q1386869",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Gabriel Rukavina",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "F.C. Famalicão": {
+      "club_id": "Q1387105",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Víctor Rofino",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "FC Annecy": {
+      "club_id": "Q1140695",
+      "removed": 1,
+      "calibrated_kept": 10,
+      "players": [
+        [
+          "David Oduro",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "FC Argeș Pitești": {
+      "club_id": "Q841245",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Oluwatobiloba Alagbe",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "FC Botoșani": {
+      "club_id": "Q1262822",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Gabriel Gama",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "FC Corvinul Hunedoara": {
+      "club_id": "Q1135735",
+      "removed": 1,
+      "calibrated_kept": 13,
+      "players": [
+        [
+          "Roger",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "FC Lausanne-Sport": {
+      "club_id": "Q309456",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Rodolfo Lippo",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "FC Metz": {
+      "club_id": "Q221525",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Hamza Kadamani",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "FC Nantes": {
+      "club_id": "Q192071",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Enzo Mongo",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "FC Porto": {
+      "club_id": "Q128446",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Gabriel Mec",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "FC Seoul": {
+      "club_id": "Q482406",
+      "removed": 1,
+      "calibrated_kept": 30,
+      "players": [
+        [
+          "Baek Jong-bum",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "FC Sion": {
+      "club_id": "Q321061",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Batata",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "FC Sochaux-Montbéliard": {
+      "club_id": "Q19512",
+      "removed": 1,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Louicius Don Deedson",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "FC St. Gallen": {
+      "club_id": "Q659212",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Nino Weibel",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "FC Thun": {
+      "club_id": "Q464775",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Patrik Kristal",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "FC Twente": {
+      "club_id": "Q19603",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Lucas Vennegoor of Hesselink",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "FC UTA Arad": {
+      "club_id": "Q680770",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Márcio Rosa",
+          "GK",
+          64
+        ]
+      ]
+    },
+    "FC Universitatea Cluj": {
+      "club_id": "Q753462",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Luca Szimionaș",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "FC Utrecht": {
+      "club_id": "Q24680",
+      "removed": 1,
+      "calibrated_kept": 34,
+      "players": [
+        [
+          "Nikolas Panayiotou",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "FC Zürich": {
+      "club_id": "Q206692",
+      "removed": 1,
+      "calibrated_kept": 16,
+      "players": [
+        [
+          "Sebastian Walker",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "FK Austria Wien": {
+      "club_id": "Q131209",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Wilhelm Vorsager",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Fagiano Okayama": {
+      "club_id": "Q595489",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Na Sang-ho",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Fortuna Sittard": {
+      "club_id": "Q854167",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Sven Simons",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Fredrikstad FK": {
+      "club_id": "Q216131",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Gabriel Wesseh",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Fulham F.C.": {
+      "club_id": "Q18708",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Chibuzo Nwoko",
+          "MF",
+          75
+        ]
+      ]
+    },
+    "Galatasaray S.K. (football)": {
+      "club_id": "Q495299",
+      "removed": 1,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "Ada Yüzgeç",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Gangwon FC": {
+      "club_id": "Q484569",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Hong Jin-hyeok",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Gençlerbirliği S.K.": {
+      "club_id": "Q641373",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Prince Martor Jr.",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Grasshopper Club Zurich": {
+      "club_id": "Q201360",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "John Hilton",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Göztepe S.K.": {
+      "club_id": "Q1423118",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Richard Akonnor",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Heart of Midlothian F.C.": {
+      "club_id": "Q202093",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Aron Benjaminsen",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Hellas Verona F.C.": {
+      "club_id": "Q8639",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Salvatore Cerbone",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Hibernian F.C.": {
+      "club_id": "Q192597",
+      "removed": 1,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Adam Mayor",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "IF Brommapojkarna": {
+      "club_id": "Q754339",
+      "removed": 1,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Mohamed Wael Derbali",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "IFK Göteborg": {
+      "club_id": "Q201567",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Emil Fasth",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "IK Start": {
+      "club_id": "Q737947",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Storm Strand-Kolbjørnsen",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Incheon United FC": {
+      "club_id": "Q482562",
+      "removed": 1,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Oh Hu-seong",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Independiente Rivadavia": {
+      "club_id": "Q2454482",
+      "removed": 1,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Gonzalo Ríos",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "KFUM-Kameratene Oslo": {
+      "club_id": "Q3432730",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Isaiah Skovsgaard",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "KRC Genk": {
+      "club_id": "Q216032",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Jerry Afriyie",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "KV Kortrijk": {
+      "club_id": "Q618620",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Mohamed Fofana",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "KV Mechelen": {
+      "club_id": "Q113000",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Adeshina Ayodele",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Kalmar FF": {
+      "club_id": "Q644157",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Kasper Paananen",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Karlsruher SC": {
+      "club_id": "Q105853",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Sandro Trémoulet",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "Kristiansund BK": {
+      "club_id": "Q496190",
+      "removed": 1,
+      "calibrated_kept": 16,
+      "players": [
+        [
+          "Marius Elvius",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "LA Galaxy": {
+      "club_id": "Q204357",
+      "removed": 1,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Troy Elgersma",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "LR Vicenza": {
+      "club_id": "Q56542463",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Silvio Merkaj",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Los Angeles FC": {
+      "club_id": "Q18380286",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Marius Aiyenero",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Malmö FF": {
+      "club_id": "Q204881",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Isaac Assibu",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Mantova 1911": {
+      "club_id": "Q430993",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Tommaso Del Lungo",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "Melbourne City FC": {
+      "club_id": "Q748725",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Matthew Baker",
+          "DF",
+          64
+        ]
+      ]
+    },
+    "Millonarios F.C.": {
+      "club_id": "Q391984",
+      "removed": 1,
+      "calibrated_kept": 14,
+      "players": [
+        [
+          "Jaine Barreiro",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Mito HollyHock": {
+      "club_id": "Q1060184",
+      "removed": 1,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Yasuki Kimoto",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Molde FK": {
+      "club_id": "Q208552",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Noah Ljøen Bye",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Montpellier HSC": {
+      "club_id": "Q19513",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Nordan Mukiele",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "Motherwell F.C.": {
+      "club_id": "Q216523",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Mikey Booth",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Nagoya Grampus": {
+      "club_id": "Q249662",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Tomoya Koyamatsu",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "New York Red Bulls": {
+      "club_id": "Q204220",
+      "removed": 1,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "Wan Kuzain",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Newell's Old Boys": {
+      "club_id": "Q221882",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Lucas Eduardo Carrizo",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "PEC Zwolle": {
+      "club_id": "Q269151",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Jadiel Pereira da Gama",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Paris Saint-Germain F.C.": {
+      "club_id": "Q483020",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Adam Ayari",
+          "FW",
+          75
+        ]
+      ]
+    },
+    "Perth Glory FC": {
+      "club_id": "Q852033",
+      "removed": 1,
+      "calibrated_kept": 15,
+      "players": [
+        [
+          "Giovanni de Abreu",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "Pogoń Szczecin": {
+      "club_id": "Q836991",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Kevin Dabrowski",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Pohang Steelers": {
+      "club_id": "Q169985",
+      "removed": 1,
+      "calibrated_kept": 16,
+      "players": [
+        [
+          "Kim Beom-jun",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Pumas UNAM": {
+      "club_id": "Q1143000",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Israel Luna",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "RC Celta Fortuna": {
+      "club_id": "Q2311865",
+      "removed": 1,
+      "calibrated_kept": 6,
+      "players": [
+        [
+          "Álvaro Marín",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "RSC Anderlecht": {
+      "club_id": "Q187528",
+      "removed": 1,
+      "calibrated_kept": 36,
+      "players": [
+        [
+          "Oleg Reabciuk",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Racing Club de Avellaneda": {
+      "club_id": "Q276533",
+      "removed": 1,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Francisco Gómez",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Rangers F.C.": {
+      "club_id": "Q19597",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Ashton Scally",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Real Oviedo": {
+      "club_id": "Q271574",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "David Jiménez Corredor",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "Real Salt Lake": {
+      "club_id": "Q391353",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Saba Lobzhanidze",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Rio Ave F.C.": {
+      "club_id": "Q622432",
+      "removed": 1,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Vitor Hugo",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Royal Antwerp FC": {
+      "club_id": "Q732002",
+      "removed": 1,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "Snayder Porozo",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Royal Charleroi SC": {
+      "club_id": "Q19585",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Ahmed Nadhir Benbouali",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "S.C. Braga": {
+      "club_id": "Q75684",
+      "removed": 1,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "João Aragão",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "SC Austria Lustenau": {
+      "club_id": "Q696507",
+      "removed": 1,
+      "calibrated_kept": 12,
+      "players": [
+        [
+          "Anílson",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "SC Cambuur": {
+      "club_id": "Q875120",
+      "removed": 1,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Wout Asselman",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "SC Corinthians Paulista": {
+      "club_id": "Q35933",
+      "removed": 1,
+      "calibrated_kept": 32,
+      "players": [
+        [
+          "João Vitor Barros Silva",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "SC Internacional": {
+      "club_id": "Q80845",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Kauan Jesus",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "SC Telstar": {
+      "club_id": "Q1071713",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Abdelnour Soualhia",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "SD Eibar": {
+      "club_id": "Q770740",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Elijah Gift",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "SK Beveren": {
+      "club_id": "Q509170",
+      "removed": 1,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Noah Mawete Kinsiona",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "SK Brann": {
+      "club_id": "Q205685",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Chinedu Cyprain Ononogbo",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "SS Juve Stabia": {
+      "club_id": "Q6748",
+      "removed": 1,
+      "calibrated_kept": 16,
+      "players": [
+        [
+          "Antonio Di Nardo",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "San Diego FC": {
+      "club_id": "Q118945347",
+      "removed": 1,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "David Mimbang",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Sarpsborg 08 FF": {
+      "club_id": "Q1151909",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Noa Williams",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Silkeborg IF": {
+      "club_id": "Q723489",
+      "removed": 1,
+      "calibrated_kept": 13,
+      "players": [
+        [
+          "Lucas Riisgaard",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Sint-Truidense VV": {
+      "club_id": "Q138248",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Nelson Ishiwatari",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "SpVgg Greuther Fürth": {
+      "club_id": "Q153539",
+      "removed": 1,
+      "calibrated_kept": 14,
+      "players": [
+        [
+          "Philipp Müller",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "Sporting CP": {
+      "club_id": "Q75729",
+      "removed": 1,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "Rodrigo Dias",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Sporting Kansas City": {
+      "club_id": "Q329812",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Taylor Calheira",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Sporting de Gijón": {
+      "club_id": "Q12278",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Aimar Duñabeitia",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "St Johnstone F.C.": {
+      "club_id": "Q268776",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Enes Alić",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Stade de Reims": {
+      "club_id": "Q208228",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Ike Orazi",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "São Paulo FC": {
+      "club_id": "Q38568",
+      "removed": 1,
+      "calibrated_kept": 29,
+      "players": [
+        [
+          "João Victor Santos Sá",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "TSV Hartberg": {
+      "club_id": "Q699746",
+      "removed": 1,
+      "calibrated_kept": 14,
+      "players": [
+        [
+          "Oliver Lukic",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Talleres de Córdoba": {
+      "club_id": "Q1022939",
+      "removed": 1,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Ignacio Alastra",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Tianjin Jinmen Tiger F.C.": {
+      "club_id": "Q537552",
+      "removed": 1,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Sun Ming-him",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "Tigres UANL": {
+      "club_id": "Q849823",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Henrique Simeone",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Toluca FC": {
+      "club_id": "Q670186",
+      "removed": 1,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Edgar Alvizures",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "UC Sampdoria": {
+      "club_id": "Q1457",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Lorenzo Mezzotero",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "UD Las Palmas": {
+      "club_id": "Q11979",
+      "removed": 1,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Iván Medina",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "US Città di Palermo": {
+      "club_id": "Q2674",
+      "removed": 1,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Dominic Vavassori",
+          "FW",
+          66
+        ]
+      ]
+    },
+    "VfL Bochum": {
+      "club_id": "Q105861",
+      "removed": 1,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Moritz Göttlicher",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "Viborg FF": {
+      "club_id": "Q837956",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Dorian Jr.",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Viking FK": {
+      "club_id": "Q211177",
+      "removed": 1,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Essien Bassey",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Vålerenga Fotball": {
+      "club_id": "Q212819",
+      "removed": 1,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Gabriel Rajkovic",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Western Sydney Wanderers FC": {
+      "club_id": "Q999035",
+      "removed": 1,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Awan Lual",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Wisła Płock": {
+      "club_id": "Q1475269",
+      "removed": 1,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Afonso Silva",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Zagłębie Lubin": {
+      "club_id": "Q140497",
+      "removed": 1,
+      "calibrated_kept": 19,
+      "players": [
+        [
+          "Sebastian Bonecki",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Águilas Doradas": {
+      "club_id": "Q332833",
+      "removed": 1,
+      "calibrated_kept": 8,
+      "players": [
+        [
+          "Carlos Rojas",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Çaykur Rizespor": {
+      "club_id": "Q272712",
+      "removed": 1,
+      "calibrated_kept": 22,
+      "players": [
+        [
+          "Yakup Ayan",
+          "DF",
+          73
+        ]
+      ]
+    }
+  },
+  "before": {
+    "versions_2026_27": 13568,
+    "distinct_players_2026_27": 13379,
+    "calibration_rows_2026_27": 13111,
+    "calibrated_versions_2026_27": 12378,
+    "fd_v02_versions_2026_27": 1190,
+    "no_evidence_2026_27": 457,
+    "approved_playstyles_2026_27": 15601,
+    "squads_2026_27": 13597,
+    "club_seasons_2026_27": 582,
+    "evidence_2026_27": 4126
+  },
+  "removed": {
+    "versions_2026_27": 457,
+    "clubs_touched": 277,
+    "calibrated_versions_removed": 0,
+    "attributes": 3656,
+    "version_playstyles": 6,
+    "approved_playstyles": 6,
+    "version_calibration": 0,
+    "facecard_queue": 457,
+    "career_playstyle_progress": 0,
+    "evidence_2026_27": 71,
+    "club_ratings_recomputed": 271,
+    "distinct_players_only_in_cut": 449,
+    "distinct_players_also_in_kept": 7,
+    "squads_2026_27": 457,
+    "club_ratings_had_before": {
+      "Talleres de Córdoba": [
+        73,
+        3
+      ],
+      "Atlas F.C.": [
+        73,
+        3
+      ],
+      "Portland Timbers": [
+        73,
+        3
+      ],
+      "Casa Pia A.C.": [
+        73,
+        3
+      ],
+      "Kyoto Sanga FC": [
+        73,
+        3
+      ],
+      "Córdoba CF": [
+        66,
+        2
+      ],
+      "Elche CF": [
+        75,
+        3
+      ],
+      "Karlsruher SC": [
+        66,
+        2
+      ],
+      "VfL Bochum": [
+        66,
+        2
+      ],
+      "Mito HollyHock": [
+        73,
+        3
+      ],
+      "Real Sociedad B": [
+        66,
+        2
+      ],
+      "SC Telstar": [
+        73,
+        3
+      ],
+      "Como 1907": [
+        75,
+        3
+      ],
+      "KV Mechelen": [
+        73,
+        3
+      ],
+      "FC Corvinul Hunedoara": [
+        64,
+        2
+      ],
+      "FC Annecy": [
+        66,
+        2
+      ],
+      "Pumas UNAM": [
+        73,
+        3
+      ],
+      "Sarpsborg 08 FF": [
+        73,
+        3
+      ],
+      "Eyüpspor": [
+        73,
+        3
+      ],
+      "San Diego FC": [
+        73,
+        3
+      ],
+      "UD Las Palmas": [
+        66,
+        2
+      ],
+      "Al-Kholood Club": [
+        73,
+        3
+      ],
+      "Neom SC": [
+        73,
+        3
+      ],
+      "Sporting de Gijón": [
+        66,
+        2
+      ],
+      "Amed S.F.K.": [
+        73,
+        3
+      ],
+      "FC Botoșani": [
+        64,
+        2
+      ],
+      "Club Necaxa": [
+        73,
+        3
+      ],
+      "FC Porto": [
+        73,
+        3
+      ],
+      "Ulsan HD FC": [
+        73,
+        3
+      ],
+      "FK Austria Wien": [
+        73,
+        3
+      ],
+      "SK Rapid Wien": [
+        73,
+        3
+      ],
+      "New York City FC": [
+        73,
+        3
+      ],
+      "Feyenoord": [
+        73,
+        3
+      ],
+      "Moreirense F.C.": [
+        73,
+        3
+      ],
+      "Kasımpaşa S.K.": [
+        73,
+        3
+      ],
+      "Sint-Truidense VV": [
+        73,
+        3
+      ],
+      "F.C. Alverca": [
+        73,
+        3
+      ],
+      "FC Andorra": [
+        66,
+        2
+      ],
+      "F.C. Arouca": [
+        73,
+        3
+      ],
+      "F.C. Famalicão": [
+        73,
+        3
+      ],
+      "Zagłębie Lubin": [
+        73,
+        3
+      ],
+      "1. FC Union Berlin": [
+        75,
+        3
+      ],
+      "Juventus FC": [
+        75,
+        3
+      ],
+      "Göztepe S.K.": [
+        73,
+        3
+      ],
+      "UC Sampdoria": [
+        66,
+        2
+      ],
+      "Wisła Płock": [
+        73,
+        3
+      ],
+      "Orlando City SC": [
+        73,
+        3
+      ],
+      "SpVgg Greuther Fürth": [
+        66,
+        2
+      ],
+      "Holstein Kiel": [
+        66,
+        2
+      ],
+      "1. FC Nürnberg": [
+        66,
+        2
+      ],
+      "FC Bayern Munich": [
+        75,
+        3
+      ],
+      "Club Atlético River Plate": [
+        73,
+        3
+      ],
+      "Alanyaspor": [
+        73,
+        3
+      ],
+      "Lommel SK": [
+        73,
+        3
+      ],
+      "CF Montréal": [
+        73,
+        3
+      ],
+      "Atlanta United FC": [
+        73,
+        3
+      ],
+      "CS Universitatea Craiova": [
+        64,
+        2
+      ],
+      "Inter Miami CF": [
+        73,
+        3
+      ],
+      "Kashima Antlers": [
+        73,
+        3
+      ],
+      "Pohang Steelers": [
+        73,
+        3
+      ],
+      "Beşiktaş J.K.": [
+        73,
+        3
+      ],
+      "CR Flamengo": [
+        73,
+        3
+      ],
+      "AS Monaco FC": [
+        75,
+        3
+      ],
+      "KAA Gent": [
+        73,
+        3
+      ],
+      "AJ Auxerre": [
+        75,
+        3
+      ],
+      "Los Angeles FC": [
+        73,
+        3
+      ],
+      "Manchester United F.C.": [
+        75,
+        3
+      ],
+      "Cardiff City F.C.": [
+        66,
+        2
+      ],
+      "Fulham F.C.": [
+        75,
+        3
+      ],
+      "Aston Villa F.C.": [
+        75,
+        3
+      ],
+      "Queens Park Rangers F.C.": [
+        66,
+        2
+      ],
+      "Stoke City F.C.": [
+        66,
+        2
+      ],
+      "Sunderland A.F.C.": [
+        75,
+        3
+      ],
+      "West Ham United F.C.": [
+        66,
+        2
+      ],
+      "RSC Anderlecht": [
+        73,
+        3
+      ],
+      "Cruzeiro EC": [
+        73,
+        3
+      ],
+      "F.C. Copenhagen": [
+        73,
+        3
+      ],
+      "BSC Young Boys": [
+        73,
+        3
+      ],
+      "Club Brugge KV": [
+        73,
+        3
+      ],
+      "FC Nantes": [
+        66,
+        2
+      ],
+      "Hibernian F.C.": [
+        73,
+        3
+      ],
+      "Blackburn Rovers F.C.": [
+        66,
+        2
+      ],
+      "Brighton & Hove Albion F.C.": [
+        75,
+        3
+      ],
+      "Charlton Athletic F.C.": [
+        66,
+        2
+      ],
+      "FC Sochaux-Montbéliard": [
+        66,
+        2
+      ],
+      "Montpellier HSC": [
+        66,
+        2
+      ],
+      "AS Nancy": [
+        66,
+        2
+      ],
+      "Royal Charleroi SC": [
+        73,
+        3
+      ],
+      "Celtic F.C.": [
+        73,
+        3
+      ],
+      "Rangers F.C.": [
+        73,
+        3
+      ],
+      "FC Twente": [
+        73,
+        3
+      ],
+      "Radomiak Radom": [
+        73,
+        3
+      ],
+      "SC Heerenveen": [
+        73,
+        3
+      ],
+      "FC Juárez": [
+        73,
+        3
+      ],
+      "Grasshopper Club Zurich": [
+        73,
+        3
+      ],
+      "IFK Göteborg": [
+        73,
+        3
+      ],
+      "Heart of Midlothian F.C.": [
+        73,
+        3
+      ],
+      "Al-Khaleej FC": [
+        73,
+        3
+      ],
+      "New York Red Bulls": [
+        73,
+        3
+      ],
+      "FC Dinamo București": [
+        64,
+        2
+      ],
+      "LA Galaxy": [
+        73,
+        3
+      ],
+      "Malmö FF": [
+        73,
+        3
+      ],
+      "ACF Fiorentina": [
+        75,
+        3
+      ],
+      "SK Brann": [
+        73,
+        3
+      ],
+      "FC Zürich": [
+        73,
+        3
+      ],
+      "Stade de Reims": [
+        66,
+        2
+      ],
+      "Molde FK": [
+        73,
+        3
+      ],
+      "Grenoble Foot 38": [
+        66,
+        2
+      ],
+      "Sparta Rotterdam": [
+        73,
+        3
+      ],
+      "Viking FK": [
+        73,
+        3
+      ],
+      "IF Elfsborg": [
+        73,
+        3
+      ],
+      "Tromsø IL": [
+        73,
+        3
+      ],
+      "Vålerenga Fotball": [
+        73,
+        3
+      ],
+      "Lillestrøm SK": [
+        73,
+        3
+      ],
+      "Estudiantes de La Plata": [
+        73,
+        3
+      ],
+      "Aalesunds FK": [
+        73,
+        3
+      ],
+      "KRC Genk": [
+        73,
+        3
+      ],
+      "Fredrikstad FK": [
+        73,
+        3
+      ],
+      "C.S. Marítimo": [
+        73,
+        3
+      ],
+      "Motherwell F.C.": [
+        73,
+        3
+      ],
+      "Falkirk F.C.": [
+        73,
+        3
+      ],
+      "FC Metz": [
+        66,
+        2
+      ],
+      "Grêmio FBPA": [
+        73,
+        3
+      ],
+      "Newell's Old Boys": [
+        73,
+        3
+      ],
+      "Virtus Entella": [
+        66,
+        2
+      ],
+      "D.C. United": [
+        73,
+        3
+      ],
+      "KS Cracovia": [
+        73,
+        3
+      ],
+      "Académico de Viseu F.C.": [
+        73,
+        3
+      ],
+      "Independiente Rivadavia": [
+        73,
+        3
+      ],
+      "FC Utrecht": [
+        73,
+        3
+      ],
+      "FC Groningen": [
+        73,
+        3
+      ],
+      "Nagoya Grampus": [
+        73,
+        3
+      ],
+      "Mirassol Futebol Clube": [
+        73,
+        3
+      ],
+      "Al Shabab Club": [
+        73,
+        3
+      ],
+      "Al-Riyadh SC": [
+        73,
+        3
+      ],
+      "US Città di Palermo": [
+        66,
+        2
+      ],
+      "St Johnstone F.C.": [
+        73,
+        3
+      ],
+      "PEC Zwolle": [
+        73,
+        3
+      ],
+      "Al Fateh SC": [
+        73,
+        3
+      ],
+      "Clube Atlético Mineiro": [
+        73,
+        3
+      ],
+      "Real Oviedo": [
+        66,
+        2
+      ],
+      "Çaykur Rizespor": [
+        73,
+        3
+      ],
+      "Esporte Clube Vitória": [
+        73,
+        3
+      ],
+      "Racing Club de Avellaneda": [
+        73,
+        3
+      ],
+      "Al Faisaly FC": [
+        73,
+        3
+      ],
+      "Aarhus Gymnastikforening": [
+        73,
+        3
+      ],
+      "Chicago Fire FC": [
+        73,
+        3
+      ],
+      "New England Revolution": [
+        73,
+        3
+      ],
+      "FC Lausanne-Sport": [
+        73,
+        3
+      ],
+      "Melbourne Victory FC": [
+        64,
+        2
+      ],
+      "St Mirren F.C.": [
+        73,
+        3
+      ],
+      "FC Sion": [
+        73,
+        3
+      ],
+      "Club Atlético Huracán": [
+        73,
+        3
+      ],
+      "Toronto FC": [
+        73,
+        3
+      ],
+      "Śląsk Wrocław": [
+        73,
+        3
+      ],
+      "Sporting Kansas City": [
+        73,
+        3
+      ],
+      "Sydney FC": [
+        64,
+        2
+      ],
+      "Dundee F.C.": [
+        73,
+        3
+      ],
+      "KFUM-Kameratene Oslo": [
+        73,
+        3
+      ],
+      "SC Corinthians Paulista": [
+        73,
+        3
+      ],
+      "Cercle Brugge KSV": [
+        73,
+        3
+      ],
+      "Excelsior Rotterdam": [
+        73,
+        3
+      ],
+      "Eintracht Frankfurt": [
+        75,
+        3
+      ],
+      "São Paulo FC": [
+        73,
+        3
+      ],
+      "Real Salt Lake": [
+        73,
+        3
+      ],
+      "Millonarios F.C.": [
+        73,
+        3
+      ],
+      "Samsunspor": [
+        73,
+        3
+      ],
+      "Mantova 1911": [
+        66,
+        2
+      ],
+      "Columbus Crew": [
+        73,
+        3
+      ],
+      "Club América": [
+        73,
+        3
+      ],
+      "En Avant de Guingamp": [
+        66,
+        2
+      ],
+      "Cádiz CF": [
+        66,
+        2
+      ],
+      "FC Thun": [
+        73,
+        3
+      ],
+      "Once Caldas": [
+        73,
+        3
+      ],
+      "Coritiba Foot Ball Club": [
+        73,
+        3
+      ],
+      "FC Seoul": [
+        73,
+        3
+      ],
+      "Incheon United FC": [
+        73,
+        3
+      ],
+      "Jeju SK FC": [
+        73,
+        3
+      ],
+      "Paris Saint-Germain F.C.": [
+        75,
+        3
+      ],
+      "Gangwon FC": [
+        73,
+        3
+      ],
+      "Galatasaray S.K. (football)": [
+        73,
+        3
+      ],
+      "Kristiansund BK": [
+        73,
+        3
+      ],
+      "Bucheon FC 1995": [
+        73,
+        3
+      ],
+      "US Catanzaro 1929": [
+        66,
+        2
+      ],
+      "CR Vasco da Gama": [
+        73,
+        3
+      ],
+      "Dijon FCO": [
+        66,
+        2
+      ],
+      "C.D. Guadalajara": [
+        73,
+        3
+      ],
+      "Club Athletico Paranaense": [
+        73,
+        3
+      ],
+      "Henan F.C.": [
+        64,
+        2
+      ],
+      "SK Beveren": [
+        73,
+        3
+      ],
+      "Club Atlético Sarmiento": [
+        73,
+        3
+      ],
+      "Tianjin Jinmen Tiger F.C.": [
+        64,
+        2
+      ],
+      "Shanghai Port F.C.": [
+        64,
+        2
+      ],
+      "LR Vicenza": [
+        66,
+        2
+      ],
+      "Albacete Balompié": [
+        66,
+        2
+      ],
+      "Fagiano Okayama": [
+        73,
+        3
+      ],
+      "Macarthur FC": [
+        64,
+        2
+      ],
+      "Querétaro F.C.": [
+        73,
+        3
+      ],
+      "KV Kortrijk": [
+        73,
+        3
+      ],
+      "Tokyo Verdy": [
+        73,
+        3
+      ],
+      "Rio Ave F.C.": [
+        73,
+        3
+      ],
+      "Sanfrecce Hiroshima": [
+        73,
+        3
+      ],
+      "Seattle Sounders FC": [
+        73,
+        3
+      ],
+      "Club León": [
+        73,
+        3
+      ],
+      "G.D. Estoril Praia": [
+        73,
+        3
+      ],
+      "Gençlerbirliği S.K.": [
+        73,
+        3
+      ],
+      "FC Dallas": [
+        73,
+        3
+      ],
+      "Colorado Rapids": [
+        73,
+        3
+      ],
+      "Kalmar FF": [
+        73,
+        3
+      ],
+      "JEF United Chiba": [
+        73,
+        3
+      ],
+      "Carrarese Calcio 1908": [
+        66,
+        2
+      ],
+      "Benevento Calcio": [
+        66,
+        2
+      ],
+      "FC St. Gallen": [
+        73,
+        3
+      ],
+      "Ascoli Calcio 1898 FC": [
+        66,
+        2
+      ],
+      "Toluca FC": [
+        73,
+        3
+      ],
+      "Empoli F.C.": [
+        66,
+        2
+      ],
+      "SS Juve Stabia": [
+        66,
+        2
+      ],
+      "FC UTA Arad": [
+        64,
+        2
+      ],
+      "Philadelphia Union": [
+        73,
+        3
+      ],
+      "Club Atlético Banfield": [
+        73,
+        3
+      ],
+      "SC Austria Lustenau": [
+        73,
+        3
+      ],
+      "TSV Hartberg": [
+        73,
+        3
+      ],
+      "Diriyah Club": [
+        73,
+        3
+      ],
+      "Silkeborg IF": [
+        73,
+        3
+      ],
+      "Al-Ettifaq Club": [
+        73,
+        3
+      ],
+      "Royal Antwerp FC": [
+        73,
+        3
+      ],
+      "Newcastle Jets FC": [
+        64,
+        2
+      ],
+      "C.F. Pachuca": [
+        73,
+        3
+      ],
+      "IK Start": [
+        73,
+        3
+      ],
+      "Gamba Osaka": [
+        73,
+        3
+      ],
+      "C.D. Santa Clara": [
+        73,
+        3
+      ],
+      "CD Castellón": [
+        66,
+        2
+      ],
+      "Melbourne City FC": [
+        64,
+        2
+      ],
+      "Go Ahead Eagles": [
+        73,
+        3
+      ],
+      "FC Universitatea Cluj": [
+        64,
+        2
+      ],
+      "IF Brommapojkarna": [
+        73,
+        3
+      ],
+      "S.C. Braga": [
+        73,
+        3
+      ],
+      "Sporting CP": [
+        73,
+        3
+      ],
+      "Atlético Bucaramanga": [
+        73,
+        3
+      ],
+      "U.S. Cremonese": [
+        66,
+        2
+      ],
+      "Central Coast Mariners FC": [
+        64,
+        2
+      ],
+      "C.F. Monterrey": [
+        73,
+        3
+      ],
+      "SD Eibar": [
+        66,
+        2
+      ],
+      "Charlotte FC": [
+        73,
+        3
+      ],
+      "SC Internacional": [
+        73,
+        3
+      ],
+      "Santos FC": [
+        73,
+        3
+      ],
+      "Botafogo FR": [
+        73,
+        3
+      ],
+      "Wellington Phoenix FC": [
+        64,
+        2
+      ],
+      "Estudiantes de Río Cuarto": [
+        73,
+        3
+      ],
+      "Shimizu S-Pulse": [
+        73,
+        3
+      ],
+      "Pogoń Szczecin": [
+        73,
+        3
+      ],
+      "Viborg FF": [
+        73,
+        3
+      ],
+      "C.F. Estrela da Amadora": [
+        73,
+        3
+      ],
+      "Modena FC 2018": [
+        66,
+        2
+      ],
+      "FC Argeș Pitești": [
+        64,
+        2
+      ],
+      "Vissel Kobe": [
+        73,
+        3
+      ],
+      "Cruz Azul": [
+        73,
+        3
+      ],
+      "Tigres UANL": [
+        73,
+        3
+      ],
+      "Perth Glory FC": [
+        64,
+        2
+      ],
+      "Fortuna Sittard": [
+        73,
+        3
+      ],
+      "Yokohama F. Marinos": [
+        73,
+        3
+      ],
+      "Cerezo Osaka": [
+        73,
+        3
+      ],
+      "FC Tokyo": [
+        73,
+        3
+      ],
+      "İstanbul Başakşehir F.K.": [
+        73,
+        3
+      ],
+      "Hellas Verona F.C.": [
+        66,
+        2
+      ],
+      "Atlético Madrid": [
+        75,
+        3
+      ],
+      "Kawasaki Frontale": [
+        73,
+        3
+      ],
+      "SC Cambuur": [
+        73,
+        3
+      ],
+      "Oud-Heverlee Leuven": [
+        73,
+        3
+      ],
+      "Gil Vicente F.C.": [
+        73,
+        3
+      ],
+      "Chelsea F.C.": [
+        75,
+        3
+      ],
+      "Arsenal F.C.": [
+        75,
+        3
+      ],
+      "Western Sydney Wanderers FC": [
+        64,
+        2
+      ]
+    },
+    "club_ratings_now_missing": [
+      "FC Annecy",
+      "Dijon FCO"
+    ]
+  },
+  "after": {
+    "versions_2026_27": 13111,
+    "distinct_players_2026_27": 12930,
+    "calibrated_versions_2026_27": 12378,
+    "fd_v02_versions_2026_27": 733,
+    "approved_playstyles_2026_27": 15595,
+    "squads_2026_27": 13140,
+    "club_seasons_2026_27": 582,
+    "evidence_2026_27": 4055,
+    "versions_other_seasons": 249116,
+    "squads_other_seasons": 250270,
+    "integrity": {
+      "history": "ok",
+      "ratings": "ok",
+      "performance": "ok"
+    },
+    "foreign_key_errors": {
+      "history": 0,
+      "ratings": 0,
+      "performance": 0
+    },
+    "calibrated_percent_calibration_rows": 100.0,
+    "calibrated_percent_method": 94.41,
+    "no_evidence_2026_27": 0,
+    "calibration_rows_2026_27": 13111
+  }
+}

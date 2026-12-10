@@ -1,0 +1,170 @@
+{
+ "matched": 12,
+ "changed": 12,
+ "unchanged": 0,
+ "by_club": {
+  "New England Revolution": 1,
+  "Red Bull Bragantino": 2,
+  "FC Tokyo": 1,
+  "Tokyo Verdy": 1,
+  "Santos FC": 1,
+  "Vissel Kobe": 1,
+  "Kashima Antlers": 1,
+  "JEF United Chiba": 1,
+  "Gamba Osaka": 1,
+  "Mirassol Futebol Clube": 1,
+  "Club Athletico Paranaense": 1
+ },
+ "by_source": {
+  "eFootball": 8,
+  "pesdb": 4
+ },
+ "formula": "FD = round(-20.94 + 1.291 * eFoot_base), clamp [48,94] (trimmed refit r19; old: -21.78 + 1.329)",
+ "skipped": [],
+ "matches": [
+  [
+   "b38cf6b97e5ef8be016d5b9f",
+   "New England Revolution",
+   "GK",
+   73,
+   65,
+   63,
+   65,
+   63,
+   "eFootball",
+   "name+club+position (eFootball base) (base 65)"
+  ],
+  [
+   "626a1844a8da6236a2cfbcee",
+   "Red Bull Bragantino",
+   "MF",
+   73,
+   69,
+   68,
+   70,
+   68,
+   "eFootball",
+   "name+club+position (eFootball base) (base 69)"
+  ],
+  [
+   "e427adf8aa0c7f8780e6cc7b",
+   "Red Bull Bragantino",
+   "FW",
+   73,
+   70,
+   69,
+   71,
+   69,
+   "eFootball",
+   "name+club+position (eFootball base) (base 70)"
+  ],
+  [
+   "fb438543fe39a375a0cdf38c",
+   "FC Tokyo",
+   "DF",
+   73,
+   70,
+   69,
+   71,
+   69,
+   "pesdb",
+   "name+club+position (pesdb base) (base 70)"
+  ],
+  [
+   "0fa069cf7966616afba1f12a",
+   "Tokyo Verdy",
+   "MF",
+   73,
+   68,
+   67,
+   69,
+   67,
+   "pesdb",
+   "manual adjudication: pesdb has 2 Yuta Arai rows (FC Tokyo RMF 65 / Tokyo Verdy LMF 68); FC Tokyo row excluded from r19 file after strict club adjudication, r19 file resolves Tokyo Verdy LMF 68 (base 68)"
+  ],
+  [
+   "4144a6d3b549c5ea407c3dd6",
+   "Santos FC",
+   "GK",
+   73,
+   64,
+   62,
+   63,
+   62,
+   "eFootball",
+   "name+club+position (eFootball base) (base 64); raw file listed him as CF, fresh team page 2026-12-09 lists GK — position corrected"
+  ],
+  [
+   "1afaabe6d79603c4e5683f32",
+   "Vissel Kobe",
+   "FW",
+   73,
+   71,
+   71,
+   73,
+   71,
+   "eFootball",
+   "name+club+position (eFootball base) (base 71); id=158 is the current Vissel page (id=16542 is the older duplicate, no Erik Lima)"
+  ],
+  [
+   "e8984addf8a0e9618ae16bd8",
+   "Kashima Antlers",
+   "DF",
+   73,
+   68,
+   67,
+   69,
+   67,
+   "eFootball",
+   "name+club+position (eFootball base) (base 68); source name \"Omori Sho\" LB"
+  ],
+  [
+   "24711db9db6ec28c4e494fb7",
+   "JEF United Chiba",
+   "MF",
+   73,
+   68,
+   67,
+   69,
+   67,
+   "pesdb",
+   "name+club+position (pesdb base) (base 68); source name \"Kida Hinata\" DMF"
+  ],
+  [
+   "922320795b69813b12d8b4f6",
+   "Gamba Osaka",
+   "FW",
+   73,
+   67,
+   66,
+   67,
+   66,
+   "pesdb",
+   "name+club+position (pesdb base) (base 67); source name \"Toshida Yusei\" CF"
+  ],
+  [
+   "53bbbbe7f2297d0ff55fb4cc",
+   "Mirassol Futebol Clube",
+   "MF",
+   73,
+   70,
+   69,
+   71,
+   69,
+   "eFootball",
+   "manual adjudication: eFootball lists Wallisson at Coritiba CMF 70; transfer Coritiba -> Mirassol 31/07/2026 confirmed (contract to Dec 2027, Serie A apps for Mirassol), FD club correct, source club stale (base 70)"
+  ],
+  [
+   "7beb034a1e29a87aa0aa5870",
+   "Club Athletico Paranaense",
+   "MF",
+   73,
+   64,
+   62,
+   63,
+   62,
+   "eFootball",
+   "manual adjudication: FD \"Riquelme\" = Diogo Riquelme, DOB 2005-04-23 exact, \"known as Diogo Riquelme or just Riquelme\", Athletico midfielder; eFootball CMF 64 (base 64)"
+  ]
+ ]
+}

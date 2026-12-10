@@ -1,0 +1,1600 @@
+{
+  "season": "2026/27",
+  "scope": "only 221 no-evidence versions in 40 clubs",
+  "dry_run": false,
+  "per_club": {
+    "S.C.U. Torreense": {
+      "club_id": "Q1853273",
+      "removed": 16,
+      "calibrated_kept": 9,
+      "players": [
+        [
+          "Adriel",
+          "GK",
+          62
+        ],
+        [
+          "Amine Oudrhiri",
+          "MF",
+          62
+        ],
+        [
+          "Brian Agbor",
+          "DF",
+          62
+        ],
+        [
+          "Costinha",
+          "MF",
+          62
+        ],
+        [
+          "Dany Jean",
+          "FW",
+          62
+        ],
+        [
+          "David Bruno",
+          "DF",
+          62
+        ],
+        [
+          "Javier Vázquez López",
+          "DF",
+          62
+        ],
+        [
+          "Jorge Aguirre",
+          "FW",
+          62
+        ],
+        [
+          "Lucas Paes",
+          "GK",
+          62
+        ],
+        [
+          "Luis Quintero",
+          "FW",
+          62
+        ],
+        [
+          "Manu Pozo",
+          "FW",
+          62
+        ],
+        [
+          "Mohamed Ali Diadié",
+          "DF",
+          62
+        ],
+        [
+          "Musa Drammeh",
+          "FW",
+          62
+        ],
+        [
+          "Stopira",
+          "DF",
+          62
+        ],
+        [
+          "Volnei Feltes",
+          "DF",
+          62
+        ],
+        [
+          "Álex Alfaro",
+          "MF",
+          62
+        ]
+      ]
+    },
+    "Deportivo Pasto": {
+      "club_id": "Q332858",
+      "removed": 12,
+      "calibrated_kept": 2,
+      "players": [
+        [
+          "Andrés Felipe Ibargüen",
+          "FW",
+          73
+        ],
+        [
+          "Derik Osede",
+          "DF",
+          73
+        ],
+        [
+          "Diego Chávez",
+          "MF",
+          73
+        ],
+        [
+          "Enrique Serje",
+          "MF",
+          73
+        ],
+        [
+          "Geovanni Banguera",
+          "GK",
+          73
+        ],
+        [
+          "Harrinson Mancilla",
+          "MF",
+          73
+        ],
+        [
+          "Hervin Goyes",
+          "DF",
+          73
+        ],
+        [
+          "Jorge Obregón",
+          "FW",
+          73
+        ],
+        [
+          "Mateo Garavito",
+          "DF",
+          73
+        ],
+        [
+          "Matías Pisano",
+          "MF",
+          73
+        ],
+        [
+          "Yeison Andres Tolosa Castro",
+          "MF",
+          73
+        ],
+        [
+          "Yéiler Góez",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Chongqing Tonglianglong F.C.": {
+      "club_id": "Q123253436",
+      "removed": 11,
+      "calibrated_kept": 10,
+      "players": [
+        [
+          "Alexandru Cîmpanu",
+          "FW",
+          64
+        ],
+        [
+          "Li Zhenquan",
+          "MF",
+          64
+        ],
+        [
+          "Liu Jiale",
+          "MF",
+          64
+        ],
+        [
+          "Ng Yu Hei",
+          "MF",
+          64
+        ],
+        [
+          "Wu Zitong",
+          "GK",
+          64
+        ],
+        [
+          "Xiang Yuwang",
+          "FW",
+          64
+        ],
+        [
+          "Yao Haoyang",
+          "GK",
+          64
+        ],
+        [
+          "Yerjet Yerzat",
+          "GK",
+          64
+        ],
+        [
+          "Yue Ruijie",
+          "DF",
+          64
+        ],
+        [
+          "Zhang Yingkai",
+          "DF",
+          64
+        ],
+        [
+          "Zhang Zhixiong",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "CE Sabadell FC": {
+      "club_id": "Q12260",
+      "removed": 10,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Albert Orriols",
+          "MF",
+          66
+        ],
+        [
+          "Arthur Bonaldo",
+          "MF",
+          66
+        ],
+        [
+          "Genar Fornés",
+          "DF",
+          66
+        ],
+        [
+          "Joel Priego",
+          "MF",
+          66
+        ],
+        [
+          "José Ortega",
+          "GK",
+          66
+        ],
+        [
+          "Kaiser",
+          "DF",
+          66
+        ],
+        [
+          "Miki Codina",
+          "DF",
+          66
+        ],
+        [
+          "Quadri Liameed",
+          "MF",
+          66
+        ],
+        [
+          "Ton Ripoll i Molera",
+          "FW",
+          66
+        ],
+        [
+          "Yussif Owusu",
+          "MF",
+          66
+        ]
+      ]
+    },
+    "FC Machida Zelvia": {
+      "club_id": "Q1366905",
+      "removed": 9,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Aki Koch",
+          "GK",
+          73
+        ],
+        [
+          "Anton Burns",
+          "FW",
+          73
+        ],
+        [
+          "Asahi Masuyama",
+          "FW",
+          73
+        ],
+        [
+          "Byron Vasquez",
+          "FW",
+          73
+        ],
+        [
+          "Kanji Kuwayama",
+          "FW",
+          73
+        ],
+        [
+          "Kaung Zan Mara",
+          "FW",
+          73
+        ],
+        [
+          "Takumi Narasaka",
+          "FW",
+          73
+        ],
+        [
+          "Tenshiro Takasaki",
+          "FW",
+          73
+        ],
+        [
+          "Yuta Nakayama",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "V-Varen Nagasaki": {
+      "club_id": "Q3029309",
+      "removed": 9,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Asahi Masuyama",
+          "MF",
+          73
+        ],
+        [
+          "Carlos Eduardo Bendini Giusti",
+          "DF",
+          73
+        ],
+        [
+          "Go Hatano",
+          "GK",
+          73
+        ],
+        [
+          "Keita Nakamura",
+          "MF",
+          73
+        ],
+        [
+          "Masaaki Goto",
+          "GK",
+          73
+        ],
+        [
+          "Riku Yamada",
+          "MF",
+          73
+        ],
+        [
+          "Ryosuke Shindo",
+          "DF",
+          73
+        ],
+        [
+          "Tenmu Matsumoto",
+          "MF",
+          73
+        ],
+        [
+          "Yuto Iwasaki",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Associação Chapecoense de Futebol": {
+      "club_id": "Q2536715",
+      "removed": 8,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Bruno Tubarão",
+          "DF",
+          73
+        ],
+        [
+          "Gabriel Werner",
+          "GK",
+          73
+        ],
+        [
+          "Kevin Ramírez",
+          "FW",
+          73
+        ],
+        [
+          "Marcio Antonio de Sousa Junior",
+          "FW",
+          73
+        ],
+        [
+          "Matheus Aurélio",
+          "GK",
+          73
+        ],
+        [
+          "Robert Santos",
+          "MF",
+          73
+        ],
+        [
+          "Rosivan",
+          "MF",
+          73
+        ],
+        [
+          "Túlio Eduardo",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "CFR Cluj": {
+      "club_id": "Q205998",
+      "removed": 8,
+      "calibrated_kept": 26,
+      "players": [
+        [
+          "Adi Nalić",
+          "MF",
+          64
+        ],
+        [
+          "André Campos Moreira",
+          "GK",
+          64
+        ],
+        [
+          "Billel Omrani",
+          "FW",
+          64
+        ],
+        [
+          "Bruno Xavier Almeida Costa",
+          "MF",
+          64
+        ],
+        [
+          "Cristian David Perea Cajiao",
+          "MF",
+          64
+        ],
+        [
+          "Ilija Mašić",
+          "DF",
+          64
+        ],
+        [
+          "Iva Gelashvili",
+          "DF",
+          64
+        ],
+        [
+          "Leo Saca",
+          "DF",
+          64
+        ]
+      ]
+    },
+    "Auckland FC": {
+      "club_id": "Q123717355",
+      "removed": 7,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Aaron Cartwright",
+          "FW",
+          64
+        ],
+        [
+          "Daniel Normann",
+          "MF",
+          64
+        ],
+        [
+          "Isa Prins",
+          "FW",
+          64
+        ],
+        [
+          "Luka Vicelich",
+          "DF",
+          64
+        ],
+        [
+          "Marley Leuluai",
+          "MF",
+          64
+        ],
+        [
+          "Ronan Wynne",
+          "DF",
+          64
+        ],
+        [
+          "Van Fitzharris",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Kashiwa Reysol": {
+      "club_id": "Q844931",
+      "removed": 7,
+      "calibrated_kept": 34,
+      "players": [
+        [
+          "Faruzansana Mohamado",
+          "FW",
+          73
+        ],
+        [
+          "Hayato Tanaka",
+          "FW",
+          73
+        ],
+        [
+          "Hiroki Noda",
+          "DF",
+          73
+        ],
+        [
+          "Kenshin Yuba",
+          "DF",
+          73
+        ],
+        [
+          "Masato Sasaki",
+          "FW",
+          73
+        ],
+        [
+          "Shun Nakajima",
+          "FW",
+          73
+        ],
+        [
+          "Takuya Shimamura",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "RAAL La Louvière": {
+      "club_id": "Q536651",
+      "removed": 7,
+      "calibrated_kept": 12,
+      "players": [
+        [
+          "Adrien Bongiovanni",
+          "MF",
+          73
+        ],
+        [
+          "Daan Klomp",
+          "DF",
+          73
+        ],
+        [
+          "Fadel Gobitaka",
+          "MF",
+          73
+        ],
+        [
+          "Ivann Botella",
+          "FW",
+          73
+        ],
+        [
+          "Raphaël Eyongo",
+          "FW",
+          73
+        ],
+        [
+          "Thierno Diallo",
+          "MF",
+          73
+        ],
+        [
+          "Tristan Loiseaux",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Wuhan Three Towns F.C.": {
+      "club_id": "Q65062245",
+      "removed": 7,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Denny Wang",
+          "DF",
+          64
+        ],
+        [
+          "He Sifan",
+          "FW",
+          64
+        ],
+        [
+          "He Xinjie",
+          "MF",
+          64
+        ],
+        [
+          "Jiang Weilang",
+          "DF",
+          64
+        ],
+        [
+          "Kilian Bevis",
+          "FW",
+          64
+        ],
+        [
+          "Wu Junhao",
+          "MF",
+          64
+        ],
+        [
+          "Zhao Ziye",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "ASC Oțelul Galați": {
+      "club_id": "Q220863",
+      "removed": 6,
+      "calibrated_kept": 32,
+      "players": [
+        [
+          "Bruno Paz",
+          "MF",
+          64
+        ],
+        [
+          "Conrado Buchanelli Holz",
+          "DF",
+          64
+        ],
+        [
+          "Dragoș Aftene",
+          "MF",
+          64
+        ],
+        [
+          "Luan Campos",
+          "FW",
+          64
+        ],
+        [
+          "Robert Cojoc",
+          "MF",
+          64
+        ],
+        [
+          "Zé Turbo",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Boyacá Chicó F.C.": {
+      "club_id": "Q332863",
+      "removed": 6,
+      "calibrated_kept": 1,
+      "players": [
+        [
+          "Delio Ramírez",
+          "MF",
+          73
+        ],
+        [
+          "Juan Carlos Díaz Mena",
+          "MF",
+          73
+        ],
+        [
+          "Juan Palma",
+          "DF",
+          73
+        ],
+        [
+          "Juan Peñaloza",
+          "MF",
+          73
+        ],
+        [
+          "Sebastián Salazar",
+          "MF",
+          73
+        ],
+        [
+          "Yesus Cabrera",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Club Puebla": {
+      "club_id": "Q646596",
+      "removed": 6,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Brayan Garnica",
+          "MF",
+          73
+        ],
+        [
+          "Eduardo Armenta",
+          "MF",
+          73
+        ],
+        [
+          "Jordan Sierra",
+          "MF",
+          73
+        ],
+        [
+          "Omar Moreno",
+          "MF",
+          73
+        ],
+        [
+          "Ángel Leyva",
+          "DF",
+          73
+        ],
+        [
+          "Óscar Villa",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Llaneros F.C.": {
+      "club_id": "Q6661327",
+      "removed": 6,
+      "calibrated_kept": 4,
+      "players": [
+        [
+          "Francisco Meza",
+          "DF",
+          73
+        ],
+        [
+          "Jimmy Medranda",
+          "DF",
+          73
+        ],
+        [
+          "Juan Castilla",
+          "MF",
+          73
+        ],
+        [
+          "Kelvin Osorio",
+          "MF",
+          73
+        ],
+        [
+          "Marlon Sierra",
+          "MF",
+          73
+        ],
+        [
+          "Yorleys Mena",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Qingdao West Coast F.C.": {
+      "club_id": "Q97276157",
+      "removed": 6,
+      "calibrated_kept": 20,
+      "players": [
+        [
+          "Alexander Xie",
+          "MF",
+          64
+        ],
+        [
+          "Elnizar Lohman",
+          "DF",
+          64
+        ],
+        [
+          "Jia Weiwei",
+          "FW",
+          64
+        ],
+        [
+          "Liu Zhicheng",
+          "DF",
+          64
+        ],
+        [
+          "Wang Gengrui",
+          "MF",
+          64
+        ],
+        [
+          "Yang Zhanpeng",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "FC Voluntari": {
+      "club_id": "Q18129096",
+      "removed": 5,
+      "calibrated_kept": 14,
+      "players": [
+        [
+          "Alexandru Gîț",
+          "DF",
+          64
+        ],
+        [
+          "Andrei Pițian",
+          "DF",
+          64
+        ],
+        [
+          "Daniel Dumbrăvanu",
+          "FW",
+          64
+        ],
+        [
+          "Godfried Roemeratoe",
+          "MF",
+          64
+        ],
+        [
+          "Nuno Rodrigues",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "Shandong Taishan F.C.": {
+      "club_id": "Q1046367",
+      "removed": 5,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Chen Zihan",
+          "DF",
+          64
+        ],
+        [
+          "Guo Xin",
+          "MF",
+          64
+        ],
+        [
+          "Ihsen Ilham",
+          "GK",
+          64
+        ],
+        [
+          "Li Junpeng",
+          "DF",
+          64
+        ],
+        [
+          "Yang Ruiqi",
+          "DF",
+          64
+        ]
+      ]
+    },
+    "Atlético San Luis": {
+      "club_id": "Q13408349",
+      "removed": 4,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Johan Caicedo",
+          "MF",
+          73
+        ],
+        [
+          "Miguel Alonso García Álvarez",
+          "MF",
+          73
+        ],
+        [
+          "Rafa Llorente",
+          "FW",
+          73
+        ],
+        [
+          "Ronaldo Nájera",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Avispa Fukuoka": {
+      "club_id": "Q791164",
+      "removed": 4,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Daiki Fukazawa",
+          "DF",
+          73
+        ],
+        [
+          "KennedyEgbus Mikuni",
+          "DF",
+          73
+        ],
+        [
+          "Oriol Romeu",
+          "MF",
+          73
+        ],
+        [
+          "Takumi Nagaishi",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Beijing Guoan F.C.": {
+      "club_id": "Q814738",
+      "removed": 4,
+      "calibrated_kept": 28,
+      "players": [
+        [
+          "Chen Kangyue",
+          "MF",
+          64
+        ],
+        [
+          "Deng Jiefu",
+          "DF",
+          64
+        ],
+        [
+          "Jiang Zicheng",
+          "FW",
+          64
+        ],
+        [
+          "Sérgio Antônio Soler de Oliveira Júnior",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "FC Südtirol": {
+      "club_id": "Q1387710",
+      "removed": 4,
+      "calibrated_kept": 17,
+      "players": [
+        [
+          "Dhirar Brik",
+          "MF",
+          66
+        ],
+        [
+          "Kenny Mixtur",
+          "FW",
+          66
+        ],
+        [
+          "Lorenzo Anghelè",
+          "FW",
+          66
+        ],
+        [
+          "Riccardo Stivanello",
+          "DF",
+          66
+        ]
+      ]
+    },
+    "Liaoning Tieren F.C.": {
+      "club_id": "Q22662512",
+      "removed": 4,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Ange Kouamé",
+          "FW",
+          64
+        ],
+        [
+          "Felipe",
+          "DF",
+          64
+        ],
+        [
+          "Zhang Hongfu",
+          "DF",
+          64
+        ],
+        [
+          "Zheng Jiacheng",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "Qingdao Hainiu F.C.": {
+      "club_id": "Q1192574",
+      "removed": 4,
+      "calibrated_kept": 21,
+      "players": [
+        [
+          "Kuang Zhaolei",
+          "FW",
+          64
+        ],
+        [
+          "Lazar Tufegdžić",
+          "MF",
+          64
+        ],
+        [
+          "Mewlan Jappar",
+          "GK",
+          64
+        ],
+        [
+          "Nemanja Anđelković",
+          "DF",
+          64
+        ]
+      ]
+    },
+    "SV Zulte Waregem": {
+      "club_id": "Q376635",
+      "removed": 4,
+      "calibrated_kept": 15,
+      "players": [
+        [
+          "Andres Labie",
+          "DF",
+          73
+        ],
+        [
+          "Dylan Demuynck",
+          "FW",
+          73
+        ],
+        [
+          "Jevon Simons",
+          "FW",
+          73
+        ],
+        [
+          "Youssef Challouk",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Abha Club": {
+      "club_id": "Q2620016",
+      "removed": 3,
+      "calibrated_kept": 16,
+      "players": [
+        [
+          "Faisal Al-Subiani",
+          "MF",
+          73
+        ],
+        [
+          "Mohammed Al-Dossari",
+          "DF",
+          73
+        ],
+        [
+          "Mustafa Malayekah",
+          "GK",
+          73
+        ]
+      ]
+    },
+    "Al-Fayha Club": {
+      "club_id": "Q20081435",
+      "removed": 3,
+      "calibrated_kept": 15,
+      "players": [
+        [
+          "Abdullah Al-Qahtani",
+          "MF",
+          73
+        ],
+        [
+          "Mansor Al-Beshe",
+          "MF",
+          73
+        ],
+        [
+          "Yago Souza",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Al-Hazem FC": {
+      "club_id": "Q2499905",
+      "removed": 3,
+      "calibrated_kept": 12,
+      "players": [
+        [
+          "Abdullah Al-Shanqiti",
+          "DF",
+          73
+        ],
+        [
+          "Mohamed Amine Ben Hmida",
+          "DF",
+          73
+        ],
+        [
+          "Waleed Shenqeeti",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "Chengdu Rongcheng F.C.": {
+      "club_id": "Q19840468",
+      "removed": 3,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Chen Shihan",
+          "MF",
+          64
+        ],
+        [
+          "Shuai Weihao",
+          "FW",
+          64
+        ],
+        [
+          "Zhang Zili",
+          "MF",
+          64
+        ]
+      ]
+    },
+    "Dalian Yingbo F.C.": {
+      "club_id": "Q118904181",
+      "removed": 3,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Pedro Delgado",
+          "MF",
+          64
+        ],
+        [
+          "Wang Shixin",
+          "MF",
+          64
+        ],
+        [
+          "Zhang Chengrui",
+          "DF",
+          64
+        ]
+      ]
+    },
+    "Djurgårdens IF Fotboll": {
+      "club_id": "Q622430",
+      "removed": 3,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Abdul Abdulmalik",
+          "FW",
+          73
+        ],
+        [
+          "Alexander Andersson",
+          "MF",
+          73
+        ],
+        [
+          "Angelo Agbejoye",
+          "FW",
+          73
+        ]
+      ]
+    },
+    "FC Rapid București": {
+      "club_id": "Q245162",
+      "removed": 3,
+      "calibrated_kept": 25,
+      "players": [
+        [
+          "Chec Bebel Doumbia",
+          "MF",
+          64
+        ],
+        [
+          "Latif Ouedraogo",
+          "DF",
+          64
+        ],
+        [
+          "Talisson de Almeida",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Gimcheon Sangmu FC": {
+      "club_id": "Q104099625",
+      "removed": 3,
+      "calibrated_kept": 14,
+      "players": [
+        [
+          "Heo Yool",
+          "FW",
+          73
+        ],
+        [
+          "Oh Jae-hyeok",
+          "MF",
+          73
+        ],
+        [
+          "Park Tae-jun",
+          "MF",
+          73
+        ]
+      ]
+    },
+    "Gwangju FC": {
+      "club_id": "Q168364",
+      "removed": 3,
+      "calibrated_kept": 15,
+      "players": [
+        [
+          "Doo Hyeon-seok",
+          "DF",
+          73
+        ],
+        [
+          "Emir Saitoski",
+          "FW",
+          73
+        ],
+        [
+          "Lim Seung-gyeom",
+          "DF",
+          73
+        ]
+      ]
+    },
+    "Sepsi OSK Sfântu Gheorghe": {
+      "club_id": "Q20429561",
+      "removed": 3,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Dani Iglesias",
+          "MF",
+          64
+        ],
+        [
+          "Joeri de Kamps",
+          "MF",
+          64
+        ],
+        [
+          "Joonas Tamm",
+          "DF",
+          64
+        ]
+      ]
+    },
+    "Shanghai Shenhua F.C.": {
+      "club_id": "Q725367",
+      "removed": 3,
+      "calibrated_kept": 27,
+      "players": [
+        [
+          "Liu Haoran",
+          "FW",
+          64
+        ],
+        [
+          "Luis Miguel Nlavo",
+          "FW",
+          64
+        ],
+        [
+          "Marcel Petrov",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Shenzhen Peng City F.C.": {
+      "club_id": "Q7507434",
+      "removed": 3,
+      "calibrated_kept": 18,
+      "players": [
+        [
+          "Dai Wai Tsun",
+          "MF",
+          64
+        ],
+        [
+          "Eden Kartsev",
+          "MF",
+          64
+        ],
+        [
+          "Xia Dalong",
+          "FW",
+          64
+        ]
+      ]
+    },
+    "Yunnan Yukun F.C.": {
+      "club_id": "Q123376316",
+      "removed": 3,
+      "calibrated_kept": 23,
+      "players": [
+        [
+          "Bunyamin Abdusalam",
+          "MF",
+          64
+        ],
+        [
+          "Tsui Wang Kit",
+          "DF",
+          64
+        ],
+        [
+          "Wang Xinghao",
+          "GK",
+          64
+        ]
+      ]
+    },
+    "Zhejiang Professional F.C.": {
+      "club_id": "Q79380",
+      "removed": 3,
+      "calibrated_kept": 24,
+      "players": [
+        [
+          "Alexander Ndoumbou",
+          "MF",
+          64
+        ],
+        [
+          "Jiang Yuxuan",
+          "MF",
+          64
+        ],
+        [
+          "Zhou Wentao",
+          "FW",
+          64
+        ]
+      ]
+    }
+  },
+  "before": {
+    "versions_2026_27": 13789,
+    "distinct_players_2026_27": 13598,
+    "calibration_rows_2026_27": 12907,
+    "calibrated_versions_2026_27": 12192,
+    "fd_v02_versions_2026_27": 1597,
+    "no_evidence_2026_27": 882,
+    "approved_playstyles_2026_27": 15602,
+    "squads_2026_27": 13818,
+    "club_seasons_2026_27": 582,
+    "evidence_2026_27": 4158
+  },
+  "removed": {
+    "versions_2026_27": 221,
+    "clubs_touched": 40,
+    "calibrated_versions_removed": 0,
+    "attributes": 1768,
+    "version_playstyles": 1,
+    "approved_playstyles": 1,
+    "version_calibration": 0,
+    "facecard_queue": 221,
+    "career_playstyle_progress": 0,
+    "squads_2026_27": 221,
+    "evidence_2026_27": 32,
+    "club_ratings_recomputed": 35,
+    "distinct_players_only_in_cut": 219,
+    "distinct_players_also_in_kept": 1,
+    "club_ratings_had_before": {
+      "Gimcheon Sangmu FC": [
+        73,
+        3
+      ],
+      "Shandong Taishan F.C.": [
+        64,
+        2
+      ],
+      "Dalian Yingbo F.C.": [
+        64,
+        2
+      ],
+      "Qingdao Hainiu F.C.": [
+        64,
+        2
+      ],
+      "CE Sabadell FC": [
+        66,
+        2
+      ],
+      "Chongqing Tonglianglong F.C.": [
+        64,
+        2
+      ],
+      "Yunnan Yukun F.C.": [
+        64,
+        2
+      ],
+      "Auckland FC": [
+        64,
+        2
+      ],
+      "Atlético San Luis": [
+        73,
+        3
+      ],
+      "FC Machida Zelvia": [
+        73,
+        3
+      ],
+      "FC Südtirol": [
+        66,
+        2
+      ],
+      "Gwangju FC": [
+        73,
+        3
+      ],
+      "FC Voluntari": [
+        64,
+        2
+      ],
+      "S.C.U. Torreense": [
+        62,
+        2
+      ],
+      "Chengdu Rongcheng F.C.": [
+        64,
+        2
+      ],
+      "Al-Fayha Club": [
+        73,
+        3
+      ],
+      "Sepsi OSK Sfântu Gheorghe": [
+        64,
+        2
+      ],
+      "CFR Cluj": [
+        64,
+        2
+      ],
+      "ASC Oțelul Galați": [
+        64,
+        2
+      ],
+      "Liaoning Tieren F.C.": [
+        64,
+        2
+      ],
+      "FC Rapid București": [
+        64,
+        2
+      ],
+      "Al-Hazem FC": [
+        73,
+        3
+      ],
+      "Associação Chapecoense de Futebol": [
+        73,
+        3
+      ],
+      "Abha Club": [
+        73,
+        3
+      ],
+      "V-Varen Nagasaki": [
+        73,
+        3
+      ],
+      "Deportivo Pasto": [
+        73,
+        3
+      ],
+      "SV Zulte Waregem": [
+        73,
+        3
+      ],
+      "RAAL La Louvière": [
+        73,
+        3
+      ],
+      "Djurgårdens IF Fotboll": [
+        73,
+        3
+      ],
+      "Club Puebla": [
+        73,
+        3
+      ],
+      "Wuhan Three Towns F.C.": [
+        64,
+        2
+      ],
+      "Shanghai Shenhua F.C.": [
+        64,
+        2
+      ],
+      "Shenzhen Peng City F.C.": [
+        64,
+        2
+      ],
+      "Avispa Fukuoka": [
+        73,
+        3
+      ],
+      "Zhejiang Professional F.C.": [
+        64,
+        2
+      ],
+      "Beijing Guoan F.C.": [
+        64,
+        2
+      ],
+      "Kashiwa Reysol": [
+        73,
+        3
+      ],
+      "Qingdao West Coast F.C.": [
+        64,
+        2
+      ]
+    }
+  },
+  "after": {
+    "versions_2026_27": 13568,
+    "distinct_players_2026_27": 13379,
+    "calibrated_versions_2026_27": 12192,
+    "fd_v02_versions_2026_27": 1376,
+    "approved_playstyles_2026_27": 15601,
+    "squads_2026_27": 13597,
+    "club_seasons_2026_27": 582,
+    "evidence_2026_27": 4126,
+    "versions_other_seasons": 249116,
+    "squads_other_seasons": 250270,
+    "integrity": {
+      "history": "ok",
+      "ratings": "ok",
+      "performance": "ok"
+    },
+    "foreign_key_errors": {
+      "history": 0,
+      "ratings": 0,
+      "performance": 0
+    },
+    "calibrated_percent_calibration_rows": 95.13,
+    "calibrated_percent_method": 89.86,
+    "no_evidence_2026_27": 661,
+    "calibration_rows_2026_27": 12907
+  }
+}

@@ -1,0 +1,487 @@
+{
+ "validation_pairs": 295,
+ "validation_mean": 2.69,
+ "validation_mae_direct": 3.21,
+ "ols_a": 11.7,
+ "ols_b": 0.813,
+ "ols_mae": 2.41,
+ "matched": 51,
+ "changed": 35,
+ "by_club": {
+  "Coritiba Foot Ball Club": 3,
+  "Esporte Clube Vitória": 7,
+  "Clube Atlético Mineiro": 11,
+  "Mirassol Futebol Clube": 5,
+  "São Paulo FC": 6,
+  "SC Corinthians Paulista": 2,
+  "Cruzeiro EC": 2,
+  "Grêmio FBPA": 6,
+  "Santos FC": 4,
+  "CR Vasco da Gama": 1,
+  "Botafogo FR": 1,
+  "SE Palmeiras": 1,
+  "CR Flamengo": 1,
+  "SC Internacional": 1
+ },
+ "matches": [
+  [
+   "Nicolás Fonseca",
+   "Coritiba Foot Ball Club",
+   "MF",
+   73,
+   75,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Nathan Gabriel de Souza Mendes",
+   "Esporte Clube Vitória",
+   "DF",
+   73,
+   74,
+   72,
+   "name-subsequence+club+position (PesRetro)"
+  ],
+  [
+   "Victor Hugo Gomes Silva",
+   "Clube Atlético Mineiro",
+   "MF",
+   73,
+   79,
+   76,
+   "name-subsequence+club+position (PesRetro)"
+  ],
+  [
+   "Alexsander",
+   "Clube Atlético Mineiro",
+   "MF",
+   73,
+   79,
+   76,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Pedro Rangel",
+   "Coritiba Foot Ball Club",
+   "GK",
+   73,
+   76,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Igor Formiga",
+   "Mirassol Futebol Clube",
+   "DF",
+   73,
+   78,
+   75,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Pedro Morisco",
+   "Coritiba Foot Ball Club",
+   "GK",
+   73,
+   78,
+   75,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Newton",
+   "São Paulo FC",
+   "MF",
+   73,
+   76,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Matheuzinho",
+   "Esporte Clube Vitória",
+   "MF",
+   73,
+   78,
+   75,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Kayke Ferrari",
+   "SC Corinthians Paulista",
+   "FW",
+   73,
+   72,
+   70,
+   "first-name+club+position (PesRetro; FD full name)"
+  ],
+  [
+   "Bruno Santos",
+   "Mirassol Futebol Clube",
+   "FW",
+   73,
+   75,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Willian Machado",
+   "Mirassol Futebol Clube",
+   "DF",
+   73,
+   77,
+   74,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Léo Aragão",
+   "Cruzeiro EC",
+   "GK",
+   73,
+   72,
+   70,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Dudu",
+   "Clube Atlético Mineiro",
+   "FW",
+   73,
+   75,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Diego Caito",
+   "Grêmio FBPA",
+   "DF",
+   73,
+   77,
+   74,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Gabriel Barbosa",
+   "Santos FC",
+   "FW",
+   73,
+   80,
+   77,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Renê",
+   "Esporte Clube Vitória",
+   "FW",
+   73,
+   76,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Mamady Cissé",
+   "Clube Atlético Mineiro",
+   "MF",
+   73,
+   72,
+   70,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Pedro Gabriel",
+   "Grêmio FBPA",
+   "DF",
+   73,
+   71,
+   69,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Kauã Pascini",
+   "Clube Atlético Mineiro",
+   "DF",
+   73,
+   73,
+   71,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Ramon Rique",
+   "CR Vasco da Gama",
+   "MF",
+   73,
+   71,
+   69,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Luis Osorio",
+   "São Paulo FC",
+   "DF",
+   73,
+   70,
+   69,
+   "last-name+club+position (PesRetro; FD full name)"
+  ],
+  [
+   "Otávio",
+   "Cruzeiro EC",
+   "GK",
+   73,
+   75,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Wallace",
+   "Grêmio FBPA",
+   "DF",
+   73,
+   78,
+   75,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Vitão",
+   "Clube Atlético Mineiro",
+   "DF",
+   73,
+   77,
+   74,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Gustavo Santana",
+   "São Paulo FC",
+   "FW",
+   73,
+   72,
+   70,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Fernando Marçal",
+   "Botafogo FR",
+   "DF",
+   73,
+   77,
+   74,
+   "last-name+club+position (PesRetro; FD full name)"
+  ],
+  [
+   "Reinaldo Manoel da Silva",
+   "Mirassol Futebol Clube",
+   "DF",
+   73,
+   78,
+   75,
+   "first-name+club+position (PesRetro; FD full name)"
+  ],
+  [
+   "Walace",
+   "Esporte Clube Vitória",
+   "MF",
+   73,
+   75,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Victor Luis Chuab Zamblauskas",
+   "Mirassol Futebol Clube",
+   "DF",
+   73,
+   74,
+   72,
+   "name-subsequence+club+position (PesRetro)"
+  ],
+  [
+   "Vitor Hugo Franchescoli de Souza",
+   "Clube Atlético Mineiro",
+   "DF",
+   73,
+   76,
+   73,
+   "name-subsequence+club+position (PesRetro)"
+  ],
+  [
+   "Mateo Cassierra",
+   "Clube Atlético Mineiro",
+   "FW",
+   73,
+   77,
+   74,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Alexander Barboza Ullúa",
+   "SE Palmeiras",
+   "DF",
+   73,
+   81,
+   78,
+   "name-subsequence+club+position (PesRetro)"
+  ],
+  [
+   "Nicolás De La Cruz",
+   "CR Flamengo",
+   "MF",
+   73,
+   79,
+   76,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Matheus Pereira",
+   "SC Corinthians Paulista",
+   "MF",
+   73,
+   77,
+   74,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Carlos Coronel",
+   "São Paulo FC",
+   "GK",
+   73,
+   72,
+   70,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Artur",
+   "São Paulo FC",
+   "FW",
+   73,
+   79,
+   76,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Vinícius Moreira de Lima",
+   "Santos FC",
+   "MF",
+   73,
+   75,
+   73,
+   "last-name+club+position (PesRetro; FD full name)"
+  ],
+  [
+   "Philippe Coutinho",
+   "Santos FC",
+   "MF",
+   73,
+   81,
+   78,
+   "last-name+club+position (PesRetro; FD full name)"
+  ],
+  [
+   "Francis Amuzu",
+   "Grêmio FBPA",
+   "FW",
+   73,
+   77,
+   74,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Emanuel Brítez",
+   "Esporte Clube Vitória",
+   "DF",
+   73,
+   76,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Iago Amaral Borduchi",
+   "São Paulo FC",
+   "DF",
+   73,
+   78,
+   75,
+   "name-subsequence+club+position (PesRetro)"
+  ],
+  [
+   "Luan Cândido",
+   "Esporte Clube Vitória",
+   "DF",
+   73,
+   75,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "José Enamorado",
+   "Grêmio FBPA",
+   "FW",
+   73,
+   73,
+   71,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Reinier",
+   "Clube Atlético Mineiro",
+   "MF",
+   73,
+   77,
+   74,
+   "name+club+compatible_position (PesRetro)"
+  ],
+  [
+   "Vitinho",
+   "SC Internacional",
+   "FW",
+   73,
+   75,
+   73,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Caio Paulista",
+   "Grêmio FBPA",
+   "DF",
+   73,
+   73,
+   71,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Ruan Tressoldi Netto",
+   "Clube Atlético Mineiro",
+   "DF",
+   73,
+   76,
+   73,
+   "name-subsequence+club+position (PesRetro)"
+  ],
+  [
+   "Fred",
+   "Clube Atlético Mineiro",
+   "MF",
+   73,
+   83,
+   79,
+   "name+club+position (PesRetro)"
+  ],
+  [
+   "Ramon Ramos Lima",
+   "Esporte Clube Vitória",
+   "DF",
+   73,
+   76,
+   73,
+   "first-name+club+position (PesRetro; FD full name)"
+  ],
+  [
+   "Moisés Vieira da Veiga",
+   "Santos FC",
+   "FW",
+   73,
+   76,
+   73,
+   "first-name+club+position (PesRetro; FD full name)"
+  ]
+ ]
+}

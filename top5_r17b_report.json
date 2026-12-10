@@ -1,0 +1,68 @@
+{
+ "validation_pairs": 1210,
+ "matched": 6,
+ "changed": 6,
+ "by_club": {
+  "Angers SCO": 1,
+  "Athletic Bilbao": 1,
+  "FC Bayern Munich": 2,
+  "Udinese Calcio": 1,
+  "Inter Milan": 1
+ },
+ "matches": [
+  [
+   "Amine Sbaï",
+   "Angers SCO",
+   "FW",
+   75,
+   72,
+   72,
+   "name+club+compatible_position (Top5)"
+  ],
+  [
+   "Asier Hierro",
+   "Athletic Bilbao",
+   "FW",
+   75,
+   60,
+   60,
+   "name+club+position (Top5)"
+  ],
+  [
+   "Cassiano Kiala",
+   "FC Bayern Munich",
+   "DF",
+   75,
+   58,
+   58,
+   "name+club+position (Top5)"
+  ],
+  [
+   "Abdoulaye Camara",
+   "Udinese Calcio",
+   "MF",
+   75,
+   54,
+   54,
+   "name+club+position (Top5)"
+  ],
+  [
+   "Matteo Lavelli",
+   "Inter Milan",
+   "FW",
+   75,
+   66,
+   66,
+   "name+club+position (Top5)"
+  ],
+  [
+   "Erblin Osmani",
+   "FC Bayern Munich",
+   "MF",
+   75,
+   57,
+   57,
+   "name+club+position (Top5)"
+  ]
+ ]
+}
