@@ -18,6 +18,12 @@ var dribble_actor := ""
 var displayed_players: Dictionary = {}
 var start_players: Dictionary = {}
 var motion_minute := -1
+var team_visuals: Dictionary = {}
+
+func set_team_visual(side: int, visual: Dictionary) -> void:
+	if side in [0, 1]:
+		team_visuals[side] = visual
+		queue_redraw()
 
 func _ready():
 	custom_minimum_size = Vector2(300,170)
@@ -222,16 +228,25 @@ func _draw():
 		var lift := player_lift(str(p.id),int(p.side))
 		at.y -= lift
 		var color := Color("#68aaff") if p.side==0 else Color("#f2c45c")
+		var visual: Dictionary = team_visuals.get(p.side,{})
 		if animation.get("defender_id","")==str(p.id) and animation.get("defender_side",-1)==p.side and progress>=0.45:
 			var reach := Vector2(0,signf(animation.start.y-p.point.y)*5)
 			draw_rect(Rect2(at+reach+Vector2(-7,-3),Vector2(14,6)),color)
 			draw_rect(Rect2(at+reach+Vector2(-9,-2),Vector2(3,4)),Color("#d3a17b"))
 		else:
-			draw_rect(Rect2(at+Vector2(-4,-5),Vector2(8,9)),color)
+			if visual.get("shirt") is Texture2D:
+				draw_texture_rect(visual.shirt,Rect2(at+Vector2(-4,-5),Vector2(8,9)),false)
+			else:
+				draw_rect(Rect2(at+Vector2(-4,-5),Vector2(8,9)),color)
 		draw_rect(Rect2(at+Vector2(-2,-8),Vector2(4,3)),Color("#d3a17b"))
 		var stride := stride_offset(key,p.point)
-		draw_rect(Rect2(at+Vector2(-4,4+stride),Vector2(3,4)),Color("#151a22"))
-		draw_rect(Rect2(at+Vector2(1,4-stride),Vector2(3,4)),Color("#151a22"))
+		var shorts_color: Color = visual.get("shorts",Color("#151a22"))
+		draw_rect(Rect2(at+Vector2(-4,4+stride),Vector2(3,4)),shorts_color)
+		draw_rect(Rect2(at+Vector2(1,4-stride),Vector2(3,4)),shorts_color)
+		if not visual.is_empty():
+			var socks_color: Color = visual.get("socks",shorts_color)
+			draw_rect(Rect2(at+Vector2(-4,8+stride),Vector2(3,2)),socks_color)
+			draw_rect(Rect2(at+Vector2(1,8-stride),Vector2(3,2)),socks_color)
 		if p.injured: draw_rect(Rect2(at+Vector2(5,-7),Vector2(3,3)),Color.RED)
 		if not last_goal.is_empty() and p.id==last_goal.get("player_id") and p.side==int(last_goal.side):
 			draw_rect(Rect2(at-Vector2(7,11),Vector2(14,22)),Color.WHITE,false,1)
@@ -242,3 +257,4 @@ func _draw():
 		var height := ball_height()*pitch.size.y
 		if height > 0: draw_circle(ground,2,Color("#183523"))
 		draw_circle(ground-Vector2(0,height),3,Color.WHITE)
+

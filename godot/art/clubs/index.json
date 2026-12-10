@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "season": "2026/27",
+  "clubs": [
+    {
+      "id": "Q162251",
+      "name": "1. FC Heidenheim",
+      "crest": "res://art/clubs/Q162251_crest.png",
+      "crest_license": "PD-textlogo",
+      "crest_attribution": "MarinBal23; logo 1. FC Heidenheim",
+      "kits": {
+        "home": "res://art/clubs/Q162251_home_kit.png",
+        "away": "res://art/clubs/Q162251_away_kit.png"
+      },
+      "player_shirts": {
+        "home": "res://art/clubs/Q162251_home_player.png",
+        "away": "res://art/clubs/Q162251_away_player.png"
+      },
+      "shorts": {
+        "home": "#ff0000",
+        "away": "#0000ff"
+      },
+      "socks": {
+        "home": "#ff0000",
+        "away": "#0000ff"
+      }
+    },
+    {
+      "id": "Q8466",
+      "name": "1. FC Kaiserslautern",
+      "crest": "res://art/clubs/Q8466_crest.png",
+      "crest_license": "PD-textlogo",
+      "crest_attribution": "1. Fußball-Club Kaiserslautern e. V.",
+      "kits": {
+        "home": "res://art/clubs/Q8466_home_kit.png",
+        "away": "res://art/clubs/Q8466_away_kit.png"
+      },
+      "player_shirts": {
+        "home": "res://art/clubs/Q8466_home_player.png",
+        "away": "res://art/clubs/Q8466_away_player.png"
+      },
+      "shorts": {
+        "home": "#d2212c",
+        "away": "#174fb8"
+      },
+      "socks": {
+        "home": "#d2212c",
+        "away": "#174fb8"
+      }
+    },
+    {
+      "id": "Q104770",
+      "name": "1. FC Köln",
+      "crest": "res://art/clubs/Q104770_crest.png",
+      "crest_license": "CC-BY-SA-4.0",
+      "crest_attribution": "1. FC Köln; source Wikimedia Commons, SVG rasterized and pixelated for FD; CC BY-SA 4.0",
+      "kits": {
+        "home": "res://art/clubs/Q104770_home_kit.png",
+        "away": "res://art/clubs/Q104770_away_kit.png"
+      },
+      "player_shirts": {
+        "home": "res://art/clubs/Q104770_home_player.png",
+        "away": "res://art/clubs/Q104770_away_player.png"
+      },
+      "shorts": {
+        "home": "#ffffff",
+        "away": "#d71920"
+      },
+      "socks": {
+        "home": "#ffffff",
+        "away": "#d71920"
+      }
+    }
+  ]
+}

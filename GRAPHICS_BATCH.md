@@ -1,0 +1,63 @@
+# FD club graphics, 2026/27
+
+`club_art_queue_2026-27.csv` is the 580-club season roster. The reviewed prefix
+in `club_art_sources.json` contains the first three clubs in alphabetical order:
+1. FC Heidenheim, 1. FC Kaiserslautern, 1. FC Köln. The generator refuses a
+missing or out-of-order club; the next candidate is 1. FC Magdeburg.
+
+Run from the repository root with Python 3.12 and Pillow 13.0.0:
+
+```sh
+python club_art.py --limit 20
+python -m unittest -v test_club_art test_crest_assets test_crest_catalog
+godot --headless --path godot --editor --quit
+godot --headless --path godot --script res://test_club_visuals.gd
+godot --headless --path godot --script res://test_manager_home.gd
+godot --headless --path godot --script res://test_live_pitch.gd
+```
+
+The batch is built wholly from local, SHA-256 checked reference files. It
+currently makes three 96×120 crests, six 64×96 kit previews and six 8×9
+in-match shirt sprites. The Godot art index and the six-item kit catalog are
+generated together. Godot loads these resources in the Uniformes page and
+uses equipped shirts, shorts and socks in the live pitch drawing. The small
+sprites simplify fine embroidery, advertising and trim details. They are
+recognizable pixel representations of the documented 2026/27 designs, not
+full-resolution copies of the garments. Image filtering remains nearest.
+
+For each next club, inspect its current crest and season kit source pages,
+manufacturer or club reference, author, license, and trademark note. Store
+the reference bytes under `art_sources/`, enter SHA-256 and the evidence in
+`club_art_sources.json`, then regenerate and commit the entire prefix. A
+source page URL alone does not authorize use; the generator rejects missing
+rights records, changed bytes and unknown licenses. Its `--limit` controls
+the number of reviewed clubs from the start of the roster and never skips
+ahead. The source files are vendored for offline, zero-service rendering.
+
+## Attribution and scope
+
+- Heidenheim and Kaiserslautern crests: Commons files tagged `PD-textlogo`;
+  see exact file pages and authors in `club_art_sources.json`.
+- 2026/27 shirt templates: credited to WikipedyjniAK on their Commons pages
+  and marked `CC0-1.0`. Club/manufacturer links in the ledger were used to
+  corroborate the designs. The shirt templates, rather than copyrighted
+  product photographs, are in the repository.
+- 1. FC Köln crest: © 1. FC Köln, [original file and VRT permission](https://commons.wikimedia.org/wiki/File:1._FC_Koeln_Logo_2014%E2%80%93.svg),
+  licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+  Its bundled raster source and `godot/art/clubs/Q104770_crest.png` are
+  converted and pixelated adaptations, licensed CC BY-SA 4.0 with this
+  attribution and a record of the changes. The original SVG is also bundled.
+- Club crests may be trademarks. The Commons copyright status and the Köln
+  VRT copyright permission do not establish separate trademark clearance or
+  club endorsement. This work is scoped to the personal, offline game;
+  wider distribution needs separate review of the applicable trademark use.
+
+## CI status
+
+`.github/workflows/fd-asset-network-check.yml` now runs the deterministic
+render, tests and Godot import on relevant pushes to this branch. An optional
+manual input probes reference URLs once the workflow exists on the default
+branch. GitHub rejected the observed prior job before any step with an
+account payments/spending-limit message. Workflow changes cannot clear that
+account-level restriction; local tests are the verified gate until the
+account can run Actions again.

@@ -7,6 +7,7 @@ var heading: Label
 var content: VBoxContainer
 var balance: Label
 var runtime = preload("res://manager_runtime.gd").new()
+var visuals = preload("res://club_visuals.gd").new()
 @export var catalog_path := "res://catalog.json"
 @export var save_path := "user://manager.json"
 var loaded := false
@@ -61,6 +62,9 @@ func _ready():
 	content.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	body.add_child(content)
 	loaded = runtime.initialize(catalog_path,save_path)
+	# Art is optional for old saves; only reviewed files enter the offline catalog.
+	if visuals.load_manifest():
+		runtime.load_asset_catalog("res://art/clubs/kits_catalog.json")
 	show_page("Início")
 
 func show_page(page: String):
@@ -100,6 +104,8 @@ func show_page(page: String):
 		show_manager_data(page)
 	elif page in ["Elenco","Coleção","Packs","Competições","Desafio diário"]:
 		show_manager_data(page)
+	elif page == "Uniformes":
+		show_uniforms()
 	else:
 		var status = Label.new()
 		status.text = "Tela em desenvolvimento — integração offline pendente."
@@ -165,6 +171,52 @@ func buy_pack(kind: String) -> void:
 	var drawn: Array = runtime.open_pack(kind)
 	notice = "Pack indisponível; nenhuma moeda descontada." if drawn.is_empty() else "%d cartas adicionadas à coleção." % drawn.size()
 	show_page("Packs")
+
+func show_uniforms() -> void:
+	if not notice.is_empty(): add_text(notice)
+	if runtime.asset_catalog.is_empty():
+		add_text("Nenhum uniforme com origem e direitos revisados disponível.")
+		return
+	action("Pack de uniforme · 600 moedas", buy_kit,
+		int(runtime.state.get("coins",0)) < 600)
+	var owned: Array = runtime.state.get("owned_assets",[])
+	var ids: Array = runtime.asset_catalog.keys()
+	ids.sort()
+	for id in ids:
+		var item: Dictionary = runtime.asset_catalog[id]
+		if item.kind != "kit": continue
+		var row := HBoxContainer.new()
+		content.add_child(row)
+		var badge := TextureRect.new()
+		badge.texture = visuals.crest(str(item.club))
+		badge.custom_minimum_size = Vector2(48,64)
+		badge.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		badge.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		row.add_child(badge)
+		var uniform := TextureRect.new()
+		uniform.texture = visuals.kit(str(item.club),str(item.variant))
+		uniform.custom_minimum_size = Vector2(48,72)
+		uniform.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		uniform.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		row.add_child(uniform)
+		var title := Label.new()
+		title.text = "%s · %s · %s" % [str(item.name),str(item.season),str(item.variant)]
+		row.add_child(title)
+		if owned.has(id) and item.variant in ["home","away"]:
+			var button := Button.new()
+			button.text = "Equipado" if runtime.state.get("equipped_assets",{}).get(item.variant,"") == id else "Equipar"
+			button.disabled = button.text == "Equipado"
+			button.pressed.connect(equip_kit.bind(id,str(item.variant)))
+			row.add_child(button)
+
+func buy_kit() -> void:
+	var chosen: Dictionary = runtime.open_asset_pack("kit")
+	notice = "Pack indisponível; moedas preservadas." if chosen.is_empty() else "Uniforme adicionado: %s · %s" % [str(chosen.name),str(chosen.variant)]
+	show_page("Uniformes")
+
+func equip_kit(id: String, slot: String) -> void:
+	notice = "Uniforme equipado." if runtime.equip_asset(id,slot) else "Não foi possível equipar."
+	show_page("Uniformes")
 
 # A deterministic list of clubs with eleven distinct positional players.
 func eligible_clubs() -> Array:
@@ -434,6 +486,7 @@ func show_live_panel() -> void:
 		controls.add_child(button)
 	live_pitch = preload("res://live_pitch.gd").new()
 	content.add_child(live_pitch)
+	configure_team_visuals()
 	live_feed = Label.new()
 	content.add_child(live_feed)
 	action("Tática / Substituições",open_live_tactics)
@@ -441,6 +494,22 @@ func show_live_panel() -> void:
 	action("Concluir partida",finish_live_ui)
 	live_finish = content.get_child(content.get_child_count()-1)
 	refresh_live()
+
+func configure_team_visuals() -> void:
+	var live = current_live()
+	if live == null: return
+	var slot := "home" if live.home else "away"
+	var own_id := str(runtime.state.get("equipped_assets",{}).get(slot,""))
+	var own: Dictionary = runtime.asset_catalog.get(own_id,{})
+	if own.get("kind") == "kit":
+		live_pitch.set_team_visual(0,visuals.player(str(own.club),str(own.variant)))
+	if live.opponent.size() > 0:
+		var opponent := str(live.opponent[0].get("club",""))
+		var variant := "away" if live.home else "home"
+		var opponent_art := visuals.player(opponent,variant)
+		if opponent_art.is_empty():
+			opponent_art = visuals.player(opponent,"home")
+		live_pitch.set_team_visual(1,opponent_art)
 
 func toggle_live() -> void:
 	var live = current_live()
@@ -558,3 +627,4 @@ func apply_live_substitution(slot: int, index: int) -> bool:
 	var ok: bool = live.substitute(slot,index)
 	refresh_live()
 	return ok
+

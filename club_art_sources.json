@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "season": "2026/27",
+  "scope": "Personal, offline game. Commons copyright tags do not grant trademark endorsement or distribution rights.",
+  "clubs": [
+    {
+      "id": "Q162251",
+      "name": "1. FC Heidenheim",
+      "crest": {
+        "file": "art_sources/heidenheim_crest.png",
+        "sha256": "970fb3e94415247e5ec3a2db5a2e66e21cea3a68b613d9f0ff3d2f3d9842d243",
+        "source_page": "https://commons.wikimedia.org/wiki/File:1._FC_Heidenheim_1846.png",
+        "author": "MarinBal23; logo 1. FC Heidenheim",
+        "license": "PD-textlogo",
+        "rights_evidence": "Commons file page, Licensing: PD-textlogo; Trademarked notice. Reviewed 2026-12-10.",
+        "era": "current logo"
+      },
+      "kits": [
+        {
+          "variant": "home",
+          "file": "art_sources/heidenheim_home_body.png",
+          "sha256": "e53e85eda9185623ee8ba5e049eb52dd9837dbf05216ce32f0311add808994a3",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kit_body_heidenheim2627h.png",
+          "author": "WikipedyjniAK",
+          "license": "CC0-1.0",
+          "rights_evidence": "Commons file page, Licensing: uploader's CC0 dedication. Reviewed 2026-12-10.",
+          "official_reference": "https://eu.puma.com/de/de/pd/fc-heidenheim-26-27-heimtrikot-herren/789988?swatch=01",
+          "shorts": "#ff0000",
+          "socks": "#ff0000",
+          "trim": "#0000ff"
+        },
+        {
+          "variant": "away",
+          "file": "art_sources/heidenheim_away_body.png",
+          "sha256": "ef4f23cff29ea763f84bb72137d0a7ed57e53c48fbefc19220c3f75d2415bd4b",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kit_body_heidenheim2627a.png",
+          "author": "WikipedyjniAK",
+          "license": "CC0-1.0",
+          "rights_evidence": "Commons file page, Licensing: uploader's CC0 dedication. Reviewed 2026-12-10.",
+          "official_reference": "https://eu.puma.com/de/de/pd/fc-heidenheim-26-27-auswaertstrikot-herren/790008?swatch=02",
+          "shorts": "#0000ff",
+          "socks": "#0000ff",
+          "trim": "#ffffff"
+        }
+      ]
+    },
+    {
+      "id": "Q8466",
+      "name": "1. FC Kaiserslautern",
+      "crest": {
+        "file": "art_sources/kaiserslautern_crest.png",
+        "sha256": "93a9a16c8be9d23c7580053efc63251c03ae931b94aad02f117101821b7860d1",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FC_Kaiserslautern.png",
+        "author": "1. Fußball-Club Kaiserslautern e. V.",
+        "license": "PD-textlogo",
+        "rights_evidence": "Commons file page, Licensing: ineligible for copyright; Trademarked notice. Reviewed 2026-12-10.",
+        "era": "current emblem"
+      },
+      "kits": [
+        {
+          "variant": "home",
+          "file": "art_sources/kaiserslautern_home_body.png",
+          "sha256": "7072cdf9d910223be18a5890400369b4b3251614b19ea0ab37a6633fd93f8258",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kit_body_kaiserslautern2627h.png",
+          "author": "WikipedyjniAK",
+          "license": "CC0-1.0",
+          "rights_evidence": "Commons file page, uploader's CC0 dedication, 30 June 2026. Reviewed 2026-12-10.",
+          "official_reference": "https://castore.com/en-de/products/fc-kaiserslautern-men-26-27-home-shirt",
+          "shorts": "#d2212c",
+          "socks": "#d2212c",
+          "trim": "#ffffff"
+        },
+        {
+          "variant": "away",
+          "file": "art_sources/kaiserslautern_away_body.png",
+          "sha256": "eeb258f78128a84cfe4a62082f5768a786c86be9c42e6b9ee16a14536479d7ad",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kit_body_kaiserslautern2627a.png",
+          "author": "WikipedyjniAK",
+          "license": "CC0-1.0",
+          "rights_evidence": "Commons file page, uploader's CC0 dedication, 30 June 2026. Reviewed 2026-12-10.",
+          "official_reference": "https://castore.com/en-de/products/fc-kaiserslautern-men-26-27-away-shirt",
+          "shorts": "#174fb8",
+          "socks": "#174fb8",
+          "trim": "#d2212c"
+        }
+      ]
+    },
+    {
+      "id": "Q104770",
+      "name": "1. FC Köln",
+      "crest": {
+        "file": "art_sources/koeln_crest.png",
+        "sha256": "ba0771119d2b320f38a610857a882d4d2adb3efef107cce31acc2d8ea4557421",
+        "source_page": "https://commons.wikimedia.org/wiki/File:1._FC_Koeln_Logo_2014%E2%80%93.svg",
+        "original_file": "art_sources/koeln_crest.svg",
+        "original_sha256": "9791e87f2216ec36fbc14abb3853f4ee655ba7beacd1bd272bd0489931ee7cd2",
+        "author": "1. FC Köln",
+        "license": "CC-BY-SA-4.0",
+        "derivative_license": "CC-BY-SA-4.0",
+        "attribution": "1. FC Köln; source Wikimedia Commons, SVG rasterized and pixelated for FD; CC BY-SA 4.0",
+        "rights_evidence": "Commons VRT permission ticket 2023021010004546 and CC BY-SA 4.0; trademark notice. Reviewed 2026-12-10. The PNG is the Commons 500px raster of the SVG.",
+        "era": "2014–present"
+      },
+      "kits": [
+        {
+          "variant": "home",
+          "file": "art_sources/koeln_home_body.png",
+          "sha256": "e57899fb9d53319f88ef2a4209f2689366f86e82a846189c1b88e4bb75bb4e0e",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kit_body_koeln2627h.png",
+          "author": "WikipedyjniAK",
+          "license": "CC0-1.0",
+          "rights_evidence": "Commons file page, uploader's CC0 dedication, 1 July 2026. Reviewed 2026-12-10.",
+          "official_reference": "https://fc.de/fanshop/adidas/trikots/heimtrikot-2026-27",
+          "shorts": "#ffffff",
+          "socks": "#ffffff",
+          "trim": "#de162b"
+        },
+        {
+          "variant": "away",
+          "file": "art_sources/koeln_away_body.png",
+          "sha256": "6767a1bb06cbc313cdd3371d0fe67dbc7f1bd5aa6131aabf2c4418fe2e794a8a",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Kit_body_koeln2627a.png",
+          "author": "WikipedyjniAK",
+          "license": "CC0-1.0",
+          "rights_evidence": "Commons file page, uploader's CC0 dedication. Reviewed 2026-12-10.",
+          "official_reference": "https://fc.de/aktuelles/news/auswaertstrikot-2026-27-und-originals-kollektion-ab-sofort-erhaeltlich",
+          "shorts": "#d71920",
+          "socks": "#d71920",
+          "trim": "#ffffff"
+        }
+      ]
+    }
+  ]
+}

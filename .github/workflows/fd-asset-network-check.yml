@@ -1,15 +1,66 @@
-name: FD asset network check
+name: FD club graphics
 on:
-  workflow_dispatch:
   push:
+    branches: [calibracao-passo-2-3]
     paths:
       - '.github/workflows/fd-asset-network-check.yml'
+      - 'club_art.py'
+      - 'club_art_sources.json'
+      - 'club_art_queue_2026-27.csv'
+      - 'art_sources/**'
+      - 'godot/art/clubs/**'
+      - 'godot/club_visuals.gd'
+      - 'godot/manager_home.gd'
+      - 'godot/live_pitch.gd'
+      - 'godot/test_club_visuals.gd'
+      - 'godot/test_manager_home.gd'
+      - 'test_club_art.py'
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: 'Alphabetical prefix to render (available reviewed clubs only)'
+        type: number
+        required: true
+        default: 20
+      verify_reference_network:
+        description: 'Probe Commons pages from the runner; build still uses vendored files'
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: read
 jobs:
-  check:
+  graphics:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
-      - name: Check Wikimedia API connectivity
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install deterministic renderer
+        run: python -m pip install Pillow==13.0.0
+      - name: Probe reviewed reference pages when requested
+        if: ${{ inputs.verify_reference_network }}
         run: |
-          curl --fail --show-error --silent --retry 2 --max-time 30 -A 'FD personal game asset reference audit/1.0' 'https://commons.wikimedia.org/w/api.php?action=query&meta=siteinfo&format=json' -o /tmp/fd-wikimedia.json
-          python -c "import json; print(json.load(open('/tmp/fd-wikimedia.json'))['query']['general']['sitename'])"
+          curl -fLsS --retry 2 --max-time 30 -A 'FD reference audit/1.0' 'https://commons.wikimedia.org/wiki/File:1._FC_Heidenheim_1846.png' -o /tmp/fd-crest-page.html
+          curl -fLsS --retry 2 --max-time 30 -A 'FD reference audit/1.0' 'https://commons.wikimedia.org/wiki/File:Kit_body_heidenheim2627h.png' -o /tmp/fd-kit-page.html
+          test -s /tmp/fd-crest-page.html
+          test -s /tmp/fd-kit-page.html
+      - name: Rebuild the reviewed alphabetical batch
+        run: |
+          python club_art.py --limit ${{ inputs.batch_size }}
+          git diff --exit-code -- godot/art/clubs
+          python -m unittest -v test_club_art test_crest_assets test_crest_catalog
+      - name: Download official Godot 4.7.2
+        run: |
+          curl -fLsS --retry 2 --max-time 180 'https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip' -o /tmp/fd-godot.zip
+          unzip -q /tmp/fd-godot.zip -d /tmp/fd-godot
+          chmod +x /tmp/fd-godot/Godot_v4.7.2-stable_linux.x86_64
+      - name: Verify offline import, kits, UI and match drawing
+        run: |
+          /tmp/fd-godot/Godot_v4.7.2-stable_linux.x86_64 --headless --path godot --editor --quit
+          /tmp/fd-godot/Godot_v4.7.2-stable_linux.x86_64 --headless --path godot --script res://test_club_visuals.gd
+          /tmp/fd-godot/Godot_v4.7.2-stable_linux.x86_64 --headless --path godot --script res://test_manager_home.gd
+          /tmp/fd-godot/Godot_v4.7.2-stable_linux.x86_64 --headless --path godot --script res://test_live_pitch.gd
+

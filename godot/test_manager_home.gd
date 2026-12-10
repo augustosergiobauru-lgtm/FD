@@ -33,7 +33,22 @@ func run():
 	if home.runtime.state.coins!=600:
 		quit(3)
 		return
+	home.show_page("Uniformes")
+	if home.runtime.asset_catalog.size()!=6:
+		quit(4)
+		return
+	home.buy_kit()
+	if home.runtime.state.coins!=0 or home.runtime.state.get("owned_assets",[]).size()!=1:
+		quit(5)
+		return
+	var kit_id: String = home.runtime.state.owned_assets[0]
+	var kit: Dictionary = home.runtime.asset_catalog[kit_id]
+	home.equip_kit(kit_id,str(kit.variant))
+	if home.runtime.state.get("equipped_assets",{}).get(str(kit.variant),"") != kit_id:
+		quit(6)
+		return
 	DirAccess.remove_absolute(path)
 	DirAccess.remove_absolute(source)
 	print("Manager home economy UI passed")
 	quit(0)
+
