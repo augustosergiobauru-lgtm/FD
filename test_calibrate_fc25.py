@@ -38,6 +38,25 @@ class TestFC25Loader(unittest.TestCase):
         self.assertIn('jun soo byeon', by_name)
         self.assertEqual(by_name['jun soo byeon']['comp'], 'KOR-L1')
 
+    def test_round14_league_codes_match_fd_competitions(self):
+        # Round 14: the map used CHN-SL/GRC-SL/ARE-PL/SCO-PL/CHE-SL/AUT-BL,
+        # but the FD competition codes (history.club_seasons) are
+        # CHN-L1/GRC-L1/ARE-L1/SCO-L1/CHE-L1/AUT-L1, so no FC25 row in
+        # those leagues could ever match. The loaded rows must carry
+        # the FD codes.
+        rows = load_fc25(ROOT / 'raw' / 'fc25_sofifa.csv')
+        leagues = {r['comp'] for r in rows}
+        for comp in ('CHN-L1', 'GRC-L1', 'ARE-L1', 'SCO-L1', 'CHE-L1', 'AUT-L1'):
+            self.assertIn(comp, leagues)
+        for comp in ('CHN-SL', 'GRC-SL', 'ARE-PL', 'SCO-PL', 'CHE-SL', 'AUT-BL'):
+            self.assertNotIn(comp, leagues)
+        self.assertEqual(FC25_LEAGUE_TO_COMP['Super League (China PR)'], 'CHN-L1')
+        self.assertEqual(FC25_LEAGUE_TO_COMP['Super League (Greece)'], 'GRC-L1')
+        self.assertEqual(FC25_LEAGUE_TO_COMP['Pro League (United Arab Emirates)'], 'ARE-L1')
+        self.assertEqual(FC25_LEAGUE_TO_COMP['Premiership (Scotland)'], 'SCO-L1')
+        self.assertEqual(FC25_LEAGUE_TO_COMP['Super League (Switzerland)'], 'CHE-L1')
+        self.assertEqual(FC25_LEAGUE_TO_COMP['Bundesliga (Austria)'], 'AUT-L1')
+
     def test_drift_conversion(self):
         self.assertEqual(fc25_to_fd(75), 76)
         self.assertEqual(fc25_to_fd(94), 94)

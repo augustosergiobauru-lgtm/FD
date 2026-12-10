@@ -1,0 +1,1325 @@
+person_id,name,birth_date,nationality,club,position,overall,version_id
+Q136842144,Khalid Abu El Haija,2005-11-13,Palestine,1. FC Nürnberg,DF,66,3ebc73c21ff3d44b1bd45f98
+Q138298576,Marko Soldić,2010-01-06,,1. FC Nürnberg,MF,66,08f5e1f6c511d60697f510ac
+Q139185338,Linus Güther,,,1. FC Union Berlin,MF,75,e7b512f7cc1f8781819a06c2
+Q135440599,Manga Foe Ondoa,2005-01-12,France,A.C. Monza,MF,75,c01c76d1a96f79f1e4a860a7
+Q141158470,Mathis Mout,,,A.C. Monza,MF,75,c9ce6a1e130d165914ffffd0
+Q137179503,Valeri Vladimirov,2008-06-04,,AC Milan,DF,75,48fbe85c1c3f17654e4f29b1
+Q140065551,Federico Croci,,,ACF Fiorentina,FW,75,f214fbb54a77a70439a77fd3
+Q134048353,Elyes Saïdi,2008-12-15,Morocco,AJ Auxerre,MF,75,d32fb57433a426c9108395ea
+Q141441283,Anis Soubeir,,,AS Monaco FC,MF,75,2f1dffb7f623ce53c0984ede
+Q142146945,Oumar Konaté,,,AS Monaco FC,FW,75,f7ae0f4fc7ca7837d3ed62b1
+Q141403452,Safouane Benzahra,,,AS Monaco FC,FW,75,eb784e0764bc52e94f8fd1f8
+Q131322217,Ylan El Hadary,2006-08-19,Madagascar,AS Nancy,FW,66,70aa1372487b2cbc55138509
+Q126290460,Alessandro Di Nunzio,2007-04-21,Italy,AS Roma,MF,75,6192d1530770d8950a9e00fb
+Q141169429,Emanuele Lulli,,,AS Roma,DF,75,eb1d69edf9de2cef39aefd8c
+Q131905664,Giorgio De Marzi,2007-04-18,United States,AS Roma,GK,75,ea051845ee980fcf208227fb
+Q26251762,Bruno Paz,1998-04-23,Portugal,ASC Oțelul Galați,MF,64,2a1ca8c14a1c6a46649cdc67
+Q42373053,Conrado,1997-04-03,Brazil,ASC Oțelul Galați,DF,64,dc40a728daa47af04cf11632
+Q140573644,Dragoș Aftene,,,ASC Oțelul Galați,MF,64,31cef13b10860efbcec6c593
+Q123465946,Luan Campos,2002-03-19,Brazil,ASC Oțelul Galați,FW,64,532b8c31de7baeec21e1529c
+Q140589209,Robert Cojoc,,,ASC Oțelul Galați,MF,64,133d40214759fb4175578ede
+Q26704553,Zé Turbo,1996-10-22,Guinea-Bissau,ASC Oțelul Galați,FW,64,2d5f833c6e5f9260d17ab985
+Q113130088,Weslley Patati,2003-10-01,Brazil,AZ Alkmaar,FW,73,8269d497c49b2b687aaa2bae
+Q141988613,Tobias Leikanger,,,Aalesunds FK,MF,73,7bd945f4b774fedd1bc0d1b5
+Q137711534,Tómas Kristjánsson,2008-02-27,,Aarhus Gymnastikforening,MF,73,6a1dc258062fd4d6a1a86c97
+Q135434628,Faisal Al-Subiani,2003-07-07,Saudi Arabia,Abha Club,MF,73,c9b9f943e5b0f25ec760d03e
+Q64681273,Mohammed Al-Dossari,1999-07-11,Saudi Arabia,Abha Club,DF,73,fc742455357026ffa1155058
+Q12243452,Mustafa Malayekah,1986-05-21,Saudi Arabia,Abha Club,GK,73,ef6a86f065d7b9b3ea2de740
+Q141321308,Andro Babić,,,Académico de Viseu F.C.,MF,73,fd8491d397aaa3082783441a
+Q117112129,Miguel Ángel Brau,2001-12-27,Spain,Académico de Viseu F.C.,DF,73,63e478479f473fe0798ce4e1
+Q58100326,Valery Fernández,1999-11-23,Spain,Académico de Viseu F.C.,FW,73,ddf438a8f899c5d6606ae948
+Q114031549,Álvaro Zamora,2002-03-09,Costa Rica,Académico de Viseu F.C.,FW,73,18c84d343c4c866230a19a09
+Q124131635,Ajak Riak,2000-12-12,South Sudan,Adelaide United FC,FW,64,484b1691b8b89ac25e5d8c4f
+Q138028622,Brody Burkitt,2006-03-26,,Adelaide United FC,FW,64,31b058430847580a84e2660f
+Q60576009,Mohammed Al-Shanqiti,1999-05-15,Saudi Arabia,Al Faisaly FC,DF,73,74d64092d9788195062d5f5c
+Q47499725,Yousef Al-Shammari,1997-12-09,Saudi Arabia,Al Faisaly FC,FW,73,496403e4f99558895fb1e18f
+Q22673885,Habib Al-Wotayan,1996-08-08,Saudi Arabia,Al Fateh SC,GK,73,6e90f018338e69988ccf1e03
+Q134493925,Houssam Essadak,2005-07-30,Morocco,Al Fateh SC,MF,73,b4db1cace9dd5ccd798e9ea0
+Q111889885,Abdulaziz Al-Aliwa,2004-02-11,Saudi Arabia,Al Qadsiah FC,MF,73,7ffb1abe68c652a137306d61
+Q134939201,Mahamadou Sangaré,2007-03-06,,Al Qadsiah FC,FW,73,5c8e56320f72576683b03a3c
+Q60914921,Meshari Sunyur,2001-01-01,Saudi Arabia,Al Qadsiah FC,GK,73,6998488bd2d4e84b589b55b2
+Q136914151,Abdulaziz Masnom,2006-02-06,Yemen,Al Shabab Club,FW,73,0fb73ed8433948aaad5a051b
+Q28923551,Abdulrahman Al-Aboud,1995-06-01,Saudi Arabia,Al Shabab Club,MF,73,fe4d8ba55cbb98915d7e8fff
+Q22673980,Ali Al-Bulaihi,1989-11-21,Saudi Arabia,Al Shabab Club,DF,73,eb849a57f3a223420d834ffa
+Q68171249,Mohammed Al-Mahasneh,1997-04-28,Saudi Arabia,Al Shabab Club,GK,73,d3fb4323589dd9a211fde1ce
+Q50391375,Awn Al-Saluli,1998-09-02,Saudi Arabia,Al Taawoun FC,DF,73,ca59a11780d1bca59c6061b4
+Q123495738,Jair Collahuazo,2006-01-21,Ecuador,Al Taawoun FC,DF,73,e43d4c79496023629dc2e9f4
+Q30082508,Firas Al-Buraikan,2000-05-14,Saudi Arabia,Al-Ahli Saudi FC,FW,73,1fcd18a72b44421cdf300db1
+Q135476935,Ibrahima Diaby,2007-03-17,,Al-Ahli Saudi FC,MF,73,845f57fc410c9ca8fce7701e
+Q125489412,Saeed Baattiah,2000-01-01,,Al-Ahli Saudi FC,DF,73,7e154e0e91c18a97da13be2b
+Q47499757,Abdullah Al-Khateeb,1995-03-12,Saudi Arabia,Al-Ettifaq Club,DF,73,66761a23182d8951bc35b36b
+Q24452269,Pedro Henrique,1995-10-02,Brazil,Al-Ettifaq Club,DF,73,d06e65ba80755f1765dbca02
+Q68167342,Abdullah Al-Qahtani,1997-01-01,,Al-Fayha Club,MF,73,2b4c557d2793582b7827a1bf
+Q61896000,Mansor Al-Beshe,2000-02-24,Saudi Arabia,Al-Fayha Club,MF,73,86c216819ecf541e8edaf75b
+Q141494207,Yago Souza,,,Al-Fayha Club,MF,73,c1f080b34ed1b76183945205
+Q97512246,Abdullah Al-Shanqiti,1999-09-01,Saudi Arabia,Al-Hazem FC,DF,73,e2784d2f0eb01db2b8376da9
+Q101064617,Mohamed Amine Ben Hamida,1995-12-15,Tunisia,Al-Hazem FC,DF,73,018561bdb21d9b9d9b6f6637
+Q30309069,Waleed Al-Shangeati,1994-01-09,Saudi Arabia,Al-Hazem FC,FW,73,adb902b76a8aaff7ff61f106
+Q116727939,Muath Faqeehi,2002-05-30,Saudi Arabia,Al-Ittihad Club (Jeddah),DF,73,5e329363f98a9f89af1c6474
+Q23304376,Fawaz Al-Sqoor,1996-04-23,Saudi Arabia,Al-Khaleej FC,DF,73,43b92b32114cce7e8f82e718
+Q120362499,Antoin Essomba,2003-12-01,Cameroon,Al-Kholood Club,FW,73,8f6b5fe126554408cd38946e
+Q30309031,Mohammed Mazyad,1991-12-10,Saudi Arabia,Al-Kholood Club,GK,73,dce62a4116096a9dbe26beb4
+Q135447069,Amin Abu Khalifa,2006-02-05,Jordan,Al-Riyadh SC,MF,73,d45cf0a2f26a80c039f38c9c
+Q60575967,Hussain Qassem,1997-09-21,Saudi Arabia,Al-Riyadh SC,DF,73,aa42bc21bec95fed48edc8c0
+Q26405377,Leandro Antunes,1997-07-28,Portugal,Al-Riyadh SC,FW,73,91449391f65b0fec91d14eba
+Q138296476,Mahmut Can Kara,2006-01-01,Turkey,Alanyaspor,GK,73,a445f003e7c985d217010438
+Q136543037,Antonio David Moreno,,,Albacete Balompié,MF,66,1a68f6e7f7f146c9800fd008
+Q21039367,Antonio Puertas,1993-02-21,Spain,Albacete Balompié,FW,66,402824042c24c5e3ba69dbee
+Q5858356,Felipe Pardo,1990-08-17,Colombia,Alianza Valledupar F.C.,MF,73,33169cf05ff0502767cc3f7d
+Q5815840,Johan Wallens,1992-08-03,Colombia,Alianza Valledupar F.C.,GK,73,1647074ae28d095f89015f9c
+Q60677595,Kevin Moreno,2000-07-23,Colombia,Alianza Valledupar F.C.,DF,73,6c6b1989b29010f6450d17d8
+Q88094361,Wiston Fernández,1998-01-04,,Alianza Valledupar F.C.,MF,73,f425316fed0ae4feb199d72f
+Q138003299,Berat Perçin,2005-09-20,Turkey,Amed S.F.K.,DF,73,f7521b3c0b693c8a560baa38
+Q104835687,Brayan Córdoba,1999-09-18,Colombia,América de Cali,DF,73,d0908379b263fdb14f140b6c
+Q24062428,Luis Quiñones,1991-06-26,,América de Cali,MF,73,7d061692e40b22c3d44e2d56
+Q114841915,Amine Sbaï,2002-08-08,Morocco,Angers SCO,FW,75,5fc637c1ab713a73b4ac08ae
+Q140633732,Maël Gernigon,,,Angers SCO,DF,75,aa1ea9c3737d9b6ff32694e0
+Q135615356,Marli Salmon,2009-08-29,United Kingdom,Arsenal F.C.,DF,75,d01128d356e72b1dcbeb1ea1
+Q130442747,Max Dowman,2009-12-31,United Kingdom,Arsenal F.C.,FW,75,29dcfb70e41536eb4cc53607
+Q27893977,Don Bolsius,1998-11-29,Kingdom of the Netherlands,Ascoli Calcio 1898 FC,FW,66,c4fbb7f410c9b100a3ad8aa5
+Q141505263,Manuel Alagna,,,Ascoli Calcio 1898 FC,DF,66,3ecbd0f0abd6e6fa50ffc205
+Q109323354,Mohammed Chakir,2000-10-29,Italy,Ascoli Calcio 1898 FC,FW,66,dcb07f855d07bd8e355ff029
+Q66382836,Nicholas Rizzo,2000-03-11,Italy,Ascoli Calcio 1898 FC,DF,66,02eb2d3e60f287f897b6c882
+Q65718450,Anderson,1998-03-05,Brazil,Associação Chapecoense de Futebol,GK,73,636854aa2672e7e268c74971
+Q64010028,Bruno Tubarão,1995-03-28,Brazil,Associação Chapecoense de Futebol,DF,73,2791b4a9b1a1ad14d2913a31
+Q142208503,Gabriel Werner,,,Associação Chapecoense de Futebol,GK,73,ecd710d6e7746c49992d3f3b
+Q66309096,Heitor,2000-11-05,Brazil,Associação Chapecoense de Futebol,DF,73,d0f0469edbbb942afb2abc26
+Q84340462,João Paulo,1997-07-04,,Associação Chapecoense de Futebol,DF,73,187db41d45a5ebffacfb57d8
+Q16586609,Kevin Ramírez,1994-04-01,Uruguay,Associação Chapecoense de Futebol,FW,73,9e2582fc5884d73e822bd8a4
+Q28939711,Marcinho,1995-06-08,Brazil,Associação Chapecoense de Futebol,FW,73,fde9988d962dbf723c211cbd
+Q107552759,Matheus Aurélio,1999-06-23,Brazil,Associação Chapecoense de Futebol,GK,73,8ec3fd05679a47d0df6f6823
+Q124820791,Robert Santos,,,Associação Chapecoense de Futebol,MF,73,d593344ae9062dbabc03a3a3
+Q141548822,Rosivan,,,Associação Chapecoense de Futebol,MF,73,15511f6f2e2e72115d653416
+Q140986000,Túlio Eduardo,,,Associação Chapecoense de Futebol,FW,73,072a7122b515b6c5f84fe88f
+Q125918322,Fletcher Boyd,2008-01-26,United Kingdom,Aston Villa F.C.,MF,75,58a99e48c6bc71091dd945c2
+Q130279495,James Wright,2004-12-02,England,Aston Villa F.C.,GK,75,73c2b29eb703d706ae96c69f
+Q129084705,Mason Cotcher,,,Aston Villa F.C.,FW,75,e6ab2b7cd8eefb28c8359bb8
+Q115814681,Rory Wilson,2006-01-05,,Aston Villa F.C.,FW,75,d494449122896bc70bd44a07
+Q130360244,Travis Patterson,2005-10-06,,Aston Villa F.C.,DF,75,3c49f12f6f6e152e062ddb6c
+Q18044401,Franck Kessié,1996-12-19,Ivory Coast,Atalanta BC,MF,75,f5c21bcc6319f1315e57a609
+Q141494241,Javison Idele,,,Atalanta BC,DF,75,3a00efa232d31e19769d2d56
+Q136318830,Relja Obrić,2005-05-25,Slovenia,Atalanta BC,DF,75,fad966f1ef3282e8a27e4bff
+Q123738735,Asier Hierro,2005-05-06,Spain,Athletic Bilbao,FW,75,076b5bca5f06f634412f2794
+Q86327307,Cameron Dunbar,2002-10-22,United States,Atlanta United FC,MF,73,df7fbe72997bd290f5d91026
+Q118954973,Daniel Chica,2002-02-18,,Atlanta United FC,DF,73,50b68af8fcfc1043a4023174
+Q141222656,Enzo Dovlo,,,Atlanta United FC,MF,73,69f8f30ab45829a37eec939b
+Q140676555,Ignacio Suarez,,,Atlanta United FC,MF,73,906c224debd0d575b7e64032
+Q20015573,Lucas Hoyos,1990-04-27,Argentina,Atlanta United FC,GK,73,035928f2b13ad8ec0e6d612a
+Q106804819,Matías Galarza,2002-02-11,Paraguay,Atlanta United FC,MF,73,7174127971186188bf064dcc
+Q61708625,Adonis Frías,1998-03-17,Argentina,Atlas F.C.,DF,73,594061bce58ecc50540d2199
+Q111569476,Luís Esteves,2002-01-01,Portugal,Atlas F.C.,MF,73,b5cffbf05fabfc57163e4545
+Q141496130,Aldair Zárate,,,Atlético Bucaramanga,MF,73,8bc37a3b251f77fe69d5aee9
+Q85327263,Carlos de las Salas,1998-04-26,Colombia,Atlético Bucaramanga,DF,73,580206acaff10e07ece0604d
+Q81266479,Cristopher Fiermarín,1998-01-01,Uruguay,Atlético Bucaramanga,GK,73,7981cac4c080318239406ea1
+Q27663141,Fabry Castro,1992-02-21,Colombia,Atlético Bucaramanga,MF,73,f83d330ae83a98ac9bb560ac
+Q128869997,Gustavo Charrupí,2004-07-22,Colombia,Atlético Bucaramanga,MF,73,3c7a4addb794c8f9bbbfe034
+Q19832963,Jhon Fredy Salazar,1995-04-01,Colombia,Atlético Bucaramanga,FW,73,b642576ead3061815dd56464
+Q28816053,Omar Albornoz,1995-09-28,Colombia,Atlético Bucaramanga,FW,73,2324fad08c633143900f1d1e
+Q53027837,Déiber Caicedo,2000-03-25,Colombia,Atlético Junior,FW,73,db4827a2faeef75e914a1396
+Q19957831,Francisco Fydriszewski,1993-04-13,Argentina,Atlético Junior,FW,73,9d120adf6f188fb47cd14c53
+Q6170016,Yimmi Chará,1992-04-02,Colombia,Atlético Junior,FW,73,a17750a6f0fe1b0d8be1e4ef
+Q139892525,Jorge Domínguez,,,Atlético Madrid,DF,75,ccd94c685539c660f10e917a
+Q368441,James Rodríguez,1991-07-12,Colombia,Atlético Nacional,MF,73,88bbee325e778759087ad1df
+Q81039962,David Rodríguez,2002-05-05,Mexico,Atlético San Luis,MF,73,06f286ddb4768afcb2e8024c
+Q124356273,Johan Caicedo,2004-03-13,,Atlético San Luis,MF,73,1b1581587c436cecedf44a45
+Q6300761,Juanpe,1991-04-30,Spain,Atlético San Luis,DF,73,31dc0ed6cd2b04d4fe35beef
+Q124248809,Miguel García,2001-10-14,Mexico,Atlético San Luis,MF,73,06e2fc5aa6a596c63acc8037
+Q115492440,Rafa Llorente,2002-12-06,Spain,Atlético San Luis,FW,73,c35f53904bca0d1fb7fbe1a0
+Q132672625,Ronaldo Nájera,2003-02-24,,Atlético San Luis,MF,73,45febb71c516cf2a2bf2c831
+Q140681752,Aaron Cartwright,,,Auckland FC,FW,64,dd348018b9441402adf4f593
+Q140561604,Daniel Normann,,,Auckland FC,MF,64,5577e53aecc067e231c53d57
+Q139897262,Isa Prins,,,Auckland FC,FW,64,fa9cf151ca06e586c57af283
+Q136284816,Luka Vicelich,2008-05-15,New Zealand,Auckland FC,DF,64,c537a82e9b8de905dc3490bb
+Q123401309,Marley Leuluai,2006-01-01,,Auckland FC,MF,64,6758d845dd868e8b12a365bc
+Q140568103,Ronan Wynne,,,Auckland FC,DF,64,e7b9771e61a483b455008d6e
+Q140068859,Van Fitzharris,,,Auckland FC,FW,64,95cb7b8269189b5e5b73e7c4
+Q114399209,Jorge Alastuey,2003-05-14,Spain,Austin FC,MF,73,88cff8bb8435df48847d0791
+Q121362296,Mateja Đorđević,2003-01-17,Serbia,Austin FC,DF,73,42d01e601f31fe750d08263b
+Q136462869,Abdul Hanan Sani Brown,2006-07-03,Japan,Avispa Fukuoka,FW,73,7361ff533bfe92ed17c4db1e
+Q106871603,Daiki Fukazawa,1998-08-21,Japan,Avispa Fukuoka,DF,73,217e89105735382c1f9227b1
+Q55973303,KennedyEgbus Mikuni,2000-06-23,Japan,Avispa Fukuoka,DF,73,a5db9151a71703fa1d9c1a59
+Q274523,Oriol Romeu,1991-09-24,Spain,Avispa Fukuoka,MF,73,de738f668a093d7259f1ff57
+Q118696442,Shu Morooka,2000-12-09,Japan,Avispa Fukuoka,FW,73,68a8b4e90e12f27274fe0906
+Q30934020,Takumi Nagaishi,1996-02-16,Japan,Avispa Fukuoka,GK,73,4bc36510e37cffca9c00bd53
+Q110826627,Werik Popó,2001-10-17,Brazil,Avispa Fukuoka,FW,73,e02ddabafca5721b612568f9
+Q129777758,Herba Guirassy,2006-08-29,Guinea,BSC Young Boys,MF,73,31dae630bdfd162809820d1c
+Q142090998,Chen Kangyue,,,Beijing Guoan F.C.,MF,64,9e3675456459e965a339cfb4
+Q137793989,Deng Jiefu,2007-06-28,,Beijing Guoan F.C.,DF,64,e338342ce54fc69cf4979531
+Q140943462,Jiang Zicheng,,,Beijing Guoan F.C.,FW,64,ce648c8a7b441ee8ac2d8b9f
+Q15964397,Serginho,1995-03-15,Brazil,Beijing Guoan F.C.,MF,64,b4c7839f6e472b090d36c0bd
+Q139488939,Alioune Sylla,,,Benevento Calcio,GK,66,13b5528e10b44800952d5fd7
+Q66466832,Antonis Siatounis,2002-08-26,Greece,Benevento Calcio,MF,66,f4967dd2f2f7099e4f07dada
+Q108906903,Pier Luigi Simonetti,2001-01-04,Italy,Benevento Calcio,MF,66,5a48d7b2d6619045a04786b3
+Q136547034,Ozan Sevim,2007-01-24,Turkey,Beşiktaş J.K.,MF,73,08b4771ed9a348ec8c3b4ecf
+Q125826135,İlhan Fakılı,,,Beşiktaş J.K.,MF,73,7f64a2897b95fe6d903a0245
+Q130307992,Felix Goddard,2004-03-09,,Blackburn Rovers F.C.,GK,66,91d5f12d79ebc855e9d986cc
+Q141601186,Harvey Higgins,,,Blackburn Rovers F.C.,FW,66,883f71355c1fd03f35043eca
+Q59924705,Oladapo Afolayan,1997-09-11,United Kingdom,Blackburn Rovers F.C.,FW,66,559b7daaebd4812450f3e2cf
+Q113367951,Jay Enem,2003-03-11,,Bologna FC 1909,FW,75,cea9067d26a47d0fdaeea18f
+Q123575101,Ukko Happonen,2007-03-13,Finland,Bologna FC 1909,GK,75,2801cdb9db95a12e8027800b
+Q4865527,Bastos,1991-11-23,Angola,Botafogo FR,DF,73,06ae6b5a5ab10585dd17b188
+Q99557093,Danilo,2001-04-29,Brazil,Botafogo FR,MF,73,574a1e5941d576ed487ce727
+Q15991578,Fernando Marçal,1989-02-19,Brazil,Botafogo FR,DF,73,94775ebf1bb9039d823ad70e
+Q53649203,Kaio,1995-09-18,Brazil,Botafogo FR,DF,73,b45dce33d5f074d251f9f14b
+Q137216953,Riquelme,2007-01-03,,Botafogo FR,DF,73,43ddabd055feb1ead68c273b
+Q99372758,Delio Ramírez,2000-11-25,,Boyacá Chicó F.C.,MF,73,96a4a657057f1d1513558cd3
+Q65159360,Juan Carlos Díaz,2001-05-20,Colombia,Boyacá Chicó F.C.,MF,73,f1f6525db0eaef03882124c3
+Q60736895,Juan Palma,1999-07-18,Colombia,Boyacá Chicó F.C.,DF,73,9b6098e69f6bca18503daba7
+Q56737237,Juan Peñaloza,2000-05-03,Colombia,Boyacá Chicó F.C.,MF,73,29ba85878c51fb1902ada654
+Q18697298,Sebastián Salazar,1995-09-30,Colombia,Boyacá Chicó F.C.,MF,73,39f33b838cdca1eab7c7515f
+Q11096409,Yesus Cabrera,1990-09-15,Colombia,Boyacá Chicó F.C.,MF,73,ffc02f24e7581e21e5766188
+Q141478491,Younes Ibrahim,,,Brighton & Hove Albion F.C.,MF,75,7834ea17bc59599e8f5b0515
+Q109324239,Gustavo Nescau,2000-03-12,Brazil,Bucheon FC 1995,FW,73,5dadf617f09e0f4c1332ddde
+Q101247588,Jefferson Galego,1997-04-04,Brazil,Bucheon FC 1995,FW,73,073825391cf4b04bd1cf0a32
+Q19603668,Jo Seong-joon,1990-11-27,South Korea,Bucheon FC 1995,DF,73,918f625719dacb043760933f
+Q24452284,Kim Hyung-geun,1994-01-06,South Korea,Bucheon FC 1995,GK,73,23ca7d5ad2494c1612dce0d5
+Q62582612,Park Jeong-in,2000-10-07,South Korea,Bucheon FC 1995,FW,73,c63c96eac516d270307212d0
+Q6147586,Jamie Vardy,1987-01-11,United Kingdom,Burnley F.C.,FW,66,cdc87824bb5ec97b158bfeea
+Q112112780,Oluwaseun Adewumi,2005-02-23,Austria,Burnley F.C.,FW,66,c7845d7972ce05a973332d80
+Q21181171,Fernando González,1994-01-27,Mexico,C.D. Guadalajara,MF,73,7817c90e1ded945201853ce2
+Q121463453,Fernando Nava,2004-06-08,Bolivia,C.D. Nacional,FW,73,2ab5ebe4888786d7ed90f74d
+Q123399120,Josué Souza,2005-04-25,,C.D. Nacional,MF,73,e5a7ff52deffb81410acc0ed
+Q141717827,Henrique Silva,,,C.D. Santa Clara,DF,73,5393fe97aed97a1c8c3808fc
+Q135981011,Léo Jacó,2005-04-06,,C.D. Santa Clara,FW,73,88ebb860f45e6f7ad35e3b73
+Q124949932,Ythallo,2004-07-22,Brazil,C.D. Santa Clara,DF,73,271398e4deae23b736658082
+Q124258490,Rodrigo Dudok,2007-07-25,Uruguay,C.F. Estrela da Amadora,FW,73,0baaee25a156feb5130900fa
+Q129764672,César Bustos,2005-08-27,Mexico,C.F. Monterrey,DF,73,3c76906884fe85ebfece36e6
+Q607790,Tecatito Corona,1993-01-06,Mexico,C.F. Monterrey,MF,73,fc0e6ba0d44f1c817f4e6c5b
+Q64943936,Andrés Arroyo,2002-01-20,Colombia,C.F. Pachuca,MF,73,a9faa3b5fde5af65ff7eb2a0
+Q133455858,Pedro Budib,2004-04-07,Lebanon,C.F. Pachuca,DF,73,63a4ebc066f1aef64d283e69
+Q60841909,Enrique Zauner,2000-03-04,Germany,C.S. Marítimo,FW,73,edd8de458d6adb600c5916f5
+Q137427252,Francisco Gomes,2004-04-14,Portugal,C.S. Marítimo,FW,73,89ffd3dc0184d3b10e540a5e
+Q111717577,Jesús Santiago,2004-02-26,Spain,C.S. Marítimo,MF,73,f3a4667c495f42641eb99a8c
+Q131313255,José Melro,2004-05-26,Portugal,C.S. Marítimo,FW,73,6ad31348199ae39a225a0076
+Q56065094,Mons Bassouamina,1998-05-28,Republic of the Congo,C.S. Marítimo,FW,73,ca23de7dc1797376e5cff23c
+Q117034899,Simo Bouzaidi,1999-11-16,Morocco,C.S. Marítimo,FW,73,2f8eef2c9aa1d3c250c1e95e
+Q141168862,Matías Orozco,,,CD Castellón,MF,66,746c6c2e09cacbdfaab9b4eb
+Q131737599,Tincho Conde,2003-03-25,Spain,CD Castellón,DF,66,abadf89aad68cc230410ae22
+Q121364134,Aingeru Olabarrieta,2005-11-14,Spain,CD Eldense,FW,66,46ea275694286755ade01f1d
+Q122549117,Alejandro Ibarrondo,2001-05-16,Spain,CD Eldense,DF,66,ffcb68db28ca93456929c935
+Q122740558,Dinis Rodrigues,2005-01-12,,CD Eldense,FW,66,75bbcf28988974ca18848821
+Q127031848,Marcos Bustillo,2001-01-12,Spain,CD Eldense,MF,66,a8a9eec793e6ca81fe39ce46
+Q129578549,Ramon Vila,2000-01-01,Spain,CD Eldense,GK,66,c8433aa282d30fa965e7270a
+Q58323200,Javi Montero,1999-01-14,Spain,CD Leganés,DF,66,6eba8e8a443891ffd197ed76
+Q137216361,Suleiman El Haddadi,2006-02-13,,CD Leganés,FW,66,7cbd4bdfa6f02c3c77a976b5
+Q65952323,Alain Ribeiro,1997-07-08,Spain,CE Sabadell FC,MF,66,3705107c0201e05e27ff52db
+Q140560308,Arthur Bonaldo,,,CE Sabadell FC,MF,66,1361677e8a7bdeb2ccadb6a1
+Q113960066,Eneko Aguilar,2000-04-21,,CE Sabadell FC,MF,66,c762461a3f877af010df890e
+Q140600228,Genar Fornés,,,CE Sabadell FC,DF,66,8da8d1092f4452c20db2a2fd
+Q113530623,Javi López-Pinto,2002-05-05,Spain,CE Sabadell FC,FW,66,5dd480cb419658712b2586a5
+Q140567842,Joel Priego,,,CE Sabadell FC,MF,66,f1c5676f6bd91d4d0884862d
+Q140779299,José Ortega,,,CE Sabadell FC,GK,66,7abe077f5ee8a27d704673ba
+Q140680568,Kaiser,,,CE Sabadell FC,DF,66,8bd8376fce31e81e3e8ffd6e
+Q113169811,Marc Vidal,2000-02-14,Spain,CE Sabadell FC,GK,66,4917a99291ab82d5aa06b988
+Q140643859,Miki Codina,,,CE Sabadell FC,DF,66,eea6a7b6893ecc51f37da257
+Q140544925,Quadri Liameed,,,CE Sabadell FC,MF,66,6ee28044216dfe7cc1b752d8
+Q123905473,Ton Ripoll,,,CE Sabadell FC,FW,66,026e4bb9ad30b187eb0ff8d3
+Q137918365,Urri,1997-12-02,,CE Sabadell FC,MF,66,2ade607ef66417d9da757776
+Q142088337,Yussif Owusu,,,CE Sabadell FC,MF,66,d6032c9478b2195b60d3ea18
+Q121302116,Óscar Sanz,2000-03-08,Spain,CE Sabadell FC,MF,66,d30bfd1b77a484be2e9ae597
+Q138116244,Noah Streit,2005-10-11,Switzerland,CF Montréal,FW,73,aed0fe2547281d95dbee609b
+Q56072730,Adi Nalić,1997-12-01,Sweden,CFR Cluj,MF,64,6d80c260f3a25618df06120d
+Q18746588,André Moreira,1995-12-02,Portugal,CFR Cluj,GK,64,2c96731b21f7d29cc77ca105
+Q4272457,Billel Omrani,1993-06-02,Algeria,CFR Cluj,FW,64,943f70742d677cb16545f6ab
+Q26405415,Bruno Costa,1997-04-19,Portugal,CFR Cluj,MF,64,dff62fe6b2a19043a7208eb5
+Q124691823,Cristian Perea,2005-08-17,Spain,CFR Cluj,MF,64,8da35857fd4a56e2adbd63c0
+Q137842139,Ilija Mašić,1999-04-08,Bosnia and Herzegovina,CFR Cluj,DF,64,7bf3fb41152b0c5cb442d27a
+Q110378503,Iva Gelashvili,2001-04-08,,CFR Cluj,DF,64,5e2c3c330c6d6da07dac4dac
+Q123996765,Leo Saca,2007-01-01,,CFR Cluj,DF,64,56255cd06148e78ba5acd5dc
+Q131516105,João Victor,2007-01-01,Brazil,CR Flamengo,DF,73,05b8012cbd413dfc402b490d
+Q20994037,Nicolás De La Cruz,1997-06-01,Uruguay,CR Flamengo,MF,73,510502251b0977325560402e
+Q117808437,Matheus Carvalho,2002-03-18,Brazil,CR Vasco da Gama,MF,73,6f5a33edc9d6d05fcf29dce0
+Q141758974,Paulinho,,,CR Vasco da Gama,DF,73,43bca50cdb3c0295169f4ef3
+Q139771767,Ramon Rique,,,CR Vasco da Gama,MF,73,10bf28e389da66df2e74a7b1
+Q138114753,Alexandru Iamandache,1999-09-14,,CS Universitatea Craiova,MF,64,78d7ab76de6611381cac2f5b
+Q104674493,Baptiste Roux,1999-11-26,France,CS Universitatea Craiova,DF,64,2bde6a574501571f85f5f87d
+Q141355294,Noah Anyadike,,,Cardiff City F.C.,DF,66,7aacc3572acf5f44a27fb432
+Q73789849,Nicolò Cudrig,2002-08-01,Italy,Carrarese Calcio 1908,FW,66,f64cacd8959d2886030da8e8
+Q125759181,JP,2005-04-19,,Casa Pia A.C.,MF,73,7a7f01ee5adc9bc4b13722ed
+Q115804275,Lipe,2002-02-19,Brazil,Casa Pia A.C.,DF,73,d456784e032677b0e1424005
+Q132129020,Landon Emenalo,2008-01-18,United Kingdom,Celtic F.C.,DF,73,dab5b1907670444f446e9993
+Q109974159,Chris Donnell,2001-08-28,,Central Coast Mariners FC,MF,64,a88b08f3eb3b383268c6ebe9
+Q142310464,Presley Ortiz,,,Central Coast Mariners FC,FW,64,6bc4756d1f80084885e989c3
+Q130302636,Erick Nunes,2004-02-29,,Cercle Brugge KSV,MF,73,02df58590d05fa9589ea7c79
+Q26271406,Jean Thierry Lazare,1998-03-07,Ivory Coast,Cercle Brugge KSV,MF,73,d268c8897ee7df127e1980ba
+Q56600240,Javi Hernández,1998-05-02,Spain,Cerezo Osaka,DF,73,211f22ef73223ab1d10bcee4
+Q11365943,Kosuke Nakamura,1995-02-27,Japan,Cerezo Osaka,GK,73,b2915eb6d8b9741b43be2a93
+Q17685849,Koto Abe,1997-08-01,Japan,Cerezo Osaka,GK,73,7bacaea837f086c3597e8b0c
+Q97497485,Kōsei Okazawa,2003-10-22,Japan,Cerezo Osaka,MF,73,4d8edf67d224e5ebfc4a14bb
+Q83208367,Solomon Sakuragawa,2001-08-04,Japan,Cerezo Osaka,FW,73,4ad517f193425071c23fee86
+Q107168697,Yōta Komi,2002-08-11,Japan,Cerezo Osaka,FW,73,6c572dc9c306be597ffc8f80
+Q136108709,Rodolfo Aloko,2006-12-26,Benin,Charlotte FC,FW,73,9915e919c69eba6c1e11c8a6
+Q139823608,Will Cleary,,,Charlotte FC,DF,73,1e5881d478fc263f187eb5b0
+Q130318096,Alan Mwamba,2005-11-18,United Kingdom,Charlton Athletic F.C.,MF,66,2ee4f9c61a9239d7ba947dd2
+Q133800302,Otto Tiitinen,2008-04-25,,Charlton Athletic F.C.,MF,66,8020806a4c1be42a953408e7
+Q118904364,Tiernan Brooks,2003-06-17,United Kingdom,Charlton Athletic F.C.,GK,66,73c4e3d3c70ce3cebbd51ef5
+Q136678208,Mahdi Nicoll-Jazuli,2010-01-06,,Chelsea F.C.,MF,75,f70db15dc829e33772cde96a
+Q141950721,Olutayo Subuloye,,,Chelsea F.C.,DF,75,eb67d45092d797cd4e519bbc
+Q140775528,Reggie Watson,,,Chelsea F.C.,MF,75,cf15f7e942029c156458b6fe
+Q132861245,Chen Shihan,2005-01-01,People's Republic of China,Chengdu Rongcheng F.C.,MF,64,1aab29d84804075a321be82e
+Q137078294,Shuai Weihao,2009-01-05,,Chengdu Rongcheng F.C.,FW,64,472365c54dfc5058403c99cf
+Q107472506,Zhang Zili,2002-01-23,People's Republic of China,Chengdu Rongcheng F.C.,MF,64,aeeca16d5f1a351d4f643822
+Q133869020,Djé D'Avilla,2003-05-05,Ivory Coast,Chicago Fire FC,MF,73,0085b85db3d6a8fe815deebb
+Q135769827,Robert Turdean,,,Chicago Fire FC,MF,73,8dec6ca564c504b24234b827
+Q65769394,George Cîmpanu,2000-10-08,Romania,Chongqing Tonglianglong F.C.,FW,64,529c621b8fad25f20f78e423
+Q136745177,Li Zhenquan,,,Chongqing Tonglianglong F.C.,MF,64,687ec427aa6e116500dbe411
+Q140518445,Liu Jiale,,,Chongqing Tonglianglong F.C.,MF,64,2c132d5aa5942711a6e9bbd1
+Q22007162,Michael Ngadeu-Ngadjui,1990-11-23,Cameroon,Chongqing Tonglianglong F.C.,DF,64,c663bfa7184e88a98ea78d76
+Q131440993,Ng Yu Hei,2006-02-13,People's Republic of China,Chongqing Tonglianglong F.C.,MF,64,23aaacc1b71b4faaa181a5e6
+Q141794914,Wu Zitong,,,Chongqing Tonglianglong F.C.,GK,64,ae66696d514144061b99b696
+Q124071539,Xiang Yuwang,2003-12-18,People's Republic of China,Chongqing Tonglianglong F.C.,FW,64,1125b9a1398fd513e39c9f3b
+Q140521165,Yao Haoyang,,,Chongqing Tonglianglong F.C.,GK,64,32eb206dcc1e89582e95f15d
+Q44051991,Yerjet Yerzat,1993-01-04,People's Republic of China,Chongqing Tonglianglong F.C.,GK,64,5ecbf130c1cc1d4ea91c139d
+Q140343735,Yue Ruijie,,,Chongqing Tonglianglong F.C.,DF,64,6f1a76f8fe0a5439a55c58c7
+Q140392422,Zhang Yingkai,,,Chongqing Tonglianglong F.C.,DF,64,334184061eeeb029cfbcdc93
+Q132455408,Zhang Zhixiong,,,Chongqing Tonglianglong F.C.,MF,64,ca72b5810c4197a14c8f5b5d
+Q141305899,Alejandro Cárdenas,,,Club América,FW,73,b9fe4f11a50ba99320cf4e3c
+Q140621518,César Lugo,,,Club América,GK,73,a8dc91513dbf236abdd6758d
+Q140620341,Ícaro,,,Club América,MF,73,b0c6fddc4740411f15fd4779
+Q135741903,Dantas,2004-07-25,,Club Athletico Paranaense,DF,73,a39e671a5d39396f0b4e623b
+Q139072797,Gilberto dos Santos,,,Club Athletico Paranaense,DF,73,547727a9834da1b35818e414
+Q138303962,Jorge Rivaldo,2003-09-28,,Club Athletico Paranaense,FW,73,eb810b71894b8c5bd0d4cb1c
+Q118593930,Juan Portilla,1998-09-12,,Club Athletico Paranaense,MF,73,5621292d80a4330a9d37a463
+Q138298629,Riquelme,2005-04-23,,Club Athletico Paranaense,MF,73,7beb034a1e29a87aa0aa5870
+Q3180341,Manuel Arteaga,1994-06-17,Venezuela,Club Atlético Banfield,MF,73,1334efba4e6d0d7f9cdc5fb3
+Q113955046,Nacho Pais,2000-05-30,Argentina,Club Atlético Banfield,MF,73,b82513a3acf51f85e4676da5
+Q136616336,Thaiel Peralta,2008-09-21,Argentina,Club Atlético Huracán,MF,73,2457c8dc2245b4cf43639e87
+Q101016626,Imanol Machuca,2000-01-15,Malaysia,Club Atlético Independiente,FW,73,502293304c1a9840af9d3073
+Q124837380,Ronaldo de Jesús,2001-04-21,Paraguay,Club Atlético Lanús,DF,73,adffa2c68a9383aabc08445f
+Q135854952,Thomás de Martis,2008-06-26,Argentina,Club Atlético Lanús,FW,73,a2e9f1c7c78dda92e8a7677b
+Q124569494,Jeremías Martinet,2005-08-30,Chile,Club Atlético River Plate,GK,73,b34ab16f98b4a91e17e52f8d
+Q51405707,Jonathan Herrera,1998-01-01,Argentina,Club Atlético Sarmiento,FW,73,1dd21c58c303d5206398b8e2
+Q132171805,Wisdom Mike,2008-09-24,,Club Brugge KV,FW,73,a193b8c056d1000f939b2fa4
+Q141505166,Juan Guevara,,,Club León,DF,73,168b1ddfe1b231eaedca6fca
+Q9016514,Julio José González,1991-04-23,Mexico,Club León,GK,73,b76dfcaba4d75b2ac393ee4c
+Q113167802,Paul Bellón,1997-06-04,Mexico,Club León,DF,73,8af8e6e1feb1e774e78669ad
+Q120640305,Santiago Londoño,2008-02-29,,Club León,FW,73,f5f5214a251f82e3f23addf2
+Q141974292,Juan Valencia,,,Club Necaxa,FW,73,bba9f7257954a8647587a10d
+Q138590725,Mauro Zaleta,,,Club Necaxa,DF,73,06fb0bd1abf925af904eb965
+Q127388552,Owen González,2003-07-20,,Club Necaxa,MF,73,3e4692af6d677974494f89b0
+Q24258628,Brayan Garnica,1991-04-07,Mexico,Club Puebla,MF,73,4f27126759918feb6996bcb7
+Q63241776,Eduardo Armenta,2001-12-16,Mexico,Club Puebla,MF,73,897a0120583d294b399427ec
+Q21573909,Jordan Sierra,1997-04-23,Ecuador,Club Puebla,MF,73,6a0ed446000b086a6ad01c4b
+Q126249661,Omar Moreno,2005-01-01,Mexico,Club Puebla,MF,73,cbba27bb2e82f39ecee70ea1
+Q138309691,Ángel Leyva,,,Club Puebla,DF,73,131658a1867e5dc9059454b6
+Q114006396,Óscar Villa,2001-02-24,Mexico,Club Puebla,DF,73,f40d6757794da6be34ba7b57
+Q115804294,Alexsander,2003-10-08,Brazil,Clube Atlético Mineiro,MF,73,c3fc6fd8c8034257a37f7a7e
+Q137242,Bernard,1992-09-08,Brazil,Clube Atlético Mineiro,MF,73,a4cbc0b5d5cad99e44abd130
+Q139374609,Cauã Soares,,,Clube Atlético Mineiro,FW,73,c4fde4ecafd4dc7a50bbf975
+Q1341709,Dudu,1992-01-07,Brazil,Clube Atlético Mineiro,FW,73,84a5af5eb50659c5b4bc6c01
+Q965448,Fred,1993-03-05,Brazil,Clube Atlético Mineiro,MF,73,14bfa669c27118a31b811b9f
+Q19709176,Gustavo Scarpa,1994-01-05,Brazil,Clube Atlético Mineiro,MF,73,62c94b558e3fbca09d283a21
+Q139666519,Kauã Pascini,,,Clube Atlético Mineiro,DF,73,a23a7c78062faf969298f087
+Q138072811,Mamady Cissé,2007-01-01,,Clube Atlético Mineiro,MF,73,3eb1320edb03596fc094f642
+Q20016383,Mateo Cassierra,1997-04-13,Colombia,Clube Atlético Mineiro,FW,73,4d944328b08e337acc5af99a
+Q22958501,Maycon,1997-07-15,Brazil,Clube Atlético Mineiro,MF,73,27158ece5d3eb1bb22ab70c2
+Q64606160,Reinier,2002-01-19,Brazil,Clube Atlético Mineiro,MF,73,09b9640864eacbac350d75bc
+Q84413309,Ruan,1999-06-07,Brazil,Clube Atlético Mineiro,DF,73,09bd0c476a2b1418f4856b67
+Q99673891,Thiago Borbas,2002-04-07,,Clube Atlético Mineiro,FW,73,b23b93178feb80b86e6e332e
+Q111983266,Victor Hugo,2004-05-11,Brazil,Clube Atlético Mineiro,MF,73,74ce90585c855683e43612e0
+Q18891568,Vitor Hugo,1991-05-20,Brazil,Clube Atlético Mineiro,DF,73,1026b9644b5cc6cdcd548125
+Q141404831,Vitão,,,Clube Atlético Mineiro,DF,73,d160e430e9c99d4a2fbcb537
+Q8078540,Éverson,1990-07-22,Brazil,Clube Atlético Mineiro,GK,73,fd04d022a6b596663faee570
+Q138678550,Mamadou Billo Diop,2006-09-14,Senegal,Colorado Rapids,FW,73,17a9396ca379a0cd1120709b
+Q124653854,Saied Abu Farchi,2006-05-11,Israel,Colorado Rapids,FW,73,f91caef77ba2f343f8849bf3
+Q140676506,Tarun Karumanchi,,,Columbus Crew,MF,73,6f367e806eeff6f8e8bf223a
+Q142022022,Matteo Papaccioli,,,Como 1907,MF,75,61cad60a11e121042b955e0f
+Q141677758,Riccardo Cassano,,,Como 1907,MF,75,2ed39618f100a2d477d30ea4
+Q96377583,Fabinho,1999-11-18,Brazil,Coritiba Foot Ball Club,FW,73,a891faf214b25505b3273f2b
+Q85770498,Jacy Maranhão,1997-07-11,Brazil,Coritiba Foot Ball Club,DF,73,21e2f5b4c5b9cbf54c811196
+Q59206553,Keiller,1996-10-29,Brazil,Coritiba Foot Ball Club,GK,73,5dd7ba47c728fda18f1ac6a9
+Q139827997,Lucas Taverna,,,Coritiba Foot Ball Club,DF,73,8f7047e78233867a42272755
+Q111536451,Nicolás Fonseca,1998-10-19,Uruguay,Coritiba Foot Ball Club,MF,73,9614496a9da6dd93625ba701
+Q141284465,Paulo Roberto,,,Coritiba Foot Ball Club,FW,73,ed3fd34ec78243af3bff78e8
+Q123598489,Pedro Morisco,2004-01-10,,Coritiba Foot Ball Club,GK,73,e5f37f6d72c2acc4188ef919
+Q117210030,Pedro Rangel,2000-06-29,Brazil,Coritiba Foot Ball Club,GK,73,090a5c975dffa73ea8e15c00
+Q118396098,Renato Marques,2003-12-09,Brazil,Coritiba Foot Ball Club,FW,73,26b0b6c18dbbc970d3f70fd6
+Q41510959,Richard,1994-02-18,Brazil,Coritiba Foot Ball Club,MF,73,113f2bc2381e3aa491378279
+Q123685362,Rodrigo Gelado,2003-09-28,,Coritiba Foot Ball Club,DF,73,06955f3f929c486eda267daf
+Q2073247,Rodrigo Moledo,1987-10-27,Brazil,Coritiba Foot Ball Club,DF,73,0ff11cc9140e3fa18f10c7ec
+Q117715802,Rodrigo Rodrigues,1996-06-18,Brazil,Coritiba Foot Ball Club,FW,73,1ba8aa2299f089664a1f36b3
+Q107013015,Vini Paulista,2001-03-22,Brazil,Coritiba Foot Ball Club,MF,73,7cab9fb943e23fcbf2a676b9
+Q140985944,Vitor Tissi,,,Coritiba Foot Ball Club,MF,73,b3c9e4c1e6dc2cb0b3c8bf0e
+Q125676489,Aidan Dausch,2006-06-01,United Kingdom,Coventry City F.C.,FW,75,b1ef42f9db39d75e93b7cd53
+Q141820239,Bryan Gamboa,,,Cruz Azul,FW,73,298a144b22c4d208d14808bb
+Q114433961,Cristian Jiménez,2002-07-18,Mexico,Cruz Azul,MF,73,216e1b46468198bc904530e2
+Q120649504,Ralph Orquin,2003-04-15,Mexico,Cruz Azul,DF,73,4157ade61836713977dfc0dd
+Q139408570,Ricardo Rodríguez,,,Cruz Azul,GK,73,500abe78ba0085fb6daabef6
+Q48851846,Bruno Rodrigues,1997-03-07,Brazil,Cruzeiro EC,FW,73,7b1df002c04d74989c0ba8d1
+Q932827,Fagner,1989-06-11,Brazil,Cruzeiro EC,DF,73,baad1b995f4d3b33bb35c273
+Q18617137,Gerson,1997-05-20,Brazil,Cruzeiro EC,MF,73,3979212c365fa7a5ab16af3a
+Q126698041,Jonathan Jesus,2004-05-27,,Cruzeiro EC,DF,73,dc8b95c1e7a1d049fe9d480d
+Q123524246,João Costa,2005-03-28,Portugal,Cruzeiro EC,FW,73,66c60b3b7cc791d63137ac81
+Q104839508,João Marcelo,2000-06-13,Brazil,Cruzeiro EC,DF,73,d67a1476f7eba30b1668b805
+Q131300410,Kaique Kenji,2006-01-30,Brazil,Cruzeiro EC,FW,73,728af72827a4cae4cfd448eb
+Q136310743,Kauã Moraes,2006-09-29,,Cruzeiro EC,DF,73,14013ea4da028533b2cdf1c9
+Q123488359,Keny Arroyo,2006-02-14,Ecuador,Cruzeiro EC,FW,73,3819d33c5770d825c8cd02e7
+Q3538173,Lucas Romero,1994-04-18,Argentina,Cruzeiro EC,MF,73,a2f767b5a7aa9a3ef60be3da
+Q6696318,Lucas Silva,1993-02-16,Brazil,Cruzeiro EC,MF,73,2ec33c4daea6cb43277262f5
+Q5981950,Lucas Villalba,1994-08-19,Argentina,Cruzeiro EC,DF,73,803d873636b59e148499be77
+Q106267810,Luciano Rodríguez,2003-07-16,Uruguay,Cruzeiro EC,FW,73,eda29cccf6469268d122e34a
+Q26838145,Luis Sinisterra,1999-06-17,Colombia,Cruzeiro EC,FW,73,cc1d00c65fb22b1589fd181e
+Q131763823,Léo Aragão,2002-04-19,,Cruzeiro EC,GK,73,30243e5df77e55b035691c7a
+Q107584170,Marquinhos,2003-04-07,Brazil,Cruzeiro EC,FW,73,f396ffb96a94bdfed0e2a4aa
+Q56633268,Matheus Henrique,1997-12-19,Brazil,Cruzeiro EC,MF,73,e82b0649fb0f816c7a009687
+Q28663925,Matías Viña,1997-11-09,Uruguay,Cruzeiro EC,DF,73,ed2b28b82e697dddb7391a3c
+Q131110894,Néiser Villarreal,2005-04-24,Colombia,Cruzeiro EC,FW,73,fb729b1d2dfe38aca38f04aa
+Q139856103,Otávio,,,Cruzeiro EC,GK,73,a44727525a2c92b34fcd84e7
+Q137299827,Rayan Lelis,2007-01-19,,Cruzeiro EC,FW,73,04606f72aaad89f1e1ef81cd
+Q138773946,Rhuan Gabriel,,,Cruzeiro EC,MF,73,ddfc24a3e4a7c9512cda5be9
+Q17327541,Wanderson,1994-10-07,Brazil,Cruzeiro EC,FW,73,ff7299b3cd8234b84d2885d9
+Q112620020,Wesley,2005-03-05,Brazil,Cruzeiro EC,FW,73,7f37d5570daeca5bb87be505
+Q20048445,William,1995-04-03,Brazil,Cruzeiro EC,DF,73,718839d6fa74b1f9c1a0c60d
+Q132350902,Zé Lucas,2008-03-23,Brazil,Cruzeiro EC,MF,73,586fa64967aa0284f4dddbdd
+Q140533453,Beñat de Jesús,,,Cádiz CF,DF,66,71afb0529cabec99f52d5219
+Q113900920,Urko Izeta,1999-09-29,Spain,Cádiz CF,FW,66,92a0ec7a992456a7996dde64
+Q123467183,Egoitz Muñoz,2004-04-14,,Córdoba CF,DF,66,d084c992cbb5d10c803ae6ca
+Q114222057,Ibai Sanz,2003-08-13,,Córdoba CF,FW,66,7b51994bb5c49d8b36ee3b71
+Q5655498,Carlos Rentería,1995-07-05,Colombia,Cúcuta Deportivo,MF,73,26db169d040479b41b5b4663
+Q10558477,Gustavo Torres,1996-06-15,Colombia,Cúcuta Deportivo,FW,73,d5e6b17cc6210f9224ccf263
+Q25367515,Hernán Lopes,1991-03-28,Argentina,Cúcuta Deportivo,DF,73,474c5604498315b76def5110
+Q19390374,Jonathan Agudelo,1992-12-17,Colombia,Cúcuta Deportivo,FW,73,268acd9f22578478210f925e
+Q60894862,Lucas Ríos,1998-03-08,Argentina,Cúcuta Deportivo,MF,73,1dedd0bb2fc0ea503eff0c23
+Q6006930,Mauricio Duarte,1992-06-24,Colombia,Cúcuta Deportivo,DF,73,c2cfccfbf85ef93fcc7404fa
+Q25406397,Sebastián Támara,1996-05-10,Colombia,Cúcuta Deportivo,MF,73,178ece4ae78ddf4b24f75c57
+Q124883102,Kimito Nono,2002-03-26,Japan,D.C. United,DF,73,995bae627611f81bc431f1f0
+Q141737193,Oscar Avilez,,,D.C. United,FW,73,cf68a38174d461003401ea68
+Q22972724,Kang Yoon-sung,1997-07-01,South Korea,Daejeon Hana Citizen,DF,73,1376903f429c7ce521e14c4a
+Q69696866,Kim Jun-beom,1998-01-14,South Korea,Daejeon Hana Citizen,MF,73,0958b02fbe70bca991808dbf
+Q69696863,Lee Hyeon-sik,1996-03-21,South Korea,Daejeon Hana Citizen,MF,73,53f6e200fd682cae9583acb5
+Q27922637,Pedro Delgado,1997-04-07,People's Republic of China,Dalian Yingbo F.C.,MF,64,02e9ab99634df2bf98f062fa
+Q18218168,Wang Shixin,1993-01-09,People's Republic of China,Dalian Yingbo F.C.,MF,64,fe8ff9a3e3623a6fe76d36eb
+Q141560098,Zhang Chengrui,,,Dalian Yingbo F.C.,DF,64,1db92d58dfcd03eac0f6f493
+Q127868977,Grégoire Świderski,2005-01-01,,Deportivo Alavés,GK,75,b7990465f6f5f3644c7ccbc0
+Q5714423,Avilés Hurtado,1987-04-20,Colombia,Deportivo Cali,FW,73,9af643b30c35cd02b7a8a4b0
+Q10517652,Gustavo Cuéllar,1992-10-14,Colombia,Deportivo Cali,MF,73,5f340c7af656da09f4dc27f0
+Q24685576,José Moya,1992-08-07,Colombia,Deportivo Cali,DF,73,f3822ba6f94da5c45a67536b
+Q16323765,Juan Ignacio Dinenno,1994-08-28,Argentina,Deportivo Cali,FW,73,8d6aad6930702c1c761853db
+Q132181092,Keimer Sandoval,2005-09-03,Colombia,Deportivo Cali,DF,73,d5a36c582630d708451205e0
+Q20679978,Nicolás Benedetti,1997-04-25,Colombia,Deportivo Cali,MF,73,856f0c396c9355091d80cf6f
+Q61854877,Stiven Rodríguez,1998-10-13,Colombia,Deportivo Cali,FW,73,2b6cf1fcfd840cda4af89e78
+Q5675745,Andrés Ibargüen,1992-05-07,Colombia,Deportivo Pasto,FW,73,19899150e8c7e668789c9214
+Q1151250,Derik Osede,1993-02-21,Spain,Deportivo Pasto,DF,73,5ab91b2a415cf870a569989f
+Q65029616,Diego Chávez,1997-09-24,Argentina,Deportivo Pasto,MF,73,7c5b203ff60e5cedb09886dc
+Q25706826,Enrique Serje,1996-01-10,Colombia,Deportivo Pasto,MF,73,884fd6ac05699b82ad59e82c
+Q52388266,Geovanni Banguera,1995-12-15,Colombia,Deportivo Pasto,GK,73,d6c52b5eae3c323606b69d21
+Q28464661,Harrinson Mancilla,1991-12-22,Colombia,Deportivo Pasto,MF,73,cb3c7f0d883760109291de31
+Q141494213,Hervin Goyes,,,Deportivo Pasto,DF,73,df4862a3b3f5696097cdc53a
+Q25410900,Jorge Obregón,1997-03-29,Colombia,Deportivo Pasto,FW,73,654ac8db8095c77434461e68
+Q141496769,Mateo Garavito,,,Deportivo Pasto,DF,73,55fe5a2b157da4900d98fd4e
+Q16605488,Matías Pisano,1991-12-13,Argentina,Deportivo Pasto,MF,73,d7ac0d5f0c09572441513e20
+Q50029319,Yeison Tolosa,1999-06-12,Colombia,Deportivo Pasto,MF,73,d923bd5ba2f428310c13d296
+Q60661948,Yéiler Góez,1999-11-01,Colombia,Deportivo Pasto,MF,73,cfd449b684807d0c76544a04
+Q5675031,Anderson Plata,1990-11-08,Colombia,Deportivo Pereira,MF,73,e3792f1ac044e904305b6d62
+Q21996388,Jordy Monroy,1996-01-03,Colombia,Deportivo Pereira,DF,73,9c23b8eda9afef4bb59284f1
+Q15221199,Adama Traoré,1996-01-25,Spain,Deportivo de La Coruña,FW,75,984d631b37fd9d971b360793
+Q66606360,Riki Rodríguez,1997-09-25,Spain,Deportivo de La Coruña,MF,75,3e13b5dfe9dd06bff43eab53
+Q139743144,Ange Lago,,,Dijon FCO,FW,66,1b499482270751a580c01434
+Q6838491,Mickaël Barreto,1991-01-18,France,Dijon FCO,MF,66,4908eb38efa2a718037faefd
+Q112654481,Adil Boulbina,2003-05-02,Algeria,Diriyah Club,FW,73,ebb573ed3019c76052f3fc41
+Q135649476,Lovro Chelfi,2007-01-30,Croatia,Diriyah Club,FW,73,df33638c22003e7919cf5268
+Q22812483,Qassem Lajami,1996-04-25,Saudi Arabia,Diriyah Club,DF,73,b342ccbd2423e12b8d812bbe
+Q42323991,Sultan Al-Farhan,1996-09-25,Saudi Arabia,Diriyah Club,MF,73,5dd3dca37a08b6ae06a384c9
+Q140985493,Abdul Abdulmalik,,,Djurgårdens IF Fotboll,FW,73,74c5d311d989ae0533464daa
+Q134529167,Alexander Andersson,2010-04-25,Sweden,Djurgårdens IF Fotboll,MF,73,edabf74ac3e99c5222eda228
+Q140323350,Angelo Agbejoye,,,Djurgårdens IF Fotboll,FW,73,c3727d1c11ec6debc51a267c
+Q132454703,Jack Moorhouse,,,Dundee F.C.,MF,73,43fba9da1ec0e5efef3961e3
+Q131953355,Ebu Bekir Is,2008-10-01,Turkey,Eintracht Frankfurt,MF,75,232288ed71fd5d2db520ab7b
+Q137049200,Marvin Dills,2007-04-25,,Eintracht Frankfurt,MF,75,6e71ab36ed4b38733ebbcdce
+Q139762960,Niko Iličević,,,Eintracht Frankfurt,MF,75,52ff53dc5cbcda026d38b676
+Q139073564,Javi Morcillo,,,Elche CF,MF,75,9f548d3ed0c9b9ea1bfddf2e
+Q116213056,Roy Revivo,2003-05-22,Israel,Elche CF,DF,75,bc62ce3417273f00a24f3252
+Q141496735,Danilo Busiello,,,Empoli F.C.,FW,66,cc07a481c3a2547c32ea6853
+Q140067647,Edoardo Biondini,,,Empoli F.C.,MF,66,5c614ae3f42f392fe511744c
+Q141364911,Matteo Egan,,,Empoli F.C.,DF,66,727c646b0440a7e13d28cae3
+Q83945711,Florent da Silva,2003-04-02,France,En Avant de Guingamp,MF,66,2ae3167e3afdaa7bf2670ef9
+Q123528361,Nariman Akhundzade,2004-04-23,Azerbaijan,Erzurumspor F.K.,FW,73,3d7d7a975d8dbd8c471c59f8
+Q33103770,João Paulo,1995-06-29,Brazil,Esporte Clube Bahia,GK,73,71a051a26a934b024858859f
+Q18044585,Léo,1990-09-22,Brazil,Esporte Clube Bahia,GK,73,9c46742c2c0471b2c989c548
+Q141414551,Alex Bruno,,,Esporte Clube Vitória,FW,73,4d86bc0f8284439066d19a45
+Q138694000,Anderson Pato,,,Esporte Clube Vitória,FW,73,972143a696b00f8bb8c3ce64
+Q59205578,Cacá,1999-04-25,Brazil,Esporte Clube Vitória,DF,73,f8cef45babb0bfee3e123a03
+Q141685307,Darlan,,,Esporte Clube Vitória,DF,73,37abd4a166fa44dee014aee5
+Q52418817,Emanuel Brítez,1992-03-26,Argentina,Esporte Clube Vitória,DF,73,a9b0200028f4b8e4b75c8206
+Q108113058,Fabiano,2000-03-14,Brazil,Esporte Clube Vitória,DF,73,1ab7e34ed5a7ee3c40d6480d
+Q64743436,Fabrício,2000-10-08,Brazil,Esporte Clube Vitória,FW,73,4b278a126900f9a8ca193f5d
+Q105890027,Ismael,1999-03-25,Portugal,Esporte Clube Vitória,MF,73,90cddd0531b685471e9213ca
+Q59207116,Luan Cândido,2001-02-02,Brazil,Esporte Clube Vitória,DF,73,a784889061df40fb49f6d44d
+Q115688449,Mateus Silva,1998-10-07,Brazil,Esporte Clube Vitória,DF,73,f1a95d94d1620c9880347a2f
+Q124609177,Matheuzinho,1997-10-18,,Esporte Clube Vitória,MF,73,6d18647123ea4f3c48455a7c
+Q58307976,Nacho Laquintana,1999-02-01,,Esporte Clube Vitória,FW,73,2e87d0620ed2231643754b4f
+Q111913921,Nathan Mendes,2002-08-19,Brazil,Esporte Clube Vitória,DF,73,8c117c723c7883b9e12a9123
+Q97169033,Ramon,2001-03-13,Brazil,Esporte Clube Vitória,DF,73,d31056478ffc783c3418522b
+Q137427343,Renê,2003-10-07,,Esporte Clube Vitória,FW,73,908e41f7efd6474fbed8c693
+Q19277762,Tomás Pochettino,1996-02-01,Argentina,Esporte Clube Vitória,MF,73,33b034b69d981f11d0d702e2
+Q17403521,Walace,1995-04-04,Brazil,Esporte Clube Vitória,MF,73,ed8849dfdc91f5710e6158a1
+Q136310793,Wendell Santos,2005-08-31,,Esporte Clube Vitória,MF,73,16d906361d6fd0a09cf78e72
+Q125747190,Zé Vitor,2000-05-02,,Esporte Clube Vitória,MF,73,ec6e60499a307b598c43c9cd
+Q106365222,Miguel Monsalve,2004-02-27,Colombia,Estudiantes de La Plata,MF,73,ea52029fb932410c237992b1
+Q62268132,Lucas González,1997-07-25,Argentina,Estudiantes de Río Cuarto,FW,73,e7c1af319baace7662c53749
+Q56559044,Mauro Valiente,2001-01-28,Argentina,Estudiantes de Río Cuarto,FW,73,caf57c0cced57a5c8318e028
+Q123554514,Braiden Graham,2007-11-07,United Kingdom,Everton F.C.,FW,75,67f8ea54df6050add539cb11
+Q131129376,Ilano Silva Timas,2002-09-29,Kingdom of the Netherlands,Excelsior Rotterdam,FW,73,098d0d6935dd7ceaaca081bb
+Q111034427,Ágúst Orri Þorsteinsson,2005-01-14,Iceland,Excelsior Rotterdam,FW,73,0dd9ed81ae7d15265e8d04de
+Q110751506,Chandrel Massanga,1999-08-17,Republic of the Congo,Eyüpspor,MF,73,af9fc93711ad2c0af835d634
+Q15214594,Ilter Tashkin,1994-07-05,Azerbaijan,Eyüpspor,MF,73,9e7cd0c9ed9cc8111fde66df
+Q19519846,Zé Rafael,1993-06-16,Brazil,F.C. Alverca,MF,73,8f272a3d5954b1751fd040ba
+Q118113032,Gabriel Rukavina,2004-01-16,Croatia,F.C. Arouca,MF,73,d30f7d6e0762662111f1e5e3
+Q84030063,Iván Barbero,1998-08-17,Spain,F.C. Arouca,FW,73,26b7092387ea325459812593
+Q124173111,Thapelo Maseko,2003-11-11,South Africa,F.C. Copenhagen,FW,73,b4c8155a4e12f444b990fdd0
+Q138369489,Ákos Markgráf,2005-06-30,Hungary,F.C. Copenhagen,DF,73,5f325efbb4945f2e2a6d2dfc
+Q121363993,Víctor Rofino,2002-07-28,Guinea-Bissau,F.C. Famalicão,DF,73,4e09a748182102769e1a3a25
+Q138302645,Jordi Cano,1995-04-01,Spain,FC Andorra,FW,66,10cc3cb166bdaf2746f645cb
+Q115273233,Lautaro Spatz,2001-10-19,Argentina,FC Andorra,DF,66,904854bf7e7d207725e9af41
+Q140533455,Moró Sidibe,,,FC Andorra,FW,66,278097050c8637b055f5239f
+Q141098098,Stefan Golubović,,,FC Andorra,FW,66,12044cf77e398819c62168be
+Q130282587,David Oduro,,,FC Annecy,DF,66,aaea7272af9c5026b301feed
+Q6408863,Kim Jeong-hyun,1993-06-01,South Korea,FC Anyang,MF,73,beb29e405a458d3ff4ccbad1
+Q98609622,Oluwatobiloba Alagbe,2000-04-24,Nigeria,FC Argeș Pitești,MF,64,206951ed7882b65f7520a33a
+Q97205258,Seol Young-woo,1998-12-05,South Korea,FC Augsburg,DF,75,535e715b4cd648bee6ceafc7
+Q139562854,Bastian Assomo,,,FC Bayern Munich,FW,75,c287048078879ef47a07ca5e
+Q134462732,Cassiano Kiala,2009-01-11,Germany,FC Bayern Munich,DF,75,64b640e3c7472142cb063ba1
+Q138752701,Erblin Osmani,2009-05-19,Germany,FC Bayern Munich,MF,75,260b559e65e4b9faa4c14443
+Q137435622,Filip Pavić,2010-01-19,,FC Bayern Munich,DF,75,7748ad1c82aa3b1b8009c0e8
+Q126926011,Guido Della Rovere,2006-01-01,,FC Bayern Munich,MF,75,4173e6e7191a06e39af1972e
+Q137509520,Jannis Bärtl,2006-06-24,,FC Bayern Munich,GK,75,885ef92ca831b207e9ef430f
+Q137716242,Leonard Prescott,2009-09-23,,FC Bayern Munich,GK,75,894b54fa279180966c5cea88
+Q137473617,Tim Binder,2007-01-30,,FC Bayern Munich,FW,75,c47e28866425b316ccba59ca
+Q121878164,Vincent Manuba,2005-07-01,,FC Bayern Munich,DF,75,dac1dcc3b599f48d5c57e40c
+Q125910905,Gabriel Gama,2003-05-14,Brazil,FC Botoșani,MF,64,4ec5c9c8231ff4163c75d87f
+Q60735757,Roger,1996-03-13,Brazil,FC Corvinul Hunedoara,FW,64,d6b1f3edc9f747f4c339f3f7
+Q140690430,Benji Flowers,,,FC Dallas,FW,73,35bbeb1f960ad2eeb3440225
+Q134572760,Clay Holstad,,,FC Dallas,MF,73,32aece3b9daa2d2f6652d7b3
+Q22277883,Diego García,1996-12-19,Chile,FC Dallas,MF,73,4514a606595b32d67ad40c27
+Q132180463,Dean Zandbergen,2001-01-01,Kingdom of the Netherlands,FC Dinamo București,FW,64,52039eab7849086a4500abaf
+Q137696167,Imran Fetai,2002-08-02,,FC Dinamo București,DF,64,c8a529264311dbfa19a941d8
+Q139382896,Alvin Nordin,,,FC Groningen,MF,73,8abf4eb69119ee8a35991e84
+Q138307648,Nikolas Brandis,,,FC Groningen,DF,73,33f70138511af1d1a11d561d
+Q134514210,Juan Sigala,,,FC Juárez,MF,73,c73130bf809e1d8a55795e21
+Q46672258,Monchu,1999-09-13,Spain,FC Juárez,MF,73,d33657b5abec047e6a552bb9
+Q108730272,Ricardinho,1998-08-06,Portugal,FC Juárez,MF,73,952a832ebe35e860e2a808e6
+Q139971286,Said Godínez,,,FC Juárez,MF,73,26ab1817b0497b2e6bbb9b6a
+Q110630118,Beyatt Lekweiry,2005-04-11,Mauritania,FC Lausanne-Sport,MF,73,45aad2b2f7edd8b7c4321050
+Q138767563,Rodolfo Lippo,2004-05-13,,FC Lausanne-Sport,DF,73,a2e99ddb855c01a148ff06ad
+Q140633136,Mamadou Koné,,,FC Lorient,FW,75,dea402855ec0e7440a0e9dfe
+Q140460156,Aki Koch,,,FC Machida Zelvia,GK,73,07c5ab5871b022aa7080a5c9
+Q111112132,Anton Burns,2003-10-01,United States,FC Machida Zelvia,FW,73,636b00c8597663072ba7feab
+Q21282524,Asahi Masuyama,1997-01-29,Japan,FC Machida Zelvia,FW,73,4fe3c729a77ba6d8c00c1adc
+Q86743410,Byron Vásquez,2000-05-16,Chile,FC Machida Zelvia,FW,73,fe11e62a43b903a63da8a7ce
+Q131547932,Cha Je-hoon,2006-05-03,South Korea,FC Machida Zelvia,MF,73,1a348a09e0eb292d24836151
+Q138548576,Futa Tokumura,2007-11-26,Japan,FC Machida Zelvia,MF,73,6df67b9530afd8937ccee941
+Q124434108,Henry Hiroki Mochizuki,2001-09-20,Japan,FC Machida Zelvia,DF,73,45108d4d3bf385e38b2fd0e4
+Q68185097,Hotaka Nakamura,1997-08-12,Japan,FC Machida Zelvia,DF,73,64b60dd85fa1cc392690de4e
+Q125588793,Kanji Kuwayama,2002-11-28,Japan,FC Machida Zelvia,FW,73,0546de7c490bfdc77fed46f0
+Q132451302,Kaung Zan Mara,2002-11-11,Japan,FC Machida Zelvia,FW,73,bc02c2a1a05681876943295a
+Q19863564,Kim Min-tae,1993-11-26,South Korea,FC Machida Zelvia,DF,73,922d7700f0996a44c509395c
+Q5393901,Mitchell Duke,1991-01-18,Australia,FC Machida Zelvia,FW,73,8481a9a1822c0f07fa730f5c
+Q137042728,Nicholas Guimarães,2006-08-09,Philippines,FC Machida Zelvia,GK,73,db345f83f6250276430e4df5
+Q107168659,Takumi Narasaka,2002-07-06,Japan,FC Machida Zelvia,FW,73,810949814e42abc6966df1f9
+Q7688360,Tatsuya Morita,1990-08-03,Japan,FC Machida Zelvia,GK,73,86833bc1f1867bcb9d5f5961
+Q123440259,Tenshiro Takasaki,2006-02-13,Japan,FC Machida Zelvia,FW,73,a4736c07a5c4f253f1c328e9
+Q65271456,Yusuke Matsuo,1997-07-23,Japan,FC Machida Zelvia,FW,73,884bd9df6c793472c23eb24b
+Q18817905,Yuta Nakayama,1997-02-16,Japan,FC Machida Zelvia,FW,73,a096943737d6448484b9b105
+Q138599620,Abdourahmane Mbodji,2008-01-01,,FC Metz,FW,66,0006a710ad97d4c69cf3cba5
+Q134614635,Believe Munongo,2009-11-23,France,FC Metz,MF,66,a2a509d9aa6302ca58b0a6ab
+Q140027168,Hamza Kadamani,,,FC Metz,FW,66,7b81fdf7cfde8c773236288a
+Q124810816,Dehmaine Assoumani,2005-04-17,France,FC Nantes,MF,66,a7bd0c115550a3a9b7f54ae3
+Q125704412,Enzo Mongo,2005-04-08,France,FC Nantes,DF,66,cbe8a29daae73aecadae0f37
+Q130553755,Gabriel Mec,2008-04-11,Brazil,FC Porto,FW,73,e9116e8ec6ec8ffca5043234
+Q140855682,Chec Bebel Doumbia,,,FC Rapid București,MF,64,478807ae12624a5d8d08ad01
+Q140697122,Latif Ouedraogo,,,FC Rapid București,DF,64,2e4f8cf456f2689b23d1d0b8
+Q117474289,Talisson de Almeida,2002-05-21,Brazil,FC Rapid București,FW,64,f22d345b48a92a7116f5d7d3
+Q65951999,Éric Ebimbe,2000-11-21,Cameroon,FC Schalke 04,DF,75,8980b26335488b83c2fb5fcf
+Q17285680,Aleksandar Paločević,1993-08-22,Serbia,FC Seoul,FW,73,913f212abe2bd78e63a8fe14
+Q85979532,Baek Jong-bum,2001-01-21,South Korea,FC Seoul,FW,73,f24a69fdce8982972007dc3a
+Q119432218,Hwang Do-yoon,2003-04-09,South Korea,FC Seoul,MF,73,b984900826a460097406d894
+Q56248714,Batata,2000-05-06,Switzerland,FC Sion,MF,73,1428aa823ebe3401ee315e06
+Q72697581,Louicius Don Deedson,2001-02-11,Haiti,FC Sochaux-Montbéliard,FW,66,3d5c0ed828a1fd6c78e2d30a
+Q141775850,Nino Weibel,,,FC St. Gallen,MF,73,cdd47ad46c564e79cee7afb1
+Q142085385,Dhirar Brik,,,FC Südtirol,MF,66,4aec16f01587d1e6ef436d72
+Q134932707,Kenny Mixtur,2003-10-09,France,FC Südtirol,FW,66,7c021180de807122db68dcea
+Q124882239,Lorenzo Anghelè,2005-02-26,Italy,FC Südtirol,FW,66,fa2527ece80022177e5123b8
+Q112108049,Riccardo Stivanello,2004-04-24,Italy,FC Südtirol,DF,66,fd2da8ddf99d873b621c6259
+Q120084209,Patrik Kristal,2007-11-12,Estonia,FC Thun,MF,73,893c46e0d80f529e4c49f749
+Q28007048,Hirokazu Ishihara,1999-02-26,Japan,FC Tokyo,DF,73,49f06df22725fb2f1572112a
+Q55760462,Kashifu Bangunagande,2001-09-24,Japan,FC Tokyo,DF,73,fb438543fe39a375a0cdf38c
+Q39126822,Shion Homma,2000-08-09,Japan,FC Tokyo,MF,73,c3dc7e107c00aa561eee33e9
+Q130469975,Shuto Nagano,2006-04-15,Japan,FC Tokyo,DF,73,f941f86ee69b3e5da80f240b
+Q118696949,Soma Anzai,2002-09-29,Japan,FC Tokyo,MF,73,f6e9910f2bb05130bae6f9c0
+Q124964065,Lucas Vennegoor of Hesselink,2006-03-14,Kingdom of the Netherlands,FC Twente,FW,73,0748beb6a52200ad50d01b31
+Q55433904,Márcio Rosa,1997-02-23,,FC UTA Arad,GK,64,6c37c79abe536f30457b3871
+Q141185116,Luca Szimionaș,,,FC Universitatea Cluj,MF,64,6cb10b196abb23156e4ce9bf
+Q65562663,Nikolas Panayiotou,2000-05-12,Cyprus,FC Utrecht,DF,73,e1cbc9ce626ac18f89cf1240
+Q374523,Nordin Amrabat,1987-03-31,Kingdom of the Netherlands,FC Utrecht,MF,73,5c961a1c3e5e88e455364c1a
+Q100351433,Denis Simani,1998-09-23,Switzerland,FC Vaduz,DF,73,2e6c301695db451a688a29c8
+Q61972229,Alexandru Gîț,1997-10-09,Romania,FC Voluntari,DF,64,1b25b349ed9f250efbe016a7
+Q26132265,Andrei Pițian,1995-11-16,Romania,FC Voluntari,DF,64,aab12810da80457a3e2059b4
+Q101527892,Daniel Dumbravanu,2001-07-22,Romania,FC Voluntari,FW,64,fc12ca453ce577de24c42c9d
+Q60047739,Godfried Roemeratoe,1999-08-19,Kingdom of the Netherlands,FC Voluntari,MF,64,2c95e9743e1660e024c4a739
+Q66731913,Nuno Rodrigues,1994-01-01,Portugal,FC Voluntari,MF,64,031c3f5f184cac6ed4376289
+Q141505302,Sebastian Walker,,,FC Zürich,DF,73,45ab086edd8f1aa8b8a1568c
+Q126000202,Nabil Aberdin,2002-01-01,France,FCV Farul Constanța,DF,64,1405346dc4332130ccf4557c
+Q67777216,Yann Kitala,1998-04-09,Democratic Republic of the Congo,FCV Farul Constanța,FW,64,86b1d58d3d6cb0849a5aef56
+Q45836178,Wilhelm Vorsager,1997-06-29,Austria,FK Austria Wien,DF,73,e4fc1951697b444298d8313f
+Q106994482,Hiroshi Omori,2002-09-10,Japan,Fagiano Okayama,DF,73,96ebd17c169a7fb4b537a384
+Q104839564,Kewin,1995-01-25,Brazil,Fagiano Okayama,GK,73,75b7faeed5940053e239d410
+Q17159698,Kosuke Shirai,1994-05-01,Japan,Fagiano Okayama,DF,73,1c4ed4cb2c641405aa187c75
+Q76140211,Kota Kawano,2003-08-12,Japan,Fagiano Okayama,FW,73,10b51133a3fded9957d316ae
+Q57581267,Lennart Moser,1999-12-06,Germany,Fagiano Okayama,GK,73,eeb5ec259ff16c4f140ec9b7
+Q29844122,Na Sang-ho,1996-08-12,South Korea,Fagiano Okayama,FW,73,355de8b8ddb7f67a71eee5ff
+Q117133711,Oberdan,1995-07-30,Brazil,Fagiano Okayama,MF,73,4c6d28d14707b631df32fdb7
+Q106224013,Ryoga Sato,1999-02-20,Japan,Fagiano Okayama,FW,73,cd88357d61963d66c792e827
+Q27918155,Towa Yamane,1999-02-05,Japan,Fagiano Okayama,MF,73,07f2bb93a4c42b8221a3a9e2
+Q27151315,Yoshitake Suzuki,1998-07-06,Japan,Fagiano Okayama,DF,73,ac0edf09fe1accb9196df1e4
+Q28690592,Yūgo Tatsuta,1998-06-21,Japan,Fagiano Okayama,DF,73,2f36cef090887e429e764207
+Q136074754,Finley Barbrook,2004-12-04,,Falkirk F.C.,MF,73,87593fbcc7de4a9476abea15
+Q131988332,Joe Gardner,2006-06-05,United Kingdom,Falkirk F.C.,FW,73,6888c7b2048699fe4aec2294
+Q141315971,Jerayno Schaken,,,Feyenoord,FW,73,87b18622dd65b271bb6de101
+Q112036077,Mika Mármol,2002-07-01,Spain,Feyenoord,DF,73,8fe0ab531453ca8d0334e762
+Q141961232,Theodoros Delianidis,,,Feyenoord,FW,73,8ff209221bc1db9a77860a34
+Q57525580,Harold Balanta,1998-03-16,Colombia,Fortaleza F.C.,DF,73,da720e64e1c2a305c6f7e61b
+Q120649429,Jhon Solís,1999-02-12,Colombia,Fortaleza F.C.,MF,73,f3f18184f9aed83b37e542a7
+Q16300665,Juan Sebastián Herrera,1994-11-04,Colombia,Fortaleza F.C.,FW,73,bd21373ed5d17550da81c57e
+Q16298055,Leonardo Pico,1991-10-04,Colombia,Fortaleza F.C.,MF,73,83d9ee9bb98117c1d92b80d1
+Q25410576,Mariano Vázquez,1992-12-20,Argentina,Fortaleza F.C.,MF,73,754d8674265471e261a71497
+Q113660679,Teun Wilke,2002-03-14,Mexico,Fortaleza F.C.,FW,73,7ee94b2b25405e8a4e4a7680
+Q131727709,Sven Simons,2004-01-01,Kingdom of the Netherlands,Fortuna Sittard,MF,73,5c211df232b38b7db4cb63db
+Q141494395,Gabriel Wesseh,,,Fredrikstad FK,MF,73,8daf7735933c545cc097b707
+Q141582821,Chibuzo Nwoko,,,Fulham F.C.,MF,75,92d238a09ba538b055bd3029
+Q136444170,Fletcher Smythe-Lowe,2007-02-02,South Africa,G.D. Estoril Praia,GK,73,ba7e92c2a4a04d141f30b3b9
+Q141321264,Jordan Arnolin,,,G.D. Estoril Praia,DF,73,81ee5a3825c993ba1bb5b5ae
+Q124475069,Nail Omerović,2002-10-20,Bosnia and Herzegovina,G.D. Estoril Praia,FW,73,0dde30cf42229e7f5cae3501
+Q115929671,Roko Jurišić,2001-09-28,Croatia,G.D. Estoril Praia,DF,73,716bdbde54b1ffbdba059611
+Q138842781,Samuel Amissah,,,G.D. Estoril Praia,DF,73,8fc6070d548d8da6d8c4b184
+Q134489103,Tiago Brito,2000-01-01,,G.D. Estoril Praia,MF,73,6659ad5bd5a7c8bc9a06176b
+Q140069463,Ada Yüzgeç,,,Galatasaray S.K. (football),FW,73,3d1ca6ebd665f9288abce818
+Q125247410,Aleksey Batrakov,2005-06-09,Russia,Galatasaray S.K. (football),MF,73,c07f0ba151ccb57160bd3afd
+Q66828592,Daichi Hayashi,1997-05-23,Japan,Gamba Osaka,FW,73,8d8aec620cebfc5a6c9f87b4
+Q19483164,Deniz Hümmet,1996-09-13,Turkey,Gamba Osaka,FW,73,137ef9353955e0e7e2d2c72f
+Q26456225,Juanpe Jiménez,1996-03-31,Spain,Gamba Osaka,MF,73,4e912c55a80322c026e4b5d3
+Q47582131,Kanji Okunuki,1999-08-11,Japan,Gamba Osaka,FW,73,835080e1293b58780ed6a818
+Q65743166,Koshiro Sumi,2002-08-13,Japan,Gamba Osaka,MF,73,04c677ee0aed9ed77c3e54ad
+Q210054,Masaaki Higashiguchi,1986-05-12,Japan,Gamba Osaka,GK,73,88ec07e6873b05ad5e284731
+Q130487290,Rui Araki,2007-10-14,Japan,Gamba Osaka,GK,73,ae941fce203e0a081b639aa3
+Q27151313,Ryotaro Meshino,1998-06-18,Japan,Gamba Osaka,MF,73,14de32d3d3b2bcbde6719855
+Q22704635,Ryō Hatsuse,1997-07-10,Japan,Gamba Osaka,DF,73,f643f62dd459a9079f100c4e
+Q97971364,Shinya Nakano,2003-08-17,Japan,Gamba Osaka,MF,73,130cae0beabc6b7478b8547b
+Q17210125,Shota Fukuoka,1995-10-24,Japan,Gamba Osaka,DF,73,395c4c70f6d9df6d7b78ac20
+Q210117,Shu Kurata,1988-11-26,Japan,Gamba Osaka,MF,73,5d9768410fc4cd7f91bceefe
+Q48763393,Soya Fujiwara,1995-09-09,Japan,Gamba Osaka,DF,73,3865acb6bcdef009b232f659
+Q24870704,Takeru Kishimoto,1997-07-16,Japan,Gamba Osaka,DF,73,7e347f44d1c2aa48a589112f
+Q98454846,Tsuyoshi Ogashiwa,1998-07-09,Japan,Gamba Osaka,FW,73,1e4061504ba6fc18e57d75e0
+Q24867031,Yoshiki Fujimoto,1994-02-03,Japan,Gamba Osaka,MF,73,aa0fe4db73aa54d0312a1d59
+Q110969469,Yusei Toshida,1999-07-23,Japan,Gamba Osaka,FW,73,922320795b69813b12d8b4f6
+Q107996755,Abdallah Hleihel,2001-01-11,Israel,Gangwon FC,FW,73,77ba5256a32c286c3a3596df
+Q140698586,Hong Jin-hyeok,,,Gangwon FC,GK,73,e37fe55dffea72fa899419ae
+Q105300385,Kang Yun-gu,2002-04-08,South Korea,Gangwon FC,MF,73,d433bf01a8e063f19d78e073
+Q113013535,Lee Ki-hyuk,2000-07-07,South Korea,Gangwon FC,DF,73,cae0caf9f674794239241b0d
+Q15694176,Park Cheong-hyo,1990-02-13,South Korea,Gangwon FC,GK,73,b467e76b3cdac5bd9eac7273
+Q119432146,Park Sang-hyeok,2002-06-13,South Korea,Gangwon FC,FW,73,92a63f40eb4af572e48493fb
+Q137477256,Cemilhan Aslan,2008-05-07,Turkey,Gaziantep F.K.,GK,73,210b505c583a5a346a630a97
+Q118929097,Fuat Bavuk,2000-08-11,Turkey,Gaziantep F.K.,FW,73,22c52a31ddf4a785c98132e5
+Q137799253,Karamba Gassama,2005-01-02,,Gaziantep F.K.,MF,73,2bc553fa38ebb3822d920de7
+Q137799254,Victor Gidado,2004-07-14,,Gaziantep F.K.,MF,73,46da3cc346c84e1c2765c459
+Q136089784,İbrahim Kağan Alkış,2006-01-01,Turkey,Gaziantep F.K.,GK,73,b093170ff45debd8769c8172
+Q131693296,Robinho Júnior,2007-12-17,Brazil,Genoa CFC,FW,75,746075172ed95b8a73874044
+Q136039312,Prince Martor Jr.,2007-07-09,Liberia,Gençlerbirliği S.K.,FW,73,a692507cae8caa6da302583a
+Q127452,Dani Carvajal,1992-01-11,Spain,Getafe CF,DF,75,b3963ae80e5bf57bb35bbf8f
+Q124215268,Bassco Soyer,2006-10-17,Peru,Gil Vicente F.C.,MF,73,6b5b711a8f11880db1c24e1e
+Q131300424,Guilherme Gomes,2006-02-02,Brazil,Gil Vicente F.C.,MF,73,1ef283696c9268c990b62a6a
+Q112021064,Heo Yool,2001-04-12,South Korea,Gimcheon Sangmu FC,FW,73,5c636ddf77780c7e2cab59ba
+Q105705989,Oh Jae-hyeok,2002-06-21,South Korea,Gimcheon Sangmu FC,MF,73,58d9c32267e7eafb5bb09079
+Q55730110,Park Tae-jun,1999-01-19,South Korea,Gimcheon Sangmu FC,MF,73,0ba6e29222941f434fa5b7c5
+Q110897291,Oleksandr Pyščur,2005-01-24,Ukraine,Girona FC,FW,66,da413624ca9266fdc81fbf96
+Q141961937,Dani Tijman,,,Go Ahead Eagles,DF,73,1c9374a6fe32644aa67a1265
+Q141961936,Thomas Hulleman,,,Go Ahead Eagles,GK,73,74677a255e0d3d9523c81cf1
+Q139268857,Tino Jukić,,,Go Ahead Eagles,DF,73,e1cbd15a53803ac557080a22
+Q141450226,Angelo García,,,Granada CF,DF,66,5734f14317cd410201dad90b
+Q141094733,Bourama Dembelé,,,Granada CF,DF,66,673f5fc04c6d57671987f8f3
+Q141095052,Chinaza Okonyia,,,Granada CF,FW,66,4c9c0837c32f167d0185f766
+Q141379334,Dylan Rodríguez,,,Granada CF,MF,66,3c397059ec54f98b95a59858
+Q137779981,Juanjo Flores,,Spain,Granada CF,DF,66,bc805a28302da7189b92bb0d
+Q141981372,Manu Maza,,,Granada CF,MF,66,6ed68a89bcbdc1e8c4f7cb4c
+Q110643882,John Hilton,2001-06-15,United States,Grasshopper Club Zurich,DF,73,e62ee5706da003e5f617bbef
+Q140953823,Jean-Guy Akpa Akpro,,,Grenoble Foot 38,FW,66,1a7b93b02e7cafa7e8a9591a
+Q141494403,Zé Leite,,,Grenoble Foot 38,FW,66,df25026e808b1d413a00d245
+Q66372460,Caio Paulista,1998-05-11,Brazil,Grêmio FBPA,DF,73,27687549899a0bb1a04a7f90
+Q18124343,Danilo,1996-02-28,Brazil,Grêmio FBPA,MF,73,f52ca822887a939fc6eb5241
+Q135485049,Diego Caito,,,Grêmio FBPA,DF,73,a0bcda9e3b541e683adb0eb8
+Q46696898,Francis Amuzu,1999-08-23,Ghana,Grêmio FBPA,FW,73,dd789313a9ca639607e1042f
+Q140031552,Gabriel Menegon,,,Grêmio FBPA,GK,73,2b61274ac0254fa07504a85c
+Q138495243,Jeferson Forneck,2006-12-14,,Grêmio FBPA,MF,73,b8e7b86da616d6368c0f506f
+Q60841935,José Enamorado,1999-01-13,Colombia,Grêmio FBPA,FW,73,316672b8d290aec63db57f55
+Q139255427,Pedro Gabriel,,,Grêmio FBPA,DF,73,8ae6bf7b79da808d8a1b1b2b
+Q138658574,Roger,2008-04-29,,Grêmio FBPA,FW,73,56839d565b3e9b3daf9f154a
+Q60842153,Tetê,2000-02-15,Brazil,Grêmio FBPA,FW,73,08dcb1105eec9d186a92aae8
+Q140030949,Thiago Beltrame,,,Grêmio FBPA,GK,73,248251dc33a01b5ea68599d1
+Q133878975,Tiago,2008-02-02,Brazil,Grêmio FBPA,MF,73,180d8586cc9416670b5e61e8
+Q139831503,Vitor Ramon,,,Grêmio FBPA,DF,73,465b8ae3afa18a20cd96de38
+Q140753318,Wallace,,,Grêmio FBPA,DF,73,5de723acbdc76d8003cf07b8
+Q138955330,Zortea,,,Grêmio FBPA,MF,73,e63155681be86c916be07a35
+Q69696870,Doo Hyeon-seok,1995-12-21,South Korea,Gwangju FC,DF,73,da704b1614fe8b42586e862f
+Q97657101,Emir Saitoski,2003-05-08,North Macedonia,Gwangju FC,FW,73,a26e74b6fe43948381c3b56c
+Q16172544,Kim Kyeong-min,1991-11-01,South Korea,Gwangju FC,GK,73,633c3f9705dcbd161edb04c6
+Q38349422,Lim Seung-gyeom,1995-04-26,South Korea,Gwangju FC,DF,73,ba10be33e095095307022b78
+Q137163511,Richard Akonnor,2004-02-06,United Arab Emirates,Göztepe S.K.,DF,73,43b25be8641b6a61fccc8d03
+Q138007069,Louis Lemke,2009-10-08,Germany,Hamburger SV,DF,75,432cd39b082346696b760150
+Q73400559,Mario Vušković,2001-11-16,,Hamburger SV,DF,75,a5036603552d0790a4b1eb02
+Q133869836,Wilson Lindberg,2006-03-23,Sweden,Hammarby Fotboll,FW,73,6750debf2dde616c4a43ac7f
+Q141289304,Aron Benjaminsen,,,Heart of Midlothian F.C.,FW,73,cd1b33318576cf12d4b0795f
+Q63346849,JJ Williams,1998-01-04,United States,Heart of Midlothian F.C.,FW,73,dedebf1fd2f4c24848c197c2
+Q137864483,Laurent Mendy,1997-03-26,,Heart of Midlothian F.C.,MF,73,5bd53b35787b5f101718c332
+Q141347668,Salvatore Cerbone,,,Hellas Verona F.C.,FW,66,ba9d8be3fe4c44725f376a55
+Q29562074,Du Changjie,1997-12-20,People's Republic of China,Henan F.C.,MF,64,869585fc98c1828d0be66a36
+Q107352747,Nebijan Muhmet,2001-07-10,People's Republic of China,Henan F.C.,DF,64,91819bf6e1b08fa45fdd6884
+Q21622342,Mads Valentin,1996-09-01,Kingdom of Denmark,Hertha BSC,DF,66,fa3a33647edbef8fcd28ea5e
+Q112112780,Oluwaseun Adewumi,2005-02-23,Austria,Hertha BSC,MF,66,59ca7875db68be9e6aaa8379
+Q115756199,Adam Mayor,2005-04-10,United Kingdom,Hibernian F.C.,DF,73,dcb682a232bbfef2de944d3b
+Q109012725,Niko Takahashi,2005-08-17,Spain,Holstein Kiel,DF,66,203c8e07f3c7a955c49c258f
+Q132454083,Noah Madsen,2001-09-17,Kingdom of Denmark,Holstein Kiel,DF,66,52ce6ddac96da0d2f54ba2ca
+Q121363590,Wael Derbali,2003-06-18,Tunisia,IF Brommapojkarna,MF,73,32dbd4c718991e4188b5812f
+Q137342403,Gabríel Gunnarsson,2008-07-23,,IF Elfsborg,FW,73,390e0baff0fd594308da8997
+Q134523962,Momoh Kamara,2005-05-06,Sierra Leone,IF Elfsborg,MF,73,bcd22ab18f2d23185b079156
+Q141436426,Emil Fasth,,,IFK Göteborg,DF,73,1800ee240eafc76e26e94588
+Q140986699,Storm Strand-Kolbjørnsen,,,IK Start,GK,73,f7f0522f3dca149636c045e6
+Q65610777,Oh Hu-seong,1999-08-25,South Korea,Incheon United FC,MF,73,ee827ad6a9ab1f6cfe8cdef9
+Q105391802,Enzo Larrosa,2001-04-21,Uruguay,Independiente Medellín,FW,73,f8901c34c2e550783b7ea371
+Q356142,Jackson Martínez,1986-10-03,Colombia,Independiente Medellín,FW,73,1c9c31f678b99c8fcad6dcb4
+Q2092409,Juan Quintero,1993-01-18,Colombia,Independiente Medellín,MF,73,ba69001801e2dab121028820
+Q16301840,Gonzalo Ríos,1992-01-30,Argentina,Independiente Rivadavia,MF,73,7b00d067b871ae43c36c9177
+Q102347078,Emerson Rodríguez,2000-08-25,Colombia,Independiente Santa Fe,FW,73,19fcff893e092a633b6f746f
+Q116258060,Jhojan Torres,2004-09-07,Colombia,Independiente Santa Fe,MF,73,79ad84c442c9f5b4c2197bab
+Q16585144,Juan Sebastián Quintero,1995-03-23,Colombia,Independiente Santa Fe,DF,73,6397d7d5368ffea6fec96a0a
+Q142102076,Alexander Shaw,,,Inter Miami CF,MF,73,4f5a17daf3919c801a3531ea
+Q141103159,Lovend's Delinois,,,Inter Miami CF,FW,73,3d1cabe402e11f3e91bed795
+Q139564818,Preston Plambeck,,,Inter Miami CF,MF,73,240dfcc5594b716c5870d847
+Q119152074,Riquelme Fillipi,2006-09-15,Brazil,Inter Miami CF,FW,73,32a3c17d2f837edcd1fe9c5e
+Q137698750,Matteo Lavelli,2006-12-08,Italy,Inter Milan,FW,75,269effb4e7de99bd2362e16b
+Q83688010,Carlos Vivas,2002-04-04,,Internacional de Bogotá,DF,73,e9aa8082114844686655e226
+Q16735376,Cristian Dájome,1994-01-03,Colombia,Internacional de Bogotá,FW,73,552620a0cff5821c6352420b
+Q22082628,Larry Vásquez,1992-09-19,Colombia,Internacional de Bogotá,MF,73,140452f6804b9fa5c8d08dac
+Q98078553,Mateo Rodas,1998-01-11,,Internacional de Bogotá,DF,73,2aaec112b3a10d29dda3551e
+Q110832517,Sebastián Girado,2004-08-11,Colombia,Internacional de Bogotá,FW,73,4ed80115e89af3bbb149baaa
+Q20015007,Wuilker Faríñez,1998-02-15,Venezuela,Internacional de Bogotá,GK,73,838b58103c91e10fedec668e
+Q33126450,Yulián Gómez,1997-08-04,Colombia,Internacional de Bogotá,DF,73,49e6bfb1ad7321dc071830ca
+Q51914862,Boniface Nduka,1996-02-15,Japan,JEF United Chiba,DF,73,43b6a242ce5df694a1561ca9
+Q47465032,Daichi Ishikawa,1996-02-22,Japan,JEF United Chiba,FW,73,828485e18d33ef6c4b4f1f6d
+Q965755,Daisuke Suzuki,1990-01-29,Japan,JEF United Chiba,DF,73,1f6a4ca210d028aa52651f1c
+Q110936974,Erison,1999-04-13,Brazil,JEF United Chiba,FW,73,048ba026aeff093c577729ca
+Q111113655,Haruto Usui,1999-07-11,Japan,JEF United Chiba,GK,73,677d828c4344154d0548722c
+Q39141882,Hinata Kida,2000-07-04,Japan,JEF United Chiba,MF,73,24711db9db6ec28c4e494fb7
+Q74427807,Ken Yamura,1997-06-09,Japan,JEF United Chiba,FW,73,59246dbe74212fe27c515e0c
+Q56043697,Leandro Rocha,1997-05-23,Portugal,JEF United Chiba,FW,73,c4e6a90a8adb341d09eac64e
+Q106833150,Taiki Amagasa,2000-05-11,Japan,JEF United Chiba,MF,73,d09a7bf4d4f44bad1b50c91f
+Q30922497,Takahiro Iida,1994-08-31,Japan,JEF United Chiba,DF,73,d17bb5c6fb2636a5e2de6cbc
+Q60990324,Takashi Kawano,1996-06-17,Japan,JEF United Chiba,DF,73,3d4a0111c903c55dadcb8e53
+Q137765671,Takumi Matsumura,2004-01-03,Japan,JEF United Chiba,FW,73,e6aba1aada45e30aa4569fe1
+Q98758300,Takumi Tsukui,2002-04-30,Japan,JEF United Chiba,MF,73,ca2ec4c80187c18f5bc434df
+Q28689556,Takuya Yasui,1998-11-21,Japan,JEF United Chiba,MF,73,3cc2ba5f8525de638badd711
+Q5791351,Cristián Álvarez,1992-09-28,Argentina,Jaguares de Córdoba,MF,73,5ddc0e3666e719e6deea4e3b
+Q26796212,Darwin López,1992-02-10,Colombia,Jaguares de Córdoba,FW,73,7a8eb392e05b13e56487c2b0
+Q77730541,Esteban Beltrán,1999-10-18,,Jaguares de Córdoba,MF,73,9e56151a33996d9d9462c06d
+Q18685438,Eraldo Çinari,1996-10-11,Albania,Jeju SK FC,FW,73,acbd17160f6e86df8629637c
+Q20863433,Kim Dong-jun,1994-12-19,South Korea,Jeju SK FC,GK,73,c41e9f22680cedc01473cbc8
+Q112023229,Kim Sin-jin,2001-07-13,South Korea,Jeju SK FC,FW,73,9e1bea9a7de1136a02f61aee
+Q7334322,Lim Chang-Woo,1992-02-13,South Korea,Jeju SK FC,DF,73,6b591b87c8df3088fa60992c
+Q118234109,Dodô,2001-06-15,Brazil,Jeonbuk Hyundai Motors,MF,73,82a4985677177615840b2c69
+Q26904553,Yeon Je-un,1994-08-28,South Korea,Jeonbuk Hyundai Motors,DF,73,aa4dd5197a4d5abfd3f1350d
+Q137823628,Ítalo,2002-10-13,,Jeonbuk Hyundai Motors,FW,73,dffebd95b17fa68d48a4a8dc
+Q140265080,Augusto Owusu,,,Juventus FC,MF,75,a4a0e0ea493dbda957ac80f4
+Q118571544,Justin Oboavwoduo,2006-08-23,United Kingdom,Juventus FC,FW,75,9c92d604323b25d4450502c6
+Q62657,Neto,1989-07-19,Brazil,Juventus FC,GK,75,6e421d82ca655673d1a1dfb1
+Q136408421,Bas Evers,2008-12-02,,KAA Gent,GK,73,74902945c5aac23067b23fa7
+Q135914252,Mamadou Diallo,2007-02-21,,KAA Gent,MF,73,e83f8dfc70893b183e442d9a
+Q135952019,Wout Asselman,2005-01-20,,KAA Gent,MF,73,be124aac4d94ba0c785fa39e
+Q141102869,Isaiah Skovsgaard,,,KFUM-Kameratene Oslo,FW,73,4c5940ce8e80c05262328bc4
+Q133283535,Elie Mbavu,2009-10-20,,KRC Genk,DF,73,529d3a161a09fa0f2f270dbe
+Q135853919,Emmanuel Sarfo,2007-07-12,,KRC Genk,DF,73,79d4822b2008dc8790bd3734
+Q126279173,Jerry Afriyie,2005-01-01,Ghana,KRC Genk,FW,73,b484f0a05e4b326543972af3
+Q125226346,Kenan Haroun,2006-07-05,Belgium,KRC Genk,MF,73,ea3f87a1bbc556f1c1208dc1
+Q118439495,Mateusz Skoczylas,2006-09-20,,KS Cracovia,MF,73,28a182945d615d189c08bf15
+Q138788685,Siem Eyob-Abraha,2008-03-01,,KS Cracovia,FW,73,84b16194e7bbfa3740bb4a41
+Q933945,Mohamed Fofana,1985-03-07,Mali,KV Kortrijk,DF,73,d4bfc22d013616d073cd96c4
+Q141162272,Adeshina Ayodele,,,KV Mechelen,FW,73,370bd89c6b2dcbe204a48fcd
+Q113516870,Simion Michez,2002-02-09,Belgium,KV Mechelen,MF,73,bd404b78d50f2787faecefd4
+Q123262795,Kasper Paananen,2003-03-16,Finland,Kalmar FF,MF,73,d79530c95ad83710763a8c9e
+Q123172284,Héliton,1995-11-13,Brazil,Karlsruher SC,DF,66,8feeaab4c0092febd3bb2dd0
+Q135265361,Sandro Trémoulet,1999-11-18,Madagascar,Karlsruher SC,DF,66,5c255751a5e03711a253ee42
+Q130461638,Haruto Matsumoto,2006-09-29,Japan,Kashima Antlers,FW,73,ed85b69270c043f8ab708183
+Q130461948,Mihiro Sato,2007-02-26,Japan,Kashima Antlers,FW,73,0a48eae708525fa1e02f5586
+Q110962957,Sho Omori,1999-08-19,Japan,Kashima Antlers,DF,73,e8984addf8a0e9618ae16bd8
+Q106604066,Hayato Tanaka,2003-11-01,Japan,Kashiwa Reysol,FW,73,21c1613d46a8964586c32160
+Q18817948,Hiroki Noda,1997-07-27,Japan,Kashiwa Reysol,DF,73,02540b61ab0230f4443badd7
+Q124097350,Kenshin Yuba,2000-10-12,Japan,Kashiwa Reysol,DF,73,825d015fd2a8dc6b219a3f33
+Q75061126,Masato Sasaki,2002-05-01,Japan,Kashiwa Reysol,FW,73,98ca5a1fa7bc200405379d6f
+Q116936654,Mohammad Farzan Sana,2004-06-30,Japan,Kashiwa Reysol,FW,73,0e37d7014a5f7867711f6e08
+Q50799009,Shumpei Naruse,2001-01-17,Japan,Kashiwa Reysol,FW,73,e975608f34618f9aab7c7680
+Q131747204,Shun Nakajima,2002-04-08,Japan,Kashiwa Reysol,FW,73,7edee0179f74f622bbc002ff
+Q28691196,Takuya Shimamura,1999-03-06,Japan,Kashiwa Reysol,FW,73,b82ebd4aa1103620291f862b
+Q127789145,Thiemoko Diarra,2003-04-19,Mali,Kasımpaşa S.K.,FW,73,25d439fc738e2fc3625ea63b
+Q297461,Ömer Bayram,1991-07-27,Kingdom of the Netherlands,Kasımpaşa S.K.,DF,73,078ad49acab43195ff2d9bea
+Q124479748,Kaito Tsuchiya,2006-05-12,Japan,Kawasaki Frontale,FW,73,0426fe463d76da9e0c29bd91
+Q120493476,Patrick Verhon,2004-09-08,Brazil,Kawasaki Frontale,FW,73,922963ee51db86b494a53dc0
+Q136337329,Ryota Kamihashi,2002-06-16,Japan,Kawasaki Frontale,FW,73,e643269c235663b46840101e
+Q118697241,Toya Myogan,2004-06-29,Japan,Kawasaki Frontale,FW,73,9fcff0e4a00e11d94fbf44bf
+Q130472100,MJ Kamson-Kamara,2006-02-14,,Kilmarnock F.C.,DF,73,8b4b6f3a59e0691e63f4598c
+Q136089833,Ata Yanık,2009-05-15,Turkey,Konyaspor,DF,73,b3c7761a09b9f59f5d823856
+Q126063526,Emir Bars,2005-04-11,Turkey,Konyaspor,MF,73,20c7c65252182cf9c4f8fc06
+Q133541007,Rajmund Tóth,2004-04-09,Hungary,Konyaspor,MF,73,fe2761bdb77c16443b340670
+Q138018369,Ömer Çobanoğlu,2007-07-04,Turkey,Konyaspor,MF,73,8cf89cdad3441ec0f1f3ac0d
+Q113785691,Marius Elvius,2002-06-01,Kingdom of Denmark,Kristiansund BK,DF,73,a690dd8d0dbc138f22fefee2
+Q124337203,Everton Maceió,2003-07-14,Brazil,Kyoto Sanga FC,FW,73,714ec9b0b0514fe6fdfbbdcf
+Q64399685,Fuchi Honda,2001-05-10,Japan,Kyoto Sanga FC,MF,73,7bce07ef13a3e74de6f5e2a7
+Q96380241,Halls,1999-01-01,Brazil,Kyoto Sanga FC,GK,73,08aed2439aa94c25d030b9b9
+Q62085118,Hiroto Morooka,1997-01-04,Japan,Kyoto Sanga FC,MF,73,4763bd99c20a91d868792a56
+Q2044577,Ryosuke Yamanaka,1993-04-20,Japan,Kyoto Sanga FC,DF,73,f12b8d1a691fa237de5b3df2
+Q3245283,Shun Nagasawa,1988-08-25,Japan,Kyoto Sanga FC,FW,73,7c6ca793f5a54b38f8dd8787
+Q117474665,Sōra Hiraga,2005-03-02,Japan,Kyoto Sanga FC,FW,73,8e1f4cbdd37a8dd42441eaf0
+Q24864206,Taiki Hirato,1997-04-18,Japan,Kyoto Sanga FC,MF,73,7b5b67cf969d875d231bdff8
+Q139621819,Troy Elgersma,,,LA Galaxy,FW,73,2508141b92f8470a355f8e32
+Q127387753,Silvio Merkaj,1994-01-01,Albania,LR Vicenza,FW,66,d45a0837da80f87363378514
+Q141254934,Djibril Ouziad,,,Le Havre AC,DF,75,793d568300035ecc7a6850e4
+Q138241560,Enzo Vagner,,,Le Mans FC,FW,75,d1c5ae5d0c7252d7ceb3b976
+Q139856170,João Almeida,,,Le Mans FC,DF,75,aa09112fd0b8cf7aec0b3c07
+Q125564706,Jorge Cabello,2007-08-06,Spain,Levante UD,DF,75,8fd1c8931a367c1b1c75b524
+Q122475429,Ange Kouamé,1996-12-22,Taiwan,Liaoning Tieren F.C.,FW,64,9fccf225514f5628b4c057bd
+Q66683921,Felipe,1994-04-10,Brazil,Liaoning Tieren F.C.,DF,64,6a0e6cffea47b1f59949bc91
+Q140645553,Zhang Hongfu,,,Liaoning Tieren F.C.,DF,64,ce288f23cf242d5199a4591a
+Q137916444,Zheng Jiacheng,2005-02-10,,Liaoning Tieren F.C.,MF,64,918ca40e6a0cbd87341048ab
+Q65230266,Maurits Kjærgaard,2003-06-26,Kingdom of Denmark,Lille OSC,MF,75,796b49340b984bd20cfe3b70
+Q136654507,Maxima Goffi,2008-01-23,France,Lille OSC,DF,75,930975d61188d578b06361f4
+Q67070943,Tanguy Kouassi,2002-06-07,France,Lille OSC,DF,75,e54bf807f6e09e651dfc282e
+Q134961003,Gustav Nordh,2000-05-28,,Lillestrøm SK,MF,73,d6e14ecf16eb2cec60a9fec3
+Q135855404,Linus Alperud,2005-10-15,Sweden,Lillestrøm SK,MF,73,27d2609c1c6446ac50000491
+Q19921505,Francisco Meza,1991-08-29,Colombia,Llaneros F.C.,DF,73,475bc135ff663ea5002dda80
+Q15222907,Jimmy Medranda,1994-02-07,Colombia,Llaneros F.C.,DF,73,9fdc295d60e59522055a0ade
+Q97672467,Juan Castilla,2004-07-27,Colombia,Llaneros F.C.,MF,73,b0aad32492cb4cc2e14ef102
+Q24579391,Kelvin Osorio,1993-10-29,Colombia,Llaneros F.C.,MF,73,873cde37f51be4f98f183609
+Q63175343,Marlon Sierra,1994-09-21,Colombia,Llaneros F.C.,MF,73,dd4828020914e8ea5a25325f
+Q16650887,Yorleys Mena,1991-07-20,Colombia,Llaneros F.C.,FW,73,04a72ef20e7090d2a9198b08
+Q115326809,Faniel Tewelde,2006-09-09,Norway,Lommel SK,FW,73,5292b3ab9184613eab5bdb81
+Q111363146,Đorđe Gordić,2004-11-05,,Lommel SK,MF,73,1908b1f36ec390db50251523
+Q134288255,Marius Aiyenero,2008-05-23,Nigeria,Los Angeles FC,FW,73,e20f8f050d719f8703079ce9
+Q142340231,Dylan Rose,,,Macarthur FC,MF,64,13d2007b98919a322c930c65
+Q138982855,James Hilton,,,Macarthur FC,GK,64,364720b9e3603aa98d528cb4
+Q114555848,Musa Touré,2006-01-01,,Macarthur FC,FW,64,a479141405fa74fa35939c41
+Q7688283,Tatsuki Nara,1993-09-19,Japan,Macarthur FC,DF,64,f285a086c055bca53fbe8525
+Q140681263,Isaac Assibu,,,Malmö FF,FW,73,22ec17925a098ab5ce3a14f2
+Q132307478,Allan,2004-04-19,Brazil,Manchester City F.C.,FW,75,c3d57f410f1aec6b8af47bc0
+Q139889492,Floyd Samba,,,Manchester City F.C.,MF,75,1c7902ce36fcff1ac6eda4fa
+Q130360009,Kaden Braithwaite,2008-03-25,,Manchester City F.C.,DF,75,b4552b51a721827decd55393
+Q136668030,Ryan McAidoo,2008-06-24,United Kingdom,Manchester City F.C.,FW,75,9cec3eaf155ae5283de49078
+Q142063304,Dan Armer,,,Manchester United F.C.,DF,75,6b4cb677baeb2c6e486a706d
+Q134017281,Jaydan Kamason,2006-12-08,United Kingdom,Manchester United F.C.,DF,75,3ac9c6cb596a290b4fd36231
+Q137343216,Tynan Thompson,2008-04-17,,Manchester United F.C.,FW,75,abaf487fa1d2dd2a16fdefc1
+Q123824977,Tommaso Del Lungo,2003-11-21,Italy,Mantova 1911,DF,66,5f4f6895e0bd9455bd921b1e
+Q126973179,Mathew Baker,2009-05-13,Australia,Melbourne City FC,DF,64,cbb58d040c4286cafec3a08a
+Q81886281,Charles Nduka,1998-08-08,Japan,Melbourne Victory FC,FW,64,17e174ecd6d9c5ccf3bc025b
+Q133286598,Mikey Ghossaini,2007-08-25,Lebanon,Melbourne Victory FC,FW,64,973dc94cf0c486a244fd6ca9
+Q16580667,Jaine Barreiro,1994-06-19,Colombia,Millonarios F.C.,DF,73,9d2288aea13145bca846501b
+Q98499937,Leonai,1995-04-28,Brazil,Millonarios F.C.,MF,73,e47c225b280f447c648cbd06
+Q129485194,Bruno Santos,1996-11-18,Brazil,Mirassol Futebol Clube,FW,73,2f769398afaf007064832726
+Q59207706,Elias,1999-07-16,,Mirassol Futebol Clube,DF,73,bf6cce41e22f9e014522bef5
+Q59205801,Fernandinho,1997-07-19,,Mirassol Futebol Clube,FW,73,131a7c05b177af5d9e69cbaa
+Q124022716,Gabriel Knesowitsch,2003-10-18,,Mirassol Futebol Clube,DF,73,54d54106377a3e9f29e03baa
+Q26209578,Georgemy,1995-08-15,Brazil,Mirassol Futebol Clube,GK,73,27ac4d4d0b7cc6d6de91e7d0
+Q124131995,Gustavo Cazonatti,1996-01-01,Brazil,Mirassol Futebol Clube,MF,73,b553c518750b152136ba1e44
+Q61756460,Gustavo Silva,1997-09-07,Brazil,Mirassol Futebol Clube,FW,73,8cdefe0065cc5082efeabd71
+Q118903038,Igor Formiga,1999-01-08,,Mirassol Futebol Clube,DF,73,8dfb259b0d5cdab79ef3b24b
+Q123399122,Japa,2004-01-02,,Mirassol Futebol Clube,MF,73,2845f219a0cecd7ab345e615
+Q16232876,Reinaldo,1989-09-28,Brazil,Mirassol Futebol Clube,DF,73,9781878073f83cd1f94dfb7f
+Q115574561,Thomazella,1990-08-18,Brazil,Mirassol Futebol Clube,GK,73,fe6f4c9975fef3f8601c779d
+Q17411267,Victor Luis,1993-06-23,Brazil,Mirassol Futebol Clube,DF,73,6e6a4f05f84fed0d22baf5ae
+Q116780488,Wallisson,1997-09-23,Brazil,Mirassol Futebol Clube,MF,73,53bbbbe7f2297d0ff55fb4cc
+Q130646709,Willian Machado,1996-11-13,,Mirassol Futebol Clube,DF,73,ad9d141b15d00206a0dc4804
+Q37995105,Zé Roberto,1993-09-14,Brazil,Mirassol Futebol Clube,FW,73,faadeccf4a62d78dc6cd6d2c
+Q27949165,Akinari Kawazura,1994-05-03,Japan,Mito HollyHock,DF,73,87529205b98b4111189d5bd1
+Q131858674,Hugo Leonardo,2004-01-19,Brazil,Mito HollyHock,MF,73,b07a1b2d3bb544266686a050
+Q325899,Jakub Słowik,1991-08-31,Poland,Mito HollyHock,GK,73,4caf960ce54e260f322ec6d9
+Q55050516,Kaito Taniguchi,1995-09-07,Japan,Mito HollyHock,FW,73,ecb9f45f651ef39c5f368674
+Q106766384,Koshi Osaki,1998-06-30,Japan,Mito HollyHock,MF,73,626c82bcba3f615126cb6694
+Q112647042,Patryck,1998-09-05,,Mito HollyHock,FW,73,0d795f0bcad74178f3a5b174
+Q111112689,Rei Ieizumi,2000-01-20,Japan,Mito HollyHock,DF,73,f6c175dcd4cd4bc88a48b9c9
+Q23043558,Yasuki Kimoto,1993-08-06,Japan,Mito HollyHock,DF,73,22e73d35c8270f3e138308ae
+Q105259206,Yoshiki Torikai,1998-08-01,Japan,Mito HollyHock,MF,73,b8db3c46178d5cc470374b4b
+Q106223493,Yu Funabashi,2002-07-12,Japan,Mito HollyHock,MF,73,2567a6956430d982ffe16005
+Q141496761,Pietro Arnaboldi,,,Modena FC 2018,MF,66,9e832ec9231a5b719a01a2c0
+Q140743004,Tito Fabbri,,,Modena FC 2018,MF,66,458c0cbfffed95f73b9a62e6
+Q141526701,Noah Ljøen Bye,,,Molde FK,DF,73,ce0f2e7dea471d6351b9e974
+Q136309437,Nordan Mukiele,2006-02-12,,Montpellier HSC,FW,66,830843b067f6cd1014dbe5c0
+Q131845193,Chipyoka Songa,2004-09-24,Zambia,Moreirense F.C.,MF,73,a5b21b38efc6d3e8a5eeba15
+Q134460072,Janderson,2005-08-31,,Moreirense F.C.,DF,73,687f07e13ce4a8b7416eb57c
+Q115802352,Kiko,2002-04-16,Portugal,Moreirense F.C.,DF,73,59c94a890ae58823814f70ce
+Q124318357,Koby Mottoh,2007-01-01,,Moreirense F.C.,FW,73,df4a859559c3cca3acaf2944
+Q123740992,Leonardo Vonić,2003-07-10,,Moreirense F.C.,FW,73,0ae62371a05c796021103ab8
+Q137328730,Manuel Mendonça,2005-03-24,,Moreirense F.C.,MF,73,9c430d6c286615f44a13ada1
+Q137576953,Tiago Andrade,,,Moreirense F.C.,FW,73,d905e1fda5ebd81134719187
+Q135395670,Álvaro Martínez,2002-05-04,Spain,Moreirense F.C.,DF,73,9bfb5c583cf45bf0207f156f
+Q114270351,Jardell Kanga,2005-12-13,Democratic Republic of the Congo,Motherwell F.C.,FW,73,8b8def7554591b54dae08049
+Q140983897,Mikey Booth,,,Motherwell F.C.,MF,73,705e1b23602c153ed0968116
+Q2811689,Marcos Lopes,1995-12-28,Portugal,Motor Lublin,MF,73,8a0ed3187d05ed9250fd257f
+Q125042604,Alexandre Pisano,2006-01-10,Japan,Nagoya Grampus,GK,73,e29960306e3c5a99c0bb9e23
+Q17159642,Daniel Schmidt,1992-02-03,United States,Nagoya Grampus,GK,73,11ec7a5ed4d13c31f4d6ce04
+Q55177766,Haruya Fujii,2000-12-26,Japan,Nagoya Grampus,DF,73,0563e7318e85831fd6f5e19a
+Q110994545,Hidemasa Koda,2003-10-02,Japan,Nagoya Grampus,MF,73,5ee6d47624c35a74b32781f6
+Q111369593,Marcus Índio,1998-01-24,Brazil,Nagoya Grampus,FW,73,723e890b769df27032ad7c5f
+Q16264219,Sho Inagaki,1991-12-25,Japan,Nagoya Grampus,MF,73,20d04a40cc39380a7f66439c
+Q64747494,Tomoki Takamine,1997-12-29,Japan,Nagoya Grampus,MF,73,f6f9bd05378c8c92ca8a95d3
+Q17158345,Tomoya Koyamatsu,1995-04-24,Japan,Nagoya Grampus,MF,73,76a9ff976dc6e6400d7009a1
+Q62601414,Yuya Asano,1997-02-17,Japan,Nagoya Grampus,MF,73,5f6527aac8879901a3f13716
+Q109280901,Abdulmalik Al-Oyayari,2003-11-10,,Neom SC,MF,73,7b8178a44b7cd053ffd5e0c1
+Q21344522,Mohammed Al-Breik,1992-09-15,Saudi Arabia,Neom SC,DF,73,889f06abff2698a992894643
+Q22249418,Valentin Vada,1996-03-06,Argentina,Neom SC,MF,73,e9176334d2cfcc934fcb6edb
+Q131705982,Allan Oyirwoth,2007-01-23,Uganda,New England Revolution,MF,73,61c65dd6de542edd74dc9c39
+Q117495829,Jack Panayotou,2004-06-05,United States,New England Revolution,MF,73,9c71396edc2b18e7ffc8343d
+Q130531883,John David Gunn,2000-01-21,Panama,New England Revolution,GK,73,b38cf6b97e5ef8be016d5b9f
+Q139253961,Arnau Farnós,,,New York City FC,FW,73,47bdddd2485ebdf5d911c850
+Q123440263,Luighi,2006-04-30,Brazil,New York City FC,FW,73,14d3839b5f83f2cf0903b31b
+Q29231266,Wan Kuzain,1998-09-14,Malaysia,New York Red Bulls,MF,73,40220912abc47c88c160a3e3
+Q142193168,Angus Reid,,,Newcastle Jets FC,DF,64,b2e2d625bd142a6576073309
+Q141982056,Ethan Debono,,,Newcastle Jets FC,FW,64,57925079d311875db7621449
+Q140589429,Oliver Cockle,,,Newcastle Jets FC,FW,64,802bbc38219eba8d6c7110ec
+Q140590465,Oscar Gonzalez,,,Newcastle Jets FC,FW,64,3ff1a2a9933cf2152718be35
+Q37327515,Lucas Carrizo,1995-01-01,Argentina,Newell's Old Boys,DF,73,f31dcc50ea22f7b33cea3cc1
+Q16488451,Andrés Correa,1994-01-29,Colombia,Once Caldas,DF,73,edd0360ae92e91a925527762
+Q8198873,Andrés Felipe Roa,1993-05-25,Colombia,Once Caldas,MF,73,f1f8efcdd7fd5b147db71323
+Q141496085,Edwin Torres,,,Once Caldas,FW,73,f71ab8c5ac0416535cafdbd6
+Q141496088,Jorge Cardona,,,Once Caldas,DF,73,e3de22f5c10b949793189564
+Q16568017,Juan Pablo Nieto,1993-02-25,Colombia,Once Caldas,MF,73,3a5e6ebab6bd84a98ca1ce69
+Q124059616,Mateo Zuleta,2002-06-07,,Once Caldas,MF,73,ea92ebfeac33e6d5c531d93f
+Q139536168,Bernardo Rhein,,,Orlando City SC,DF,73,07fb9e2bf8d9cdc0121008bd
+Q132213617,Iago Teodoro,2005-04-18,Brazil,Orlando City SC,DF,73,60470d7fb67c69899920e225
+Q106203328,Kiany Vroman,2004-01-21,Belgium,Oud-Heverlee Leuven,GK,73,9b0269ed703af22732d6e5d2
+Q136680339,Sebastian Murru,2007-01-01,Belgium,Oud-Heverlee Leuven,MF,73,8e3b14a682673c4cbaae5a75
+Q135839014,Jadiel Pereira da Gama,2009-12-12,Portugal,PEC Zwolle,MF,73,babcc649bdcba095300bbd6d
+Q139845276,Adam Ayari,,,Paris Saint-Germain F.C.,FW,75,8cf2a9113360ed61eae8c461
+Q134608954,David Boly,2009-01-22,France,Paris Saint-Germain F.C.,DF,75,51188f9d450209dad9ee7cb4
+Q140855718,Dominik Drobnič,,,Parma FC,DF,75,90d208b85017b32ee3eb00ba
+Q130260178,Ousmane Diallo,2007-06-12,Spain,Parma FC,FW,75,da187e7a307838e4268f16d0
+Q140048541,Simone Lontani,,,Parma FC,FW,75,3d09fc54cada5f05b89f5b0c
+Q135854952,Thomás de Martis,2008-06-26,Argentina,Parma FC,FW,75,03ab7181766f7508d3750878
+Q137808418,Giovanni de Abreu,2007-04-16,,Perth Glory FC,MF,64,f213f53a451278256e499928
+Q138757997,Malik Jakupović,2009-06-24,United States,Philadelphia Union,FW,73,536625c367664a8642ad1b10
+Q135184662,Neil Pierre,2007-10-19,United States,Philadelphia Union,DF,73,4ba7b7db46cd3eac60adf73c
+Q110802908,Kevin Dąbrowski,1998-06-09,Poland,Pogoń Szczecin,GK,73,92a9a5ca3bede01f93e03cf3
+Q6408364,Kim Beom-jun,1988-07-14,South Korea,Pohang Steelers,MF,73,77ec431524837f7df7f66dbd
+Q31179871,Yoon Pyeong-gook,1992-02-08,South Korea,Pohang Steelers,GK,73,26834f76ae123b4560daadaf
+Q138607953,Eric Izoita,2007-09-08,United States,Portland Timbers,MF,73,5811a06105637fb56bc99d2b
+Q74453414,José Caicedo,2002-05-23,,Portland Timbers,MF,73,452e2e596c78e4bc22b8ad4a
+Q89907665,Israel Luna,2002-03-23,Mexico,Pumas UNAM,MF,73,4ec7c7c99728935fa7ff26cd
+Q50841898,Juninho,1996-11-21,Brazil,Pumas UNAM,FW,73,2f07bca0876ade01d76a51ec
+Q139255433,Kuang Zhaolei,,,Qingdao Hainiu F.C.,FW,64,ae78eb608420111133c6b0fb
+Q28513020,Lazar Tufegdžić,1997-02-22,,Qingdao Hainiu F.C.,MF,64,b610234ed405c78d2ef2ad8f
+Q140742795,Mewlan Jappar,,,Qingdao Hainiu F.C.,GK,64,a12c3f1568a2c7de16f080f9
+Q119498000,Nemanja Anđelković,1997-04-26,Serbia,Qingdao Hainiu F.C.,DF,64,1771c163598d9c92aaef8ca2
+Q141803431,Alexander Xie,,,Qingdao West Coast F.C.,MF,64,977afbe0eaad6128714bd9d5
+Q141803530,Elnizar Lohman,,,Qingdao West Coast F.C.,DF,64,07a994dc37cb77cb26fe5a36
+Q140372273,Jia Weiwei,,,Qingdao West Coast F.C.,FW,64,dc26d14afcf72722fafbb199
+Q140650201,Liu Zhicheng,,,Qingdao West Coast F.C.,DF,64,f401ee68b002143ef1fded08
+Q140386476,Wang Gengrui,,,Qingdao West Coast F.C.,MF,64,443131f68e739887a3bda23f
+Q140502469,Yang Zhanpeng,,,Qingdao West Coast F.C.,MF,64,a73c48a2d3a19a80b896c0dc
+Q134086365,Ashley Trujillo,2008-12-10,Colombia,Queens Park Rangers F.C.,FW,66,e8dc0d43d703c38f065b304b
+Q136089574,Kalen Brunson,2009-04-17,,Queens Park Rangers F.C.,FW,66,97383c477df4afbc64f42394
+Q142229803,Leon Scarlett,,,Queens Park Rangers F.C.,FW,66,74f09dfd2abf4d27c33fa9fc
+Q136655141,Teddy Tarbotton,2007-09-29,,Queens Park Rangers F.C.,MF,66,8f1eb14f92a7cf99ac65371a
+Q107279369,Alex Alcalá,2005-10-20,United States,Querétaro F.C.,MF,73,2cae21f7e1da0d1c5916549b
+Q100375932,Erik Dueñas,2004-10-18,United States,Querétaro F.C.,MF,73,97f516a8a7c53f760ab28502
+Q140627381,Juan Carlos Martínez,,,Querétaro F.C.,MF,73,91428597af0a53ba52743f7a
+Q140200758,Juan Robles,,,Querétaro F.C.,MF,73,61af78b8a955a26b65209cc4
+Q29578206,Adrien Bongiovanni,1999-09-20,Belgium,RAAL La Louvière,MF,73,1e436a4d602c4b5373d61e70
+Q40470398,Daan Klomp,1998-08-10,Kingdom of the Netherlands,RAAL La Louvière,DF,73,e6fe6dc38c76e69adeb3d563
+Q22002036,Fadel Gobitaka,1998-01-16,Belgium,RAAL La Louvière,MF,73,5a33e9fb2eaa3d8c7c68850c
+Q110728288,Ivann Botella,1999-06-28,France,RAAL La Louvière,FW,73,c44226a93ca2ac625bfe06ec
+Q112873464,Raphaël Eyongo,2003-05-21,Kingdom of the Netherlands,RAAL La Louvière,FW,73,2e1c61b04e0ca07f8ccf2a5c
+Q124423290,Thierno Diallo,2004-08-05,Belgium,RAAL La Louvière,MF,73,88db6652d035c150f8dd4ce6
+Q120837244,Tristan Loiseaux,2004-06-03,,RAAL La Louvière,DF,73,018015b59be283c80d8038d9
+Q120698312,Álvaro Marín,2003-05-01,,RC Celta Fortuna,FW,66,d9ac555e5442d3e1fcf54d88
+Q139714508,Mezian Mesloub,,,RC Lens,FW,75,30951c559fbce1a9b2f900f4
+Q141961229,Moussa Diarra,,,RC Lens,FW,75,1b11f37445edb36098cfa6c2
+Q104383796,John Nwankwo,2000-09-25,,RCD Mallorca,MF,66,b022b1a560d07c29541af2ea
+Q125132144,Enzo Sternal,2007-05-28,France,RSC Anderlecht,MF,73,23ff7ce5c79cd8cb383239e7
+Q50350170,Oleg Reabciuk,1998-01-16,Moldova,RSC Anderlecht,DF,73,64d4d816381c30b698729146
+Q1441992,Francisco Gómez,,,Racing Club de Avellaneda,GK,73,e129cf988a2c11871e3ce8cc
+Q114405335,Deivid Washington,2005-06-05,Brazil,Racing Club de Strasbourg Alsace,FW,75,0affa2c378ae3a569143a626
+Q140305393,Hermann Malonga,,,Racing Club de Strasbourg Alsace,DF,75,10dfe4c201eea62789d5bb30
+Q123709305,Oso,2003-07-09,Spain,Racing Club de Strasbourg Alsace,DF,75,d1a1ed76d274c1bdfc28abc4
+Q118869958,Sam Amo-Ameyaw,2006-07-18,United Kingdom,Racing Club de Strasbourg Alsace,FW,75,84e72b028c8411b0c8eaa71c
+Q19957563,Anastasios Donis,1996-08-29,Greece,Radomiak Radom,MF,73,56f9a7eacdcd5b2d5cf325e7
+Q134460083,Guilherme Luiz,2005-04-25,,Radomiak Radom,FW,73,d59041a624eedc9a2f68c7af
+Q44983091,Mohamed Lamine Diaby,2001-01-19,Guinea,Raków Częstochowa,MF,73,9a010f3ff8d16c1141b9b193
+Q139822449,Ashton Scally,,,Rangers F.C.,DF,73,e621ee3fb9d291e0897407ca
+Q141175719,Gnangoro Bouare,,,Rayo Vallecano,MF,75,64e7005f24c6ea13e5d2559d
+Q120511978,David Jiménez,2004-03-14,Spain,Real Oviedo,DF,66,6946938e64b573834d117307
+Q29575639,Saba Lobzhanidze,1994-12-18,Georgia,Real Salt Lake,FW,73,fff5d8a6ecf147646a872aa7
+Q132531864,Iker Ropero,2006-06-01,,Real Sociedad B,DF,66,a0d7184d710671a675801e54
+Q137562864,Javier Soroeta,2005-02-16,Spain,Real Sociedad B,FW,66,76b47e6c81b703f2a8dbf143
+Q125097884,Lander Olasagasti,2004-03-26,Spain,Real Sociedad B,GK,66,9609d63c2906fd25724d2346
+Q125930117,Adrián Arnu,2007-03-04,Spain,Real Valladolid,FW,66,0e284783c05531f2e10f8d3f
+Q123021820,Dani Martín,2005-09-26,Spain,Real Valladolid,GK,66,7f8fa196fef34e677cd006ed
+Q64364375,Homam Ahmed,1999-08-25,Qatar,Real Valladolid,DF,66,d793936479880e66fd385f40
+Q108155044,Bruno Gonçalves,2003-03-14,Brazil,Red Bull Bragantino,FW,73,338d915c606b674c4b2d1c80
+Q135928076,Cauê Nascimento,2006-12-13,,Red Bull Bragantino,DF,73,b79fd47b1bd9214c67a6f0b7
+Q31763107,Cleiton,1997-08-19,Brazil,Red Bull Bragantino,GK,73,1e53244b48afaf0e041dacb3
+Q132322855,Davi Gomes,2005-06-06,Brazil,Red Bull Bragantino,FW,73,3b9b5744b28ba419ae4fd10b
+Q56826476,Eric Ramires,2000-08-10,Brazil,Red Bull Bragantino,MF,73,1ed82073b05771f94bd698af
+Q130244213,Fabrício,2000-06-15,,Red Bull Bragantino,GK,73,7705ee49b0a30a5372ab8001
+Q55065337,Fernando,1999-03-01,Brazil,Red Bull Bragantino,FW,73,3fe6f4914d5525388a182019
+Q112567459,Gustavo Marques,2001-10-09,Brazil,Red Bull Bragantino,DF,73,08307b94ae2c8132e90a4d67
+Q117031970,Gustavo Neves,2004-04-23,Brazil,Red Bull Bragantino,MF,73,626a1844a8da6236a2cfbcee
+Q98669392,Guzmán Rodríguez,2000-02-08,Uruguay,Red Bull Bragantino,DF,73,e34dbe67150f4d2118c9064e
+Q116753846,Henry Mosquera,2001-11-15,Colombia,Red Bull Bragantino,FW,73,bbef4e6ce022fbaa1712e676
+Q114773479,José María Herrera,2003-02-22,Argentina,Red Bull Bragantino,FW,73,f79504a1a8cdb24741bcfe07
+Q106560616,Lucas Barbosa,2001-02-22,Brazil,Red Bull Bragantino,FW,73,5f6e02ad8e3104317a920062
+Q138299090,Marcelinho Braz,2004-08-16,,Red Bull Bragantino,FW,73,0ea83a075a8ddb9167d9e130
+Q29169290,Matheus Fernandes,1998-06-30,Brazil,Red Bull Bragantino,MF,73,f201fd38c0a7979e463b225a
+Q109224572,Nacho Sosa,2003-08-31,Uruguay,Red Bull Bragantino,MF,73,4c653849e8fa79dd9e4ee564
+Q132435488,Patrick,2004-03-19,Brazil,Red Bull Bragantino,MF,73,76deaab0360d7f25113803cb
+Q112998957,Rodriguinho,2004-03-16,Brazil,Red Bull Bragantino,MF,73,c696b67b3858a8576592ee31
+Q7800068,Tiago Volpi,1990-12-19,Brazil,Red Bull Bragantino,GK,73,72b795be8d5ad88109174d85
+Q112082231,Vanderlan,2002-09-07,Brazil,Red Bull Bragantino,DF,73,20398d6102d01e98ef61b253
+Q126734112,Vinicinho,2004-02-20,Brazil,Red Bull Bragantino,FW,73,e427adf8aa0c7f8780e6cc7b
+Q130635636,Wallace Yan,2005-02-08,Brazil,Red Bull Bragantino,FW,73,8fe03783b2da8bb969b4b6a5
+Q137271826,Radek Šiler,2004-09-10,,Rio Ave F.C.,FW,73,2cd9d7942402928ff9b7bffe
+Q141830935,Vitor Hugo,,,Rio Ave F.C.,GK,73,38c1283116e33c10d1c9f687
+Q104840449,Zé Carlos,1998-07-31,Portugal,Rio Ave F.C.,DF,73,9574beb39762f666c425966d
+Q140968243,Snayder Porozo,,,Royal Antwerp FC,FW,73,5772af73bb50f0e2db8436b1
+Q112654639,Ahmed Nadhir Benbouali,2000-04-17,Algeria,Royal Charleroi SC,FW,73,a35f946eed8097e3bcc1abcd
+Q134617603,João Aragão,2008-03-24,Portugal,S.C. Braga,FW,73,96e438ac779e217b43aae414
+Q117286333,Adriel,2001-01-14,Brazil,S.C.U. Torreense,GK,62,0d55297fd23168828a72c2fa
+Q20641275,Amine Oudrhiri,1992-11-04,Morocco,S.C.U. Torreense,MF,62,71356093ee9b29fc38dd9780
+Q116923313,Brian Agbor,2001-06-14,,S.C.U. Torreense,DF,62,12a9a51d789802169c879eed
+Q20974180,Costinha,1992-08-25,Portugal,S.C.U. Torreense,MF,62,4f8a52df3b16783c3307a084
+Q111536396,Dany Jean,2002-11-28,Haiti,S.C.U. Torreense,FW,62,c8122cd783137347c0c48026
+Q5231851,David Bruno,1992-02-14,Portugal,S.C.U. Torreense,DF,62,e5f1ac4930e7977e0cabba7a
+Q52735182,Javi Vázquez,2000-09-24,Spain,S.C.U. Torreense,DF,62,19bc7eb6bf28ca6d28ec3f7e
+Q110415811,Jorge Aguirre,2000-01-05,Spain,S.C.U. Torreense,FW,62,21804f4d3955c78963f897bb
+Q112960738,Juan María Alcedo,2001-02-05,Spain,S.C.U. Torreense,DF,62,64a89e7381bdfe708ff600c6
+Q96617472,Lucas Paes,1997-12-17,Brazil,S.C.U. Torreense,GK,62,f9ef356287135843a68917dd
+Q120401617,Luis Quintero,2004-10-12,Spain,S.C.U. Torreense,FW,62,00cd19eb86922ca0362162e5
+Q117616304,Manu Pozo,2001-12-12,Spain,S.C.U. Torreense,FW,62,c68bc57fea51124c051ec038
+Q136698227,Mohamed Ali Diadié,2004-10-22,,S.C.U. Torreense,DF,62,f0d6df73305acbe6c9ccf5f9
+Q129262983,Musa Drammeh,2001-11-26,Spain,S.C.U. Torreense,FW,62,2c28caa89aa565f3944c1e94
+Q918049,Stopira,1988-05-20,Cape Verde,S.C.U. Torreense,DF,62,4c2f85fc86c505dcda0851ae
+Q112043103,Volnei Feltes,2000-04-15,Brazil,S.C.U. Torreense,DF,62,f24c7358abdf77bd8bee4e6b
+Q113557128,Álex Alfaro,2002-06-15,Spain,S.C.U. Torreense,MF,62,cb19e8d9f3568cbcc5c551a7
+Q123156309,Anílson,2001-09-04,Brazil,SC Austria Lustenau,DF,73,9d365d0efada83f276c13692
+Q15804540,Danilo Soares,1991-10-29,Brazil,SC Austria Lustenau,DF,73,6385460856cdce133fba6194
+Q135952019,Wout Asselman,2005-01-20,,SC Cambuur,MF,73,963de4c8dcaa6f18f1947095
+Q136393833,André,2006-06-20,,SC Corinthians Paulista,MF,73,bbb66150112cf96f66c3f293
+Q135439519,Dieguinho,2007-09-16,Brazil,SC Corinthians Paulista,FW,73,fe94041c63058b12262887fb
+Q134884860,Gui Negão,2007-02-06,Brazil,SC Corinthians Paulista,FW,73,45433ea7df611db2ba24a303
+Q141448192,Iago Machado,,,SC Corinthians Paulista,DF,73,a79ad55bd1fbd4142979d6b2
+Q137765580,João Vitor,2007-01-03,,SC Corinthians Paulista,DF,73,5743b98b412a30d040effa1d
+Q126936258,Kayke,2004-04-28,Brazil,SC Corinthians Paulista,FW,73,e2055a81138fca5d6b281840
+Q21064573,Matheus,1998-02-25,Brazil,SC Corinthians Paulista,MF,73,56dcc0fe9f8918bb99bb0e1b
+Q141961935,Jimte Scholten,,,SC Heerenveen,GK,73,9375e89c166755439e03773c
+Q113471740,Sten Kremers,2004-02-16,Kingdom of the Netherlands,SC Heerenveen,GK,73,ce2c3bcaa221395bbcbf0de7
+Q55081204,Alerrandro,2000-01-12,Brazil,SC Internacional,FW,73,b8667de53606e9cb4a9e240d
+Q124745297,Anthoni,2002-01-23,Brazil,SC Internacional,GK,73,ddbe71360e8e1e0320a968df
+Q101129365,Braian Aguirre,2000-07-28,Argentina,SC Internacional,DF,73,39a73afeff7b089429a478d7
+Q69982022,Bruno Gomes,2001-04-04,Brazil,SC Internacional,DF,73,f14b75c89dd53476285e63a3
+Q101693563,Calebe,2000-04-30,Brazil,SC Internacional,MF,73,baa3969ec8416690bdecec50
+Q1372491,Gabriel Mercado,1987-03-18,Argentina,SC Internacional,DF,73,5b7821f9f15c0d9c68041d4a
+Q141776511,Kauan Jesus,,,SC Internacional,GK,73,4001e63790f45a8f7e250e1e
+Q99228245,Matheus Bahia,1999-08-11,Brazil,SC Internacional,DF,73,0f64e7ed31979d3c9037c791
+Q110882015,Matheus Cunha,2001-01-01,Brazil,SC Internacional,GK,73,b6a1421c03034492a64ca681
+Q62806839,Rodrigo Villagra,2001-02-14,Argentina,SC Internacional,MF,73,2dacec06ac8a578f0bcf7003
+Q21707180,Ronaldo,1996-10-23,Brazil,SC Internacional,MF,73,d5ecc59156c7ebf2432536fa
+Q17086753,Sergio Rochet,1993-03-23,Uruguay,SC Internacional,GK,73,430d4bd4a4219243d0b71e43
+Q18394141,Thiago Maia,1997-03-23,Brazil,SC Internacional,MF,73,38c25a71c197430dc3fcad42
+Q107598385,Victor Gabriel,2004-04-28,Brazil,SC Internacional,DF,73,f707cf6c8eecf79700ded90e
+Q65704481,Vitinho,1999-04-01,Brazil,SC Internacional,FW,73,53c516e396a6b04fed29da50
+Q140855232,Abdelnour Soualhia,,,SC Telstar,DF,73,c8c1a69d661c72767cc527dc
+Q116142363,Nökkvi Þeyr Þórisson,1999-08-13,Iceland,SC Telstar,FW,73,ea8f74a5bc437a4de616c668
+Q118724991,Elijah Gift,2006-06-11,Spain,SD Eibar,FW,66,75d1a83ef00741102d89a3c3
+Q117774627,Jonmi Magunagoitia,2000-08-06,Spain,SD Eibar,GK,66,c17a209c7672cdad70fa7f23
+Q115487040,Markel Arana,2001-11-29,Spain,SD Eibar,DF,66,cd0baa93378437c8ab449405
+Q112854266,Agustín Giay,2004-01-16,Argentina,SE Palmeiras,DF,73,f1b729d3917045dca782dbee
+Q20872721,Alexander Barboza,1995-03-16,Argentina,SE Palmeiras,DF,73,35966ca462b27baafdc29697
+Q17619350,Andreas Pereira,1996-01-01,Brazil,SE Palmeiras,MF,73,d154a0fe7590d2282c06a064
+Q138027366,Arthur,2005-09-04,Brazil,SE Palmeiras,DF,73,9e6e5057e654f889764b2898
+Q116815357,Bruno Bertinato,1998-05-31,Brazil,SE Palmeiras,GK,73,ee3ad4b82060981d5bc3e0fc
+Q66685601,Bruno Fuchs,1999-04-01,Brazil,SE Palmeiras,DF,73,033a4452ebf53f403b93154f
+Q115518500,Carlos Miguel,1998-10-09,Brazil,SE Palmeiras,GK,73,7bb7755833c02caf24d42c80
+Q97608024,Emiliano Martínez,1999-08-17,Uruguay,SE Palmeiras,MF,73,2bbb57e510495df7210c2b68
+Q794628,Felipe Anderson,1993-04-15,Brazil,SE Palmeiras,MF,73,58152f02b419c87550f2d8f7
+Q1033783,Gustavo Gómez,1993-05-06,Paraguay,SE Palmeiras,DF,73,002508eb3094028b4ff08e1f
+Q104903216,José Manuel López,2000-12-06,Argentina,SE Palmeiras,FW,73,21f0cc35c2e1eec9f20f31eb
+Q65718617,Khellven,2001-02-25,Brazil,SE Palmeiras,DF,73,d1ae1bed5125da35a2b423d7
+Q137216942,Larson,2005-07-10,Brazil,SE Palmeiras,MF,73,748a58f8d1efaf2e73894924
+Q132173087,Luiz Benedetti,2006-06-07,Brazil,SE Palmeiras,DF,73,89b5c1942a8154ca9f9b6df4
+Q19866008,Marlon Freitas,1995-03-27,Brazil,SE Palmeiras,MF,73,8b5aadeded7c48473bcac6aa
+Q65718498,Maurício,2001-06-22,Paraguay,SE Palmeiras,MF,73,4afa290dc324d7c6841beb54
+Q32984822,Murilo Cerqueira,1997-03-27,Brazil,SE Palmeiras,DF,73,cda19eb4177be382ac26b5b1
+Q39079181,Paulinho,2000-07-15,Brazil,SE Palmeiras,FW,73,27a788be6d3b00e3db670726
+Q110160871,Ramón Sosa,1999-08-31,Paraguay,SE Palmeiras,FW,73,abc630f14aae2cc2d335f133
+Q111609871,Noah Mawete,2005-10-17,Belgium,SK Beveren,MF,73,1e30639e47af35a5d3eba905
+Q141649938,Chinedu Cyprain Ononogbo,,,SK Brann,FW,73,248694d5ebdfb1ae53e15cd6
+Q131139316,Daniel Nunoo,2006-08-20,,SK Rapid Wien,FW,73,48ccacc294d9e49f9ac476fe
+Q115787345,Martin Ndzie,2003-01-16,Cameroon,SK Rapid Wien,MF,73,97298de1a421a2d5c69110ec
+Q108688110,Daniil Chudjakov,2004-01-09,Russia,SK Sturm Graz,GK,73,e6df61a3eedb5ae610a58368
+Q30122906,Antonio Di Nardo,1998-09-30,Italy,SS Juve Stabia,FW,66,b99f3ff3b078952aee4a7dc9
+Q140820429,Bruno Galassi,,,SS Lazio,MF,75,20e43b7bad06ba96f7a80e24
+Q18719399,Mohamed Fares,1996-02-15,Algeria,SS Lazio,DF,75,3e3f14f0d4c3c3b67c1fe086
+Q21039587,André-Frank Zambo Anguissa,1995-11-16,Cameroon,SSC Napoli,MF,75,79a61643006b744c9d2b0658
+Q6077213,Isaac Kiese Thelin,1992-06-24,Sweden,SV Ried,FW,73,c0ba4192e4df6533dcfab98c
+Q140855166,Paul Erevbenagie,,,SV Werder Bremen,FW,75,774e530a138b0782e6794260
+Q122194143,Andres Labie,2004-03-24,,SV Zulte Waregem,DF,73,8d84966ff7135d3478eccd71
+Q113242320,Dylan Demuynck,2004-05-06,Philippines,SV Zulte Waregem,FW,73,f3d864da2b75335e39120ccc
+Q123537532,Jevon Simons,2005-07-31,,SV Zulte Waregem,FW,73,979e048eed70e0a16d8da9be
+Q106832898,Youssef Challouk,1995-08-28,Belgium,SV Zulte Waregem,MF,73,cc811095b66ca19b02848296
+Q136089821,Efe Yiğit Üstün,2008-05-07,Turkey,Samsunspor,GK,73,3ea494221f6f031ed7ca4beb
+Q81187581,Strahinja Eraković,2001-01-22,Serbia,Samsunspor,DF,73,7a9c5616bae72ca13a571d93
+Q138511413,Bryan Zamblé,2008-02-19,Ivory Coast,San Diego FC,FW,73,b317ed3a257e186dcbbdd981
+Q141696869,David Mimbang,,,San Diego FC,MF,73,1fdd55cb48b3b1d90b966450
+Q135644813,Marcus Alstrup,2004-03-24,Kingdom of Denmark,San Diego FC,GK,73,b60f66e13462ffadd4c008cb
+Q125449760,Aren Inoue,2006-09-19,Japan,Sanfrecce Hiroshima,FW,73,feee44257a5b1f3ebf7b4271
+Q130491539,Cailen Hill,2002-07-09,Japan,Sanfrecce Hiroshima,FW,73,1dad34dd13f7e0f02ccabe2d
+Q125449591,Kohei Hosoya,2001-12-11,Japan,Sanfrecce Hiroshima,FW,73,f9541c728ecc74010d43699e
+Q108865867,Motoki Ohara,2000-03-09,Japan,Sanfrecce Hiroshima,FW,73,d4aa9dd4e4ef09e676645f7b
+Q27917721,Osamu Henry Iyoha,1998-06-23,Japan,Sanfrecce Hiroshima,FW,73,fa54cfbdc9d59ee7748c289b
+Q24082815,Takaaki Shichi,1993-12-27,Japan,Sanfrecce Hiroshima,FW,73,0233534e0a1e38ef14e70fce
+Q139913901,Davizinho,,,Santos FC,DF,73,272b5b6f1f62a97a958f80b8
+Q19985279,Francisco Soares,1991-01-17,Brazil,Santos FC,FW,73,4765997a08cf5c9c5fd0b421
+Q13646572,Gabriel,1996-08-30,Brazil,Santos FC,FW,73,f2b3fb18510cefebb1071cb3
+Q141148446,João Alencar,,,Santos FC,DF,73,c38d4c6bba6f91120ce38370
+Q29052480,João Basso,1997-01-13,Brazil,Santos FC,DF,73,1b760dbadf7b08769f7adfa9
+Q137324859,João Pedro,2008-03-18,Brazil,Santos FC,GK,73,4144a6d3b549c5ea407c3dd6
+Q139564152,Kaio Ganga,,,Santos FC,FW,73,6a1098a9f178fce92738e00c
+Q30084677,Lima,1996-06-11,Brazil,Santos FC,MF,73,6e7e4afd9a5defa43a138c95
+Q129998539,Marcelo Torrez,2006-07-08,,Santos FC,DF,73,f6272c3449dfa288fb39ddf3
+Q98492414,Moisés,1996-09-02,Brazil,Santos FC,FW,73,c7a2c432da253497c7bf59d4
+Q123351454,Nicola Profeta,2006-02-27,Colombia,Santos FC,MF,73,c8e5ba03819c9456520bee67
+Q311872,Philippe Coutinho,1992-06-12,Brazil,Santos FC,MF,73,caa2539a2b31357b7689149e
+Q129598669,Rafael Freitas,,,Santos FC,FW,73,55a0da219510e13118ce6b52
+Q134428434,Rafael Gonzaga,2008-02-07,Brazil,Santos FC,DF,73,096cdaf12b0e96f3d90333a6
+Q139783331,Rodrigo Falcão,,,Santos FC,GK,73,ea20cf27882390176a70da5b
+Q139868674,Samuel Pierri,,,Santos FC,MF,73,015dfe4c7a7a26999b897c0a
+Q124661440,Souza,2006-06-16,Brazil,Santos FC,DF,73,3e9148ecb83dcd47ff98563b
+Q19519846,Zé Rafael,1993-06-16,Brazil,Santos FC,MF,73,5e3e90a8e3a49354fc2509ee
+Q96473089,Noa Williams,2001-11-27,Sweden,Sarpsborg 08 FF,FW,73,3512dc564ccbd8b337d49f03
+Q141108255,Charlie Gaffney,,,Seattle Sounders FC,MF,73,5a000234950bcbd07560edd5
+Q141174369,Edson Carli,,,Seattle Sounders FC,FW,73,2713153691f5e9bbd36741c0
+Q140700965,Gallatin Sandnes,,,Seattle Sounders FC,DF,73,36aa04c8fef31a9bc39fe19b
+Q56249907,Peter Kingston,2001-07-14,United States,Seattle Sounders FC,MF,73,eda2690cdd79e9681127caeb
+Q97570823,Rafael Jauregui,2004-12-20,United States,Seattle Sounders FC,MF,73,e6113ff18e57bb9e930ae24c
+Q111516006,Xavi Gnaulati,2005-01-22,United States,Seattle Sounders FC,MF,73,2a9bfec7ea7eed4a3f377ea4
+Q16236744,Dani Iglesias,1995-07-17,Spain,Sepsi OSK Sfântu Gheorghe,MF,64,6f6f6e86f03c343c0ed434eb
+Q14497334,Joeri de Kamps,1992-02-10,Kingdom of the Netherlands,Sepsi OSK Sfântu Gheorghe,MF,64,08ba99805d90a9bdacd10368
+Q1703522,Joonas Tamm,1992-02-02,Estonia,Sepsi OSK Sfântu Gheorghe,DF,64,cbee6e0a325a5074978495a2
+Q140463640,Chen Zihan,,,Shandong Taishan F.C.,DF,64,0eff15ad717db0e1210c77f9
+Q21005471,Crysan,1996-07-07,Brazil,Shandong Taishan F.C.,FW,64,f85207eda9352234d4231b92
+Q141901528,Guo Xin,,,Shandong Taishan F.C.,MF,64,874dbbf72928aeff9950acc8
+Q140464056,Ihsen Ilham,,,Shandong Taishan F.C.,GK,64,fc64ccb51660a130f15cb3fa
+Q142288750,Li Junpeng,,,Shandong Taishan F.C.,DF,64,21b958a2e55873cc59a394b9
+Q136646320,Yang Ruiqi,2004-02-08,,Shandong Taishan F.C.,DF,64,612495014166acd689bc04ed
+Q132672501,Alex Yang,2005-06-13,People's Republic of China,Shanghai Port F.C.,DF,64,947266cd87539e7e66f7d60b
+Q17486473,Miguel Campos,1996-08-19,Portugal,Shanghai Port F.C.,DF,64,4a2d2e4c9302162d53dbb432
+Q15895665,Tyias Browning,1994-05-27,People's Republic of China,Shanghai Port F.C.,DF,64,bae7113fbe7965aac05bd473
+Q22774261,Liu Haoran,,,Shanghai Shenhua F.C.,FW,64,7db7d3cb6dcd4bccd18b3458
+Q65969677,Luis Nlavo,2001-07-09,Equatorial Guinea,Shanghai Shenhua F.C.,FW,64,2f6c662b8603c11372872ca6
+Q132307875,Marcel Petrov,2006-03-20,Slovenia,Shanghai Shenhua F.C.,FW,64,ffceff779a2d2ac44821a531
+Q59600,Nico Yennaris,1993-05-24,Cyprus,Shanghai Shenhua F.C.,MF,64,ac8cc6d8e53fa2c5856e9f7c
+Q30950055,Dai Wai Tsun,1999-07-25,People's Republic of China,Shenzhen Peng City F.C.,MF,64,d24f19524e0b98256b6cf89b
+Q99839408,Eden Kartsev,2000-04-11,Israel,Shenzhen Peng City F.C.,MF,64,649ead35833efccc3627d520
+Q106762489,Xia Dalong,1993-06-17,,Shenzhen Peng City F.C.,FW,64,1318337a34f71c00057cfa83
+Q110761645,Dieguinho,1995-10-31,,Shimizu S-Pulse,MF,73,b0fe87b38757ce6f7aff7750
+Q99669376,Hidehiro Sugai,1998-10-27,Japan,Shimizu S-Pulse,DF,73,d0656811de7a9c25df5e73f0
+Q11585821,Kei Ishikawa,1992-09-30,Japan,Shimizu S-Pulse,GK,73,8c6570a83525102fa8641d56
+Q17130269,Kei Koizumi,1995-04-19,Japan,Shimizu S-Pulse,MF,73,492c79129a3c86153852b52a
+Q29319614,Kosuke Kinoshita,1994-10-03,Japan,Shimizu S-Pulse,FW,73,e727dd0377159559cb03bb8d
+Q98298471,Masaki Yumiba,2002-05-13,Japan,Shimizu S-Pulse,MF,73,c7d0fddc9b6a9ee7bcde8116
+Q40027995,Ryo Germain,1995-04-19,Japan,Shimizu S-Pulse,FW,73,63957f14f501d73efac8b459
+Q24864206,Taiki Hirato,1997-04-18,Japan,Shimizu S-Pulse,MF,73,6eb415ef584e0db517e7c79f
+Q86098043,Tomoya Fujii,1998-12-04,Japan,Shimizu S-Pulse,MF,73,12bdc88828c9d9e85a6ac6f9
+Q38276287,Won Du-jae,1997-11-18,South Korea,Shimizu S-Pulse,MF,73,6e346e99e82df5845ae1ed19
+Q8060624,Yuki Honda,1991-01-02,Japan,Shimizu S-Pulse,DF,73,86f240fd7e4c646404f9c17b
+Q141709098,Lucas Riisgaard,,,Silkeborg IF,FW,73,dbd88545229648e697c240be
+Q114705993,Nelson Ishiwatari,2005-05-10,Japan,Sint-Truidense VV,MF,73,bd50ebdf323f3d69d33dc98a
+Q124157118,Cam Bragg,2005-04-10,,Southampton F.C.,MF,66,cf1de0c11e65101add1b6c8d
+Q6147045,Jamie Jones,1989-02-18,United Kingdom,Southampton F.C.,GK,66,b227001d5c85ecaa1226eab8
+Q26212238,Philipp Müller,1995-03-03,Germany,SpVgg Greuther Fürth,MF,66,213a654c1ee8ebda6f19b57a
+Q135269651,Andrej Kostić,2007-01-16,Montenegro,Sparta Rotterdam,FW,73,a278daa7e4106435e4295a0f
+Q110583269,Diyae Jermoumi,2004-07-19,,Sparta Rotterdam,DF,73,cdd734d12207e508dfb10b3a
+Q134128969,Djomar Giersthove,2005-01-01,Kingdom of the Netherlands,Sparta Rotterdam,DF,73,b3585636db6a05f721a7241f
+Q142102223,Rodrigo Dias,,,Sporting CP,DF,73,60db6c3525eee34b3364ce32
+Q133467779,Seymour Garfield-Reid,2008-03-04,Jamaica,Sporting Kansas City,FW,73,2e7afd62481655b4f0bdabc5
+Q134030297,Taylor Calheira,2002-04-26,United States,Sporting Kansas City,FW,73,2542f5d7774d4586eee1b585
+Q121364104,Aimar Duñabeitia,2003-02-26,,Sporting de Gijón,DF,66,19cb621c7aacabee07aab2ac
+Q18808639,Jorge,1996-11-17,Spain,Sporting de Gijón,DF,66,73a4272fb2a0003047f2e62a
+Q107972347,Enes Alić,1999-09-03,Turkey,St Johnstone F.C.,DF,73,7235831eff5b069ccf52652f
+Q123308334,Henry Fieldson,2005-07-04,,St Mirren F.C.,DF,73,2b08cc74df7910ee7952331b
+Q131583623,Louis Jackson,2005-09-18,,St Mirren F.C.,DF,73,68e09a5b9f68af075084eb65
+Q141169620,Mathis Lainé,,,Stade Brestois 29,FW,75,579e34f0a952024e04584882
+Q134544926,Elías Legendre,2008-04-22,Ecuador,Stade Rennais F.C.,FW,75,1b5b8a7f6a2486d00b503a48
+Q138428379,Henrick Do Marcolino,2006-03-21,,Stade Rennais F.C.,MF,75,fd481d7a305131318e7c061a
+Q135670640,Jonathan Do Marcolino,2006-05-10,France,Stade Rennais F.C.,DF,75,4d68dc00680afe4ec97a6996
+Q136500038,Kilian Belazzoug,2006-07-18,,Stade Rennais F.C.,GK,75,70c224261df1d0be7b453fa0
+Q131783246,Ike Orazi,2007-06-11,,Stade de Reims,FW,66,0c94493dd90ff13c4cf151ed
+Q135409228,Laurence Giani,2008-03-11,Italy,Stoke City F.C.,DF,66,3928663804c4f0084b561535
+Q141253360,Tyler Martin,,,Stoke City F.C.,FW,66,fc4e4765b1b5f67f40c48aa1
+Q141915563,Felix Scott,,,Sunderland A.F.C.,FW,75,b9d4b00e68768da959d3a079
+Q141915569,Tom Proctor,,,Sunderland A.F.C.,MF,75,71c290fd6ddb3089950becf6
+Q130317706,James Overy,2007-11-09,Australia,Sydney FC,DF,64,b248dde91346d21dbfa477f7
+Q110963065,Oriola Sunday,2003-04-18,,Sydney FC,FW,64,79853f6e6069e19cf8254789
+Q28665426,Artur,1998-02-15,Brazil,São Paulo FC,FW,73,c8a5572802d455c2f3ef9849
+Q21518688,Carlos Miguel,1996-12-29,Paraguay,São Paulo FC,GK,73,334922ce24ad5cb5b46c546b
+Q141893539,Gustavo Santana,,,São Paulo FC,FW,73,d083aab7a8e2e56afcd82fa6
+Q55281318,Iago,1997-03-23,Brazil,São Paulo FC,DF,73,1ea27e1a4b15f7cbe1818bfe
+Q22342742,João Victor,1994-03-27,Brazil,São Paulo FC,FW,73,8f22a8b8875965781911de3b
+Q139806664,Luis Osorio,,,São Paulo FC,DF,73,731971e95a97c7a570c4075a
+Q123925160,Newton,2000-03-12,Brazil,São Paulo FC,MF,73,a655eaaae7d6a170e07441bb
+Q67207106,Nick Shinton,2001-05-10,Belgium,Sønderjyske Fodbold,GK,73,1028ab88cf051afcb1d7c3b4
+Q118529826,Oliver Lukić,2006-09-22,Austria,TSV Hartberg,MF,73,894ae7ca04a651ba0dff5a46
+Q140703361,Ignacio Alastra,,,Talleres de Córdoba,FW,73,ef72c1e9ac6854418cc3775d
+Q47672659,Sun Ming Him,2000-06-19,People's Republic of China,Tianjin Jinmen Tiger F.C.,MF,64,12091fd88c81378d014e5882
+Q2056395,Carlos Rodríguez,1989-04-03,Mexico,Tigres UANL,GK,73,69f1b8a746d701bd36aee845
+Q139500359,Henrique Simeone,,,Tigres UANL,MF,73,08c99df42dbae7fe4d858bb3
+Q141357021,Jaidyn Contreras,,,Tigres UANL,MF,73,4ae6c6bf74bd75084e439e73
+Q42909375,Jesús Alberto Angulo,1998-01-30,Mexico,Tigres UANL,DF,73,1952d24bea8258f596eeefae
+Q5951876,Juan Vigón,1991-07-20,Mexico,Tigres UANL,MF,73,f588a01f8970ed05bd120231
+Q50420882,Cho Yu-min,1996-11-17,South Korea,Tokyo Verdy,DF,73,0f60e1799863284a7eb69837
+Q30931760,Kai Shibato,1995-11-24,Japan,Tokyo Verdy,MF,73,f08be6d6b3c4fd0b833a6514
+Q22827599,Kazunari Ichimi,1997-11-10,Japan,Tokyo Verdy,FW,73,69f8765122ccf4681d916e03
+Q111113406,Shuhei Mizoguchi,2004-02-13,,Tokyo Verdy,DF,73,da9a92e34e343d889fbe56a7
+Q64747293,Soma Meshino,2001-05-20,Japan,Tokyo Verdy,MF,73,0e71a94cb41bea3ce9868c68
+Q120499673,Yuta Arai,2003-03-24,Japan,Tokyo Verdy,MF,73,0fa069cf7966616afba1f12a
+Q37006632,Iván López,1999-04-21,Mexico,Toluca FC,FW,73,59fae13c84f003d3fbda663f
+Q136555656,Antone Bossenberry,2008-08-14,Canada,Toronto FC,MF,73,612ed2d06ffb007a035c0987
+Q139666477,Jackson Gilman,,,Toronto FC,DF,73,a2fef0b3357b48fce100c7d4
+Q123463866,Richard Chukwu,2008-02-25,Canada,Toronto FC,DF,73,58326bb8d37a1a1d470e4562
+Q133455007,Lucá Williams-Barnett,2008-10-01,United Kingdom,Tottenham Hotspur F.C.,FW,75,fda9d88d5ce363365d65f2ab
+Q130301992,Musa Jatta,2004-12-20,,Tromsø IL,DF,73,f998753ac2d02ef57b5720f4
+Q112494294,Nikolai Hristov,2000-05-24,Bulgaria,Tromsø IL,FW,73,a5eab9f9c810dc2785646736
+Q141961230,Idrissa Soukouna,,,Troyes AC,MF,75,6b9249c88d80099053960c52
+Q141961231,Yacouba Koné,,,Troyes AC,FW,75,5f9e74f42f5221da70a47fcf
+Q127787750,Adin Ličina,2007-01-06,,U.S. Cremonese,FW,66,09b2c7c537f1295452e84247
+Q132063645,Adrian Lickūnas,,,U.S. Cremonese,MF,66,9f906fc67bee4307080ed7e7
+Q135911299,Simone Cinquegrano,2004-06-25,Italy,U.S. Sassuolo Calcio,DF,75,ddcb658ee580ed43009f9578
+Q141226486,Lorenzo Mezzotero,,,UC Sampdoria,FW,66,a70c8c9c01bfd54d0364b0c8
+Q23902246,Yann Karamoh,1998-07-08,Ivory Coast,UC Sampdoria,FW,66,4b60f76b505166a3ac9e4abe
+Q24827182,Churripi,1994-05-03,Spain,UD Las Palmas,GK,66,fc2bdf39264df5648acecf65
+Q141106382,Elías Romero,,,UD Las Palmas,FW,66,d06b286b82625d71e73be172
+Q141593061,Iván Medina,,,UD Las Palmas,MF,66,ccf4eac4905834b078fcdeb5
+Q138609428,Mateo Acimovic,,,UD Las Palmas,MF,66,bf777d846f45e2d463ca39ce
+Q5277672,Dimitris Sounas,1994-08-12,Greece,US Avellino 1912,MF,66,371acb76bd566bc1e999303d
+Q108596085,Patrick Enrici,2001-05-02,Italy,US Avellino 1912,DF,66,91221dff954ac56781caf8a6
+Q60734107,Raffaele Russo,1999-02-25,Italy,US Avellino 1912,FW,66,c13213859da53954255f5e51
+Q130740604,Thomas Berenbruch,2005-05-31,Italy,US Avellino 1912,MF,66,d5867faede1c351390042b89
+Q141255107,Andrej Pogačar,,,US Catanzaro 1929,MF,66,84c114100120d679c8b1defd
+Q136093633,Franck Tchaouna,2005-09-09,,US Catanzaro 1929,FW,66,6b31c0dc410f95d5202b0a2e
+Q136459327,Franky Tchaouna,,,US Catanzaro 1929,MF,66,f177894a66b1db8583fbd2c8
+Q140855711,Solomon Loubao,,,US Catanzaro 1929,FW,66,06018e07beafc4194a62990d
+Q130545740,Dominic Vavassori,2005-12-09,Italy,US Città di Palermo,FW,66,0b3c70a6e622ec8f0d940ae9
+Q30070507,Espeto,1997-04-18,Brazil,US Città di Palermo,MF,66,e9e8f7831c1b90e13670ff3a
+Q109462442,Amar Abdirahman Ahmed,2004-02-19,Sweden,US Lecce,FW,75,bcd3b7d4cee4df26716a3b9c
+Q128430948,Elijah Scott,2006-02-03,Germany,US Lecce,DF,75,5c3d6e06a6836df4341648f6
+Q125179618,Paco Esteban,,Spain,US Lecce,FW,75,80656b16a9cb1aadc5908dd3
+Q137187368,Abdoulaye Camara,2008-09-28,,Udinese Calcio,MF,75,fc2181eafbe4aec3a4986390
+Q123157372,Choi Seok-hyeon,2003-01-13,South Korea,Ulsan HD FC,DF,73,a61c5fe59a2ebc2a0440b3cd
+Q126684311,Kang Min-woo,2006-03-02,South Korea,Ulsan HD FC,FW,73,be75ed3d63ee877dc5b08a73
+Q22006238,Lee Kyu-seong,1994-05-10,South Korea,Ulsan HD FC,MF,73,77dd7377322632d16a49c5c5
+Q19939923,Park Youg-woo,1993-09-10,South Korea,Ulsan HD FC,DF,73,c14373ef786299557e5b7645
+Q21282524,Asahi Masuyama,1997-01-29,Japan,V-Varen Nagasaki,MF,73,832e26e30efa210036419ae2
+Q28853715,Diego Pituca,1992-08-15,Brazil,V-Varen Nagasaki,MF,73,fd8f8690211387f329d10b89
+Q15402028,Eduardo,1993-04-27,Brazil,V-Varen Nagasaki,DF,73,63e32799454cfcdc423c45d4
+Q97594180,Emerson Deocleciano,1999-07-27,Brazil,V-Varen Nagasaki,MF,73,799445b94c95e0b454582d00
+Q27151316,Go Hatano,1998-05-25,Japan,V-Varen Nagasaki,GK,73,ed0d6afedc2a9aa2cb0a8127
+Q1091933,Hotaru Yamaguchi,1990-10-06,Japan,V-Varen Nagasaki,MF,73,a28dfbf4febbdb68421c6753
+Q76491010,Jonathan Júnior,1999-04-28,Brazil,V-Varen Nagasaki,FW,73,1a74a595da612295100fe054
+Q27996519,Keita Nakamura,1993-06-30,Japan,V-Varen Nagasaki,MF,73,b00e55e07d134ff3174cda9b
+Q108149430,Kenshin Yasuda,2005-03-05,Japan,V-Varen Nagasaki,MF,73,a47462aaaae13dd0654cd7b9
+Q28693481,Masaaki Goto,1995-05-24,Japan,V-Varen Nagasaki,GK,73,0fbeb3822e67a6477624ba4f
+Q29919582,Matheus Jesus,1997-04-10,Brazil,V-Varen Nagasaki,MF,73,6a65b9ea41fa5b7be69c69f7
+Q97918895,Motoki Hasegawa,1998-12-10,Japan,V-Varen Nagasaki,MF,73,f68e89d83518de1104474ed7
+Q30931108,Riku Yamada,1998-04-15,Japan,V-Varen Nagasaki,MF,73,53ae38a1d5689b79d16c1aab
+Q24082868,Ryōsuke Shindō,1996-06-07,Japan,V-Varen Nagasaki,DF,73,5547b1371222d502f3b17a0b
+Q130547194,Temmu Matsumoto,2002-09-28,Japan,V-Varen Nagasaki,MF,73,645656dd0ef199714bbc09df
+Q20048408,Thiago Santana,1993-02-04,Brazil,V-Varen Nagasaki,FW,73,f4a15af91fc60970e147f83a
+Q29016890,Yuto Iwasaki,1998-06-11,Japan,V-Varen Nagasaki,MF,73,1e8cb943b378e438e4f6f40c
+Q135485036,Aleksa Cvetković,,,Vancouver Whitecaps FC,MF,73,545fbe4e3f28616416dad425
+Q134932039,Johnny Selemani,2008-03-16,Canada,Vancouver Whitecaps FC,FW,73,bda5c339b3cd1dbdb91f7669
+Q108773728,Kwasi Poku,2003-02-06,,Vancouver Whitecaps FC,FW,73,edb8f81a97e6b510c0337b8b
+Q142084904,Sebastián Ramírez,,,Vancouver Whitecaps FC,DF,73,d1fb3348c6bc9b87bdd6df5f
+Q67402231,Simone Panada,2002-06-02,Italy,Venezia F.C.,MF,75,d4ba954c970949ffedeefa2d
+Q136029746,Darnell Keumo,2007-10-01,Germany,VfL Bochum,DF,66,712d1dea046276512e413874
+Q137382523,Moritz Göttlicher,2008-04-21,,VfL Bochum,MF,66,600fd1d0abd09e960fc68579
+Q65030130,Jonathan Gómez,2003-09-01,Mexico,VfL Osnabrück,DF,66,62b381501f12f2a45b77bbe0
+Q109606555,Dorian Jr.,2001-05-12,Equatorial Guinea,Viborg FF,FW,73,98b4602bd496fd3368458ca9
+Q136951955,Essiën Bassey,2006-11-01,Kingdom of the Netherlands,Viking FK,DF,73,bb50e3f80e06c107e51be378
+Q66382841,Lucas Felippe,2000-05-03,Brazil,Virtus Entella,MF,66,a9b1a9bd7d9ba9d2c288b79e
+Q141496780,Marwane Kritta,,,Virtus Entella,DF,66,2a778b9075ced4e0834efabb
+Q51914862,Boniface Nduka,1996-02-15,Japan,Vissel Kobe,FW,73,c6c2833321a8703773425688
+Q18246631,Erik,1994-07-18,Brazil,Vissel Kobe,FW,73,1afaabe6d79603c4e5683f32
+Q110969527,Haruka Motoyama,1999-06-05,Japan,Vissel Kobe,FW,73,08035b60488759dc7854a412
+Q27917799,Kota Watanabe,1998-10-18,Japan,Vissel Kobe,MF,73,50e956090b3b50d206788962
+Q110994542,Makoto Mitsuta,1999-07-20,Japan,Vissel Kobe,MF,73,db9dbb4e0ed98bd72ba62878
+Q55081237,Matheus Thuler,1999-03-10,Brazil,Vissel Kobe,DF,73,704d49ff2eb7255c333684b3
+Q551273,Ryosuke Irie,,,Vissel Kobe,DF,73,4cdcb62e0d6fe9b3eafa31c4
+Q118697229,Shogo Terasaka,2004-06-06,Japan,Vissel Kobe,FW,73,65d9a48101de41e18e65c58e
+Q118696737,Shuto Adachi,2004-07-15,Japan,Vissel Kobe,FW,73,bc32abad20e5af9dd4cf0b57
+Q2093277,Takahiro Ogihara,1991-10-05,Japan,Vissel Kobe,MF,73,c6f81be9337463956874dd7b
+Q106224882,Yuya Kuwasaki,1998-05-15,Japan,Vissel Kobe,MF,73,f85836f2b27dbe4be4a5c163
+Q139731622,Ahmed Sidibé,,,Vitória S.C.,DF,73,cfc49efd69eeb299303ca183
+Q26836963,Arnel Jakupović,1998-05-29,Austria,Vitória S.C.,FW,73,3f7fda4a8097e5b2a41cbe78
+Q141321261,Lucas Furtado,,,Vitória S.C.,GK,73,5f6f1facfbcdadcf182c50d0
+Q139800,Elbasan Rashani,1993-05-09,Kosovo,Vålerenga Fotball,FW,73,8d1ac4034abc90d0c6b59e3b
+Q138679386,Gabriel Rajkovic,2011-02-23,Norway,Vålerenga Fotball,FW,73,68f5b895af3e78520ff966f2
+Q141761530,Dylan Gardiner,,,Wellington Phoenix FC,DF,64,a4b920ff955259093389d102
+Q141775575,Luke Mitchell,,,Wellington Phoenix FC,MF,64,b7530a0ddee70fbe814508f0
+Q111509724,Riley Bidois,2002-03-12,New Zealand,Wellington Phoenix FC,FW,64,e8c640625a4fb94e32b68942
+Q137381672,Airidas Golambeckis,2007-11-04,,West Ham United F.C.,DF,66,03f7a7aab894a3abd1e6fd20
+Q138915554,Finlay Herrick,,,West Ham United F.C.,GK,66,6b8a3cf5c340456029d9d5fc
+Q140968932,Joshua Ajala,,,West Ham United F.C.,FW,66,bd6633abf38b21049aeec47b
+Q85786276,Morato,2001-06-30,Brazil,West Ham United F.C.,DF,66,6dc1b454a3d239755e0444c8
+Q141833835,Awan Lual,,,Western Sydney Wanderers FC,FW,64,54b53b52802078b8437a637a
+Q99302847,Víctor Meseguer,1999-06-09,Spain,Wisła Kraków,MF,73,18aad20b960c56c96cca8046
+Q141494233,Afonso Silva,,,Wisła Płock,DF,73,efd765c0735906812ed68e53
+Q109623458,Denny Wang,1998-04-15,Italy,Wuhan Three Towns F.C.,DF,64,bfe2d08425c30e2c181aa5cb
+Q142274391,He Sifan,,,Wuhan Three Towns F.C.,FW,64,bee8d00bb4af4bc1f7eb06f4
+Q110567709,He Xinjie,2002-02-17,People's Republic of China,Wuhan Three Towns F.C.,MF,64,2e9ced6ee7e62402a11a5dd2
+Q110567649,Jiang Weilang,2002-08-05,People's Republic of China,Wuhan Three Towns F.C.,DF,64,4eed347f982624409e5374cc
+Q122831751,Kilian Bevis,1998-02-13,France,Wuhan Three Towns F.C.,FW,64,4ee8b95f503f7fce088e2dcd
+Q107342353,Wu Junhao,2004-12-11,People's Republic of China,Wuhan Three Towns F.C.,MF,64,24706bf85be7bd33683afd5a
+Q117004622,Zhao Ziye,2003-10-01,People's Republic of China,Wuhan Three Towns F.C.,FW,64,96ce70d99ccc86a137c61e68
+Q51915288,Daiya Tono,1999-03-14,Japan,Yokohama F. Marinos,FW,73,fd3aba67d5ae428dffb6e863
+Q130476487,Hiroto Asada,2008-01-16,Japan,Yokohama F. Marinos,FW,73,0af2b2d90944d44c1ea9df35
+Q16263760,Jun Amano,1991-07-19,Japan,Yokohama F. Marinos,MF,73,34cdc58cf6aca42e497729d1
+Q137908356,Kanta Sekitomi,2005-10-23,Japan,Yokohama F. Marinos,DF,73,ca572bb72ff2176f9e8e815f
+Q30924859,Kei Chinen,1995-03-17,Japan,Yokohama F. Marinos,FW,73,e02b3ee40b1e3991968dfe3e
+Q6388094,Ken Matsubara,1993-02-16,Japan,Yokohama F. Marinos,DF,73,7e613606b2a96291210303cc
+Q133704824,Kosuke Matsumura,2004-05-02,Japan,Yokohama F. Marinos,MF,73,23c759ee101f8e7761f001a1
+Q18234493,Park Il-gyu,1989-12-22,Japan,Yokohama F. Marinos,GK,73,42660a13da809858a1528167
+Q130476281,Reno Noguchi,2006-05-30,Japan,Yokohama F. Marinos,FW,73,128f719b5bc219f77385be36
+Q107353263,Rio Nitta,2003-04-10,Japan,Yokohama F. Marinos,FW,73,21e28b54357316ac98de3879
+Q140937305,Shin Miidera,,,Yokohama F. Marinos,FW,73,78639fef511eb626f346ba1d
+Q40028311,Taiki Watanabe,1999-04-22,Japan,Yokohama F. Marinos,DF,73,e2096640851e3fd9e857fcf3
+Q130639250,Tevis,2006-01-01,Brazil,Yokohama F. Marinos,FW,73,ccd3d2e89f47983e380d3620
+Q44395565,Toichi Suzuki,2000-05-30,Japan,Yokohama F. Marinos,MF,73,39c99d0b542ead5f94c937d2
+Q107353385,Tomoki Kondo,2001-03-21,Japan,Yokohama F. Marinos,FW,73,d54de0c1924763045eafd549
+Q141566576,Bunyamin Abdusalam,,,Yunnan Yukun F.C.,MF,64,224f05f3834388ba7ecbae04
+Q16685375,John Hou Sæter,1998-01-13,People's Republic of China,Yunnan Yukun F.C.,MF,64,7a2ee94d0d61016ae8acad34
+Q23888433,Tsui Wang Kit,1997-01-05,People's Republic of China,Yunnan Yukun F.C.,DF,64,5a5f3e79864044a289797220
+Q95674650,Wang Xinghao,,,Yunnan Yukun F.C.,GK,64,ee8d171ce8fe0c97b0b2a0ba
+Q16229684,Sebastian Bonecki,1995-02-13,Poland,Zagłębie Lubin,DF,73,aa873bc68528e8e24fd6b9fb
+Q398187,Alexander N'Doumbou,1992-01-04,Gabon,Zhejiang Professional F.C.,MF,64,5d77302c0789ffba8b4aee49
+Q140635354,Jiang Yuxuan,,,Zhejiang Professional F.C.,MF,64,902c247a5f83a2fa8a7acdf2
+Q141467543,Zhou Wentao,,,Zhejiang Professional F.C.,FW,64,028d7afb21d3b1c34e3af331
+Q45776388,Andrés Ricaurte,1991-10-03,Colombia,Águilas Doradas,MF,73,aa94b6e8904b1aed97bef814
+Q141505288,Carlos Rojas,,,Águilas Doradas,FW,73,2b5419798c43d75523554649
+Q20016543,Juan Camilo Roa,1994-11-14,Colombia,Águilas Doradas,MF,73,2d2d9bb457643652a64e8b3c
+Q99884624,Junior Noguera,2002-05-08,,Águilas Doradas,MF,73,38c90f0ad7836dc9bd86a1af
+Q105585144,Lucho,2003-01-03,,Águilas Doradas,DF,73,4cdad9acc5b070c402f8098c
+Q42905254,Matías Ramírez,1999-03-14,Argentina,Águilas Doradas,FW,73,68ec18683955c8baa3d998ab
+Q58236702,Ricardo Márquez,1997-11-09,Colombia,Águilas Doradas,FW,73,674b31823c373d6d52935f9e
+Q123422510,Iustin Doicaru,2007-02-07,Romania,Çaykur Rizespor,FW,73,061523bbc3c147f9a469c092
+Q136337176,Yakup Ayan,2008-04-23,Turkey,Çaykur Rizespor,DF,73,ca418d72e9161150e61244b8
+Q118340921,Emircan Gürlük,2003-10-15,Turkey,Çorum F.K.,MF,73,316d90e92263ceee1ccf3c82
+Q123139564,Ermin Mahmić,2005-03-14,Austria,Çorum F.K.,MF,73,0e8beb863258ca41b1351c80
+Q5499586,Fredy,1990-03-27,Angola,Çorum F.K.,MF,73,a064b5bbff9dc1da9a3563e1
+Q41896054,Youssoufa Moukoko,2000-11-20,Cameroon,Çorum F.K.,FW,73,eb35a1256e04f6e003ae00aa
+Q111990082,Efe Arda Koyuncu,2005-07-08,Turkey,İstanbul Başakşehir F.K.,DF,73,38896626b0938c7fb5d60e55
+Q127111577,Saba Kharebashvili,2008-09-03,Georgia,İstanbul Başakşehir F.K.,DF,73,6b2bca788be83932d6eca38e
+Q133852175,Ieltsin Camões,1999-04-29,Portugal,Śląsk Wrocław,FW,73,34d432e55951d27bcdc85f5a
+Q113271136,Jan Jurčec,2000-11-27,Croatia,Śląsk Wrocław,DF,73,3da47d39b641d531cdea12da

@@ -1,0 +1,171 @@
+{
+  "season": "2026/27",
+  "cut_competitions": [
+    "RUS-L1",
+    "ARE-L1",
+    "CZE-L1",
+    "GRC-L1"
+  ],
+  "cut_clubs": [
+    "Q2552872"
+  ],
+  "dry_run": false,
+  "per_target": {
+    "RUS-L1": {
+      "clubs": 16,
+      "club_names": [
+        "FC Akhmat Grozny",
+        "FC Akron Tolyatti",
+        "FC Baltika Kaliningrad",
+        "FC Dynamo Makhachkala",
+        "FC Dynamo Moscow",
+        "FC Fakel Voronezh",
+        "FC Krasnodar",
+        "FC Lokomotiv Moscow",
+        "FC Orenburg",
+        "FC Rodina Moscow",
+        "FC Rostov",
+        "FC Rubin Kazan",
+        "FC Spartak Moscow",
+        "FC Zenit Saint Petersburg",
+        "PFC CSKA Moscow",
+        "PFC Krylia Sovetov Samara"
+      ],
+      "versions": 426,
+      "squads": 426
+    },
+    "ARE-L1": {
+      "clubs": 14,
+      "club_names": [
+        "Ajman Club",
+        "Al Ain FC",
+        "Al Dhafra FC",
+        "Al Jazira Club",
+        "Al Wahda FC",
+        "Al Wasl F.C.",
+        "Al-Nasr SC (Dubai)",
+        "Baniyas Club",
+        "Hatta Club",
+        "Kalba FC",
+        "Khor Fakkan Club",
+        "Shabab Al Ahli Club",
+        "Sharjah FC",
+        "United FC (Dubai)"
+      ],
+      "versions": 266,
+      "squads": 266
+    },
+    "CZE-L1": {
+      "clubs": 16,
+      "club_names": [
+        "1. FC Slovácko",
+        "AC Sparta Prague",
+        "Bohemians 1905",
+        "FC Baník Ostrava",
+        "FC Hradec Králové",
+        "FC Slovan Liberec",
+        "FC Viktoria Plzeň",
+        "FC Zbrojovka Brno",
+        "FC Zlín",
+        "FK Jablonec",
+        "FK Mladá Boleslav",
+        "FK Pardubice",
+        "FK Teplice",
+        "SK Artis Brno",
+        "SK Sigma Olomouc",
+        "SK Slavia Prague"
+      ],
+      "versions": 318,
+      "squads": 318
+    },
+    "GRC-L1": {
+      "clubs": 14,
+      "club_names": [
+        "A.E. Kifisia F.C.",
+        "AEK Athens F.C.",
+        "Aris Thessaloniki F.C.",
+        "Asteras Tripolis F.C.",
+        "Atromitos F.C.",
+        "Iraklis F.C. (Thessaloniki)",
+        "Kalamata F.C.",
+        "Levadiakos F.C.",
+        "OFI Crete F.C.",
+        "Olympiacos F.C.",
+        "PAOK FC",
+        "Panathinaikos F.C.",
+        "Panetolikos F.C.",
+        "Volos F.C."
+      ],
+      "versions": 355,
+      "squads": 355
+    },
+    "Clube do Remo (Q2552872)": {
+      "clubs": 1,
+      "club_names": [
+        "Clube do Remo"
+      ],
+      "versions": 49,
+      "squads": 49
+    }
+  },
+  "before": {
+    "versions_2026_27": 15203,
+    "distinct_players_2026_27": 14991,
+    "calibration_rows_2026_27": 12859,
+    "calibrated_versions_2026_27": 12158,
+    "fd_v02_versions_2026_27": 3045,
+    "approved_playstyles_2026_27": 16035,
+    "squads_2026_27": 15232,
+    "club_seasons_2026_27": 643,
+    "evidence_2026_27": 4652
+  },
+  "removed": {
+    "competitions": 4,
+    "clubs_2026_27": 61,
+    "versions_2026_27": 1414,
+    "squads_2026_27": 1414,
+    "club_seasons_2026_27": 61,
+    "attributes": 11312,
+    "version_playstyles": 482,
+    "approved_playstyles": 482,
+    "version_calibration": 394,
+    "version_calibration_by_source": {
+      "FC26": 276,
+      "FC27": 60,
+      "FC25": 17,
+      "eFootball": 41,
+      "pesdb": 0
+    },
+    "facecard_queue": 1414,
+    "club_ratings_2026_27": 61,
+    "evidence_2026_27": 494,
+    "distinct_players_only_in_cut": 1393,
+    "distinct_players_also_in_kept": 13
+  },
+  "after": {
+    "versions_2026_27": 13789,
+    "distinct_players_2026_27": 13598,
+    "calibrated_versions_2026_27": 11788,
+    "fd_v02_versions_2026_27": 2001,
+    "approved_playstyles_2026_27": 15553,
+    "squads_2026_27": 13818,
+    "club_seasons_2026_27": 582,
+    "evidence_2026_27": 4158,
+    "versions_other_seasons": 249116,
+    "squads_other_seasons": 250270,
+    "integrity": {
+      "history": "ok",
+      "ratings": "ok",
+      "performance": "ok"
+    },
+    "foreign_key_errors": {
+      "history": 0,
+      "ratings": 0,
+      "performance": 0
+    },
+    "calibrated_percent_method": 85.49,
+    "calibration_rows_2026_27": 12465,
+    "calibrated_percent_calibration_rows": 90.4,
+    "no_evidence_2026_27": 1324
+  }
+}

@@ -1,12 +1,14 @@
 {
-  "total": 964,
+  "total": 929,
   "by_reason": {
-    "name_match_but_not_corroborated": 118,
-    "ambiguous_name": 67,
-    "no_base_name_match": 714,
+    "name_match_but_not_corroborated": 98,
+    "ambiguous_name": 60,
+    "no_base_name_match": 700,
     "dob_differs": 33,
     "dob_unknown": 31,
-    "duplicate_qid_review": 1
+    "duplicate_qid_review": 1,
+    "not_in_curated_list_unresolved": 4,
+    "not_in_curated_list_no_p569": 2
   },
   "people": [
     {
@@ -189,14 +191,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q65621774",
-      "name": "Christian Wiesner",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "Q1082299"
-      ]
-    },
-    {
       "history_id": "Q724661",
       "name": "Tom Schneider",
       "reason": "no_base_name_match",
@@ -256,14 +250,6 @@
       "reason": "name_match_but_not_corroborated",
       "base_candidates": [
         "Q5526063"
-      ]
-    },
-    {
-      "history_id": "Q1342300",
-      "name": "Mark Jackson",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "Q6768218"
       ]
     },
     {
@@ -597,14 +583,6 @@
       ]
     },
     {
-      "history_id": "Q2299139",
-      "name": "Ben Parker",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "Q994163"
-      ]
-    },
-    {
       "history_id": "Q131612155",
       "name": "Lewis Turner",
       "reason": "no_base_name_match",
@@ -689,15 +667,6 @@
       ]
     },
     {
-      "history_id": "Q19559968",
-      "name": "Miloš Antić",
-      "reason": "ambiguous_name",
-      "base_candidates": [
-        "reep_pb427ffd2",
-        "Q60733939"
-      ]
-    },
-    {
       "history_id": "Q107735830",
       "name": "Lee Jin-Kyu",
       "reason": "no_base_name_match",
@@ -743,14 +712,6 @@
       "reason": "dob_differs",
       "base_candidates": [
         "Q1240107"
-      ]
-    },
-    {
-      "history_id": "Q2094185",
-      "name": "Sean Maguire",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "Q17712339"
       ]
     },
     {
@@ -1135,14 +1096,6 @@
       ]
     },
     {
-      "history_id": "Q2526170",
-      "name": "Dario Šarić",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "Q43379383"
-      ]
-    },
-    {
       "history_id": "Q138860774",
       "name": "Matías Colossi",
       "reason": "no_base_name_match",
@@ -1264,14 +1217,6 @@
       ]
     },
     {
-      "history_id": "Q140705183",
-      "name": "Eldin Lolić",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_pd1cb9621"
-      ]
-    },
-    {
       "history_id": "Q1301645",
       "name": "Victor Bezerra",
       "reason": "dob_unknown",
@@ -1303,14 +1248,6 @@
       "base_candidates": [
         "Q1893192",
         "Q4721191"
-      ]
-    },
-    {
-      "history_id": "Q141321308",
-      "name": "Andro Babić",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_pec0bb502"
       ]
     },
     {
@@ -1358,15 +1295,6 @@
       "reason": "dob_differs",
       "base_candidates": [
         "Q117469212"
-      ]
-    },
-    {
-      "history_id": "Q140406220",
-      "name": "Lamarana Jallow",
-      "reason": "ambiguous_name",
-      "base_candidates": [
-        "reep_p106f4229",
-        "reep_pb0d810c7"
       ]
     },
     {
@@ -1689,30 +1617,10 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q141506487",
-      "name": "Mohamed Yassine Azzouz",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
       "history_id": "Q140644866",
       "name": "Ognyan Vladimirov",
       "reason": "no_base_name_match",
       "base_candidates": []
-    },
-    {
-      "history_id": "Q140643854",
-      "name": "José Luis Catalá",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
-      "history_id": "Q134396101",
-      "name": "Vladimir Perišić",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p3e9e7cfa"
-      ]
     },
     {
       "history_id": "Q140932994",
@@ -1815,14 +1723,6 @@
         "Q60734429",
         "reep_pd600c6d6",
         "reep_p8af0fd50"
-      ]
-    },
-    {
-      "history_id": "Q139785191",
-      "name": "Dani Martínez",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_pec7248c8"
       ]
     },
     {
@@ -1929,16 +1829,6 @@
       "name": "Enzo Riquelme",
       "reason": "no_base_name_match",
       "base_candidates": []
-    },
-    {
-      "history_id": "Q139856103",
-      "name": "Otávio",
-      "reason": "ambiguous_name",
-      "base_candidates": [
-        "Q137970448",
-        "Q104839804",
-        "Q3887042"
-      ]
     },
     {
       "history_id": "Q139771913",
@@ -2135,14 +2025,6 @@
       "name": "Mwisho Mhango",
       "reason": "no_base_name_match",
       "base_candidates": []
-    },
-    {
-      "history_id": "Q141185116",
-      "name": "Luca Szimionaș",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_pb4427c26"
-      ]
     },
     {
       "history_id": "Q139638967",
@@ -2445,12 +2327,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q141776511",
-      "name": "Kauan Jesus",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
       "history_id": "Q139893874",
       "name": "Mubarak Suleiman",
       "reason": "no_base_name_match",
@@ -2496,12 +2372,6 @@
       ]
     },
     {
-      "history_id": "Q132407148",
-      "name": "Liu Chengyu",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
       "history_id": "Q141778490",
       "name": "Wu Qipeng",
       "reason": "no_base_name_match",
@@ -2544,14 +2414,6 @@
       "name": "Ruggero Frosinini",
       "reason": "no_base_name_match",
       "base_candidates": []
-    },
-    {
-      "history_id": "Q64515469",
-      "name": "Lee Jae-wook",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "Q117133775"
-      ]
     },
     {
       "history_id": "Q141496753",
@@ -2911,12 +2773,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q138092262",
-      "name": "Rubens Ricoldi",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
       "history_id": "Q140676555",
       "name": "Ignacio Suarez",
       "reason": "no_base_name_match",
@@ -3092,12 +2948,6 @@
     {
       "history_id": "Q140119411",
       "name": "Lenin Rodríguez",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
-      "history_id": "Q140855458",
-      "name": "Kimiss Zavala",
       "reason": "no_base_name_match",
       "base_candidates": []
     },
@@ -3818,12 +3668,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q141252856",
-      "name": "Geovanni Vianney Ndjee",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
       "history_id": "Q140051020",
       "name": "Han Stevens",
       "reason": "no_base_name_match",
@@ -3885,14 +3729,6 @@
       "reason": "name_match_but_not_corroborated",
       "base_candidates": [
         "Q60694880"
-      ]
-    },
-    {
-      "history_id": "Q131341707",
-      "name": "Hugo Solozábal",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p6a15385d"
       ]
     },
     {
@@ -4351,12 +4187,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q140855242",
-      "name": "Emmanuel Chigozie Owen",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
       "history_id": "Q130396851",
       "name": "Mischa Beeli",
       "reason": "no_base_name_match",
@@ -4452,14 +4282,6 @@
       ]
     },
     {
-      "history_id": "Q140626969",
-      "name": "Aleks Zeković",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p8b33ea0a"
-      ]
-    },
-    {
       "history_id": "Q140018956",
       "name": "Tijan Sonha",
       "reason": "no_base_name_match",
@@ -4485,15 +4307,6 @@
       "name": "Georgije Jankulov",
       "reason": "no_base_name_match",
       "base_candidates": []
-    },
-    {
-      "history_id": "Q141494393",
-      "name": "Simão Pedro",
-      "reason": "ambiguous_name",
-      "base_candidates": [
-        "reep_p72678776",
-        "reep_p7167d271"
-      ]
     },
     {
       "history_id": "Q141015660",
@@ -4548,22 +4361,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q139588143",
-      "name": "Sven Šunta",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p71b7c68d"
-      ]
-    },
-    {
-      "history_id": "Q140069463",
-      "name": "Ada Yüzgeç",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p3e600d69"
-      ]
-    },
-    {
       "history_id": "Q138982845",
       "name": "Lee Devitt",
       "reason": "no_base_name_match",
@@ -4578,12 +4375,6 @@
     {
       "history_id": "Q140937110",
       "name": "Mitchell Bates",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
-      "history_id": "Q140460486",
-      "name": "Jean Ives Valou",
       "reason": "no_base_name_match",
       "base_candidates": []
     },
@@ -4604,14 +4395,6 @@
       "name": "Remi Akanni",
       "reason": "no_base_name_match",
       "base_candidates": []
-    },
-    {
-      "history_id": "Q139268857",
-      "name": "Tino Jukić",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p28fe6974"
-      ]
     },
     {
       "history_id": "Q141961936",
@@ -4849,12 +4632,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q139472442",
-      "name": "Gabriel Ersoy",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
       "history_id": "Q139678708",
       "name": "Oliver Månsson",
       "reason": "no_base_name_match",
@@ -4875,12 +4652,6 @@
     {
       "history_id": "Q140745445",
       "name": "Samson Ngulube",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
-      "history_id": "Q138854555",
-      "name": "Samuel Adindu",
       "reason": "no_base_name_match",
       "base_candidates": []
     },
@@ -5056,15 +4827,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q139253830",
-      "name": "Cabral Carter",
-      "reason": "ambiguous_name",
-      "base_candidates": [
-        "reep_p6e064b3a",
-        "reep_pbd8b8e1d"
-      ]
-    },
-    {
       "history_id": "Q141895153",
       "name": "Mohamed Islam Abdelkader",
       "reason": "no_base_name_match",
@@ -5101,18 +4863,6 @@
     {
       "history_id": "Q140681263",
       "name": "Isaac Assibu",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
-      "history_id": "Q140429555",
-      "name": "Malte Frejd",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
-      "history_id": "Q139892070",
-      "name": "William Nieroth",
       "reason": "no_base_name_match",
       "base_candidates": []
     },
@@ -5171,26 +4921,10 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q141505238",
-      "name": "Matej Mamić",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p762ec105"
-      ]
-    },
-    {
       "history_id": "Q141505280",
       "name": "Enej Klampfer",
       "reason": "no_base_name_match",
       "base_candidates": []
-    },
-    {
-      "history_id": "Q141436007",
-      "name": "Anes Mašić",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p5db40a99"
-      ]
     },
     {
       "history_id": "Q139253961",
@@ -5285,15 +5019,6 @@
       "name": "Nabil Nacif",
       "reason": "no_base_name_match",
       "base_candidates": []
-    },
-    {
-      "history_id": "Q139469466",
-      "name": "Harvey Sarajian",
-      "reason": "ambiguous_name",
-      "base_candidates": [
-        "reep_pd0a5b296",
-        "reep_p238594f7"
-      ]
     },
     {
       "history_id": "Q141162361",
@@ -5398,14 +5123,6 @@
       "name": "Adam Ayari",
       "reason": "no_base_name_match",
       "base_candidates": []
-    },
-    {
-      "history_id": "Q140855718",
-      "name": "Dominik Drobnič",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p324b9726"
-      ]
     },
     {
       "history_id": "Q140048541",
@@ -5540,12 +5257,6 @@
     {
       "history_id": "Q140305393",
       "name": "Hermann Malonga",
-      "reason": "no_base_name_match",
-      "base_candidates": []
-    },
-    {
-      "history_id": "Q141175719",
-      "name": "Gnangoro Bouare",
       "reason": "no_base_name_match",
       "base_candidates": []
     },
@@ -5958,15 +5669,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q141357021",
-      "name": "Jaidyn Contreras",
-      "reason": "ambiguous_name",
-      "base_candidates": [
-        "reep_p67720413",
-        "reep_pe4e1e00b"
-      ]
-    },
-    {
       "history_id": "Q139500359",
       "name": "Henrique Simeone",
       "reason": "no_base_name_match",
@@ -6263,14 +5965,6 @@
       "base_candidates": []
     },
     {
-      "history_id": "Q141505290",
-      "name": "Gergő Bodnár",
-      "reason": "name_match_but_not_corroborated",
-      "base_candidates": [
-        "reep_p5b7d24b0"
-      ]
-    },
-    {
       "history_id": "Q141505187",
       "name": "Ábel Krajcsovics",
       "reason": "no_base_name_match",
@@ -6435,6 +6129,42 @@
       "history_id": "Q47483736",
       "name": "Claus Peter",
       "reason": "no_base_name_match",
+      "base_candidates": []
+    },
+    {
+      "history_id": "Q1342300",
+      "name": "Mark Jackson",
+      "reason": "not_in_curated_list_unresolved",
+      "base_candidates": []
+    },
+    {
+      "history_id": "Q2094185",
+      "name": "Sean Maguire",
+      "reason": "not_in_curated_list_unresolved",
+      "base_candidates": []
+    },
+    {
+      "history_id": "Q2299139",
+      "name": "Ben Parker",
+      "reason": "not_in_curated_list_no_p569",
+      "base_candidates": []
+    },
+    {
+      "history_id": "Q2526170",
+      "name": "Dario Šarić",
+      "reason": "not_in_curated_list_unresolved",
+      "base_candidates": []
+    },
+    {
+      "history_id": "Q64515469",
+      "name": "Lee Jae-wook",
+      "reason": "not_in_curated_list_unresolved",
+      "base_candidates": []
+    },
+    {
+      "history_id": "Q65621774",
+      "name": "Christian Wiesner",
+      "reason": "not_in_curated_list_no_p569",
       "base_candidates": []
     }
   ]

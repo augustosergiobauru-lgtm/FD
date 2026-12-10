@@ -154,6 +154,26 @@ correction needed). Never overwrites an earlier source.
   the dataset, FC id, EA style and the FD match.
 - Source files are pinned in fc_sources.json (URL + sha256) and are
   downloaded by fetch.py into raw/; this script never downloads.
+Calibration round 15 (same script, 2026-12-08): PES 2021 base cards.
+The last tier, tried only after FC25, for the versions no newer source
+could evidence (1,324 after the league/club cuts). raw/pesdb2021_base.csv
+is a curated allow-list of 41 adjudicated rows (not a bulk crawl):
+player_name is the FD name, club_fd the FD 2026/27 club, pes_name/pes_team
+the name/club as in PES 2021, person_id the FD identity key. The OVR is
+used DIRECTLY, clamped to [48, 94], with no scale conversion: on 43
+identity-verified PES2021 x FC26 pairs the mean bias (FC26 - PES2021) is
++0.56, MAE of direct use 4.88, vs 6.60 for the eFootball conversion and
+4.38 for the OLS fit — the PES 2021 scale is already the EA scale.
+Sources: pesdb.net PES 2021 section and pesmaster.com CONSOLE team/player
+pages (Mobile pages are never primary: ratings differ by up to +-5);
+lowest non-special OVR per player; Standard/base cards only. Identity was
+verified per row (name + DOB year + nationality + compatible position);
+the tier additionally requires the row's person_id to equal the FD
+person_id before applying, so the allow-list cannot match anyone else.
+Anachronism: a 2021 OVR is 2021 evidence, not a 2026/27 OVR — rows
+excluded when the player changed level a lot since 2021 (see
+CALIBRATION.md round 15 and fc_sources.json 'pesdb2021'). method is
+'PES2021-calibrated', source 'PES2021', fc_id 'pesdb2021-team-<club-slug>'.
 """
 import sqlite3, pathlib, csv, json, unicodedata, re, zipfile, io, sys
 ROOT=pathlib.Path(__file__).resolve().parent
@@ -221,7 +241,7 @@ CLUB_CANON={
  'instituto atletico central cordoba':'instituto','inter':'lombardia','ipswich town':'ipswich',
  'istanbul basaksehir fk':'basaksehir','jagiellonia biaystok':'jagiellonia','jeonbuk hyundai motors':'jeonbuk hyundai',
  'kansas city':'kc','kasmpasa sk':'kasmpasa','kfum kameratene oslo':'kfum kameratene','ks cracovia':'cracovia',
- 'lazio':'latium','le havre':'havre','legia warsaw':'legia warszawa','lille osc':'losc lille',
+ 'lazio':'latium','le havre':'havre','legia warsaw':'legia warszawa','lille osc':'losc lille','la coruna':'deportivo','rc deportivo':'deportivo',
  'melbourne victory':'melb victory','milan':'milano','montpellier hsc':'montpellier',
  'nacional football':'nacional','nancy':'nancy lorraine','new england revolution':'new england',
  'new york red bulls':'red bulls','newell s old boys':'newell s','norwich city':'norwich',
@@ -249,7 +269,26 @@ CLUB_CANON={
  'aarhus gymnastikforening':'agf','copenhagen':'kbenhavn','marseille':'om',
  'stade lavallois':'laval mfc','helsingin jalkapalloklubi':'hjk helsinki',
  'heart of midlothian':'hearts','hamarkameratene':'hamkam fotball','sint truidense vv':'stvv',
- 'corinthians paulista':'corinthians'}
+ 'corinthians paulista':'corinthians',
+ # Round 16 (2026-12-09): verified same-club short forms. Each was checked
+ # against the FC files: the FC club's rows are the FD club's players
+ # (name+DOB+position agree, e.g. Danilo Soares at 'austria' is Austria
+ # Lustenau; Ngadeu/Cimpanu at 'chongqing' are Chongqing Tonglianglong;
+ # Lajami/Farhan at 'al diriyah' are Diriyah; Ignacio Pais at 'banfield'
+ # is Banfield; Yimmi Chara at 'junior' is Atletico Junior). NOT added
+ # on purpose (different clubs that clubs_equal would merge): 'brugge'
+ # vs 'cercle brugge', 'dinamo' (Bucuresti) vs 'dinamo zagreb',
+ # 'dundee' vs 'dundee united', 'santos' vs 'santos laguna', 'nacional'
+ # (Madeira) vs 'atl nacional'/'nacional potosi', 'paris sg' vs 'paris',
+ # 'bayern munich' vs 'munich' (TSV 1860), 'sociedad b' vs 'sociedad',
+ # 'gc zurich' vs 'zurich' (Grasshopper vs FC Zurich).
+ 'botafogo fr':'botafogo','esporte clube bahia':'bahia',
+ 'esporte clube vitoria':'vitoria','galatasaray sk':'galatasaray',
+ 'fenerbahce sk':'fenerbahce','atletico banfield':'banfield',
+ 'atletico junior':'junior','tigres uanl':'tigres','pumas unam':'pumas',
+ 'sepsi osk sfantu gheorghe':'sepsi osk',
+ 'chongqing tonglianglong':'chongqing','diriyah':'al diriyah',
+ 'austria lustenau':'austria'}
 TOKEN_REPLACE={'utd':'united','munchen':'munich'}
 GENERIC_CLUB_TOKENS={'rapid','union','city','united','athletic','sporting','real','atletico',
  'deportivo','racing','estudiantes','universidad','club','fc','america','atletico'}
@@ -272,6 +311,11 @@ def norm_club(s):
         toks=[TOKEN_REPLACE.get(x,x) for x in t.split() if not x.isdigit()]
     t=' '.join(toks)
     t=ALIASES.get(t,t)
+    # Round 13: the alias table hands back 'man utd' for Manchester
+    # United, but the first branch above already maps utd->united, so
+    # without this the two spellings normalised differently ('man utd'
+    # vs 'man united') and no Man Utd player ever matched on club.
+    t=' '.join(TOKEN_REPLACE.get(x,x) for x in t.split())
     return CLUB_CANON.get(t,t)
 def clubs_equal(a,b):
     """Club names are the same club? Exact, canon (already applied in
@@ -473,15 +517,153 @@ def match_fallback(fd, idx):
     key='name+nationality+DOB (club/position differ)'
     return r, key
 
+# Round 16: FD history names that are a nickname / middle-name form of the
+# person's full name in the FC files. Each verified as one person (same
+# DOB, same position, same nationality): Mads Valentin = Mads Giersing
+# Valentin Pedersen (Wikipedia: full name, Hertha BSC, ex-Augsburg);
+# Nacho Sosa = Ignacio Sosa (Nacho is the Spanish nickname for Ignacio);
+# Juan Quintero = Juan Fernando Quintero; Ze Carlos = Jose Carlos Reis
+# Goncalves (Ze = Jose). Applied in the main loop: fd['names'] gains the
+# FC form, so the existing exact-name / fallback tiers can find them.
+# A wrong alias here would mis-calibrate a whole version, so this table
+# only ever grows by verified cases, never by guessing.
+NAME_ALIASES={
+ 'mads valentin': {'mads pedersen'},
+ 'nacho sosa': {'ignacio sosa'},
+ 'juan quintero': {'juan fernando quintero'},
+ 'ze carlos': {'jose carlos reis goncalves'},
+ # Round 16 (coleta Brasil): nomes completos / apelidos verificados por
+ # clube+posicao+DOB nas fontes. 'Flaco Lopez' e o apelido de Jose Manuel
+ # Lopez (efootballdb Palmeiras CF 76); Luciano Rodriguez Rosales,
+ # Emiliano Martinez Toranza e Matheus Bahia Santos sao os nomes completos
+ # dos jogadores FD 'Luciano Rodriguez', 'Emiliano Martinez' e
+ # 'Matheus Bahia' (pesdb/efootballdb, mesmo clube).
+ 'jose manuel lopez': {'flaco lopez'},
+ 'luciano rodriguez': {'luciano rodriguez rosales'},
+ 'emiliano martinez': {'emiliano martinez toranza'},
+ 'matheus bahia': {'matheus bahia santos'},
+ # Round 16 (coleta Asia): apelidos / nomes completos verificados por
+ # clube+posicao (Wikipedia 2026-12-09). Juanpe = Juan Pedro Jimenez
+ # Melero (Gamba, n. 1996); Jonathan Junior = Jonathan Luiz Moreira Rosa
+ # Junior (V-Varen, n. 1999-04-28); Marcus Indio = Marcus Vinicius
+ # Ferreira Teixeira (Nagoya, n. 1998-01-24); Leandro Rocha (nome FD) =
+ # Leonardo Miramar Rocha (JEF, n. 1997-05-23, Portugal — a identidade
+ # base Q56043697 ja diz Leonardo); Alexandre Pisano = Alex Kouto Horio
+ # Pisano (Nagoya GK, n. 2006-01-10). Park Sang-hyeok / Hwang Do-yoon
+ # sao variantes de romanizacao coreana (hyuk/hyeok, yun/yoon) do mesmo
+ # jogador no mesmo clube.
+ 'juanpe jimenez': {'juan pedro jimenez melero'},
+ 'jonathan junior': {'jonathan luiz moreira rosa junior'},
+ 'marcus indio': {'marcus vinicius ferreira teixeira'},
+ 'leandro rocha': {'leonardo miramar rocha'},
+ 'alexandre pisano': {'alex kouto horio pisano'},
+ 'park sang hyeok': {'park sang hyuk'},
+ 'hwang do yoon': {'hwang do yun'},
+ # Resto (round 16, resto collection): verified via Wikidata/Wikipedia
+ # 2026-12-09 — FD short/spelling-variant name -> eFootball/pesdb full name
+ 'carlos renteria': {'carlos enrique renteria'},        # Wikidata Q5655498
+ 'jonathan agudelo': {'jhonathan agudelo'},             # Wikidata Q19390374
+ 'stiven rodriguez': {'andres steven rodriguez'},       # Wikipedia Stiven Rodríguez
+ 'jhon fredy salazar': {'john fredy salazar'},          # Wikidata Q19832963
+ 'fabry castro': {'edwin fabricio castro barros'},      # Wikipedia Fabry (footballer)
+ 'luis quinones': {'luis enrique quinones'},            # Wikidata Q24062428
+ 'marc vidal': {'marc vicente vidal'},                  # Wikidata Q113169811
+ 'ton ripoll': {'ton ripoll i molera'},                 # Wikidata Q123905473
+ 'ramon vila': {'ramon vila rovira'},                   # Wikidata Q129578549
+ 'victor gidado': {'victor ntino emo gidado'},          # Wikidata Q137799254
+ 'jesus santiago': {'yellu santiago'},                  # Wikipedia Yellu Santiago
+ # Resto run 5 (round 16): Tincho = apelido de Martin Conde Gomez
+ # (DOB 2003-03-25 exata do FD, lateral-esquerdo #20 do Castellon)
+ 'tincho conde': {'tincho'},
+}
+
+def _name_compat(fd_toks, fc_toks):
+    """Do two token lists describe the same person by name alone?
+    The surname (last token) must always match. Then one of: the first
+    tokens are compatible (exact, or a verified nickname such as
+    ze/jose, nacho/ignacio), or the FC name is a single token equal to
+    the FD surname (a common-name form such as 'Carvajal', 'Alcedo',
+    'Brau'). A bare subsequence is NOT enough on its own: 'Rhuan
+    Gabriel' is not Gabriel of Arsenal, and 'Robert Santos' is not
+    Clarismario Santos Rodrigues — the first token must agree too."""
+    if not fd_toks or not fc_toks:
+        return False
+    if fd_toks[-1] != fc_toks[-1]:
+        return False
+    if len(fc_toks) == 1:
+        return True
+    if len(fd_toks) == 1:
+        return fd_toks[0] == fc_toks[0]
+    NICK={'ze':'jose','nacho':'ignacio','jonmi':'jon','pepe':'jose',
+          'kiko':'francisco','quique':'enrique','paco':'francisco',
+          'manu':'manuel','dani':'daniel','alex':'alejandro',
+          'gabi':'gabriel','juanmi':'juan','isma':'ismael'}
+    a, b = fd_toks[0], fc_toks[0]
+    return a == b or NICK.get(a) == b or NICK.get(b) == a
+
+def match_fallback_v2(fd, rows, year_ok):
+    """Round 16 cross-club fallback v2: same person at another club when
+    the name is a variant (nickname, middle name dropped/added, spelling)
+    that match_fallback's exact-name lookup misses. Guards, all required:
+    (1) surname matches AND first token is compatible (exact, nickname,
+    or subsequence) — surname-only never matches; (2) compatible broad
+    position; (3) birth year agrees (year_ok, e.g. FC27 age window);
+    (4) exactly ONE candidate in the whole source file after those
+    filters; (5) nationality agrees when both sides know it, EXCEPT an
+    exact full-name match with agreeing DOB overrides a nationality
+    conflict — the FC26 file itself carries a wrong nationality for at
+    least one such player (Imanol Machuca: FC26 says Malaysia, the
+    player is Argentine; both the FD base and FC26 share the error,
+    while the FD squads say ARG). Returns (row, key) or (None, None)."""
+    fd_toks = None
+    for n in fd['names']:
+        if len(n.split()) >= 2:
+            fd_toks = n.split()
+            break
+    if not fd_toks:
+        return None, None
+    # Without a birth year there is no DOB to verify against, and a
+    # cross-club name-variant match would be a guess (e.g. 'Rhuan
+    # Gabriel' is not Gabriel of Arsenal). Require the year.
+    if fd.get('birth_year') is None:
+        return None, None
+    cands = []
+    for r in rows:
+        if r['pos'] != fd['pos'] and r['pos'] not in COMPAT_POSITIONS.get(fd['pos'], {fd['pos']}):
+            continue
+        if r.get('birth_year') is None and r.get('age') is None:
+            continue
+        if not year_ok(fd.get('birth_year'), r):
+            continue
+        for n in r['names']:
+            if _name_compat(fd_toks, n.split()):
+                cands.append(r)
+                break
+    seen = {}
+    for r in cands:
+        seen[r['id']] = r
+    cands = list(seen.values())
+    if len(cands) != 1:
+        return None, None
+    r = cands[0]
+    exact = any(fd_toks == n.split() for n in r['names'])
+    if fd.get('nat') and r.get('nat') and fd['nat'] != r['nat'] and not exact:
+        return None, None
+    return r, 'name-variant+DOB (club differs; round 16)'
+
 def match_name_subseq(fd, club_rows, year_ok):
     """Subsequence tier (round 12): an FD full name (>=2 tokens) whose
     tokens are a subsequence of a source name at the SAME club, or the
     same token set in any order (Korean family/given flip, as in FC25).
     Catches players listed with middle names or suffixes the FD name
     omits ('João Carlos Teixeira' vs 'João Carlos Vilaça Teixeira',
-    'Franco Romero' vs 'Franco Agustín Romero'). Unique source player
-    only; compatible position; year_ok(fd_birth_year, row) must hold.
-    Single-token FD names never enter. Returns the row or None."""
+    'Franco Romero' vs 'Franco Agustín Romero'). Round 13 also accepts
+    the reverse: the source name is a subsequence of the FD name (the
+    FD base kept an extra middle name the source drops, e.g. 'Noël
+    Aséko Nkili' vs 'Noel Aseko', 'Adrian-Leon Barišić' vs 'Adrian
+    Barisic'). Unique source player only; compatible position;
+    year_ok(fd_birth_year, row) must hold. Single-token FD names never
+    enter. Returns the row or None."""
     fd_toks = None
     for n in fd['names']:
         if len(n.split()) >= 2:
@@ -500,13 +682,289 @@ def match_name_subseq(fd, club_rows, year_ok):
             continue
         for n in r['names']:
             toks = n.split()
-            if len(toks) >= 2 and (_subseq(fd_toks, toks) or sorted(fd_toks) == sorted(toks)):
+            if len(toks) >= 2 and (_subseq(fd_toks, toks) or sorted(fd_toks) == sorted(toks)
+                                   or _subseq(toks, fd_toks)):
                 cands.append(r)
                 break
     uniq = {r['id']: r for r in cands}
     if len(uniq) == 1:
         return next(iter(uniq.values()))
     return None
+
+def _levenshtein(a, b):
+    if a == b:
+        return 0
+    if abs(len(a) - len(b)) > 2:
+        return 3
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i]
+        for j, cb in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
+        prev = cur
+    return prev[-1]
+
+# Round 13 — first-name nickname groups. Each group is one person-name
+# family; the FD base uses the nickname while the source uses the full
+# name, or the other way round ('Nicolás González' vs source common
+# name 'Nico Gonzalez'). The two curated pairs (julian/jeff,
+# ridle/bote) are not standard diminutives: they were verified by
+# same club + same surname + same position + same birth year in the
+# round-13 audit (Jeff Chabot = Julian Chabot, VfB Stuttgart, DF,
+# b. 1998; Bote Baku = Ridle Baku, RB Leipzig, b. 1998).
+NICK_GROUPS = [
+    {'federico', 'fede'}, {'daniel', 'dan', 'dani', 'danny'},
+    {'javier', 'javi'}, {'isaac', 'isi'}, {'benjamin', 'ben', 'benny'},
+    {'alejandro', 'alex'}, {'alexander', 'alex', 'sasha'},
+    {'abdessamad', 'abde'}, {'ezequiel', 'equi'},
+    {'nicolas', 'nico'}, {'samuel', 'samu'}, {'timothy', 'timmy'},
+    {'julian', 'jeff'}, {'ridle', 'bote'}, {'anastasios', 'tasos'},
+    {'enrique', 'kike'}, {'rafael', 'rafa'}, {'sergio', 'sergi'},
+    {'mohamed', 'mo'}, {'gabriel', 'gabi'}, {'benedito', 'beni'},
+    {'joshua', 'josh'}, {'norberto', 'beto', 'neto'},
+    {'roberto', 'beto'}, {'alberto', 'beto'}, {'manuel', 'manu'},
+    {'francisco', 'paco', 'kiko'}, {'ignacio', 'nacho'},
+    {'jose', 'pepe'}, {'leonardo', 'leo'}, {'joao', 'j'},
+    {'mohammed', 'mo'}, {'yusuf', 'yossi'},
+]
+
+def same_nick_group(a, b):
+    """Two first-name tokens for the same person? Same token, a shared
+    nickname group, or one a prefix (>=4 chars) of the other
+    ('abde'/'abdessamad')."""
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    if len(a) >= 4 and b.startswith(a) or len(b) >= 4 and a.startswith(b):
+        return True
+    return any(a in g and b in g for g in NICK_GROUPS)
+
+def _club_rows_compat(fd, club_rows, year_ok):
+    """Same-club rows with a compatible position and an agreeing
+    birth year/age window, de-duplicated by source id."""
+    out = {}
+    for r in club_rows:
+        if r['pos'] != fd['pos'] and r['pos'] not in COMPAT_POSITIONS.get(fd['pos'], {fd['pos']}):
+            continue
+        if not year_ok(fd.get('birth_year'), r):
+            continue
+        out[r['id']] = r
+    return list(out.values())
+
+def match_nickname(fd, club_rows, year_ok):
+    """Round 13: FD first name is a nickname (or the source's is) and
+    the remaining FD tokens are a subsequence of the source name
+    (either direction, middle names may differ). Same club, compatible
+    position, agreeing birth year/age, unique source player only.
+    Examples: 'Fede Valverde' -> 'Federico Valverde' (Real Madrid),
+    'Isi Palazón' -> 'Isaac Palazón Camacho', 'Ben White' ->
+    'Benjamin White', 'Álex Grimaldo' -> 'Alejandro Grimaldo García'."""
+    fd_toks = None
+    for n in fd['names']:
+        if len(n.split()) >= 2:
+            fd_toks = n.split()
+            break
+    if not fd_toks:
+        return None
+    def _subseq(a, b):
+        it = iter(b)
+        return all(t in it for t in a)
+    cands = []
+    for r in _club_rows_compat(fd, club_rows, year_ok):
+        for n in r['names']:
+            toks = n.split()
+            if len(toks) < 2 or not same_nick_group(fd_toks[0], toks[0]):
+                continue
+            if (_subseq(fd_toks[1:], toks[1:]) or _subseq(toks[1:], fd_toks[1:])
+                    or sorted(fd_toks[1:]) == sorted(toks[1:])):
+                cands.append(r)
+                break
+    uniq = {r['id']: r for r in cands}
+    if len(uniq) == 1:
+        return next(iter(uniq.values()))
+    return None
+
+def match_spelling(fd, club_rows, year_ok):
+    """Round 13: transliteration variants of the same name at the same
+    club ('Yehor Yarmolyuk' vs 'Yehor Yarmoliuk', 'Heorhiy Sudakov'
+    vs 'Georgiy Sudakov', 'Vasilis Barkas' vs 'Vasilios Barkas',
+    'Stefán Ingi Sigurdarson' vs 'Stefan Ingi Sigurarson'). First
+    tokens within edit distance 2 and surnames within 1 (or first
+    tokens equal and surname within 1), compatible position, agreeing
+    birth year/age, unique source player only."""
+    fd_toks = None
+    for n in fd['names']:
+        if len(n.split()) >= 2:
+            fd_toks = n.split()
+            break
+    if not fd_toks:
+        return None
+    cands = []
+    for r in _club_rows_compat(fd, club_rows, year_ok):
+        for n in r['names']:
+            toks = n.split()
+            if len(toks) < 2:
+                continue
+            d_first = _levenshtein(fd_toks[0], toks[0])
+            d_last = _levenshtein(fd_toks[-1], toks[-1])
+            if (d_first <= 2 and d_last <= 1) or (d_first == 0 and d_last <= 1):
+                if fd_toks[0] != toks[0] or fd_toks[-1] != toks[-1]:
+                    cands.append(r)
+                    break
+    uniq = {r['id']: r for r in cands}
+    if len(uniq) == 1:
+        return next(iter(uniq.values()))
+    return None
+
+def match_surname_dob(fd, club_rows, year_ok):
+    """Round 13: same surname + same club + EXACT position + agreeing
+    birth year, unique source player, while the first names differ
+    ('Mbwana Samatta' vs source common name 'Ally Samatta' — full
+    name Mbwana Ally Samatta; 'Aboubakar Nagida' vs 'Mahamadou
+    Nagida' at Rennes, DF, b. 2005). The first-name difference is
+    recorded in the match key, so the match stays auditable. The
+    guards are deliberately strict, because a bare surname can
+    belong to a sibling or namesake at the same club: the FD birth
+    year must be known and must agree exactly with the source birth
+    year when the source has one (the FC27 age window alone is not
+    enough — it let 'Malek El Mala' match his brother 'Said El Mala'
+    at Köln, and 'Dani Martínez' match 'Rodrigo Mendoza Martínez'
+    at Atlético when the FD birth date was unknown), the position
+    must match exactly (not just compatibly), and no other source
+    player at the club may share the surname."""
+    fd_toks = None
+    for n in fd['names']:
+        if len(n.split()) >= 2:
+            fd_toks = n.split()
+            break
+    if not fd_toks or fd.get('birth_year') is None:
+        return None
+    cands = []
+    surname_ids = set()
+    for r in club_rows:
+        for n in r['names']:
+            toks = n.split()
+            if len(toks) >= 2 and toks[-1] == fd_toks[-1]:
+                surname_ids.add(r['id'])
+    if len(surname_ids) != 1:
+        return None
+    for r in _club_rows_compat(fd, club_rows, year_ok):
+        if r['pos'] != fd['pos']:
+            continue
+        if r.get('birth_year') is not None and r['birth_year'] != fd['birth_year']:
+            continue
+        for n in r['names']:
+            toks = n.split()
+            if len(toks) >= 2 and toks[-1] == fd_toks[-1] and toks[0] != fd_toks[0] \
+                    and not same_nick_group(fd_toks[0], toks[0]):
+                cands.append(r)
+                break
+    uniq = {r['id']: r for r in cands}
+    if len(uniq) == 1:
+        return next(iter(uniq.values()))
+    return None
+
+def match_single_token(fd, club_rows, year_ok, short_counters=None):
+    """Round 13: the FD base lists a player by one token only
+    ('Yeremay' for Yeremay Hernández Cubas, 'Haitam', 'Rafa', 'Kike',
+    'Beto'). The token must equal a token of the source name, or be a
+    nickname of the source first name, at the SAME club, compatible
+    position, agreeing birth year/age, and the source player must be
+    unique at that club for the token. The FD-side uniqueness guards
+    (same counters as the eFootball/pesdb short tiers) also apply
+    when given."""
+    fd_tok = None
+    for n in fd['names']:
+        if len(n.split()) == 1:
+            fd_tok = n
+            break
+    if not fd_tok or len(fd_tok) < 3:
+        return None
+    if short_counters is not None:
+        fd_first_ctr = short_counters[0]
+        if fd_first_ctr.get((fd['club'], fd_tok), 0) != 1:
+            return None
+    cands = []
+    for r in _club_rows_compat(fd, club_rows, year_ok):
+        for n in r['names']:
+            toks = n.split()
+            if fd_tok in toks or (toks and same_nick_group(fd_tok, toks[0])):
+                cands.append(r)
+                break
+    uniq = {r['id']: r for r in cands}
+    if len(uniq) == 1:
+        return next(iter(uniq.values()))
+    return None
+
+def match_fc27(fd, idx27f, f27f_club_rows, idx27r, rare_club_rows):
+    """Round 13 re-check matcher: FC27 full first (snapshot
+    2026-09-12), then the Kaggle FC27 Rare rows (snapshot 2026-10-24).
+    Same-club only (match_idx, subsequence, nickname, surname+DOB,
+    spelling, single-token); no cross-club fallback — a player the
+    FC27 file lists at another club is a wrong-club finding, not a
+    re-calibration. Returns (row, 'FC27full'|'FC27k', match_key,
+    other_file_row_or_None) or (None, None, None, None). When both files match the same player and
+    their OVRs differ by >=4, the caller must prefer the full file:
+    the Kaggle file has 14 corrupted Rare rows whose OVR is ~30
+    above the full file (e.g. Dylan Connolly 85 vs 59, Andriano
+    Lebib 91 vs 56) — see CALIBRATION.md round 13."""
+    year_full = lambda y, r: fc27_age_ok(y, r.get('age'))
+    year_rare = lambda y, r: fc27_age_ok(y, r.get('age'))
+    full_attempts = []
+    rare_attempts = []
+    m = match_idx(fd, idx27f)
+    if m and year_full(fd.get('birth_year'), m):
+        full_attempts.append((m, 'FC27full', 'name+club+position (FC27 full; age-checked)'))
+    if not full_attempts:
+        m = match_name_subseq(fd, f27f_club_rows.get(fd['club'], []), year_full)
+        if m:
+            full_attempts.append((m, 'FC27full', 'name-subsequence+club+position (FC27 full; age-checked)'))
+    if not full_attempts:
+        m = match_nickname(fd, f27f_club_rows.get(fd['club'], []), year_full)
+        if m:
+            full_attempts.append((m, 'FC27full', 'nickname+club+position (FC27 full; age-checked)'))
+    if not full_attempts:
+        m = match_surname_dob(fd, f27f_club_rows.get(fd['club'], []), year_full)
+        if m:
+            full_attempts.append((m, 'FC27full', 'surname+club+position+DOB (FC27 full; age-checked)'))
+    if not full_attempts:
+        m = match_spelling(fd, f27f_club_rows.get(fd['club'], []), year_full)
+        if m:
+            full_attempts.append((m, 'FC27full', 'spelling-variant+club+position (FC27 full; age-checked)'))
+    if not full_attempts:
+        m = match_single_token(fd, f27f_club_rows.get(fd['club'], []), year_full)
+        if m:
+            full_attempts.append((m, 'FC27full', 'single-token+club+position (FC27 full; age-checked)'))
+    m = match_idx(fd, idx27r)
+    if m and year_rare(fd.get('birth_year'), m):
+        rare_attempts.append((m, 'FC27k', 'name+club+position (FC27 Rare; age-checked)'))
+    if not rare_attempts:
+        m = match_name_subseq(fd, rare_club_rows.get(fd['club'], []), year_rare)
+        if m:
+            rare_attempts.append((m, 'FC27k', 'name-subsequence+club+position (FC27 Rare; age-checked)'))
+    if not rare_attempts:
+        m = match_nickname(fd, rare_club_rows.get(fd['club'], []), year_rare)
+        if m:
+            rare_attempts.append((m, 'FC27k', 'nickname+club+position (FC27 Rare; age-checked)'))
+    if not rare_attempts:
+        m = match_surname_dob(fd, rare_club_rows.get(fd['club'], []), year_rare)
+        if m:
+            rare_attempts.append((m, 'FC27k', 'surname+club+position+DOB (FC27 Rare; age-checked)'))
+    if not rare_attempts:
+        m = match_spelling(fd, rare_club_rows.get(fd['club'], []), year_rare)
+        if m:
+            rare_attempts.append((m, 'FC27k', 'spelling-variant+club+position (FC27 Rare; age-checked)'))
+    if not rare_attempts:
+        m = match_single_token(fd, rare_club_rows.get(fd['club'], []), year_rare)
+        if m:
+            rare_attempts.append((m, 'FC27k', 'single-token+club+position (FC27 Rare; age-checked)'))
+    if full_attempts:
+        alt = rare_attempts[0][0] if rare_attempts else None
+        return full_attempts[0][0], 'FC27full', full_attempts[0][2], alt
+    if rare_attempts:
+        return rare_attempts[0][0], 'FC27k', rare_attempts[0][2], None
+    return None, None, None, None
 
 # eFootball (Konami) base cards — calibration round 4 (see docstring).
 EFOOT_BROAD={'GK':'GK','CB':'DF','RB':'DF','LB':'DF','DMF':'MF','CMF':'MF','AMF':'MF',
@@ -690,6 +1148,31 @@ def match_efootball(fd, indexes, counters=None):
     return match_short_source(fd, indexes, counters, 'eFootball base')
 def match_pesdb(fd, indexes, counters=None):
     return match_short_source(fd, indexes, counters, 'pesdb base')
+def load_pesdb2021(path):
+    """PES 2021 Standard base cards (round 15). Curated allow-list, NOT a
+    bulk crawl: raw/pesdb2021_base.csv holds only the 41 adjudicated rows
+    (player_name = FD name, club_fd = FD 2026/27 club; pes_name/pes_team
+    record the name/club as in PES 2021; person_id is the FD identity
+    key). OVR is used directly (see round-15 docstring): the PES 2021
+    scale is already the EA scale. The matcher is the shared
+    match_short_source; the tier additionally checks person_id."""
+    out=[]
+    with open(path,encoding='utf-8') as f:
+        for r in csv.DictReader(f):
+            slug=re.sub(r'[^a-z0-9]+','-',norm_club(r['club_fd'])).strip('-')
+            core=_source_name_forms(r['player_name'], False)[2]
+            row=_short_row(r['player_name'], False, r['club_fd'],
+                EFOOT_BROAD.get((r['position'] or '').strip()),
+                int(r['pesdb2021_ovr']), 'pesdb2021:'+slug+':'+core,
+                r['club_fd'], r.get('source_url') or r.get('pesdb_team_url',''),
+                normalize_code(r['nationality']) if r.get('nationality') else None)
+            row['person_id']=r.get('person_id') or None
+            row['pes_name']=r.get('pes_name') or None
+            row['pes_team']=r.get('pes_team') or None
+            out.append(row)
+    return out
+def match_pesdb2021(fd, indexes, counters=None):
+    return match_short_source(fd, indexes, counters, 'PES2021 base')
 
 # FC25 SoFIFA — calibration round 6 (see docstring / CALIBRATION.md).
 # Source: Hugging Face jmacd867/SoFifa-Dataset-2024, all_fifa_players.csv
@@ -713,6 +1196,10 @@ def match_pesdb(fd, indexes, counters=None):
 # FC26 = 10.52 + 0.864*FC25, MAE 1.70 — barely better, so the simple +1
 # shift is used, clamped to [48, 94]). Never overwrites FC26/eFootball/
 # pesdb calibrations; tried only after those three fail.
+# Round 14 (2026-12-08): six codes fixed — the map used CHN-SL/GRC-SL/
+# ARE-PL/SCO-PL/CHE-SL/AUT-BL, but the FD competition codes (club_seasons)
+# are CHN-L1/GRC-L1/ARE-L1/SCO-L1/CHE-L1/AUT-L1, so no FC25 row in those
+# leagues could ever match. See CALIBRATION.md round 14.
 FC25_LEAGUE_TO_COMP={
  'Liga Profesional de Fútbol (Argentina)':'ARG-PD','Major League Soccer (United States)':'USA-MLS',
  'Championship (England)':'ENG-CH','League One (England)':'ENG-L1','League Two (England)':'ENG-L2',
@@ -720,18 +1207,18 @@ FC25_LEAGUE_TO_COMP={
  'Premier League (England)':'ENG-PL','Serie B (Italy)':'ITA-SB','3. Liga (Germany)':'DEU-L3',
  '2. Bundesliga (Germany)':'DEU-B2','Eredivisie (Netherlands)':'NLD-ED','Bundesliga (Germany)':'DEU-BL',
  'Ligue 1 (France)':'FRA-L1','Süper Lig (Türkiye)':'TUR-SL','Primeira Liga (Portugal)':'PRT-PL',
- 'Pro League (Saudi Arabia)':'SAU-PL','Ligue 2 (France)':'FRA-L2','Super League (China PR)':'CHN-SL',
+ 'Pro League (Saudi Arabia)':'SAU-PL','Ligue 2 (France)':'FRA-L2','Super League (China PR)':'CHN-L1',
  'Ekstraklasa (Poland)':'POL-L1','K League 1 (Korea Republic)':'KOR-L1','Eliteserien (Norway)':'NOR-L1',
  'Pro League (Belgium)':'BEL-PL','Liga I (Romania)':'ROU-L1','Allsvenskan (Sweden)':'SWE-L1',
- 'Super League (India)':'IND-SL','Super League (Switzerland)':'CHE-SL','Bundesliga (Austria)':'AUT-BL',
- 'A-League Men (Australia)':'AUS-L1','Premiership (Scotland)':'SCO-PL',
+ 'Super League (India)':'IND-SL','Super League (Switzerland)':'CHE-L1','Bundesliga (Austria)':'AUT-L1',
+ 'A-League Men (Australia)':'AUS-L1','Premiership (Scotland)':'SCO-L1',
  'Premier Division (Republic of Ireland)':'IRL-PD','División Profesional (Paraguay)':'PRY-L1',
  'Primera Division (Chile)':'CHL-L1','Primera División (Uruguay)':'URY-L1',
  'Categoría Primera A (Colombia)':'COL-L1','División de Fútbol Profesional (Bolivia)':'BOL-L1',
  'Serie A (Ecuador)':'ECU-SA','Primera Division (Venezuela)':'VEN-L1','Liga 1 (Peru)':'PER-L1',
- 'Super League (Greece)':'GRC-SL','První liga (Czechia)':'CZE-L1',
+ 'Super League (Greece)':'GRC-L1','První liga (Czechia)':'CZE-L1',
  'Hrvatska nogometna liga (Croatia)':'HRV-L1','Premier League (Ukraine)':'UKR-L1',
- 'Pro League (United Arab Emirates)':'ARE-PL','Nemzeti Bajnokság I (Hungary)':'HUN-L1',
+ 'Pro League (United Arab Emirates)':'ARE-L1','Nemzeti Bajnokság I (Hungary)':'HUN-L1',
  '1. Division (Cyprus)':'CYP-L1','Veikkausliiga (Finland)':'FIN-L1','Premyer Liqa (Azerbaijan)':'AZE-L1'}
 def fc25_to_fd(ovr):
     return max(48,min(94,ovr+1))
@@ -850,6 +1337,15 @@ def main():
         if (ROOT/pesdb_path).exists():
             pesdb_rows=load_pesdb(ROOT/pesdb_path)
             pesdb_idx=build_short_index(pesdb_rows)
+    # Round 15: PES 2021 Standard base cards (curated allow-list, 41
+    # rows), tried only after FC25. See load_pesdb2021.
+    pesdb2021_rows=[]
+    pesdb2021_idx=({}, {}, {}, {})
+    if 'pesdb2021' in sources:
+        pesdb2021_path=ROOT/sources['pesdb2021']['file']
+        if (ROOT/pesdb2021_path).exists():
+            pesdb2021_rows=load_pesdb2021(ROOT/pesdb2021_path)
+            pesdb2021_idx=build_short_index(pesdb2021_rows)
     # Round 11: FC27 full database (GitHub EA_FC_ANALYSIS, snapshot
     # 2026-09-12, men's only), tried after the Kaggle FC27 Rare rows
     # (newer) and before FC25. See load_fc27_full.
@@ -864,6 +1360,11 @@ def main():
             fc27full_club_rows = {}
             for _r in fc27full_rows:
                 fc27full_club_rows.setdefault(_r['club'], []).append(_r)
+    # Round 13: same club->rows map for the Kaggle FC27 Rare rows (the
+    # subsequence tier never had one for this file).
+    fc27rare_club_rows = {}
+    for _r in fc27rare:
+        fc27rare_club_rows.setdefault(_r['club'], []).append(_r)
     # Round 6: FC25 SoFIFA (Nov 2024 snapshot), tried only when FC26,
     # eFootball and pesdb all find no match. See load_fc25/match_fc25.
     fc25_rows=[]
@@ -903,13 +1404,18 @@ def main():
         'pesdb_rows':len(pesdb_rows),'pesdb_matched':0,'pesdb_changed':0,
         'pesdb_unchanged':0,'pesdb_matches':[],'pesdb_single_token_matches':[],
         'pesdb_divergences':[],'pesdb_by_club':[],
+        'pesdb2021_rows':len(pesdb2021_rows),'pesdb2021_matched':0,'pesdb2021_changed':0,
+        'pesdb2021_unchanged':0,'pesdb2021_matches':[],'pesdb2021_single_token_matches':[],
+        'pesdb2021_divergences':[],'pesdb2021_by_club':[],
         'fc25_rows':len(fc25_rows),'fc25_matched':0,'fc25_changed':0,
         'fc25_unchanged':0,'fc25_matches':[],'fc25_by_league':[],
         'fc27ovr_rows':len(fc27rare),'fc27ovr_matched':0,'fc27ovr_changed':0,
         'fc27ovr_unchanged':0,'fc27ovr_matches':[],'fc27ovr_by_club':[],
         'fc27full_rows':len(fc27full_rows),'fc27full_matched':0,'fc27full_changed':0,
         'fc27full_unchanged':0,'fc27full_matches':[],'fc27full_by_club':[],
-        'subseq_fc26':0,'subseq_fc27full':0,'subseq_matches':[]}
+        'subseq_fc26':0,'subseq_fc27full':0,'subseq_matches':[],
+        'r13_matched':0,'r13_changed':0,'r13_unchanged':0,'r13_matches':[],
+        'r13_by_source':[],'r13_recheck':{}}
     all_versions=list(db.execute("""SELECT v.id,v.person_id,v.club_id,v.position,v.overall,v.method,
         p.name,c.title,s.nationality,bp.birth_date FROM versions v
         JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
@@ -941,8 +1447,10 @@ def main():
     fc25_by_league=collections.Counter()
     fc27ovr_by_club=collections.Counter()
     fc27full_by_club=collections.Counter()
+    r13_by_source=collections.Counter()
     efoot_by_club=collections.Counter()
     pesdb_by_club=collections.Counter()
+    pesdb2021_by_club=collections.Counter()
     corinthians={'total':0,'calibrated_this_run':0,'still_unmatched':0,'players':[]}
     for vid,pid,club,pos,ovr,method,name,title,nat,bdate in all_versions:
         if title=='SC Corinthians Paulista':
@@ -953,7 +1461,10 @@ def main():
     report['fallback_sample']=[]
     for vid,pid,club,pos,ovr,method,name,title,nat,bdate in versions:
         fd_year=int(bdate[:4]) if bdate and bdate[:4].isdigit() else None
-        fd={'names':{norm_name(name)},'club':norm_club(title),'pos':pos,'nat':normalize_code(nat) if nat else None,'birth_year':fd_year}
+        _fd_names={norm_name(name)}
+        for _n in list(_fd_names):
+            _fd_names |= NAME_ALIASES.get(_n, set())
+        fd={'names':_fd_names,'club':norm_club(title),'pos':pos,'nat':normalize_code(nat) if nat else None,'birth_year':fd_year}
         m26=match_idx(fd,idx26); m27=match_idx(fd,idx27)
         mkey='name+club+position'
         if m26 and m26['pos']!=fd['pos']:
@@ -966,6 +1477,17 @@ def main():
                 m26=fb; mkey=fbkey
                 report['ovr_fallback_matches']+=1
                 if fd_year and fb.get('birth_year'):
+                    report['ovr_fallback_dob_verified']+=1
+                if len(report['fallback_sample'])<25:
+                    report['fallback_sample'].append([name,title,pos,m26['club'],m26['ovr']])
+        if not m26:
+            # Round 16: cross-club fallback v2 (name variant + DOB).
+            _v2,_v2key=match_fallback_v2(fd, fc26,
+                lambda y, r: y is None or r.get('birth_year') is None or y == r['birth_year'])
+            if _v2:
+                m26=_v2; mkey=_v2key
+                report['ovr_fallback_matches']+=1
+                if fd_year and _v2.get('birth_year'):
                     report['ovr_fallback_dob_verified']+=1
                 if len(report['fallback_sample'])<25:
                     report['fallback_sample'].append([name,title,pos,m26['club'],m26['ovr']])
@@ -1000,11 +1522,81 @@ def main():
             if title=='SC Corinthians Paulista':
                 corinthians['calibrated_this_run']+=1
         else:
+            # Round 13: nickname / spelling-variant / surname+DOB /
+            # single-token tiers, FC27 full first, then FC27 Kaggle
+            # Rare, then FC26. These catch the players the exact-name
+            # tiers miss because the FD base uses a nickname or a
+            # transliteration variant ('Fede Valverde', 'Isi Palazón',
+            # 'Yehor Yarmolyuk', 'Yeremay', 'Haitam'). Also adds the
+            # subsequence tier for the Kaggle Rare club rows, which
+            # the earlier rounds never had ('Mujaid Sadick',
+            # 'Nathan Saliba', 'João Palhinha').
+            r13_row = None; r13_label = None; r13_key = None
+            _yfull = lambda y, r: fc27_age_ok(y, r.get('age'))
+            _y26 = lambda y, r: y is None or r.get('birth_year') is None or y == r['birth_year']
+            _r13_sources = [
+                ('FC27full', fc27full_club_rows, _yfull),
+                ('FC27k', fc27rare_club_rows, _yfull),
+                ('FC26', fc26_club_rows, _y26),
+            ]
+            for _lab, _club_rows, _yok in _r13_sources:
+                _rows = _club_rows.get(fd['club'], [])
+                _hit = match_nickname(fd, _rows, _yok)
+                _tier = 'nickname'
+                if not _hit:
+                    _hit = match_spelling(fd, _rows, _yok)
+                    _tier = 'spelling-variant'
+                if not _hit:
+                    _hit = match_surname_dob(fd, _rows, _yok)
+                    _tier = 'surname+DOB'
+                if not _hit:
+                    _hit = match_single_token(fd, _rows, _yok, short_counters)
+                    _tier = 'single-token'
+                if not _hit and _lab == 'FC27k':
+                    _hit = match_name_subseq(fd, _rows, _yok)
+                    _tier = 'subsequence'
+                if _hit:
+                    r13_row = _hit; r13_label = _lab
+                    r13_key = '%s+club+position (round 13 %s; %s)' % (
+                        _tier, _lab, 'age-checked' if _lab != 'FC26' else 'birth-year-checked')
+                    break
+            if r13_row is not None:
+                _converted = max(48, min(94, r13_row['ovr']))
+                report['r13_matched'] += 1
+                r13_by_source[_lab] += 1
+                _changed = 1 if _converted != ovr else 0
+                _new_ovr = ovr
+                if _changed:
+                    _new_ovr, _values = ratings.estimate_target(pos, _converted)
+                    db.execute('UPDATE versions SET overall=?,method=? WHERE id=?',
+                               (_new_ovr, 'FC27-calibrated' if r13_label in ('FC27full', 'FC27k') else 'FC26-calibrated', vid))
+                    for _a, _v in zip(ratings.ATTR, _values):
+                        db.execute('UPDATE attributes SET value=? WHERE version_id=? AND attribute=?', (_v, vid, _a))
+                    report['r13_changed'] += 1
+                else:
+                    report['r13_unchanged'] += 1
+                db.execute('INSERT OR REPLACE INTO version_calibration VALUES (?,?,?,?,?,?,?,?,?,?)',
+                           (vid, 'FC27' if r13_label in ('FC27full', 'FC27k') else 'FC26',
+                            r13_row['id'], _converted, _new_ovr, ovr, None, r13_row['club'], r13_key, _changed))
+                if title == 'SC Corinthians Paulista':
+                    corinthians['calibrated_this_run'] += 1
+                if len(report['r13_matches']) < 400:
+                    report['r13_matches'].append([name, title, pos, ovr, _new_ovr, r13_row['ovr'], r13_label, r13_key])
+                # PlayStyles flow through the existing block below:
+                # Kaggle/FC26 rows carry plus/base; FC27-full rows do
+                # not (same as the existing FC27-full tier). Only fill
+                # the slot when it is still empty, so an exact-name
+                # match found earlier in the loop keeps precedence.
+                if 'plus' in r13_row:
+                    if r13_label == 'FC27k' and m27 is None:
+                        m27 = r13_row; mkey = r13_key
+                    elif r13_label == 'FC26' and m26 is None:
+                        m26 = r13_row; mkey = r13_key
             # Round 4: eFootball base cards, only for versions FC 26/27
             # could not match. Converted OVR (never the raw base OVR) is
             # the target; FC-calibrated versions never reach this branch.
-            m_ef,ef_key=match_efootball(fd,efoot_idx,short_counters)
-            short_matched=False
+            m_ef,ef_key=(None,None) if r13_row is not None else match_efootball(fd,efoot_idx,short_counters)
+            short_matched = r13_row is not None
             if m_ef:
                 converted=efoot_to_fd(m_ef['ovr'])
                 report['efootball_matched']+=1
@@ -1073,6 +1665,13 @@ def main():
                     if _fb and fc27_age_ok(fd_year,_fb.get('age')):
                         m27o=_fb
                         m27o_key='name+nationality+DOB (club differs; FC27 Rare; age-checked)'
+                if not m27o:
+                    # Round 16: cross-club fallback v2 (name variant + age).
+                    _v2,_v2key=match_fallback_v2(fd, fc27rare,
+                        lambda y, r: fc27_age_ok(y, r.get('age')))
+                    if _v2:
+                        m27o=_v2
+                        m27o_key=_v2key+' (FC27 Rare; age-checked)'
                 if m27o:
                     converted=max(48,min(94,m27o['ovr']))
                     report['fc27ovr_matched']+=1
@@ -1121,6 +1720,13 @@ def main():
                     if _fb and fc27_age_ok(fd_year, _fb.get('age')):
                         m27f = _fb
                         m27f_key = 'name+nationality+DOB (club differs; FC27 full; age-checked)'
+                if not m27f:
+                    # Round 16: cross-club fallback v2 (name variant + age).
+                    _v2, _v2key = match_fallback_v2(fd, fc27full_rows,
+                        lambda y, r: fc27_age_ok(y, r.get('age')))
+                    if _v2:
+                        m27f = _v2
+                        m27f_key = _v2key + ' (FC27 full; age-checked)'
                 if m27f:
                     converted = max(48, min(94, m27f['ovr']))
                     report['fc27full_matched'] += 1
@@ -1169,6 +1775,41 @@ def main():
                         report['fc25_matches'].append([name,title,pos,ovr,new_ovr,m25['ovr'],fc25_key])
                     short_matched=True
             if not short_matched:
+                # Round 15: PES 2021 base cards (curated allow-list).
+                # Only for versions still FD-v0.2 after every newer
+                # source failed. OVR used DIRECTLY (the PES 2021 scale
+                # is already the EA scale; see docstring), clamped to
+                # [48, 94]. The allow-list row must carry the same
+                # person_id as the FD version — a name+club+position
+                # match on a different person is refused and logged.
+                m21,p21_key=match_pesdb2021(fd,pesdb2021_idx,short_counters)
+                if m21 and m21.get('person_id') and m21['person_id']!=pid:
+                    report['pesdb2021_divergences'].append([name,title,pos,ovr,m21['ovr'],m21.get('person_id'),pid,p21_key])
+                    m21=None
+                if m21:
+                    converted=max(48,min(94,m21['ovr']))
+                    report['pesdb2021_matched']+=1
+                    pesdb2021_by_club[title]+=1
+                    changed=1 if converted!=ovr else 0
+                    new_ovr=ovr
+                    if changed:
+                        new_ovr,values=ratings.estimate_target(pos,converted)
+                        db.execute('UPDATE versions SET overall=?,method=? WHERE id=?',(new_ovr,'PES2021-calibrated',vid))
+                        for a,v in zip(ratings.ATTR,values):
+                            db.execute('UPDATE attributes SET value=? WHERE version_id=? AND attribute=?',(v,vid,a))
+                        report['pesdb2021_changed']+=1
+                    else: report['pesdb2021_unchanged']+=1
+                    pesdb2021_slug=re.sub(r'[^a-z0-9]+','-',norm_club(title)).strip('-')
+                    db.execute('INSERT OR REPLACE INTO version_calibration VALUES (?,?,?,?,?,?,?,?,?,?)',
+                        (vid,'PES2021','pesdb2021-team-'+pesdb2021_slug,converted,new_ovr,ovr,None,m21['club'],p21_key+' (PES2021 base %d)'%m21['ovr'],changed))
+                    if title=='SC Corinthians Paulista':
+                        corinthians['calibrated_this_run']+=1
+                    if len(report['pesdb2021_matches'])<400:
+                        report['pesdb2021_matches'].append([name,title,pos,ovr,new_ovr,m21['ovr'],p21_key])
+                    if p21_key.startswith('first-name') or p21_key.startswith('last-name'):
+                        report['pesdb2021_single_token_matches'].append([name,title,pos,ovr,new_ovr,m21['ovr'],p21_key])
+                    short_matched=True
+            if not short_matched:
                 # Neither short source matched: distinguish ambiguous (several
                 # candidates) from no candidate.
                 cand=[]
@@ -1200,6 +1841,107 @@ def main():
                     ev=json.dumps({'source':src,'fc_id':m['id'],'ea_style':[k for k,v in EA_TO_FD.items() if v==style_id][0],'fd_style':style_id,'level':level,'match':mkey},ensure_ascii=False)
                     db.execute('INSERT OR IGNORE INTO version_playstyles VALUES (?,?,?,?,1)',(vid,style_id,level,ev))
                     report['styles_inserted']+=db.execute('SELECT changes()').fetchone()[0]
+    # Round 13 re-check (main leagues only): already-calibrated
+    # 2026/27 versions in the 8 main leagues are re-verified against
+    # FC27 (full first, then Kaggle Rare) — the newest pinned source.
+    # FC27 OVRs differ from FC26 by a median of 0 (MAE 1.82, 74.6%
+    # within 2), so 1-point diffs are edition noise and are left
+    # alone; |diff| >= 2 is a real divergence and is corrected, with
+    # the old and new OVRs recorded. The 10 Ballon d'Or 2026 players
+    # are held: their catalog OVR is base + performance + award boost
+    # capped at 94 (test_offline_catalog pins Kane 94), so changing
+    # the base would move the pinned final; their FC27 values are
+    # listed in held_award, not applied. Fresh OVR/method are read
+    # from the DB per version, because the main loop above may just
+    # have calibrated them in this run. Versions still FD-v0.2 are
+    # skipped here (the main loop owns them).
+    r13_leagues = {'ENG-PL', 'ESP-LL', 'ITA-SA', 'DEU-BL', 'FRA-L1', 'BRA-SA', 'PRT-PL', 'NLD-ED'}
+    r13_club_ids = {club for club, comps in club_comps.items() if comps & r13_leagues}
+    r13_club_league = {}
+    for _club, _comps in club_comps.items():
+        _hit = sorted(_comps & r13_leagues)
+        if _hit:
+            r13_club_league[_club] = _hit[0]
+    try:
+        _award = json.loads((ROOT / 'award_2026.json').read_text(encoding='utf-8'))
+        award_ids = {r['person_id'] for r in _award['ranking']}
+    except Exception:
+        award_ids = set()
+    # Rodri's 2026/27 version is person Q20994118, but award_2026.json
+    # lists Q101251126 (which has no 2026/27 version): an identity
+    # split in the base. Hold him by name+club as well; his FC27 OVR
+    # (90) equals the current one anyway, so nothing is lost.
+    _award_hold_club = {('Rodrigo Hernández', 'FC Barcelona')}
+    # Top 100 of the whole bank (by current OVR) are re-checked too,
+    # even outside the 8 leagues: a top card must be right wherever
+    # its club plays (e.g. Messi, Inter Miami — award-held anyway).
+    _top100_vids = {r[0] for r in db.execute(
+        """SELECT v.id FROM versions v JOIN history.people p ON p.id=v.person_id
+           WHERE v.season='2026/27' ORDER BY v.overall DESC, p.name ASC LIMIT 100""")}
+    r13_recheck = {'checked': 0, 'changed': 0, 'diff_1pt_left': 0,
+                   'held_award': [], 'divergences': [], 'fc27_disagreements': [],
+                   'by_league': {}}
+    r13_recheck_league = collections.Counter()
+    for _vid, _pid, _club, _pos, _ovr, _method, _name, _title, _nat, _bdate in all_versions:
+        if _club not in r13_club_ids and _vid not in _top100_vids:
+            continue
+        _fresh = db.execute('SELECT overall, method FROM versions WHERE id=?', (_vid,)).fetchone()
+        if _fresh is None or _fresh[1] == 'FD-v0.2':
+            continue
+        _cur_ovr, _cur_method = _fresh
+        _fd_year = int(_bdate[:4]) if _bdate and _bdate[:4].isdigit() else None
+        _fd = {'names': {norm_name(_name)}, 'club': norm_club(_title), 'pos': _pos,
+               'nat': normalize_code(_nat) if _nat else None, 'birth_year': _fd_year}
+        _row, _label, _key, _alt = match_fc27(_fd, fc27full_idx, fc27full_club_rows,
+                                              idx27rare, fc27rare_club_rows)
+        if _row is None:
+            continue
+        r13_recheck['checked'] += 1
+        if _alt is not None and abs(_row['ovr'] - _alt['ovr']) >= 4:
+            r13_recheck['fc27_disagreements'].append(
+                [_name, _title, _pos, _row['ovr'], _alt['ovr'], _label])
+        if _pid in award_ids or (_name, _title) in _award_hold_club:
+            r13_recheck['held_award'].append(
+                [_name, _title, _pos, _cur_ovr, _row['ovr'], _label])
+            continue
+        _diff = _row['ovr'] - _cur_ovr
+        if abs(_diff) == 1:
+            r13_recheck['diff_1pt_left'] += 1
+            continue
+        if abs(_diff) >= 2:
+            _new_ovr, _values = ratings.estimate_target(_pos, max(48, min(94, _row['ovr'])))
+            db.execute('UPDATE versions SET overall=?,method=? WHERE id=?',
+                       (_new_ovr, 'FC27-calibrated', _vid))
+            for _a, _v in zip(ratings.ATTR, _values):
+                db.execute('UPDATE attributes SET value=? WHERE version_id=? AND attribute=?', (_v, _vid, _a))
+            db.execute('INSERT OR REPLACE INTO version_calibration VALUES (?,?,?,?,?,?,?,?,?,?)',
+                       (_vid, 'FC27', _row['id'], _row['ovr'], _new_ovr, _cur_ovr,
+                        None, _row['club'], _key + ' (round 13 re-check)', 1))
+            if 'plus' in _row and 'base' in _row:
+                _seen = {}
+                for _ea, _lvl in [(s, 3) for s in _row['plus']] + [(s, 2) for s in _row['base']]:
+                    _fs = EA_TO_FD.get(_ea)
+                    if not _fs:
+                        continue
+                    if (_fs in GK_STYLES) != (_pos == 'GK'):
+                        continue
+                    _seen[_fs] = max(_seen.get(_fs, 0), _lvl)
+                if _seen:
+                    report['styles_versions'] += 1
+                    for _sid, _lvl in _seen.items():
+                        _ev = json.dumps({'source': 'FC27', 'fc_id': _row['id'],
+                                          'ea_style': [k for k, v in EA_TO_FD.items() if v == _sid][0],
+                                          'fd_style': _sid, 'level': _lvl,
+                                          'match': _key + ' (round 13 re-check)'}, ensure_ascii=False)
+                        db.execute('INSERT OR IGNORE INTO version_playstyles VALUES (?,?,?,?,1)',
+                                   (_vid, _sid, _lvl, _ev))
+                        report['styles_inserted'] += db.execute('SELECT changes()').fetchone()[0]
+            r13_recheck['changed'] += 1
+            r13_recheck_league[r13_club_league.get(_club, 'TOP100-outros')] += 1
+            r13_recheck['divergences'].append(
+                [_name, _title, _pos, _cur_ovr, _new_ovr, _row['ovr'], _diff, _label, _key])
+    r13_recheck['by_league'] = [[t, n] for t, n in r13_recheck_league.most_common()]
+    report['r13_recheck'] = r13_recheck
     # Recompute pending >=75 from the DB (cumulative, after this run).
     report['pending_ovr_75plus']=[list(r) for r in db.execute("""SELECT v.person_id,p.name,c.title,v.position,v.overall
         FROM versions v JOIN history.people p ON p.id=v.person_id JOIN history.clubs c ON c.id=v.club_id
@@ -1208,8 +1950,10 @@ def main():
     report['fc25_by_league']=[[t,n] for t,n in fc25_by_league.most_common()]
     report['fc27ovr_by_club']=[[t,n] for t,n in fc27ovr_by_club.most_common()]
     report['fc27full_by_club']=[[t,n] for t,n in fc27full_by_club.most_common()]
+    report['r13_by_source']=[[t,n] for t,n in r13_by_source.most_common()]
     report['efootball_by_club']=[[t,n] for t,n in efoot_by_club.most_common()]
     report['pesdb_by_club']=[[t,n] for t,n in pesdb_by_club.most_common()]
+    report['pesdb2021_by_club']=[[t,n] for t,n in pesdb2021_by_club.most_common()]
     # FC-vs-eFootball divergences (audit only, never overwritten): versions
     # already FC26-calibrated at a club the eFootball CSV also covers.
     # Same name+club match as the calibration; a different converted OVR
@@ -1258,6 +2002,7 @@ def main():
         'efootball_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='eFootball'").fetchone()[0],
         'fc26_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='FC26'").fetchone()[0],
         'pesdb_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='pesdb'").fetchone()[0],
+        'pesdb2021_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='PES2021'").fetchone()[0],
         'fc25_matched_total':db.execute("SELECT count(*) FROM version_calibration WHERE source='FC25'").fetchone()[0],
         'fc25_matched_this_run':report['fc25_matched'],
         'fc25_changed_this_run':report['fc25_changed'],
@@ -1274,6 +2019,12 @@ def main():
         'efootball_changed_this_run':report['efootball_changed'],
         'pesdb_matched_this_run':report['pesdb_matched'],
         'pesdb_changed_this_run':report['pesdb_changed'],
+        'pesdb2021_matched_this_run':report['pesdb2021_matched'],
+        'pesdb2021_changed_this_run':report['pesdb2021_changed'],
+        'r13_matched_this_run':report['r13_matched'],
+        'r13_changed_this_run':report['r13_changed'],
+        'r13_recheck_checked_this_run':report['r13_recheck'].get('checked', 0),
+        'r13_recheck_changed_this_run':report['r13_recheck'].get('changed', 0),
         'still_fd_v02':db.execute("SELECT count(*) FROM versions WHERE season='2026/27' AND method='FD-v0.2'").fetchone()[0]}
     report['club_aliases_applied']=sorted(CLUB_CANON.items())
     deltas=[r[0]-r[1] for r in db.execute("SELECT fc_overall,old_overall FROM version_calibration WHERE source='FC26'")]
@@ -1288,6 +2039,10 @@ def main():
     if deltas_pb:
         import statistics
         report['ovr_delta_pesdb_minus_fd']={'mean':round(statistics.mean(deltas_pb),2),'median':statistics.median(deltas_pb),'min':min(deltas_pb),'max':max(deltas_pb)}
+    deltas_p21=[r[0]-r[1] for r in db.execute("SELECT fc_overall,old_overall FROM version_calibration WHERE source='PES2021'")]
+    if deltas_p21:
+        import statistics
+        report['ovr_delta_pesdb2021_minus_fd']={'mean':round(statistics.mean(deltas_p21),2),'median':statistics.median(deltas_p21),'min':min(deltas_p21),'max':max(deltas_p21)}
     deltas_27=[r[0]-r[1] for r in db.execute("SELECT fc_overall,old_overall FROM version_calibration WHERE source='FC27'")]
     if deltas_27:
         import statistics
@@ -1305,10 +2060,14 @@ def main():
         for _k in ('divergence_resolutions', 'divergence_resolutions_applied'):
             if _k in _old:
                 report[_k] = _old[_k]
+        # Round 13 re-check results are per-run too (a re-run finds
+        # nothing left to correct), so carry them over as well.
+        if not report.get('r13_recheck', {}).get('divergences') and _old.get('r13_recheck', {}).get('divergences'):
+            report['r13_recheck'] = _old['r13_recheck']
     except (FileNotFoundError, json.JSONDecodeError):
         pass
     (ROOT/'calibration_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
-    print(json.dumps({k:v for k,v in report.items() if k not in ('pending_ovr_75plus','ambiguous_names','club_aliases_applied','pending_by_club','efootball_matches','efootball_single_token_matches','efootball_divergences','efootball_by_club','pesdb_matches','pesdb_single_token_matches','pesdb_divergences','pesdb_by_club','fc25_matches','fc25_by_league','fc27ovr_matches','fc27ovr_by_club')},ensure_ascii=False,indent=2))
+    print(json.dumps({k:v for k,v in report.items() if k not in ('pending_ovr_75plus','ambiguous_names','club_aliases_applied','pending_by_club','efootball_matches','efootball_single_token_matches','efootball_divergences','efootball_by_club','pesdb_matches','pesdb_single_token_matches','pesdb_divergences','pesdb_by_club','pesdb2021_matches','pesdb2021_single_token_matches','pesdb2021_divergences','pesdb2021_by_club','fc25_matches','fc25_by_league','fc27ovr_matches','fc27ovr_by_club')},ensure_ascii=False,indent=2))
     print('pending_ovr_75plus:',len(report['pending_ovr_75plus']),'ambiguous:',len(report['ambiguous_names']))
     print('pending_by_club top10:', report['pending_by_club'][:10])
     print('efootball_by_club:', report['efootball_by_club'])
@@ -1317,6 +2076,10 @@ def main():
     print('pesdb_by_club:', report['pesdb_by_club'])
     print('pesdb_single_token_matches:', report['pesdb_single_token_matches'])
     print('pesdb_divergences:', report['pesdb_divergences'])
+    print('pesdb2021_by_club:', report['pesdb2021_by_club'])
+    print('pesdb2021_matches:', report['pesdb2021_matches'])
+    print('pesdb2021_single_token_matches:', report['pesdb2021_single_token_matches'])
+    print('pesdb2021_divergences:', report['pesdb2021_divergences'])
     print('fc25_by_league:', report['fc25_by_league'])
     print('fc27ovr_by_club:', report['fc27ovr_by_club'])
     print('fc27full_by_club:', report['fc27full_by_club'])

@@ -1,275 +1,17 @@
 {
   "resolved": [
     {
-      "person_id": "Q113313571",
-      "name": "Bastián Ubal",
-      "code": "CHL",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q116979391",
-      "name": "Renato Huerta",
-      "code": "CHL",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q123467183",
-      "name": "Egoitz Muñoz",
+      "person_id": "Q141306669",
+      "name": "Víctor Sánchez",
       "code": "ESP",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q132583352",
-      "name": "Malik Dijksteel",
-      "code": "NLD",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q133464759",
-      "name": "Hjalte Bidstrup",
-      "code": "DNK",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q137290515",
-      "name": "Sebastián Valencia",
-      "code": "CHL",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q138798094",
-      "name": "Nicolás L'Huillier",
-      "code": "CHL",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q139253830",
-      "name": "Cabral Carter",
-      "code": "USA",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q140073519",
-      "name": "David Kusso",
-      "code": "AGO",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q140607859",
-      "name": "Mohamed Iyadh Riahi",
-      "code": "TUN",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q140703264",
-      "name": "Philip Keller",
-      "code": "DNK",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q140724598",
-      "name": "Gonzalo Figueroa",
-      "code": "ARG",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q141416343",
-      "name": "Stivan Stoyanchov",
-      "code": "BGR",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q141494209",
-      "name": "Eric Valencia",
-      "code": "ECU",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q141494238",
-      "name": "Luis Gustavino",
-      "code": "ECU",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q141494243",
-      "name": "Estiven Villalba",
-      "code": "PRY",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q141494246",
-      "name": "Joaquín Bogarín",
-      "code": "PRY",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q141495934",
-      "name": "Mateo Burdisso",
-      "code": "ARG",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q141495946",
-      "name": "Amín Molinas",
-      "code": "PRY",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q141495994",
-      "name": "Robiño Quiñónez",
-      "code": "ECU",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q141496148",
-      "name": "Gustavo Aguilar",
-      "code": "PRY",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q70411691",
-      "name": "Matías Espinoza",
-      "code": "PRY",
-      "reason_before": "no_evidence"
-    },
-    {
-      "person_id": "Q107579729",
-      "name": "Lasso Coulibaly",
-      "code": "GHA",
-      "reason_before": "conflict_hist_vs_base"
-    },
-    {
-      "person_id": "Q123002371",
-      "name": "Dario Naamo",
-      "code": "FIN",
-      "reason_before": "conflict_hist_vs_base"
-    },
-    {
-      "person_id": "Q27909473",
-      "name": "Mousa Al-Tamari",
-      "code": "FRA",
-      "reason_before": "conflict_hist_vs_base"
-    },
-    {
-      "person_id": "Q47067600",
-      "name": "Richard Schunke",
-      "code": "ARG",
-      "reason_before": "conflict_hist_vs_base"
-    },
-    {
-      "person_id": "Q5484517",
-      "name": "Franco Bechtholdt",
-      "code": "ARG",
-      "reason_before": "conflict_hist_vs_base"
-    },
-    {
-      "person_id": "Q110189456",
-      "name": "Théo De Percin",
-      "code": "FRA",
-      "reason_before": "conflicting_other_seasons"
-    },
-    {
-      "person_id": "Q118903122",
-      "name": "Favian Loyola",
-      "code": "USA",
-      "reason_before": "conflicting_other_seasons"
-    },
-    {
-      "person_id": "Q28027213",
-      "name": "Connor Ronan",
-      "code": "IRL",
-      "reason_before": "conflicting_other_seasons"
-    },
-    {
-      "person_id": "Q50225387",
-      "name": "Agustín Manzur",
-      "code": "ARG",
-      "reason_before": "conflicting_other_seasons"
-    },
-    {
-      "person_id": "Q6042016",
-      "name": "Nicola Pérez",
-      "code": "URY",
-      "reason_before": "conflicting_other_seasons"
-    },
-    {
-      "person_id": "Q99350640",
-      "name": "Nikolas Agrafiotis",
-      "code": "NLD",
-      "reason_before": "conflicting_other_seasons"
-    },
-    {
-      "person_id": "Q123308334",
-      "name": "Henry Fieldson",
-      "code": "ENG",
-      "reason_before": "wikidata_unmapped",
-      "via": "P19 birthplace: North Shields, England (P19 Q746096 -> Q1120443 -> Q23080 -> Q21)"
-    },
-    {
-      "person_id": "Q26251698",
-      "name": "Jonah Ayunga",
-      "code": "ENG",
-      "reason_before": "wikidata_unmapped",
-      "via": "P19 birthplace: Beaminster, England (P19 Q812945 -> Q629802 -> Q21694711 -> Q23159 South West England)"
-    },
-    {
-      "person_id": "Q29263986",
-      "name": "Dan Happe",
-      "code": "ENG",
-      "reason_before": "wikidata_unmapped",
-      "via": "P19 birthplace: Tower Hamlets, London, England (P19 Q208152 -> Q23306 -> Q23939248 -> Q21)"
-    },
-    {
-      "person_id": "Q64176629",
-      "name": "Chris Mochrie",
-      "code": "SCO",
-      "reason_before": "wikidata_unmapped",
-      "via": "P19 birthplace: Dundee, Scotland (P19 Q123709 -> Q2357511 -> Q22)"
-    },
-    {
-      "person_id": "Q6276860",
-      "name": "Jordan Obita",
-      "code": "ENG",
-      "reason_before": "wikidata_unmapped",
-      "via": "P19 birthplace: Oxford, England (P19 Q34217 -> Q20986484 -> Q23169 -> Q21)"
+      "method": "wikidata_p19_p569_plus_wikipedia_and_club",
+      "evidence": "Wikidata Q141306669: P19 Seville, P569 2002-05-21, sitelinks enwiki 'Víctor Sánchez (footballer, born 2002)' / eswiki 'Victor Sánchez Morales'. es.wikipedia: 'Víctor Sánchez Morales (Sevilla, España, 21 de mayo de 2002) ... es un futbolista español que juega como delantero centro en el Córdoba Club de Fútbol, de la Segunda División de España', dorsal 15. Córdoba CF official site (cordobacf.com, 2 Feb 2026) confirms the signing. History squad row matches exactly: Córdoba CF (Q10499), FW, shirt 15, 2026/27."
     }
   ],
   "still_pending": [
     {
       "person_id": "Q104884130",
       "name": "Lachlan Rose",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q105397728",
-      "name": "Daniel Castro",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q110807199",
-      "name": "José Tiznado",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q110930318",
-      "name": "Jimmy Evans",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q113006235",
-      "name": "Matías Olguín",
       "reason": "wikidata_no_p27",
       "other_seasons": [],
       "reep_base": null,
@@ -284,32 +26,8 @@
       "wikidata_codes": []
     },
     {
-      "person_id": "Q115273831",
-      "name": "Jorge Espejo",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q115594623",
-      "name": "Patricio Boolsen",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
       "person_id": "Q116158156",
       "name": "Ryan Carr",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q119856846",
-      "name": "Saman Touranian",
       "reason": "wikidata_no_p27",
       "other_seasons": [],
       "reep_base": null,
@@ -334,22 +52,6 @@
     {
       "person_id": "Q130304859",
       "name": "Ismeal Kabia",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q131408944",
-      "name": "Carlos Morales",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q131433692",
-      "name": "Harol Salgado",
       "reason": "wikidata_no_p27",
       "other_seasons": [],
       "reep_base": null,
@@ -400,24 +102,8 @@
       "wikidata_codes": []
     },
     {
-      "person_id": "Q136359069",
-      "name": "Diego Sanhueza",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
       "person_id": "Q137190681",
       "name": "Adam Kleis-Kristoffersen",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q137395963",
-      "name": "Fernando Dinamarca",
       "reason": "wikidata_no_p27",
       "other_seasons": [],
       "reep_base": null,
@@ -432,32 +118,8 @@
       "wikidata_codes": []
     },
     {
-      "person_id": "Q137613859",
-      "name": "Marcelo Flores",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q137659574",
-      "name": "Nicolás Palma",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
       "person_id": "Q137927542",
       "name": "Fraser Taylor",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q138302739",
-      "name": "Diego Monreal",
       "reason": "wikidata_no_p27",
       "other_seasons": [],
       "reep_base": null,
@@ -475,38 +137,6 @@
       ]
     },
     {
-      "person_id": "Q138659878",
-      "name": "Juan Perea",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q139300926",
-      "name": "Bryan Ogaz",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q139624510",
-      "name": "Francisco Pozzo",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q139759863",
-      "name": "Vicente Álvarez",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
       "person_id": "Q140046822",
       "name": "Ayoub Mouloua",
       "reason": "wikidata_no_p27",
@@ -515,64 +145,8 @@
       "wikidata_codes": []
     },
     {
-      "person_id": "Q140312872",
-      "name": "Ian Rasso",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q140644866",
-      "name": "Ognyan Vladimirov",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q141058309",
-      "name": "Nicolás Ferreyra",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
       "person_id": "Q141306669",
       "name": "Víctor Sánchez",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q60842098",
-      "name": "Lucas Sanabria",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q64743916",
-      "name": "Habib Far Abbasi",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q65030391",
-      "name": "Ramón Martínez",
-      "reason": "wikidata_no_p27",
-      "other_seasons": [],
-      "reep_base": null,
-      "wikidata_codes": []
-    },
-    {
-      "person_id": "Q83814267",
-      "name": "Hugo Martínez",
       "reason": "wikidata_no_p27",
       "other_seasons": [],
       "reep_base": null,
@@ -618,7 +192,8 @@
       "wikidata_codes": [
         "DEU",
         "NGA"
-      ]
+      ],
+      "note": "dual confirmada (Wikidata P27 DEU+NGA), sem selecao (uncapped); nao ha nacionalidade esportiva para escolher. Round 11 (2026-12-10) re-checked: born Hamburg (P19), Wikipedia lead 'German professional footballer', BeSoccer primary nationality Germany / other Nigeria, soccernet.ng Jun 2023 'yet to represent either Nation on any level internationally'; Reep base NGA vs history other-season rows GER. No cap for either nation found, so the dual-uncapped rule still applies; not guessed."
     },
     {
       "person_id": "Q112329906",
@@ -782,20 +357,6 @@
       ]
     },
     {
-      "person_id": "Q20727331",
-      "name": "Cristián Gutiérrez",
-      "reason": "wikidata_dual",
-      "other_seasons": [
-        "CAN",
-        "CHL"
-      ],
-      "reep_base": "CAN",
-      "wikidata_codes": [
-        "CAN",
-        "CHL"
-      ]
-    },
-    {
       "person_id": "Q35009041",
       "name": "Stephen Eustáquio",
       "reason": "wikidata_dual",
@@ -842,224 +403,70 @@
     {
       "person_id": "Q104884130",
       "name": "Lachlan Rose",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
-    },
-    {
-      "person_id": "Q105397728",
-      "name": "Daniel Castro",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q110807199",
-      "name": "José Tiznado",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q110930318",
-      "name": "Jimmy Evans",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q113006235",
-      "name": "Matías Olguín",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q113313571",
-      "name": "Bastián Ubal",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q298",
-          "label": "Chile",
-          "code": "CHL"
-        }
-      ],
-      "codes": [
-        "CHL"
-      ]
     },
     {
       "person_id": "Q114222057",
       "name": "Ibai Sanz",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q115273831",
-      "name": "Jorge Espejo",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q115594623",
-      "name": "Patricio Boolsen",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q116158156",
       "name": "Ryan Carr",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q116979391",
-      "name": "Renato Huerta",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q298",
-          "label": "Chile",
-          "code": "CHL"
-        }
-      ],
-      "codes": [
-        "CHL"
-      ]
-    },
-    {
-      "person_id": "Q119856846",
-      "name": "Saman Touranian",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q120698312",
       "name": "Álvaro Marín",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
-      "person_id": "Q123308334",
-      "name": "Henry Fieldson",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q145",
-          "label": "United Kingdom",
-          "code": null
-        }
-      ],
-      "codes": [
-        "ENG"
-      ],
-      "resolved_via_p19": "North Shields, England (P19 Q746096 -> Q1120443 -> Q23080 -> Q21)"
-    },
-    {
-      "person_id": "Q123467183",
-      "name": "Egoitz Muñoz",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q29",
-          "label": "Spain",
-          "code": "ESP"
-        }
-      ],
-      "codes": [
-        "ESP"
-      ]
-    },
-    {
       "person_id": "Q127377744",
       "name": "Jalmaro Calvin",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q130304859",
       "name": "Ismeal Kabia",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q131408944",
-      "name": "Carlos Morales",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q131433692",
-      "name": "Harol Salgado",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q131583623",
       "name": "Louis Jackson",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q132531864",
       "name": "Iker Ropero",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
-      "person_id": "Q132583352",
-      "name": "Malik Dijksteel",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q29999",
-          "label": "Kingdom of the Netherlands",
-          "code": "NLD"
-        }
-      ],
-      "codes": [
-        "NLD"
-      ]
-    },
-    {
-      "person_id": "Q133464759",
-      "name": "Hjalte Bidstrup",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q756617",
-          "label": "Kingdom of Denmark",
-          "code": "DNK"
-        }
-      ],
-      "codes": [
-        "DNK"
-      ]
-    },
-    {
       "person_id": "Q135249892",
       "name": "Eseosa Sule",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q135441639",
       "name": "Sami Jalal",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q756617",
@@ -1086,85 +493,35 @@
     {
       "person_id": "Q136108839",
       "name": "Findlay Marshall",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q136359069",
-      "name": "Diego Sanhueza",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q137190681",
       "name": "Adam Kleis-Kristoffersen",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q137290515",
-      "name": "Sebastián Valencia",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q298",
-          "label": "Chile",
-          "code": "CHL"
-        }
-      ],
-      "codes": [
-        "CHL"
-      ]
-    },
-    {
-      "person_id": "Q137395963",
-      "name": "Fernando Dinamarca",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q137570380",
       "name": "Jacob Devaney",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q137613859",
-      "name": "Marcelo Flores",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q137659574",
-      "name": "Nicolás Palma",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q137927542",
       "name": "Fraser Taylor",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q138302739",
-      "name": "Diego Monreal",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q138428379",
       "name": "Henrick Do Marcolino",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q142",
@@ -1183,402 +540,37 @@
       ]
     },
     {
-      "person_id": "Q138659878",
-      "name": "Juan Perea",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q138798094",
-      "name": "Nicolás L'Huillier",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q298",
-          "label": "Chile",
-          "code": "CHL"
-        }
-      ],
-      "codes": [
-        "CHL"
-      ]
-    },
-    {
-      "person_id": "Q139253830",
-      "name": "Cabral Carter",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q30",
-          "label": "United States",
-          "code": "USA"
-        }
-      ],
-      "codes": [
-        "USA"
-      ]
-    },
-    {
-      "person_id": "Q139300926",
-      "name": "Bryan Ogaz",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q139624510",
-      "name": "Francisco Pozzo",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q139759863",
-      "name": "Vicente Álvarez",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
       "person_id": "Q140046822",
       "name": "Ayoub Mouloua",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q140073519",
-      "name": "David Kusso",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q916",
-          "label": "Angola",
-          "code": "AGO"
-        }
-      ],
-      "codes": [
-        "AGO"
-      ]
-    },
-    {
-      "person_id": "Q140312872",
-      "name": "Ian Rasso",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q140607859",
-      "name": "Mohamed Iyadh Riahi",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q948",
-          "label": "Tunisia",
-          "code": "TUN"
-        }
-      ],
-      "codes": [
-        "TUN"
-      ]
-    },
-    {
-      "person_id": "Q140644866",
-      "name": "Ognyan Vladimirov",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q140703264",
-      "name": "Philip Keller",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q756617",
-          "label": "Kingdom of Denmark",
-          "code": "DNK"
-        }
-      ],
-      "codes": [
-        "DNK"
-      ]
-    },
-    {
-      "person_id": "Q140724598",
-      "name": "Gonzalo Figueroa",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q414",
-          "label": "Argentina",
-          "code": "ARG"
-        }
-      ],
-      "codes": [
-        "ARG"
-      ]
-    },
-    {
-      "person_id": "Q141058309",
-      "name": "Nicolás Ferreyra",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q141306669",
       "name": "Víctor Sánchez",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q141416343",
-      "name": "Stivan Stoyanchov",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q219",
-          "label": "Bulgaria",
-          "code": "BGR"
-        }
-      ],
-      "codes": [
-        "BGR"
-      ]
-    },
-    {
-      "person_id": "Q141494209",
-      "name": "Eric Valencia",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q736",
-          "label": "Ecuador",
-          "code": "ECU"
-        }
-      ],
-      "codes": [
-        "ECU"
-      ]
-    },
-    {
-      "person_id": "Q141494238",
-      "name": "Luis Gustavino",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q736",
-          "label": "Ecuador",
-          "code": "ECU"
-        }
-      ],
-      "codes": [
-        "ECU"
-      ]
-    },
-    {
-      "person_id": "Q141494243",
-      "name": "Estiven Villalba",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q733",
-          "label": "Paraguay",
-          "code": "PRY"
-        }
-      ],
-      "codes": [
-        "PRY"
-      ]
-    },
-    {
-      "person_id": "Q141494246",
-      "name": "Joaquín Bogarín",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q733",
-          "label": "Paraguay",
-          "code": "PRY"
-        }
-      ],
-      "codes": [
-        "PRY"
-      ]
-    },
-    {
-      "person_id": "Q141495934",
-      "name": "Mateo Burdisso",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q414",
-          "label": "Argentina",
-          "code": "ARG"
-        }
-      ],
-      "codes": [
-        "ARG"
-      ]
-    },
-    {
-      "person_id": "Q141495946",
-      "name": "Amín Molinas",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q733",
-          "label": "Paraguay",
-          "code": "PRY"
-        }
-      ],
-      "codes": [
-        "PRY"
-      ]
-    },
-    {
-      "person_id": "Q141495994",
-      "name": "Robiño Quiñónez",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q736",
-          "label": "Ecuador",
-          "code": "ECU"
-        }
-      ],
-      "codes": [
-        "ECU"
-      ]
-    },
-    {
-      "person_id": "Q141496148",
-      "name": "Gustavo Aguilar",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q733",
-          "label": "Paraguay",
-          "code": "PRY"
-        }
-      ],
-      "codes": [
-        "PRY"
-      ]
-    },
-    {
-      "person_id": "Q26251698",
-      "name": "Jonah Ayunga",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q145",
-          "label": "United Kingdom",
-          "code": null
-        }
-      ],
-      "codes": [
-        "ENG"
-      ],
-      "resolved_via_p19": "Beaminster, England (P19 Q812945 -> Q629802 -> Q21694711 -> Q23159 South West England)"
-    },
-    {
-      "person_id": "Q29263986",
-      "name": "Dan Happe",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q145",
-          "label": "United Kingdom",
-          "code": null
-        }
-      ],
-      "codes": [
-        "ENG"
-      ],
-      "resolved_via_p19": "Tower Hamlets, London, England (P19 Q208152 -> Q23306 -> Q23939248 -> Q21)"
-    },
-    {
-      "person_id": "Q60842098",
-      "name": "Lucas Sanabria",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q64176629",
-      "name": "Chris Mochrie",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q145",
-          "label": "United Kingdom",
-          "code": null
-        }
-      ],
-      "codes": [
-        "SCO"
-      ],
-      "resolved_via_p19": "Dundee, Scotland (P19 Q123709 -> Q2357511 -> Q22)"
-    },
-    {
-      "person_id": "Q64743916",
-      "name": "Habib Far Abbasi",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q65030391",
-      "name": "Ramón Martínez",
-      "reason_before": "no_evidence",
-      "p27": [],
-      "codes": []
-    },
-    {
-      "person_id": "Q70411691",
-      "name": "Matías Espinoza",
-      "reason_before": "no_evidence",
-      "p27": [
-        {
-          "qid": "Q733",
-          "label": "Paraguay",
-          "code": "PRY"
-        }
-      ],
-      "codes": [
-        "PRY"
-      ]
-    },
-    {
-      "person_id": "Q83814267",
-      "name": "Hugo Martínez",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q87531402",
       "name": "Peter Urminský",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q99292026",
       "name": "Jake Young",
-      "reason_before": "no_evidence",
+      "reason_before": "wikidata_no_p27",
       "p27": [],
       "codes": []
     },
     {
       "person_id": "Q106669328",
       "name": "Roald Mitchell",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q30",
@@ -1599,7 +591,7 @@
     {
       "person_id": "Q106766052",
       "name": "Brooklyn Ezeh",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q183",
@@ -1618,24 +610,9 @@
       ]
     },
     {
-      "person_id": "Q107579729",
-      "name": "Lasso Coulibaly",
-      "reason_before": "conflict_hist_vs_base",
-      "p27": [
-        {
-          "qid": "Q117",
-          "label": "Ghana",
-          "code": "GHA"
-        }
-      ],
-      "codes": [
-        "GHA"
-      ]
-    },
-    {
       "person_id": "Q112329906",
       "name": "Théo Zidane",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q142",
@@ -1662,7 +639,7 @@
     {
       "person_id": "Q112570858",
       "name": "Noël Aséko Nkili",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q983",
@@ -1683,7 +660,7 @@
     {
       "person_id": "Q113604834",
       "name": "Killian Phillips",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q27",
@@ -1704,7 +681,7 @@
     {
       "person_id": "Q113644456",
       "name": "Samuel Gidi",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q117",
@@ -1725,7 +702,7 @@
     {
       "person_id": "Q118134512",
       "name": "Kevin Ciubotaru",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q218",
@@ -1744,24 +721,9 @@
       ]
     },
     {
-      "person_id": "Q123002371",
-      "name": "Dario Naamo",
-      "reason_before": "conflict_hist_vs_base",
-      "p27": [
-        {
-          "qid": "Q33",
-          "label": "Finland",
-          "code": "FIN"
-        }
-      ],
-      "codes": [
-        "FIN"
-      ]
-    },
-    {
       "person_id": "Q27107074",
       "name": "Jeremy Ebobisse",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q30",
@@ -1780,24 +742,9 @@
       ]
     },
     {
-      "person_id": "Q27909473",
-      "name": "Mousa Al-Tamari",
-      "reason_before": "conflict_hist_vs_base",
-      "p27": [
-        {
-          "qid": "Q142",
-          "label": "France",
-          "code": "FRA"
-        }
-      ],
-      "codes": [
-        "FRA"
-      ]
-    },
-    {
       "person_id": "Q30389082",
       "name": "Youssef Maziz",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q142",
@@ -1816,39 +763,9 @@
       ]
     },
     {
-      "person_id": "Q47067600",
-      "name": "Richard Schunke",
-      "reason_before": "conflict_hist_vs_base",
-      "p27": [
-        {
-          "qid": "Q414",
-          "label": "Argentina",
-          "code": "ARG"
-        }
-      ],
-      "codes": [
-        "ARG"
-      ]
-    },
-    {
-      "person_id": "Q5484517",
-      "name": "Franco Bechtholdt",
-      "reason_before": "conflict_hist_vs_base",
-      "p27": [
-        {
-          "qid": "Q414",
-          "label": "Argentina",
-          "code": "ARG"
-        }
-      ],
-      "codes": [
-        "ARG"
-      ]
-    },
-    {
       "person_id": "Q64524162",
       "name": "Maik Nawrocki",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q36",
@@ -1869,7 +786,7 @@
     {
       "person_id": "Q7859955",
       "name": "Tyler Boyd",
-      "reason_before": "conflict_hist_vs_base",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q664",
@@ -1890,7 +807,7 @@
     {
       "person_id": "Q106778770",
       "name": "Obed Vargas",
-      "reason_before": "conflicting_other_seasons",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q30",
@@ -1915,24 +832,9 @@
       ]
     },
     {
-      "person_id": "Q110189456",
-      "name": "Théo De Percin",
-      "reason_before": "conflicting_other_seasons",
-      "p27": [
-        {
-          "qid": "Q142",
-          "label": "France",
-          "code": "FRA"
-        }
-      ],
-      "codes": [
-        "FRA"
-      ]
-    },
-    {
       "person_id": "Q115803591",
       "name": "Elias Saad",
-      "reason_before": "conflicting_other_seasons",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q183",
@@ -1951,24 +853,9 @@
       ]
     },
     {
-      "person_id": "Q118903122",
-      "name": "Favian Loyola",
-      "reason_before": "conflicting_other_seasons",
-      "p27": [
-        {
-          "qid": "Q30",
-          "label": "United States",
-          "code": "USA"
-        }
-      ],
-      "codes": [
-        "USA"
-      ]
-    },
-    {
       "person_id": "Q126211413",
       "name": "Georgi Minoungou",
-      "reason_before": "conflicting_other_seasons",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q1008",
@@ -1987,50 +874,9 @@
       ]
     },
     {
-      "person_id": "Q20727331",
-      "name": "Cristián Gutiérrez",
-      "reason_before": "conflicting_other_seasons",
-      "p27": [
-        {
-          "qid": "Q298",
-          "label": "Chile",
-          "code": "CHL"
-        },
-        {
-          "qid": "Q16",
-          "label": "Canada",
-          "code": "CAN"
-        }
-      ],
-      "codes": [
-        "CAN",
-        "CHL"
-      ]
-    },
-    {
-      "person_id": "Q28027213",
-      "name": "Connor Ronan",
-      "reason_before": "conflicting_other_seasons",
-      "p27": [
-        {
-          "qid": "Q145",
-          "label": "United Kingdom",
-          "code": null
-        },
-        {
-          "qid": "Q27",
-          "label": "Ireland",
-          "code": "IRL"
-        }
-      ],
-      "codes": [
-        "IRL"
-      ]
-    },
-    {
       "person_id": "Q35009041",
       "name": "Stephen Eustáquio",
-      "reason_before": "conflicting_other_seasons",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q16",
@@ -2049,39 +895,9 @@
       ]
     },
     {
-      "person_id": "Q50225387",
-      "name": "Agustín Manzur",
-      "reason_before": "conflicting_other_seasons",
-      "p27": [
-        {
-          "qid": "Q414",
-          "label": "Argentina",
-          "code": "ARG"
-        }
-      ],
-      "codes": [
-        "ARG"
-      ]
-    },
-    {
-      "person_id": "Q6042016",
-      "name": "Nicola Pérez",
-      "reason_before": "conflicting_other_seasons",
-      "p27": [
-        {
-          "qid": "Q77",
-          "label": "Uruguay",
-          "code": "URY"
-        }
-      ],
-      "codes": [
-        "URY"
-      ]
-    },
-    {
       "person_id": "Q62019307",
       "name": "Timothy Tillman",
-      "reason_before": "conflicting_other_seasons",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q183",
@@ -2100,25 +916,9 @@
       ]
     },
     {
-      "person_id": "Q6276860",
-      "name": "Jordan Obita",
-      "reason_before": "conflicting_other_seasons",
-      "p27": [
-        {
-          "qid": "Q145",
-          "label": "United Kingdom",
-          "code": null
-        }
-      ],
-      "codes": [
-        "ENG"
-      ],
-      "resolved_via_p19": "Oxford, England (P19 Q34217 -> Q20986484 -> Q23169 -> Q21)"
-    },
-    {
       "person_id": "Q86422506",
       "name": "Jonathan Bell",
-      "reason_before": "conflicting_other_seasons",
+      "reason_before": "wikidata_dual",
       "p27": [
         {
           "qid": "Q30",
@@ -2137,19 +937,11 @@
       ]
     },
     {
-      "person_id": "Q99350640",
-      "name": "Nikolas Agrafiotis",
-      "reason_before": "conflicting_other_seasons",
-      "p27": [
-        {
-          "qid": "Q29999",
-          "label": "Kingdom of the Netherlands",
-          "code": "NLD"
-        }
-      ],
-      "codes": [
-        "NLD"
-      ]
+      "person_id": "Q141306669",
+      "name": "Víctor Sánchez",
+      "code": "ESP",
+      "method": "wikidata_p19_p569_plus_wikipedia_and_club",
+      "evidence": "Wikidata Q141306669: P19 Seville, P569 2002-05-21, sitelinks enwiki 'Víctor Sánchez (footballer, born 2002)' / eswiki 'Victor Sánchez Morales'. es.wikipedia: 'Víctor Sánchez Morales (Sevilla, España, 21 de mayo de 2002) ... es un futbolista español que juega como delantero centro en el Córdoba Club de Fútbol, de la Segunda División de España', dorsal 15. Córdoba CF official site (cordobacf.com, 2 Feb 2026) confirms the signing. History squad row matches exactly: Córdoba CF (Q10499), FW, shirt 15, 2026/27."
     }
   ]
 }

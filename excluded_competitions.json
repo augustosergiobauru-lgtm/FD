@@ -1,0 +1,292 @@
+{
+  "approved": "2026-12-08",
+  "competitions": [
+    {
+      "code": "AGO-L1",
+      "country": "AGO",
+      "name": "Angola top division"
+    },
+    {
+      "code": "ALB-L1",
+      "country": "ALB",
+      "name": "Albanian Superliga"
+    },
+    {
+      "code": "AND-L1",
+      "country": "AND",
+      "name": "Andorra top division"
+    },
+    {
+      "code": "ARM-L1",
+      "country": "ARM",
+      "name": "Armenia top division"
+    },
+    {
+      "code": "AZE-L1",
+      "country": "AZE",
+      "name": "Azerbaijan Premier League"
+    },
+    {
+      "code": "BIH-L1",
+      "country": "BIH",
+      "name": "Bosnia and Herzegovina top division"
+    },
+    {
+      "code": "BLR-L1",
+      "country": "BLR",
+      "name": "Belarusian Premier League"
+    },
+    {
+      "code": "BOL-L1",
+      "country": "BOL",
+      "name": "Bolivian Primera División"
+    },
+    {
+      "code": "BGR-L1",
+      "country": "BGR",
+      "name": "A Group"
+    },
+    {
+      "code": "CYP-L1",
+      "country": "CYP",
+      "name": "Cypriot First Division"
+    },
+    {
+      "code": "DZA-L1",
+      "country": "DZA",
+      "name": "Algerian Ligue Professionnelle 1"
+    },
+    {
+      "code": "ECU-L1",
+      "country": "ECU",
+      "name": "LigaPro Serie A"
+    },
+    {
+      "code": "EGY-L1",
+      "country": "EGY",
+      "name": "Egyptian Premier League"
+    },
+    {
+      "code": "EST-L1",
+      "country": "EST",
+      "name": "Estonia top division"
+    },
+    {
+      "code": "FIN-L1",
+      "country": "FIN",
+      "name": "Finland top division"
+    },
+    {
+      "code": "GEO-L1",
+      "country": "GEO",
+      "name": "Georgia top division"
+    },
+    {
+      "code": "GIB-L1",
+      "country": "GIB",
+      "name": "Gibraltar top division"
+    },
+    {
+      "code": "GIN-L1",
+      "country": "GIN",
+      "name": "Guinea top division"
+    },
+    {
+      "code": "HRV-L1",
+      "country": "HRV",
+      "name": "Croatian Football League"
+    },
+    {
+      "code": "HUN-L1",
+      "country": "HUN",
+      "name": "Nemzeti Bajnokság I"
+    },
+    {
+      "code": "IRL-L1",
+      "country": "IRL",
+      "name": "Ireland top division"
+    },
+    {
+      "code": "IRN-L1",
+      "country": "IRN",
+      "name": "Iran top division"
+    },
+    {
+      "code": "IRQ-L1",
+      "country": "IRQ",
+      "name": "Iraq top division"
+    },
+    {
+      "code": "ISR-L1",
+      "country": "ISR",
+      "name": "Israeli Premier League"
+    },
+    {
+      "code": "KAZ-L1",
+      "country": "KAZ",
+      "name": "Kazakhstan Premier League"
+    },
+    {
+      "code": "LTU-L1",
+      "country": "LTU",
+      "name": "Lithuania top division"
+    },
+    {
+      "code": "LVA-L1",
+      "country": "LVA",
+      "name": "Latvia top division"
+    },
+    {
+      "code": "LUX-L1",
+      "country": "LUX",
+      "name": "Luxembourg top division"
+    },
+    {
+      "code": "MAR-L1",
+      "country": "MAR",
+      "name": "Botola Pro"
+    },
+    {
+      "code": "MDA-L1",
+      "country": "MDA",
+      "name": "Moldovan National Division"
+    },
+    {
+      "code": "MKD-L1",
+      "country": "MKD",
+      "name": "North Macedonia top division"
+    },
+    {
+      "code": "MLT-L1",
+      "country": "MLT",
+      "name": "Malta top division"
+    },
+    {
+      "code": "NIR-L1",
+      "country": "NIR",
+      "name": "Northern Ireland top division"
+    },
+    {
+      "code": "PER-L1",
+      "country": "PER",
+      "name": "Peruvian Primera División"
+    },
+    {
+      "code": "PRY-L1",
+      "country": "PRY",
+      "name": "Paraguayan Primera División"
+    },
+    {
+      "code": "QAT-L1",
+      "country": "QAT",
+      "name": "Qatar Stars League"
+    },
+    {
+      "code": "SDN-L1",
+      "country": "SDN",
+      "name": "Sudan top division"
+    },
+    {
+      "code": "SRB-L1",
+      "country": "SRB",
+      "name": "Serbian SuperLiga"
+    },
+    {
+      "code": "SVK-L1",
+      "country": "SVK",
+      "name": "Slovak First Football League"
+    },
+    {
+      "code": "SVN-L1",
+      "country": "SVN",
+      "name": "Slovenian PrvaLiga"
+    },
+    {
+      "code": "THA-L1",
+      "country": "THA",
+      "name": "Thailand top division"
+    },
+    {
+      "code": "TUN-L1",
+      "country": "TUN",
+      "name": "Tunisian Ligue Professionnelle 1"
+    },
+    {
+      "code": "TZA-L1",
+      "country": "TZA",
+      "name": "Tanzania top division"
+    },
+    {
+      "code": "UKR-L1",
+      "country": "UKR",
+      "name": "Ukrainian Premier League"
+    },
+    {
+      "code": "URY-L1",
+      "country": "URY",
+      "name": "Uruguayan Primera División"
+    },
+    {
+      "code": "UZB-L1",
+      "country": "UZB",
+      "name": "Uzbekistan top division"
+    },
+    {
+      "code": "VEN-L1",
+      "country": "VEN",
+      "name": "Venezuela top division"
+    },
+    {
+      "code": "VNM-L1",
+      "country": "VNM",
+      "name": "V.League 1"
+    },
+    {
+      "code": "WAL-L1",
+      "country": "WAL",
+      "name": "Wales top division"
+    },
+    {
+      "code": "XKS-L1",
+      "country": "XKS",
+      "name": "Kosovo top division"
+    },
+    {
+      "code": "CHL-L1",
+      "country": "CHL",
+      "name": "Chilean Primera División"
+    },
+    {
+      "code": "ZAF-L1",
+      "country": "ZAF",
+      "name": "South African Premiership"
+    },
+    {
+      "code": "MYS-L1",
+      "country": "MYS",
+      "name": "Malaysia top division"
+    },
+    {
+      "code": "RUS-L1",
+      "country": "RUS",
+      "name": "Russian Premier League"
+    },
+    {
+      "code": "ARE-L1",
+      "country": "ARE",
+      "name": "UAE Pro League"
+    },
+    {
+      "code": "CZE-L1",
+      "country": "CZE",
+      "name": "Czech First League"
+    },
+    {
+      "code": "GRC-L1",
+      "country": "GRC",
+      "name": "Super League Greece"
+    }
+  ],
+  "reason": "Ligas sem expressão, aprovadas para corte pelo usuário em 2026-12-08: sem cobertura no FC 26/27 nem no eFootball e sem relevância para o modo Manager. Em 08/12/2026 foram cortadas também RUS-L1, ARE-L1, CZE-L1 e GRC-L1, e o clube Clube do Remo (ver excluded_clubs.json).",
+  "scope": "Somente a temporada 2026/27. As mesmas competições continuam existindo em outras temporadas (histórico) e os clubes/pessoas não são apagados do cadastro — só saem as linhas de elenco e as versões de cartas de 2026/27 dessas competições."
+}
