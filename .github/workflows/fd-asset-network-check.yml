@@ -5,6 +5,8 @@ on:
     paths:
       - '.github/workflows/fd-asset-network-check.yml'
       - 'club_art.py'
+      - 'art_discovery.py'
+      - 'test_art_discovery.py'
       - 'club_art_sources.json'
       - 'club_art_queue_2026-27.csv'
       - 'art_sources/**'
@@ -51,7 +53,7 @@ jobs:
         run: |
           python club_art.py --limit ${{ inputs.batch_size }}
           git diff --exit-code -- godot/art/clubs
-          python -m unittest -v test_club_art test_crest_assets test_crest_catalog
+          python -m unittest -v test_art_discovery test_club_art test_crest_assets test_crest_catalog
       - name: Download official Godot 4.7.2
         run: |
           curl -fLsS --retry 2 --max-time 180 'https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip' -o /tmp/fd-godot.zip

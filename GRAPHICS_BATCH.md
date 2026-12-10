@@ -5,6 +5,32 @@ in `club_art_sources.json` contains the first three clubs in alphabetical order:
 1. FC Heidenheim, 1. FC Kaiserslautern, 1. FC Köln. The generator refuses a
 missing or out-of-order club; the next candidate is 1. FC Magdeburg.
 
+## Faster candidate discovery
+
+Before reviewing the next group, run one batch query from the repository root:
+
+```sh
+python art_discovery.py --start 3 --count 20 \
+  --out /tmp/fd-art-review-3-22.json \
+  --html-out /tmp/fd-art-review-3-22.html
+python -m unittest -v test_art_discovery
+```
+
+The Wikidata API supplies P154 logo filenames for the selected QIDs; the
+Commons API checks those files and guessed `Kit_body_*2627h/a.png` titles in
+groups of at most 50. The output contains source pages, hashes, the Commons
+license and artist claims, and trademark restrictions. The HTML sheet shows
+the candidate crest and home/away patterns together. Both files are **review
+queues**, not approved art or evidence of a club's permission. A human must
+check each file page, its current season, the real club/manufacturer design,
+attribution and any trademark use before adding it to the checked source
+ledger. Missing or ambiguous candidates stay in the queue for research.
+
+The tool uses public APIs without a paid service, caches responses for seven
+days under `/tmp/fd-art-discovery-cache`, and honors API busy/rate responses
+with backoff. The gallery previews are hosted by Commons and need a network
+connection. The checked source ledger and Godot build remain offline.
+
 Run from the repository root with Python 3.12 and Pillow 13.0.0:
 
 ```sh
