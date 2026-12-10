@@ -1,0 +1,1778 @@
+{
+  "grupo": "B — Américas, Península Ibérica e Holanda",
+  "competicoes": [
+    "MEX-L1",
+    "PRT-PL",
+    "NLD-ED",
+    "ESP-SD",
+    "ITA-SB",
+    "FRA-L2",
+    "BRA-SA",
+    "ARG-PD",
+    "COL-L1",
+    "CHL-L1"
+  ],
+  "temporada": "2026/27",
+  "data_verificacao": "2026-12-10",
+  "arquivo_csv": "grupo_b_americas_iberia.csv",
+  "metodologia": {
+    "fontes": "FBref (elenco, só liga doméstica), Vavel (elenco/stats, inclui Liguilla no MEX), xGstats, Wikipedia (tabela de jogos por clube, com data), Futlo e forepitch quando aplicável. Só liga doméstica; jogador transferido conta só a parte no clube da linha.",
+    "criterio_verified": "apps e gols FD batem exatamente com o snapshot da fonte citada (data da fonte registrada na nota).",
+    "criterio_corrected": "apps e/ou gols divergem; valores corretos da fonte registrados. A maioria das divergências é defasagem do FD, não erro.",
+    "criterio_no_evidence": "sem fonte acessível para confirmar apps/gols.",
+    "criterio_not_applicable": "apps=0 confirmado pela fonte.",
+    "corte_fd": "Os números FD parecem um snapshot Wikipedia/OpenFootball com corte ~meados de novembro/2026, variando por clube — não dezembro/2026. A maioria das divergências é FD menor que a fonte atual (defasagem).",
+    "fontes_bloqueadas": [
+      "worldfootball.net (403)",
+      "besoccer.com (403)",
+      "espn.com (bloqueado por política)",
+      "Transfermarkt (captcha — registrado como bloqueado, sem burlar verificação humana)"
+    ]
+  },
+  "totais": {
+    "linhas_com_evidencia": 622,
+    "por_verdict": {
+      "corrected": 345,
+      "no_evidence": 6,
+      "not_applicable": 7,
+      "verified": 264
+    },
+    "por_competicao": {
+      "ESP-SD": {
+        "total": 56,
+        "verified": 12,
+        "corrected": 44,
+        "no_evidence": 0,
+        "not_applicable": 0,
+        "clubes": [
+          "Albacete Balompié",
+          "CD Eldense",
+          "CD Leganés",
+          "CD Tenerife",
+          "Córdoba CF",
+          "FC Andorra",
+          "Girona FC",
+          "RCD Mallorca",
+          "Real Oviedo",
+          "SD Eibar",
+          "Sporting de Gijón",
+          "UD Almería",
+          "UD Las Palmas"
+        ]
+      },
+      "FRA-L2": {
+        "total": 15,
+        "verified": 4,
+        "corrected": 10,
+        "no_evidence": 0,
+        "not_applicable": 1,
+        "clubes": [
+          "AS Nancy",
+          "AS Saint-Étienne",
+          "Clermont Foot",
+          "FC Annecy",
+          "FC Nantes",
+          "FC Sochaux-Montbéliard",
+          "Stade Lavallois",
+          "Stade de Reims",
+          "US Boulogne",
+          "USL Dunkerque"
+        ]
+      },
+      "ITA-SB": {
+        "total": 18,
+        "verified": 4,
+        "corrected": 12,
+        "no_evidence": 2,
+        "not_applicable": 0,
+        "clubes": [
+          "Carrarese Calcio 1908",
+          "FC Südtirol",
+          "Hellas Verona F.C.",
+          "Mantova 1911",
+          "Modena FC 2018",
+          "U.S. Cremonese",
+          "UC Sampdoria",
+          "US Città di Palermo"
+        ]
+      },
+      "MEX-L1": {
+        "total": 222,
+        "verified": 179,
+        "corrected": 43,
+        "no_evidence": 0,
+        "not_applicable": 0,
+        "clubes": [
+          "Atlante F.C.",
+          "Atlas F.C.",
+          "Atlético San Luis",
+          "C.D. Guadalajara",
+          "C.F. Monterrey",
+          "C.F. Pachuca",
+          "Club América",
+          "Club León",
+          "Club Necaxa",
+          "Club Puebla",
+          "Club Tijuana",
+          "Cruz Azul",
+          "FC Juárez",
+          "Pumas UNAM",
+          "Querétaro F.C.",
+          "Santos Laguna",
+          "Tigres UANL",
+          "Toluca FC"
+        ]
+      },
+      "NLD-ED": {
+        "total": 210,
+        "verified": 33,
+        "corrected": 174,
+        "no_evidence": 1,
+        "not_applicable": 2,
+        "clubes": [
+          "ADO Den Haag",
+          "AFC Ajax",
+          "AZ Alkmaar",
+          "Excelsior Rotterdam",
+          "FC Groningen",
+          "FC Twente",
+          "FC Utrecht",
+          "Feyenoord",
+          "Fortuna Sittard",
+          "Go Ahead Eagles",
+          "NEC Nijmegen",
+          "PEC Zwolle",
+          "PSV Eindhoven",
+          "SC Cambuur",
+          "SC Heerenveen",
+          "SC Telstar",
+          "Sparta Rotterdam",
+          "Willem II Tilburg"
+        ]
+      },
+      "PRT-PL": {
+        "total": 101,
+        "verified": 32,
+        "corrected": 62,
+        "no_evidence": 3,
+        "not_applicable": 4,
+        "clubes": [
+          "Académico de Viseu F.C.",
+          "C.D. Nacional",
+          "C.D. Santa Clara",
+          "C.S. Marítimo",
+          "Casa Pia A.C.",
+          "F.C. Alverca",
+          "F.C. Arouca",
+          "F.C. Famalicão",
+          "FC Porto",
+          "G.D. Estoril Praia",
+          "Rio Ave F.C.",
+          "S.C. Braga",
+          "S.L. Benfica",
+          "Sporting CP",
+          "Vitória S.C."
+        ]
+      }
+    }
+  },
+  "fontes_por_dominio": {
+    "fbref.com": 434,
+    "www.vavel.com": 105,
+    "xgstats.com": 70,
+    "en.wikipedia.org": 6,
+    "forepitch.com": 4,
+    "futlo.io": 3
+  },
+  "achado_sem_evidencia": {
+    "descricao": "BRA-SA, ARG-PD e COL-L1 têm ZERO linhas de evidência 2026/27 na tabela evidence; CHL-L1 nem existe em club_seasons. Não é erro de verificação — é ausência de dados no banco FD.",
+    "versoes_2026_27_sem_nenhuma_linha_performance": {
+      "BRA-SA": 534,
+      "ARG-PD": 588,
+      "COL-L1": 218,
+      "total": 1340
+    },
+    "observacao_brasileirao": "Brasileirão 2026 é ano civil (não 2026/27 europeu); a fonte OpenFootball mapeou a temporada como 2026/27, mas não há linhas de performance para nenhum clube brasileiro."
+  },
+  "padroes": {
+    "fd_defasado_corte_nov_2026": "Em ESP-SD, FRA-L2, ITA-SB, PRT-PL e NLD-ED, a imensa maioria das 345 correções é FD menor que a fonte de 10/dez/2026 (ex.: PSV Kovář FD 0/0 vs FBref 15/0; AZ Meerdink FD 4 vs 7 gols).",
+    "mex_liguilla": "FBref Liga MX 2026-27 = fase regular apenas (17 rodadas). O FD inclui a Liguilla (apps até 21). Para os 7 clubes com FD incluindo Liguilla (Cruz Azul, Guadalajara, Pachuca, América, León, Toluca, Atlas) usou-se o Vavel ao vivo, que inclui a Liguilla; para os outros 11 clubes, FBref fase regular. O corte FD varia por clube: Cruz Azul ~7-10/dez (21 apps), Guadalajara ~fim das quartas (19 apps), Pachuca/León/América/Toluca ~pós-quartas. Quartas: Guadalajara x Pachuca, Cruz Azul x León, Toluca x Atlas, Monterrey x América. Semifinalistas: Guadalajara, Cruz Azul, Toluca, Monterrey.",
+    "fd_maior_que_a_fonte": {
+      "descricao": "9 linhas em que o FD tem MAIS apps que a fonte — não é defasagem simples; quase todas no Monterrey, onde o FD parece misturar fase regular + parte da Liguilla sem fechar o número de nenhuma das duas fontes.",
+      "linhas": [
+        {
+          "competition": "MEX-L1",
+          "club": "C.F. Monterrey",
+          "player": "Carlos Salcedo",
+          "apps_fd": 12,
+          "goals_fd": "0",
+          "apps_fonte": 11,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/dd5ca9bd/Monterrey-Stats",
+          "notes": "FBref Standard Stats 2026-27 Liga MX, crawled 10/dez/2026, 17 rodadas (fase regular); FD defasado (corte ~nov/2026); FD maior que a fonte (12/0)"
+        },
+        {
+          "competition": "MEX-L1",
+          "club": "C.F. Monterrey",
+          "player": "Cesar Garza",
+          "apps_fd": 13,
+          "goals_fd": "1",
+          "apps_fonte": 10,
+          "goals_fonte": "1",
+          "source": "https://fbref.com/en/squads/dd5ca9bd/Monterrey-Stats",
+          "notes": "FBref Standard Stats 2026-27 Liga MX, crawled 10/dez/2026, 17 rodadas (fase regular); FD defasado (corte ~nov/2026); FD maior que a fonte (13/1); Vavel incl. Liguilla 14/1"
+        },
+        {
+          "competition": "MEX-L1",
+          "club": "C.F. Monterrey",
+          "player": "Fidel Ambríz",
+          "apps_fd": 15,
+          "goals_fd": "0",
+          "apps_fonte": 12,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/dd5ca9bd/Monterrey-Stats",
+          "notes": "FBref Standard Stats 2026-27 Liga MX, crawled 10/dez/2026, 17 rodadas (fase regular); FD defasado (corte ~nov/2026); FD maior que a fonte (15/0); Vavel incl. Liguilla 16/0"
+        },
+        {
+          "competition": "MEX-L1",
+          "club": "C.F. Monterrey",
+          "player": "Jesús Manuel Corona",
+          "apps_fd": 17,
+          "goals_fd": "2",
+          "apps_fonte": 14,
+          "goals_fonte": "2",
+          "source": "https://fbref.com/en/squads/dd5ca9bd/Monterrey-Stats",
+          "notes": "FBref Standard Stats 2026-27 Liga MX, crawled 10/dez/2026, 17 rodadas (fase regular); FD defasado (corte ~nov/2026); FD maior que a fonte (17/2); Vavel incl. Liguilla 18/2"
+        },
+        {
+          "competition": "MEX-L1",
+          "club": "C.F. Monterrey",
+          "player": "Luis Cárdenas",
+          "apps_fd": 10,
+          "goals_fd": "0",
+          "apps_fonte": 7,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/dd5ca9bd/Monterrey-Stats",
+          "notes": "FBref Standard Stats 2026-27 Liga MX, crawled 10/dez/2026, 17 rodadas (fase regular); FD defasado (corte ~nov/2026); FD maior que a fonte (10/0); Vavel incl. Liguilla 11/0"
+        },
+        {
+          "competition": "MEX-L1",
+          "club": "C.F. Monterrey",
+          "player": "Orbelín Pineda",
+          "apps_fd": 16,
+          "goals_fd": "1",
+          "apps_fonte": 14,
+          "goals_fonte": "1",
+          "source": "https://fbref.com/en/squads/dd5ca9bd/Monterrey-Stats",
+          "notes": "FBref Standard Stats 2026-27 Liga MX, crawled 10/dez/2026, 17 rodadas (fase regular); FD defasado (corte ~nov/2026); FD maior que a fonte (16/1); Vavel incl. Liguilla 17/1 A=3"
+        },
+        {
+          "competition": "MEX-L1",
+          "club": "C.F. Monterrey",
+          "player": "Roberto de la Rosa",
+          "apps_fd": 9,
+          "goals_fd": "2",
+          "apps_fonte": 7,
+          "goals_fonte": "2",
+          "source": "https://fbref.com/en/squads/dd5ca9bd/Monterrey-Stats",
+          "notes": "FBref Standard Stats 2026-27 Liga MX, crawled 10/dez/2026, 17 rodadas (fase regular); FD defasado (corte ~nov/2026); FD maior que a fonte (9/2); Vavel incl. Liguilla 10/2"
+        },
+        {
+          "competition": "MEX-L1",
+          "club": "C.F. Monterrey",
+          "player": "Víctor Guzmán",
+          "apps_fd": 15,
+          "goals_fd": "0",
+          "apps_fonte": 13,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/dd5ca9bd/Monterrey-Stats",
+          "notes": "FBref Standard Stats 2026-27 Liga MX, crawled 10/dez/2026, 17 rodadas (fase regular); FD defasado (corte ~nov/2026); FD maior que a fonte (15/0); Vavel incl. Liguilla 15/0 bate com o FD"
+        },
+        {
+          "competition": "MEX-L1",
+          "club": "Club León",
+          "player": "Sebastián Emiliano Fierro",
+          "apps_fd": 2,
+          "goals_fd": "0",
+          "apps_fonte": 1,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/fd7dad55/Leon-Stats",
+          "notes": "FBref Standard Stats 2026-27 Liga MX, crawled 10/dez/2026, 17 rodadas (fase regular); FD defasado (corte ~nov/2026); fonte lista como Sebastián Fierro"
+        }
+      ]
+    },
+    "fd_zero_com_fonte_maior_ou_igual_5": {
+      "descricao": "Titulares (ou jogadores relevantes) registrados com 0 apps no FD, mas com 5+ apps na fonte — erro real do FD, não defasagem.",
+      "linhas": [
+        {
+          "competition": "ITA-SB",
+          "club": "Hellas Verona F.C.",
+          "player": "Nicola Leali",
+          "apps_fonte": 5,
+          "goals_fonte": "0",
+          "source": "https://www.vavel.com/en/data/hellas-verona/squad/"
+        },
+        {
+          "competition": "ITA-SB",
+          "club": "Hellas Verona F.C.",
+          "player": "Paweł Dawidowicz",
+          "apps_fonte": 7,
+          "goals_fonte": "0",
+          "source": "https://www.vavel.com/en/data/hellas-verona/squad/"
+        },
+        {
+          "competition": "FRA-L2",
+          "club": "AS Nancy",
+          "player": "Pape Meïssa Ba",
+          "apps_fonte": 9,
+          "goals_fonte": "2",
+          "source": "https://xgstats.com/teams/nancy"
+        },
+        {
+          "competition": "FRA-L2",
+          "club": "AS Saint-Étienne",
+          "player": "Ben Old",
+          "apps_fonte": 11,
+          "goals_fonte": "0",
+          "source": "https://xgstats.com/teams/saint-etienne"
+        },
+        {
+          "competition": "ESP-SD",
+          "club": "Albacete Balompié",
+          "player": "Agustín Albarracín",
+          "apps_fonte": 9,
+          "goals_fonte": "0",
+          "source": "https://xgstats.com/teams/albacete-balompie"
+        },
+        {
+          "competition": "ESP-SD",
+          "club": "CD Leganés",
+          "player": "Zico Buurmeester",
+          "apps_fonte": 14,
+          "goals_fonte": "0",
+          "source": "https://xgstats.com/teams/leganes"
+        },
+        {
+          "competition": "PRT-PL",
+          "club": "F.C. Arouca",
+          "player": "Mateo Flores Lozano",
+          "apps_fonte": 11,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/0d36ddd4/Arouca-Stats"
+        },
+        {
+          "competition": "PRT-PL",
+          "club": "Casa Pia A.C.",
+          "player": "Alassana Jatta",
+          "apps_fonte": 7,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/b20a2b76/Casa-Pia-Stats"
+        },
+        {
+          "competition": "PRT-PL",
+          "club": "Casa Pia A.C.",
+          "player": "Patrick Sequeira",
+          "apps_fonte": 5,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/b20a2b76/Casa-Pia-Stats"
+        },
+        {
+          "competition": "PRT-PL",
+          "club": "Rio Ave F.C.",
+          "player": "Francisco Petrasso",
+          "apps_fonte": 12,
+          "goals_fonte": "1",
+          "source": "https://fbref.com/en/squads/eea856da/Rio-Ave-Stats"
+        },
+        {
+          "competition": "PRT-PL",
+          "club": "C.S. Marítimo",
+          "player": "Maxime Dominguez",
+          "apps_fonte": 8,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/c1b0f61b/Maritimo-Stats"
+        },
+        {
+          "competition": "NLD-ED",
+          "club": "Fortuna Sittard",
+          "player": "Lequincio Zeefuik",
+          "apps_fonte": 10,
+          "goals_fonte": "3",
+          "source": "https://fbref.com/en/squads/bd08295c/Fortuna-Sittard-Stats"
+        },
+        {
+          "competition": "NLD-ED",
+          "club": "Go Ahead Eagles",
+          "player": "Jasper Cillessen",
+          "apps_fonte": 5,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+        },
+        {
+          "competition": "NLD-ED",
+          "club": "PEC Zwolle",
+          "player": "Ryan Thomas",
+          "apps_fonte": 12,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/e3db180b/Zwolle-Stats"
+        },
+        {
+          "competition": "NLD-ED",
+          "club": "PEC Zwolle",
+          "player": "Tijs Velthuis",
+          "apps_fonte": 10,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/e3db180b/Zwolle-Stats"
+        },
+        {
+          "competition": "NLD-ED",
+          "club": "PSV Eindhoven",
+          "player": "Matěj Kovář",
+          "apps_fonte": 15,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/e334d850/PSV-Eindhoven-Stats"
+        },
+        {
+          "competition": "NLD-ED",
+          "club": "SC Telstar",
+          "player": "Marvin Peersman",
+          "apps_fonte": 15,
+          "goals_fonte": "0",
+          "source": "https://fbref.com/en/squads/9babc1f9/Telstar-Stats"
+        },
+        {
+          "competition": "MEX-L1",
+          "club": "Club América",
+          "player": "Santiago Bueno",
+          "apps_fonte": 8,
+          "goals_fonte": "1",
+          "source": "https://www.vavel.com/en/data/club-america/stats/"
+        }
+      ]
+    },
+    "erros_reais_destacados": [
+      "MEX Necaxa — Matías Espíndola: FD 2 apps/9 gols vs FBref 13/2 (apps e gols trocados/errados).",
+      "PRT Rio Ave — Francisco Petrasso: FD 0/2 vs fonte 12/1.",
+      "ESP Asprilla: FD 6 gols vs fonte 5 (FD maior em gols).",
+      "PRT Gabri Martínez: FD 1 gol vs fonte 3.",
+      "NLD Ajax Brandt: FD 4 gols vs 8; AZ Meerdink FD 4 vs 7; Utrecht Stepanov FD 5 vs 8 e Cathline FD 2 vs 5.",
+      "MEX Cruz Azul — Alan Mozo FD 10/0 vs Vavel 14/0; Ibáñez FD 15/6 vs 20/7.",
+      "MEX América — Miguel Borja FD 2/3 vs Vavel 12/6; Santiago Bueno FD 0/0 vs 8/1.",
+      "MEX Pachuca — Salomón Rondón FD 10/10 vs Vavel 19/18.",
+      "MEX Toluca — João Paulo Dias Fernandes (Paulinho) FD 2/1 vs Vavel 14/6.",
+      "MEX Monterrey — Lucas Ocampos FD 5/5 vs FBref 15/7.",
+      "Nomes FD errados: Cruz Azul 'Agustín Palagoat' (correto: Agustín Palavecino); 'Gabriel Fernándes' (Fernández); Necaxa 'Emilio Rodríguez' = Miguel Emilio Rodríguez Macías (FBref lista como Miguel Rodríguez)."
+    ],
+    "transferencias_meio_temporada": [
+      "Elías Montiel transferido do Pachuca para o Atlas: Vavel agrega a temporada nos dois clubes (18 apps/2 gols = 7 Pachuca + 9 Atlas fase regular + 2 quartas). A linha FD é só a do Atlas: 11/1 = 9 + 2 quartas — verified via Vavel Atlas; assists do Atlas não separáveis nas fontes."
+    ],
+    "lacunas_cobertura_fd": [
+      "FD sem linhas para jogadores relevantes: León — Cambindo, Arcila, Ismael Díaz; Toluca — Viñas, Helinho; América — Brian Rodríguez; Pachuca — Idrissi, Bauermann; Guadalajara — Fernando González, Richard Ledezma; Necaxa — Julián Carranza, Agustín Oliveros; Monterrey — Rossi, Cuypers, Orellano, Óliver Torres, Arteaga.",
+      "Excelsior — Marlon van de Wetering não consta no elenco FBref (no_evidence)."
+    ]
+  },
+  "correcoes_grandes": [
+    {
+      "competition": "NLD-ED",
+      "club": "PSV Eindhoven",
+      "player": "Matěj Kovář",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/e334d850/PSV-Eindhoven-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Telstar",
+      "player": "Marvin Peersman",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/9babc1f9/Telstar-Stats"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "CD Leganés",
+      "player": "Zico Buurmeester",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 14,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://xgstats.com/teams/leganes"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Willem II Tilburg",
+      "player": "Devin Haen",
+      "apps_fd": 1,
+      "goals_fd": 1,
+      "apps_fonte": 15,
+      "goals_fonte": 5,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/f0479d7b/Willem-II-Stats"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Santos Laguna",
+      "player": "Felipe Sánchez",
+      "apps_fd": 5,
+      "goals_fd": 0,
+      "apps_fonte": 17,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/03b65ba9/Santos-Laguna-Stats"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Toluca FC",
+      "player": "João Paulo Dias Fernandes",
+      "apps_fd": 2,
+      "goals_fd": 1,
+      "apps_fonte": 14,
+      "goals_fonte": 6,
+      "assists_fonte": "2",
+      "source": "https://www.vavel.com/en-us/data/toluca/stats/"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "PEC Zwolle",
+      "player": "Ryan Thomas",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 12,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/e3db180b/Zwolle-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "Rio Ave F.C.",
+      "player": "Francisco Petrasso",
+      "apps_fd": 0,
+      "goals_fd": 2,
+      "apps_fonte": 12,
+      "goals_fonte": 1,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/eea856da/Rio-Ave-Stats"
+    },
+    {
+      "competition": "FRA-L2",
+      "club": "AS Saint-Étienne",
+      "player": "Ben Old",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 0,
+      "assists_fonte": null,
+      "source": "https://xgstats.com/teams/saint-etienne"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Club América",
+      "player": "Oscar Perea",
+      "apps_fd": 4,
+      "goals_fd": 2,
+      "apps_fonte": 15,
+      "goals_fonte": 3,
+      "assists_fonte": "2",
+      "source": "https://www.vavel.com/en/data/club-america/stats/"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Club Necaxa",
+      "player": "Matías Espíndola",
+      "apps_fd": 2,
+      "goals_fd": 9,
+      "apps_fonte": 13,
+      "goals_fonte": 2,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/752db496/Necaxa-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "F.C. Arouca",
+      "player": "Mateo Flores Lozano",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/0d36ddd4/Arouca-Stats"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "C.F. Monterrey",
+      "player": "Lucas Ocampos",
+      "apps_fd": 5,
+      "goals_fd": 5,
+      "apps_fonte": 15,
+      "goals_fonte": 7,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/dd5ca9bd/Monterrey-Stats"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Club América",
+      "player": "Miguel Borja",
+      "apps_fd": 2,
+      "goals_fd": 3,
+      "apps_fonte": 12,
+      "goals_fonte": 6,
+      "assists_fonte": "0",
+      "source": "https://www.vavel.com/en/data/club-america/stats/"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Fortuna Sittard",
+      "player": "Lequincio Zeefuik",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 10,
+      "goals_fonte": 3,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/bd08295c/Fortuna-Sittard-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "PEC Zwolle",
+      "player": "Tijs Velthuis",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 10,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/e3db180b/Zwolle-Stats"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "Albacete Balompié",
+      "player": "Agustín Albarracín",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 9,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://xgstats.com/teams/albacete-balompie"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "UD Almería",
+      "player": "Sergio Arribas",
+      "apps_fd": 4,
+      "goals_fd": 0,
+      "apps_fonte": 13,
+      "goals_fonte": 5,
+      "assists_fonte": "4",
+      "source": "https://xgstats.com/teams/almeria"
+    },
+    {
+      "competition": "FRA-L2",
+      "club": "AS Nancy",
+      "player": "Pape Meïssa Ba",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 9,
+      "goals_fonte": 2,
+      "assists_fonte": "1",
+      "source": "https://xgstats.com/teams/nancy"
+    },
+    {
+      "competition": "FRA-L2",
+      "club": "Stade de Reims",
+      "player": "Mohamed Daramy",
+      "apps_fd": 4,
+      "goals_fd": 0,
+      "apps_fonte": 13,
+      "goals_fonte": 2,
+      "assists_fonte": null,
+      "source": "https://xgstats.com/teams/stade-de-reims"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "C.F. Pachuca",
+      "player": "Salomón Rondón",
+      "apps_fd": 10,
+      "goals_fd": 10,
+      "apps_fonte": 19,
+      "goals_fonte": 18,
+      "assists_fonte": "4",
+      "source": "https://www.vavel.com/en/data/pachuca/stats/"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "UD Almería",
+      "player": "Brian Cipenga",
+      "apps_fd": 6,
+      "goals_fd": 1,
+      "apps_fonte": 14,
+      "goals_fonte": 3,
+      "assists_fonte": "4",
+      "source": "https://xgstats.com/teams/almeria"
+    },
+    {
+      "competition": "ITA-SB",
+      "club": "Modena FC 2018",
+      "player": "Andrea Belotti",
+      "apps_fd": 4,
+      "goals_fd": 3,
+      "apps_fonte": 12,
+      "goals_fonte": 7,
+      "assists_fonte": null,
+      "source": "https://forepitch.com/football/team/modena/"
+    },
+    {
+      "competition": "ITA-SB",
+      "club": "US Città di Palermo",
+      "player": "Joel Pohjanpalo",
+      "apps_fd": 3,
+      "goals_fd": 1,
+      "apps_fonte": 11,
+      "goals_fonte": 2,
+      "assists_fonte": "3",
+      "source": "https://www.vavel.com/en/data/palermo-fc/squad/"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Club América",
+      "player": "Santiago Bueno",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 8,
+      "goals_fonte": 1,
+      "assists_fonte": "0",
+      "source": "https://www.vavel.com/en/data/club-america/stats/"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Club Tijuana",
+      "player": "Jackson Porozo",
+      "apps_fd": 8,
+      "goals_fd": 0,
+      "apps_fonte": 16,
+      "goals_fonte": 1,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/a42ddf2f/Tijuana-Stats"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Tigres UANL",
+      "player": "Nahuel Guzmán",
+      "apps_fd": 9,
+      "goals_fd": 0,
+      "apps_fonte": 17,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/d9e1bd51/Tigres-UANL-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Cambuur",
+      "player": "Iwan Henstra",
+      "apps_fd": 5,
+      "goals_fd": 1,
+      "apps_fonte": 13,
+      "goals_fonte": 2,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/5c9e307a/Cambuur-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "C.S. Marítimo",
+      "player": "Maxime Dominguez",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 8,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/c1b0f61b/Maritimo-Stats"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "Girona FC",
+      "player": "Paulo Gazzaniga",
+      "apps_fd": 9,
+      "goals_fd": 0,
+      "apps_fonte": 16,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://xgstats.com/teams/girona-fc"
+    },
+    {
+      "competition": "FRA-L2",
+      "club": "Clermont Foot",
+      "player": "Yoann Salmier",
+      "apps_fd": 7,
+      "goals_fd": 0,
+      "apps_fonte": 14,
+      "goals_fonte": 0,
+      "assists_fonte": null,
+      "source": "https://xgstats.com/teams/clermont-foot"
+    },
+    {
+      "competition": "FRA-L2",
+      "club": "Stade de Reims",
+      "player": "Samuel Kotto",
+      "apps_fd": 7,
+      "goals_fd": 1,
+      "apps_fonte": 14,
+      "goals_fonte": 1,
+      "assists_fonte": null,
+      "source": "https://xgstats.com/teams/stade-de-reims"
+    },
+    {
+      "competition": "FRA-L2",
+      "club": "US Boulogne",
+      "player": "Blondy Nna Noukeu",
+      "apps_fd": 7,
+      "goals_fd": 0,
+      "apps_fonte": 14,
+      "goals_fonte": 0,
+      "assists_fonte": null,
+      "source": "https://xgstats.com/teams/us-boulogne-cote-d-opale"
+    },
+    {
+      "competition": "ITA-SB",
+      "club": "Hellas Verona F.C.",
+      "player": "Paweł Dawidowicz",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 7,
+      "goals_fonte": 0,
+      "assists_fonte": null,
+      "source": "https://www.vavel.com/en/data/hellas-verona/squad/"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Club Puebla",
+      "player": "Juan Pablo Vargas",
+      "apps_fd": 10,
+      "goals_fd": 0,
+      "apps_fonte": 17,
+      "goals_fonte": 0,
+      "assists_fonte": "2",
+      "source": "https://fbref.com/en/squads/73fd2313/Puebla-Stats"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "FC Juárez",
+      "player": "José Luis Rodríguez",
+      "apps_fd": 9,
+      "goals_fd": 1,
+      "apps_fonte": 16,
+      "goals_fonte": 3,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/29bff345/FC-Juarez-Stats"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Pumas UNAM",
+      "player": "Adalberto Carrasquilla",
+      "apps_fd": 7,
+      "goals_fd": 0,
+      "apps_fonte": 14,
+      "goals_fonte": 0,
+      "assists_fonte": "2",
+      "source": "https://fbref.com/en/squads/c9d59c6c/Pumas-UNAM-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Groningen",
+      "player": "Hans Hateboer",
+      "apps_fd": 1,
+      "goals_fd": 0,
+      "apps_fonte": 8,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/bec05adb/Groningen-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Fortuna Sittard",
+      "player": "Ivo Pinto",
+      "apps_fd": 8,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/bd08295c/Fortuna-Sittard-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Telstar",
+      "player": "Nils Rossen",
+      "apps_fd": 8,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/9babc1f9/Telstar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Telstar",
+      "player": "Nökkvi Þeyr Þórisson",
+      "apps_fd": 4,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 1,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/9babc1f9/Telstar-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "Casa Pia A.C.",
+      "player": "Alassana Jatta",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 7,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/b20a2b76/Casa-Pia-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "F.C. Alverca",
+      "player": "Vivaldo Semedo",
+      "apps_fd": 4,
+      "goals_fd": 2,
+      "apps_fonte": 11,
+      "goals_fonte": 3,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/8bbf8a25/Alverca-Stats"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "CD Leganés",
+      "player": "Ismaël Gharbi",
+      "apps_fd": 8,
+      "goals_fd": 2,
+      "apps_fonte": 14,
+      "goals_fonte": 2,
+      "assists_fonte": "2",
+      "source": "https://xgstats.com/teams/leganes"
+    },
+    {
+      "competition": "ITA-SB",
+      "club": "Hellas Verona F.C.",
+      "player": "Dailon Livramento",
+      "apps_fd": 5,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 0,
+      "assists_fonte": "2",
+      "source": "https://www.vavel.com/en/data/hellas-verona/squad/"
+    },
+    {
+      "competition": "ITA-SB",
+      "club": "US Città di Palermo",
+      "player": "Mattia Perin",
+      "apps_fd": 1,
+      "goals_fd": 0,
+      "apps_fonte": 7,
+      "goals_fonte": 0,
+      "assists_fonte": null,
+      "source": "https://www.vavel.com/en/data/palermo-fc/squad/"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Club León",
+      "player": "Juan Guevara",
+      "apps_fd": 11,
+      "goals_fd": 0,
+      "apps_fonte": 17,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://www.vavel.com/en-us/data/leon/stats/"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Pumas UNAM",
+      "player": "Álvaro Angulo",
+      "apps_fd": 4,
+      "goals_fd": 0,
+      "apps_fonte": 10,
+      "goals_fonte": 1,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/c9d59c6c/Pumas-UNAM-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Twente",
+      "player": "Marko Pjaca",
+      "apps_fd": 9,
+      "goals_fd": 2,
+      "apps_fonte": 15,
+      "goals_fonte": 4,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/a1f721d3/Twente-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Utrecht",
+      "player": "Artem Stepanov",
+      "apps_fd": 6,
+      "goals_fd": 5,
+      "apps_fonte": 12,
+      "goals_fonte": 8,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/2a428619/Utrecht-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Utrecht",
+      "player": "Marius Broholm",
+      "apps_fd": 3,
+      "goals_fd": 0,
+      "apps_fonte": 9,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/2a428619/Utrecht-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Utrecht",
+      "player": "Yoann Cathline",
+      "apps_fd": 9,
+      "goals_fd": 2,
+      "apps_fonte": 15,
+      "goals_fonte": 5,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/2a428619/Utrecht-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Feyenoord",
+      "player": "Thijs Kraaijeveld",
+      "apps_fd": 5,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/fb4ca611/Feyenoord-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Telstar",
+      "player": "Gerald Alders",
+      "apps_fd": 5,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/9babc1f9/Telstar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Telstar",
+      "player": "Patrick Brouwer",
+      "apps_fd": 8,
+      "goals_fd": 1,
+      "apps_fonte": 14,
+      "goals_fonte": 3,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/9babc1f9/Telstar-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "C.D. Santa Clara",
+      "player": "Lucas Soares",
+      "apps_fd": 4,
+      "goals_fd": 0,
+      "apps_fonte": 10,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/f5b64cb1/Santa-Clara-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "S.L. Benfica",
+      "player": "Leandro Barreiro",
+      "apps_fd": 2,
+      "goals_fd": 0,
+      "apps_fonte": 8,
+      "goals_fonte": 2,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/a77c513e/Benfica-Stats"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "Girona FC",
+      "player": "Carles Pérez",
+      "apps_fd": 8,
+      "goals_fd": 3,
+      "apps_fonte": 13,
+      "goals_fonte": 3,
+      "assists_fonte": "1",
+      "source": "https://xgstats.com/teams/girona-fc"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "Girona FC",
+      "player": "Cristian Portugués",
+      "apps_fd": 2,
+      "goals_fd": 0,
+      "apps_fonte": 7,
+      "goals_fonte": 1,
+      "assists_fonte": "0",
+      "source": "https://xgstats.com/teams/girona-fc"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "Girona FC",
+      "player": "Mateu Morey",
+      "apps_fd": 3,
+      "goals_fd": 0,
+      "apps_fonte": 8,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://xgstats.com/teams/girona-fc"
+    },
+    {
+      "competition": "ESP-SD",
+      "club": "Girona FC",
+      "player": "Unai Hernández",
+      "apps_fd": 5,
+      "goals_fd": 1,
+      "apps_fonte": 10,
+      "goals_fonte": 2,
+      "assists_fonte": "1",
+      "source": "https://xgstats.com/teams/girona-fc"
+    },
+    {
+      "competition": "FRA-L2",
+      "club": "FC Annecy",
+      "player": "Zépiqueno Redmond",
+      "apps_fd": 6,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 1,
+      "assists_fonte": null,
+      "source": "https://xgstats.com/teams/annecy-fc"
+    },
+    {
+      "competition": "ITA-SB",
+      "club": "Hellas Verona F.C.",
+      "player": "Nicola Leali",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 5,
+      "goals_fonte": 0,
+      "assists_fonte": null,
+      "source": "https://www.vavel.com/en/data/hellas-verona/squad/"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "Cruz Azul",
+      "player": "Nicolás Ibáñez",
+      "apps_fd": 15,
+      "goals_fd": 6,
+      "apps_fonte": 20,
+      "goals_fonte": 7,
+      "assists_fonte": "3",
+      "source": "https://www.vavel.com/en-us/data/cruz-azul/stats/"
+    },
+    {
+      "competition": "MEX-L1",
+      "club": "FC Juárez",
+      "player": "Ricardinho",
+      "apps_fd": 8,
+      "goals_fd": 0,
+      "apps_fonte": 13,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/29bff345/FC-Juarez-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AFC Ajax",
+      "player": "Lucas Rosa",
+      "apps_fd": 6,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 0,
+      "assists_fonte": "2",
+      "source": "https://fbref.com/en/squads/19c3f8c4/Ajax-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AFC Ajax",
+      "player": "Yves Bissouma",
+      "apps_fd": 2,
+      "goals_fd": 0,
+      "apps_fonte": 7,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/19c3f8c4/Ajax-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AZ Alkmaar",
+      "player": "Calvin Stengs",
+      "apps_fd": 10,
+      "goals_fd": 1,
+      "apps_fonte": 15,
+      "goals_fonte": 2,
+      "assists_fonte": "2",
+      "source": "https://fbref.com/en/squads/3986b791/AZ-Alkmaar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AZ Alkmaar",
+      "player": "Dave Kwakman",
+      "apps_fd": 9,
+      "goals_fd": 1,
+      "apps_fonte": 14,
+      "goals_fonte": 2,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/3986b791/AZ-Alkmaar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AZ Alkmaar",
+      "player": "Elijah Dijkstra",
+      "apps_fd": 10,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/3986b791/AZ-Alkmaar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AZ Alkmaar",
+      "player": "Jari De Busser",
+      "apps_fd": 10,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/3986b791/AZ-Alkmaar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AZ Alkmaar",
+      "player": "Mexx Meerdink",
+      "apps_fd": 10,
+      "goals_fd": 4,
+      "apps_fonte": 15,
+      "goals_fonte": 7,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/3986b791/AZ-Alkmaar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AZ Alkmaar",
+      "player": "Peer Koopmeiners",
+      "apps_fd": 10,
+      "goals_fd": 1,
+      "apps_fonte": 15,
+      "goals_fonte": 1,
+      "assists_fonte": "2",
+      "source": "https://fbref.com/en/squads/3986b791/AZ-Alkmaar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AZ Alkmaar",
+      "player": "Ro-Zangelo Daal",
+      "apps_fd": 10,
+      "goals_fd": 5,
+      "apps_fonte": 15,
+      "goals_fonte": 6,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/3986b791/AZ-Alkmaar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AZ Alkmaar",
+      "player": "Wouter Goes",
+      "apps_fd": 9,
+      "goals_fd": 0,
+      "apps_fonte": 14,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/3986b791/AZ-Alkmaar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Twente",
+      "player": "Aske Adelgaard",
+      "apps_fd": 7,
+      "goals_fd": 0,
+      "apps_fonte": 12,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/a1f721d3/Twente-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Twente",
+      "player": "Bart van Rooij",
+      "apps_fd": 10,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/a1f721d3/Twente-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Twente",
+      "player": "Daan Rots",
+      "apps_fd": 9,
+      "goals_fd": 1,
+      "apps_fonte": 14,
+      "goals_fonte": 3,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/a1f721d3/Twente-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Twente",
+      "player": "Ramiz Zerrouki",
+      "apps_fd": 10,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 3,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/a1f721d3/Twente-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Twente",
+      "player": "Robin Pröpper",
+      "apps_fd": 10,
+      "goals_fd": 2,
+      "apps_fonte": 15,
+      "goals_fonte": 2,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/a1f721d3/Twente-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Twente",
+      "player": "Sondre Holmlund Ørjasæter",
+      "apps_fd": 9,
+      "goals_fd": 2,
+      "apps_fonte": 14,
+      "goals_fonte": 3,
+      "assists_fonte": "7",
+      "source": "https://fbref.com/en/squads/a1f721d3/Twente-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Utrecht",
+      "player": "Nordin Amrabat",
+      "apps_fd": 1,
+      "goals_fd": 0,
+      "apps_fonte": 6,
+      "goals_fonte": 1,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/2a428619/Utrecht-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "FC Utrecht",
+      "player": "Sem van Duijn",
+      "apps_fd": 6,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 2,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/2a428619/Utrecht-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Go Ahead Eagles",
+      "player": "Alfons Sampsted",
+      "apps_fd": 10,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Go Ahead Eagles",
+      "player": "Jasper Cillessen",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 5,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Go Ahead Eagles",
+      "player": "Joris Kramer",
+      "apps_fd": 10,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Go Ahead Eagles",
+      "player": "Julius Dirksen",
+      "apps_fd": 7,
+      "goals_fd": 1,
+      "apps_fonte": 12,
+      "goals_fonte": 1,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Go Ahead Eagles",
+      "player": "Mathis Suray",
+      "apps_fd": 10,
+      "goals_fd": 3,
+      "apps_fonte": 15,
+      "goals_fonte": 4,
+      "assists_fonte": "5",
+      "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Go Ahead Eagles",
+      "player": "Melle Meulensteen",
+      "apps_fd": 9,
+      "goals_fd": 1,
+      "apps_fonte": 14,
+      "goals_fonte": 1,
+      "assists_fonte": "2",
+      "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Go Ahead Eagles",
+      "player": "Søren Tengstedt",
+      "apps_fd": 10,
+      "goals_fd": 8,
+      "apps_fonte": 15,
+      "goals_fonte": 9,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Go Ahead Eagles",
+      "player": "Thibo Baeten",
+      "apps_fd": 10,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Go Ahead Eagles",
+      "player": "Victor Edvardsen",
+      "apps_fd": 10,
+      "goals_fd": 3,
+      "apps_fonte": 15,
+      "goals_fonte": 4,
+      "assists_fonte": "2",
+      "source": "https://fbref.com/en/squads/e33d6108/Go-Ahead-Eagles-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "NEC Nijmegen",
+      "player": "Willum Þór Willumsson",
+      "apps_fd": 5,
+      "goals_fd": 1,
+      "apps_fonte": 10,
+      "goals_fonte": 1,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/fc629994/NEC-Nijmegen-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "PEC Zwolle",
+      "player": "Thijs Oosting",
+      "apps_fd": 9,
+      "goals_fd": 2,
+      "apps_fonte": 14,
+      "goals_fonte": 2,
+      "assists_fonte": "2",
+      "source": "https://fbref.com/en/squads/e3db180b/Zwolle-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Heerenveen",
+      "player": "Dylan Vente",
+      "apps_fd": 10,
+      "goals_fd": 1,
+      "apps_fonte": 15,
+      "goals_fonte": 5,
+      "assists_fonte": "2",
+      "source": "https://fbref.com/en/squads/193ff7aa/Heerenveen-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Telstar",
+      "player": "Jeff Hardeveld",
+      "apps_fd": 7,
+      "goals_fd": 0,
+      "apps_fonte": 12,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/9babc1f9/Telstar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Telstar",
+      "player": "Tyrone Owusu",
+      "apps_fd": 8,
+      "goals_fd": 2,
+      "apps_fonte": 13,
+      "goals_fonte": 5,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/9babc1f9/Telstar-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Sparta Rotterdam",
+      "player": "Bas Kuipers",
+      "apps_fd": 10,
+      "goals_fd": 0,
+      "apps_fonte": 15,
+      "goals_fonte": 1,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/146a68ce/Sparta-Rotterdam-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Sparta Rotterdam",
+      "player": "Marvin Young",
+      "apps_fd": 10,
+      "goals_fd": 2,
+      "apps_fonte": 15,
+      "goals_fonte": 2,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/146a68ce/Sparta-Rotterdam-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Sparta Rotterdam",
+      "player": "Shunsuke Mito",
+      "apps_fd": 5,
+      "goals_fd": 0,
+      "apps_fonte": 10,
+      "goals_fonte": 0,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/146a68ce/Sparta-Rotterdam-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "C.D. Santa Clara",
+      "player": "Pedro Pacheco",
+      "apps_fd": 7,
+      "goals_fd": 0,
+      "apps_fonte": 12,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/f5b64cb1/Santa-Clara-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "Casa Pia A.C.",
+      "player": "Patrick Sequeira",
+      "apps_fd": 0,
+      "goals_fd": 0,
+      "apps_fonte": 5,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/b20a2b76/Casa-Pia-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "F.C. Arouca",
+      "player": "Brian Mansilla",
+      "apps_fd": 6,
+      "goals_fd": 0,
+      "apps_fonte": 11,
+      "goals_fonte": 0,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/0d36ddd4/Arouca-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "G.D. Estoril Praia",
+      "player": "Jordan Holsgrove",
+      "apps_fd": 4,
+      "goals_fd": 0,
+      "apps_fonte": 9,
+      "goals_fonte": 0,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/00c41b75/Estoril-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "S.C. Braga",
+      "player": "Fran Navarro",
+      "apps_fd": 6,
+      "goals_fd": 1,
+      "apps_fonte": 11,
+      "goals_fonte": 1,
+      "assists_fonte": "0",
+      "source": "https://fbref.com/en/squads/69d84c29/Braga-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "S.L. Benfica",
+      "player": "Alexander Bah",
+      "apps_fd": 6,
+      "goals_fd": 1,
+      "apps_fonte": 11,
+      "goals_fonte": 1,
+      "assists_fonte": "1",
+      "source": "https://fbref.com/en/squads/a77c513e/Benfica-Stats"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "S.L. Benfica",
+      "player": "Claudio Echeverri",
+      "apps_fd": 1,
+      "goals_fd": 1,
+      "apps_fonte": 6,
+      "goals_fonte": 1,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/a77c513e/Benfica-Stats"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "AFC Ajax",
+      "player": "Julian Brandt",
+      "apps_fd": 10,
+      "goals_fd": 4,
+      "apps_fonte": 14,
+      "goals_fonte": 8,
+      "assists_fonte": "3",
+      "source": "https://fbref.com/en/squads/19c3f8c4/Ajax-Stats"
+    }
+  ],
+  "sem_evidencia": [
+    {
+      "competition": "ITA-SB",
+      "club": "U.S. Cremonese",
+      "player": "Milan Đurić",
+      "apps_fd": "3",
+      "goals_fd": "0",
+      "source": "https://www.vavel.com/en/data/cremonese/squad/",
+      "notes": "Não visível no snapshot Vavel (tabela truncada). Futlo indica 8 apps em todas as competições — não comparável com liga doméstica."
+    },
+    {
+      "competition": "ITA-SB",
+      "club": "Carrarese Calcio 1908",
+      "player": "Stefano Mazzini",
+      "apps_fd": "0",
+      "goals_fd": "0",
+      "source": "https://futlo.io/club/carrarese?competition_id=901362026",
+      "notes": "Jogador não consta nos elencos 2026/27 consultados (Futlo/FotMob/Sportradar dez/2026). Sem fonte para apps/gols."
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "Sporting CP",
+      "player": "Nuno Santos",
+      "apps_fd": "0",
+      "goals_fd": "0",
+      "source": "https://fbref.com/en/squads/13dc44fd/Sporting-CP-Stats",
+      "notes": "Não consta no elenco FBref 2026/27 do Sporting; Sportradar o lista no plantel — sem fonte de apps na liga"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "C.D. Santa Clara",
+      "player": "José Luís Rocha Tavares",
+      "apps_fd": "7",
+      "goals_fd": "0",
+      "source": "https://fbref.com/en/squads/f5b64cb1/Santa-Clara-Stats",
+      "notes": "Não consta no elenco FBref 2026/27 (0 jogos na liga)."
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "C.D. Santa Clara",
+      "player": "João Gonçalves",
+      "apps_fd": "2",
+      "goals_fd": "0",
+      "source": "https://fbref.com/en/squads/f5b64cb1/Santa-Clara-Stats",
+      "notes": "Não consta no elenco FBref 2026/27 (0 jogos na liga)."
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "Excelsior Rotterdam",
+      "player": "Marlon van de Wetering",
+      "apps_fd": "0",
+      "goals_fd": "0",
+      "source": "https://fbref.com/en/squads/740cb7d4/Excelsior-Stats",
+      "notes": "Não consta no elenco FBref 2026/27 do Excelsior (crawled 10/dez/2026); sem fonte acessível para confirmar apps/gols"
+    }
+  ],
+  "nao_aplicavel": [
+    {
+      "competition": "FRA-L2",
+      "club": "FC Sochaux-Montbéliard",
+      "player": "Julien Vetro",
+      "source": "https://fbref.com/en/squads/b9cd3c9a/Sochaux-Stats",
+      "notes": "FBref Ligue 2: 0 MP; squadmind (10/dez/2026): 0 jogos 0 min — apps=0 confirmado. Obs: xGstats indica 1 app e apwin 17 jogos (todas as competições?) — divergentes; FBref/ESPN/squadmind concordam em 0 na liga."
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "FC Porto",
+      "player": "Chris Smalling",
+      "source": "https://fbref.com/en/squads/5e876ee6/Porto-Stats",
+      "notes": "0 jogos confirmado pela fonte (0 MP no elenco FBref)"
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "Académico de Viseu F.C.",
+      "player": "Marcos Lavín",
+      "source": "https://fbref.com/en/squads/a24fd227/Academico-de-Viseu-Stats",
+      "notes": "FBref 0 MP; 0 apps confirmado pela fonte."
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "C.D. Nacional",
+      "player": "João Gonçalves",
+      "source": "https://fbref.com/en/squads/5c9eb756/Nacional-Stats",
+      "notes": "FBref 0 MP; 0 apps confirmado pela fonte."
+    },
+    {
+      "competition": "PRT-PL",
+      "club": "C.S. Marítimo",
+      "player": "Gonçalo Tabuaço",
+      "source": "https://fbref.com/en/squads/c1b0f61b/Maritimo-Stats",
+      "notes": "FBref 0 MP; 0 apps confirmado pela fonte. Marítimo com 12 rodadas (jornada 11 adiada)."
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "ADO Den Haag",
+      "player": "Niclas Thiede",
+      "source": "https://fbref.com/en/squads/4e7459b7/ADO-Den-Haag-Stats",
+      "notes": "FBref Standard Stats 2026-27 Eredivisie, crawled 10/dez/2026, 14 rodadas; FD defasado (corte ~nov/2026); FD 0/0 confirmado pela fonte (0 MP)"
+    },
+    {
+      "competition": "NLD-ED",
+      "club": "SC Telstar",
+      "player": "Nigel Ogidi Nwankwo",
+      "source": "https://fbref.com/en/squads/9babc1f9/Telstar-Stats",
+      "notes": "FBref Standard Stats 2026-27 Eredivisie, crawled 10/dez/2026, 15 rodadas; FD defasado (corte ~nov/2026); FD 0/0 confirmado pela fonte (0 MP; fonte: Nigel Nwankwo)"
+    }
+  ],
+  "limitacoes": [
+    "Fontes de 10/dez/2026; o FD tem corte ~nov/2026, então 'corrected' na maioria dos casos significa 'FD defasado', não erro de dado.",
+    "Vavel lista só top 15 por categoria; jogadores de poucos minutos foram verificados via FBref fase regular, com ressalva sobre a Liguilla não confirmada.",
+    "No MEX, FBref (fase regular) e Vavel (incl. Liguilla) divergem por construção; a escolha da fonte por clube está registrada linha a linha.",
+    "BRA-SA, ARG-PD e COL-L1 não puderam ser verificados por ausência total de evidência no banco (1.340 versões 2026/27 sem nenhuma linha de performance).",
+    "Nenhum número foi inventado; assists_fonte registrado apenas quando a fonte o traz (FD assists é NULL em todas as linhas)."
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "group": "C - resto do mundo",
+  "season": "2026/27",
+  "competitions": [
+    "ROU-L1",
+    "SCO-L1",
+    "POL-L1",
+    "DNK-L1",
+    "TUR-SL",
+    "DEU-B2",
+    "BEL-PL",
+    "AUT-L1",
+    "SAU-PL",
+    "JPN-L1",
+    "AUS-L1",
+    "CHE-L1"
+  ],
+  "scope_note": "Escopo do Grupo C: 1.214 linhas (dedup por version_id), 174 clubes. Linhas de evidencia 2026/27 existem em apenas 24 competicoes no total; as 12 fora do Grupo C (ENG-CH, ENG-PL, DEU-BL, ITA-SA, ESP-LL, FRA-L1, MEX-L1, NLD-ED, PRT-PL, ESP-SD, ITA-SB, FRA-L2) pertencem presumivelmente a outros grupos - nenhuma competicao adicional ficou sem atribuicao.",
+  "total_rows": 1214,
+  "unique_version_ids": 1214,
+  "verdicts_total": {
+    "verified": 280,
+    "corrected": 872,
+    "not_applicable": 29,
+    "no_evidence": 33
+  },
+  "by_competition": {
+    "AUS-L1": {
+      "total": 59,
+      "verified": 7,
+      "corrected": 46,
+      "not_applicable": 0,
+      "no_evidence": 6
+    },
+    "AUT-L1": {
+      "total": 76,
+      "verified": 7,
+      "corrected": 66,
+      "not_applicable": 2,
+      "no_evidence": 1
+    },
+    "BEL-PL": {
+      "total": 80,
+      "verified": 14,
+      "corrected": 64,
+      "not_applicable": 1,
+      "no_evidence": 1
+    },
+    "CHE-L1": {
+      "total": 48,
+      "verified": 10,
+      "corrected": 36,
+      "not_applicable": 0,
+      "no_evidence": 2
+    },
+    "DEU-B2": {
+      "total": 95,
+      "verified": 6,
+      "corrected": 86,
+      "not_applicable": 0,
+      "no_evidence": 3
+    },
+    "DNK-L1": {
+      "total": 120,
+      "verified": 20,
+      "corrected": 92,
+      "not_applicable": 3,
+      "no_evidence": 5
+    },
+    "JPN-L1": {
+      "total": 67,
+      "verified": 11,
+      "corrected": 51,
+      "not_applicable": 2,
+      "no_evidence": 3
+    },
+    "POL-L1": {
+      "total": 154,
+      "verified": 21,
+      "corrected": 126,
+      "not_applicable": 5,
+      "no_evidence": 2
+    },
+    "ROU-L1": {
+      "total": 184,
+      "verified": 96,
+      "corrected": 76,
+      "not_applicable": 7,
+      "no_evidence": 5
+    },
+    "SAU-PL": {
+      "total": 71,
+      "verified": 11,
+      "corrected": 58,
+      "not_applicable": 1,
+      "no_evidence": 1
+    },
+    "SCO-L1": {
+      "total": 157,
+      "verified": 57,
+      "corrected": 94,
+      "not_applicable": 4,
+      "no_evidence": 2
+    },
+    "TUR-SL": {
+      "total": 103,
+      "verified": 20,
+      "corrected": 77,
+      "not_applicable": 4,
+      "no_evidence": 2
+    }
+  },
+  "primary_source": "FBref - paginas de elenco (squad standard stats), so liga domestica, temporada 2026/27, consultadas em 2026-12-10. Para J-League/Saudi/Australia, as proprias paginas FBref da liga (comp 25/70/65).",
+  "source_cut": "Fonte FD gerada em 2026-12-07T19:57:26+00:00; FBref ao vivo em 2026-12-10 reflete jogos ate o fim de semana de 5-7/dez para a maioria das ligas europeias.",
+  "no_evidence_players": [
+    "Alexander Schwolow (Heart of Midlothian F.C., SCO-L1)",
+    "Malik Dijksteel (St Mirren F.C., SCO-L1)",
+    "Alex Douglas (Lech Poznań, POL-L1)",
+    "Ali Gholizadeh (Lech Poznań, POL-L1)",
+    "Raphael Canut (Brøndby IF, DNK-L1)",
+    "Victor Bak (FC Midtjylland, DNK-L1)",
+    "Hjalte Boe (FC Nordsjælland, DNK-L1)",
+    "Adam Kleis-Kristoffersen (Viborg FF, DNK-L1)",
+    "Mohamed Iyadh Riahi (Viborg FF, DNK-L1)",
+    "Amara Diouf (Fenerbahçe S.K. (football), TUR-SL)",
+    "Arseniy Batahov (Trabzonspor, TUR-SL)",
+    "Darius Fălcușan (CS Universitatea Craiova, ROU-L1)",
+    "George Pușcaș (FC Dinamo București, ROU-L1)",
+    "Siyabonga Ngezana (FCSB, ROU-L1)",
+    "Andrei Coubiș (FC Universitatea Cluj, ROU-L1)",
+    "Miguel Silva (FC Universitatea Cluj, ROU-L1)",
+    "Yoon Do-young (1. FC Magdeburg, DEU-B2)",
+    "Daniel Mesenhöler (Dynamo Dresden, DEU-B2)",
+    "Frederik Jäkel (Eintracht Braunschweig, DEU-B2)",
+    "Mukhammadali Urinboev (Royal Antwerp FC, BEL-PL)",
+    "João Tornich (LASK, AUT-L1)",
+    "Abubacarr Sedi Kinteh (Al-Ahli Saudi FC, SAU-PL)",
+    "Koki Anzai (Kashima Antlers, JPN-L1)",
+    "Nicolai Vallys (FC Tokyo, JPN-L1)",
+    "Nicholas Guimarães (FC Machida Zelvia, JPN-L1)",
+    "Aaron Calver (Auckland FC, AUS-L1)",
+    "Cameron Howieson (Auckland FC, AUS-L1)",
+    "Oliver Middleton (Auckland FC, AUS-L1)",
+    "Max Cooper (Newcastle Jets FC, AUS-L1)",
+    "Oscar Fryer (Newcastle Jets FC, AUS-L1)",
+    "Will Kennedy (Newcastle Jets FC, AUS-L1)",
+    "Saulo Decarli (Grasshopper Club Zürich, CHE-L1)",
+    "Dylan Bronn (Servette FC, CHE-L1)"
+  ],
+  "fd_above_fbref_apps": [
+    {
+      "player": "Marton Eppel",
+      "club": "FK Csíkszereda Miercurea Ciuc",
+      "competition": "ROU-L1",
+      "apps_fd": 18,
+      "goals_fd": 5,
+      "apps_fonte": 17,
+      "goals_fonte": 5
+    },
+    {
+      "player": "Răzvan Oaidă",
+      "club": "FC UTA Arad",
+      "competition": "ROU-L1",
+      "apps_fd": 2,
+      "goals_fd": 0,
+      "apps_fonte": 1,
+      "goals_fonte": 0
+    },
+    {
+      "player": "Relebohile Mofokeng",
+      "club": "Royale Union Saint-Gilloise",
+      "competition": "BEL-PL",
+      "apps_fd": 13,
+      "goals_fd": 6,
+      "apps_fonte": 12,
+      "goals_fonte": 5
+    },
+    {
+      "player": "Liam Gillion",
+      "club": "Western Sydney Wanderers FC",
+      "competition": "AUS-L1",
+      "apps_fd": 6,
+      "goals_fd": 3,
+      "apps_fonte": 5,
+      "goals_fonte": 3
+    }
+  ],
+  "fd_above_fbref_goals_only": [
+    {
+      "player": "Olaf Kobacki",
+      "club": "Wisła Płock",
+      "competition": "POL-L1",
+      "apps_fd": 14,
+      "goals_fd": 2,
+      "apps_fonte": 15,
+      "goals_fonte": 1
+    },
+    {
+      "player": "Deniz Gül",
+      "club": "Galatasaray S.K. (football)",
+      "competition": "TUR-SL",
+      "apps_fd": 10,
+      "goals_fd": 2,
+      "apps_fonte": 10,
+      "goals_fonte": 1
+    },
+    {
+      "player": "Mohammed Kamara",
+      "club": "FC Rapid București",
+      "competition": "ROU-L1",
+      "apps_fd": 15,
+      "goals_fd": 4,
+      "apps_fonte": 15,
+      "goals_fonte": 3
+    },
+    {
+      "player": "Taichi Hara",
+      "club": "FC St. Pauli",
+      "competition": "DEU-B2",
+      "apps_fd": 9,
+      "goals_fd": 3,
+      "apps_fonte": 11,
+      "goals_fonte": 2
+    },
+    {
+      "player": "Tijjani Reijnders",
+      "club": "Al Qadsiah FC",
+      "competition": "SAU-PL",
+      "apps_fd": 10,
+      "goals_fd": 8,
+      "apps_fonte": 12,
+      "goals_fonte": 7
+    }
+  ],
+  "key_findings": [
+    "A atualizacao do FD por jogador e inconsistente: alguns batem exatamente com o FBref (ex.: Duran 17/12 no Celtic; Gigovic 15/1 no Young Boys), outros muito abaixo (Donovan FD 7 vs FBref 15; McCowan FD 3 vs 10; Malaly Dembele FD 0/0 vs FBref 17/3). Hipotese: os dados por jogador na Wikipedia foram atualizados em datas diferentes.",
+    "A maioria das linhas (71,8%) precisou de correcao, quase sempre para cima: o FD esta defasado em relacao ao FBref, nao errado no sentido de inventar jogos.",
+    "Casos de FD acima do FBref sao raros e pequenos (ver fd_above_fbref_apps): Eppel, Oaida, Mofokeng, Liam Gillion e Reijnders (gols).",
+    "Assistencias: todas as 4.055 linhas de evidencia 2026/27 tem assists NULL no FD; o CSV registra assists_fonte do FBref para cada linha verificada/corrigida, permitindo preencher essa lacuna.",
+    "Jogos de 07/12/2026 apos o corte FD (07/12 19:57 UTC) podem inflar +1 app em jogadores de Rangers, Wisla Plock/Slask, Viborg/SonderjyskE, Goztepe/Kasimpasa, Dinamo/Otelul e Abha/Al-Kholood - anotado nas linhas afetadas.",
+    "CHE-L1: 48 linhas, 10 verified, 36 corrected, 2 no_evidence (Saulo Decarli - Grasshopper; Dylan Bronn - Servette, nenhum listado no elenco FBref). Super League com 16 rodadas no FBref; site atualizado 2026-12-09 21:24.",
+    "AUS-L1: 59 linhas, 2 verified, 54 corrected, 3 no_evidence (Aaron Calver, Cameron Howieson, Oliver Middleton - Auckland FC). A-League com 4-6 rodadas no FBref, consistente com o max. de 6 apps no FD."
+  ],
+  "limitations": [
+    "Fonte unica principal: FBref (paginas de elenco). Nao houve segunda fonte independente por linha.",
+    "Corte temporal: FD gerado 2026-12-07T19:57Z vs FBref consultado 2026-12-10; jogos de 07/12 apos o corte podem explicar diferencas de +1 app em poucos clubes (anotado).",
+    "Jogadores nao listados no elenco FBref foram marcados no_evidence sem inventar numeros, mesmo quando o nome parecia existir com grafia diferente e a identidade nao estava confirmada.",
+    "So liga domestica: copas e competicoes continentais nao foram somadas; jogador transferido conta so a parte no clube da linha.",
+    "Transfermarkt nao usado (captcha): registrado como bloqueado, nao burlado."
+  ],
+  "methodology_proposal": {
+    "confidence_value_verified": "verified",
+    "where_to_record_source": "A tabela evidence nao tem coluna de fonte. Sugerir: (a) nova coluna verified_source TEXT + verified_at TEXT na tabela evidence, ou (b) arquivo JSON performance_verification.json lado a lado com o banco, com version_id, source, verified_at e valores corrigidos, sem quebrar performance_evidence.py. Preferir (a) se o esquema puder mudar; (b) se o esquema for imutavel.",
+    "audit_fix": "audit_catalog.py hoje conta performance_rows_unverified como TODAS as linhas 2026/27 com join, sem filtrar confidence. Correcao necessaria: filtrar confidence='unverified_source' (ou != 'verified') para que linhas verificadas/corrigidas deixem de contar como nao verificadas. NAO alterar o audit_catalog.py nesta tarefa - apenas apontar a correcao.",
+    "corrected_values": "Valores corrigidos (apps_fonte/goals_fonte/assists_fonte) estao no CSV grupo_c_resto.csv por version_id; a consolidacao deve aplicar esses valores ao banco (ou ao JSON de verificacao) e marcar confidence='verified' nas linhas verified e corrected, mantendo 'unverified_source' apenas nas no_evidence."
+  },
+  "files": {
+    "csv": "performance_verify/grupo_c_resto.csv",
+    "report": "performance_verify/grupo_c_resto_report.json"
+  },
+  "verified_at": "2026-12-10"
+}
