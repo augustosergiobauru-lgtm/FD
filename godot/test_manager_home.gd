@@ -37,6 +37,10 @@ func run():
 	if home.runtime.asset_catalog.size()!=6:
 		quit(4)
 		return
+	var galleries: Array = home.content.get_children().filter(func(node): return node is ScrollContainer)
+	if galleries.size() != 1 or galleries[0].get_child(0).get_child_count() != 8:
+		quit(7)
+		return
 	home.buy_kit()
 	if home.runtime.state.coins!=0 or home.runtime.state.get("owned_assets",[]).size()!=1:
 		quit(5)

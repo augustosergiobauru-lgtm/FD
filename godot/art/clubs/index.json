@@ -23,6 +23,41 @@
       "socks": {
         "home": "#ff0000",
         "away": "#0000ff"
+      },
+      "visual_reference": {
+        "sheet": "res://art/clubs/Q162251_reference_sheet.png",
+        "regions": {
+          "crest": [
+            45,
+            39,
+            426,
+            666
+          ],
+          "home": [
+            526,
+            0,
+            393,
+            724
+          ],
+          "away": [
+            949,
+            0,
+            386,
+            724
+          ],
+          "third": [
+            1363,
+            0,
+            380,
+            724
+          ],
+          "gk": [
+            1767,
+            0,
+            389,
+            724
+          ]
+        }
       }
     },
     {

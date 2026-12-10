@@ -21,8 +21,17 @@ class ClubArtBatch(unittest.TestCase):
             data = json.loads((target / "index.json").read_text())
             self.assertEqual([c["id"] for c in data["clubs"]], ["Q162251", "Q8466", "Q104770"])
             self.assertEqual(set(data["clubs"][0]["kits"]), {"home", "away"})
+            self.assertEqual(data["clubs"][0]["visual_reference"]["regions"]["home"],
+                             [526, 0, 393, 724])
+            self.assertEqual((target / "Q162251_reference_sheet.png").read_bytes(),
+                             (ROOT / "art_sources/heidenheim_approved_reference.png").read_bytes())
             self.assertTrue(all(set(c["kits"]) == {"home", "away"} for c in data["clubs"]))
             self.assertEqual(data["clubs"][2]["crest_license"], "CC-BY-SA-4.0")
+            catalog = json.loads((target / "kits_catalog.json").read_text())
+            self.assertEqual({item["visual_status"] for item in catalog if item["club"] == "Q162251"},
+                             {"detailed_reference"})
+            self.assertEqual({item["visual_status"] for item in catalog if item["club"] != "Q162251"},
+                             {"draft_small_sprite"})
             with Image.open(target / "Q162251_crest.png") as crest:
                 self.assertEqual(crest.size, (96, 120))
                 self.assertGreater(len(crest.getcolors(12000)), 5)
@@ -62,6 +71,11 @@ class ClubArtBatch(unittest.TestCase):
             ledger["clubs"][2]["crest"].pop("attribution")
             local.write_text(json.dumps(ledger))
             with self.assertRaisesRegex(ValueError, "share alike"):
+                build(local, root / "out", 20)
+            ledger["clubs"][2]["crest"]["attribution"] = "1. FC Köln"
+            ledger["clubs"][0]["visual_reference"]["sha256"] = "wrong"
+            local.write_text(json.dumps(ledger))
+            with self.assertRaisesRegex(ValueError, "reference hash"):
                 build(local, root / "out", 20)
 
 

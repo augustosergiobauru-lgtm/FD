@@ -7,6 +7,7 @@ import argparse
 import csv
 import hashlib
 import json
+import shutil
 import unicodedata
 from pathlib import Path
 
@@ -50,6 +51,29 @@ def checked_image(root, record):
             raise ValueError("invalid reference PNG")
         original.load()
         return original.convert("RGBA")
+
+
+def checked_owner_reference(root, record):
+    if record.get("kind") != "owner-approved-visual-reference" or not record.get("sha256"):
+        raise ValueError("unreviewed owner reference")
+    relative = Path(record.get("file", ""))
+    path = (root / relative).resolve()
+    if relative.is_absolute() or path.suffix.lower() != ".png" or not path.is_relative_to(root):
+        raise ValueError("invalid owner reference path")
+    if hashlib.sha256(path.read_bytes()).hexdigest() != record["sha256"]:
+        raise ValueError("owner reference hash mismatch")
+    with Image.open(path) as im:
+        if im.format != "PNG" or im.size != (2172, 724) or im.mode != "RGBA":
+            raise ValueError("unexpected approved reference format")
+        for rect in record.get("regions", {}).values():
+            if not isinstance(rect, list) or len(rect) != 4 or any(not isinstance(v, int) for v in rect):
+                raise ValueError("invalid owner reference region")
+            x, y, width, height = rect
+            if x < 0 or y < 0 or width < 1 or height < 1 or x + width > im.width or y + height > im.height:
+                raise ValueError("owner reference region out of bounds")
+            if not im.getchannel("A").crop((x, y, x + width, y + height)).getbbox():
+                raise ValueError("empty owner reference region")
+    return path
 
 
 def crest_sprite(original):
@@ -116,6 +140,13 @@ def build(ledger_path, output_dir, limit=20):
         item = {"id": club["id"], "name": club["name"], "crest": "",
                 "crest_license": "", "crest_attribution": "",
                 "kits": {}, "player_shirts": {}, "shorts": {}, "socks": {}}
+        if club.get("visual_reference"):
+            reference = club["visual_reference"]
+            source = checked_owner_reference(root, reference)
+            target = output_dir / (club["id"] + "_reference_sheet.png")
+            shutil.copyfile(source, target)
+            item["visual_reference"] = {"sheet": "res://art/clubs/" + target.name,
+                                        "regions": reference["regions"]}
         if crest_record:
             crest = checked_image(root, crest_record)
             target = output_dir / (club["id"] + "_crest.png")
@@ -146,6 +177,7 @@ def build(ledger_path, output_dir, limit=20):
             kit_catalog.append({"kind": "kit", "id": stem + ":2026/27",
                                 "club": club["id"], "name": club["name"], "season": "2026/27",
                                 "variant": variant, "rarity": "gold", "approved": True,
+                                "visual_status": "detailed_reference" if club.get("visual_reference") else "draft_small_sprite",
                                 "art": item["kits"][variant], "player_shirt": item["player_shirts"][variant],
                                 "reference": kit["source_page"], "official_reference": kit["official_reference"],
                                 "license": kit["license"], "author": kit["author"],

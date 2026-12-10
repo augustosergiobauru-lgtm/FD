@@ -179,28 +179,36 @@ func show_uniforms() -> void:
 		return
 	action("Pack de uniforme · 600 moedas", buy_kit,
 		int(runtime.state.get("coins",0)) < 600)
+	var gallery := ScrollContainer.new()
+	gallery.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	content.add_child(gallery)
+	var gallery_rows := VBoxContainer.new()
+	gallery_rows.add_theme_constant_override("separation", 12)
+	gallery.add_child(gallery_rows)
 	var owned: Array = runtime.state.get("owned_assets",[])
 	var ids: Array = runtime.asset_catalog.keys()
 	ids.sort()
 	for id in ids:
 		var item: Dictionary = runtime.asset_catalog[id]
 		if item.kind != "kit": continue
+		var detailed: bool = visuals.clubs.get(str(item.club), {}).has("visual_reference")
 		var row := HBoxContainer.new()
-		content.add_child(row)
+		gallery_rows.add_child(row)
 		var badge := TextureRect.new()
 		badge.texture = visuals.crest(str(item.club))
-		badge.custom_minimum_size = Vector2(48,64)
+		badge.custom_minimum_size = Vector2(108,180) if detailed else Vector2(48,64)
 		badge.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		badge.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		row.add_child(badge)
 		var uniform := TextureRect.new()
 		uniform.texture = visuals.kit(str(item.club),str(item.variant))
-		uniform.custom_minimum_size = Vector2(48,72)
+		uniform.custom_minimum_size = Vector2(108,180) if detailed else Vector2(48,72)
 		uniform.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		uniform.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		row.add_child(uniform)
 		var title := Label.new()
-		title.text = "%s · %s · %s" % [str(item.name),str(item.season),str(item.variant)]
+		title.text = "%s · %s · %s%s" % [str(item.name),str(item.season),str(item.variant),
+			"" if detailed else " · arte provisória"]
 		row.add_child(title)
 		if owned.has(id) and item.variant in ["home","away"]:
 			var button := Button.new()
@@ -208,6 +216,20 @@ func show_uniforms() -> void:
 			button.disabled = button.text == "Equipado"
 			button.pressed.connect(equip_kit.bind(id,str(item.variant)))
 			row.add_child(button)
+	for variant in ["third", "gk"]:
+		var concept: Texture2D = visuals.kit("Q162251",variant)
+		if concept == null: continue
+		var row := HBoxContainer.new()
+		gallery_rows.add_child(row)
+		var uniform := TextureRect.new()
+		uniform.texture = concept
+		uniform.custom_minimum_size = Vector2(108,180)
+		uniform.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		uniform.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		row.add_child(uniform)
+		var title := Label.new()
+		title.text = "1. FC Heidenheim · %s · prévia visual" % ("Terceiro" if variant == "third" else "Goleiro")
+		row.add_child(title)
 
 func buy_kit() -> void:
 	var chosen: Dictionary = runtime.open_asset_pack("kit")

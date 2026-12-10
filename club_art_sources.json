@@ -15,6 +15,19 @@
         "rights_evidence": "Commons file page, Licensing: PD-textlogo; Trademarked notice. Reviewed 2026-12-10.",
         "era": "current logo"
       },
+      "visual_reference": {
+        "kind": "owner-approved-visual-reference",
+        "file": "art_sources/heidenheim_approved_reference.png",
+        "sha256": "010e0cef1744d4e33eb59c4e8813181835c55399b88af2a1e1483add791ea1e4",
+        "rights_evidence": "User-provided visual concept previously generated for the personal FD project. Visual fidelity reference; separate official kit and crest sources remain documented above and below.",
+        "regions": {
+          "crest": [45, 39, 426, 666],
+          "home": [526, 0, 393, 724],
+          "away": [949, 0, 386, 724],
+          "third": [1363, 0, 380, 724],
+          "gk": [1767, 0, 389, 724]
+        }
+      },
       "kits": [
         {
           "variant": "home",

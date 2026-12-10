@@ -51,6 +51,20 @@ sprites simplify fine embroidery, advertising and trim details. They are
 recognizable pixel representations of the documented 2026/27 designs, not
 full-resolution copies of the garments. Image filtering remains nearest.
 
+### Visual quality correction
+
+The 64×96 generated kit previews are **draft placeholders**, not the detailed
+16-bit visual standard approved by the owner. The owner-provided 2172×724
+Heidenheim mockup is now bundled unchanged and displayed through Godot atlas
+regions for the crest and home, away, third and goalkeeper concepts. The
+Uniformes page uses its detailed home/away regions, while the in-match 8×9
+shirt remains a tiny gameplay sprite. The Heidenheim visual reference is a
+concept, not independent evidence that every sponsor glyph, emblem or garment
+detail matches the official 2026/27 products. Verify those against the club
+and PUMA pages before treating it as a final faithful kit. Kaiserslautern and
+Köln currently retain the small draft previews and need detailed masters at
+the same standard before graphical completion is claimed.
+
 For each next club, inspect its current crest and season kit source pages,
 manufacturer or club reference, author, license, and trademark note. Store
 the reference bytes under `art_sources/`, enter SHA-256 and the evidence in
