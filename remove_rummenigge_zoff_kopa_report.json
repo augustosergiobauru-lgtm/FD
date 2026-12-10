@@ -1,0 +1,55 @@
+{
+  "removed": {
+    "players": 3,
+    "coaches": 1,
+    "people": 3
+  },
+  "qids": [
+    "Q152871",
+    "Q180661",
+    "Q123118"
+  ],
+  "players": [
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "qid": "Q152871",
+      "dob": "1955-09-25",
+      "nation": "Germany",
+      "position": "forward"
+    },
+    {
+      "name": "Dino Zoff",
+      "qid": "Q180661",
+      "dob": "1942-02-28",
+      "nation": "Italy",
+      "position": "goalkeeper"
+    },
+    {
+      "name": "Raymond Kopa",
+      "qid": "Q123118",
+      "dob": "1931-10-13",
+      "nation": "France",
+      "position": "midfielder"
+    }
+  ],
+  "found_before_removal": "Only identity in fd.sqlite: people 3, players 3, coaches 1 (Zoff only). Zero versions, zero squads, zero performance rows, zero facecards, zero coach_tenures, zero special_evidence entries, zero coach_profiles in all 4 DBs.",
+  "identity_preservation": "Not needed — no coach_tenures referenced any of the three, so full identity removal was safe; nothing was preserved.",
+  "audit": {
+    "player_identities": "401065 -> 401062",
+    "coach_identities": "43646 -> 43645",
+    "season_versions": 261979,
+    "cards_2026_27": 13112,
+    "integrity": "ok all 4 DBs",
+    "foreign_key_errors": 0,
+    "release_ready": false
+  },
+  "tests": {
+    "directed": "15/15 OK",
+    "full_suite": "66 passed, 7 errors — pre-existing ModuleNotFoundError duckdb/pycountry in test_calibrate_*/test_nation_codes/test_performance_evidence, unrelated"
+  },
+  "backup": "hidden_files/fd-backup-remove-rummenigge-zoff-kopa/",
+  "files_changed": [
+    "fd.sqlite (people/players/coaches rows deleted)",
+    "files/lista-completa-icones.md (Kopa line removed; Rummenigge/Zoff already removed)"
+  ]
+}

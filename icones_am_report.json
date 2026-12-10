@@ -1,0 +1,690 @@
+{
+  "date": "2026-12-10",
+  "dry_run": false,
+  "icons_created": [
+    {
+      "name": "Sócrates",
+      "person_id": "Q102331",
+      "position": "MF",
+      "ovr": 90,
+      "style": "vision 2",
+      "ref": "1982 / Corinthians",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Cafu",
+      "person_id": "Q178683",
+      "position": "DF",
+      "ovr": 90,
+      "style": "engine 2",
+      "ref": "2001/02 / Roma",
+      "source": "https://www.fifa.com/en/articles/100-great-world-cup-moments-qatar-2022-2-ronaldo-brazil-2002-final-germany"
+    },
+    {
+      "name": "Rivaldo",
+      "person_id": "Q483577",
+      "position": "FW",
+      "ovr": 91,
+      "style": "specialist 2",
+      "ref": "1998/99 / Barcelona",
+      "source": "https://www.fifa.com/en/articles/100-great-world-cup-moments-qatar-2022-2-ronaldo-brazil-2002-final-germany"
+    },
+    {
+      "name": "Jairzinho",
+      "person_id": "Q210102",
+      "position": "FW",
+      "ovr": 91,
+      "style": "sprint 2",
+      "ref": "1970 / Botafogo",
+      "source": "https://www.fifa.com/en/articles/brazil-italy-mexico-1970-final"
+    },
+    {
+      "name": "Carlos Alberto Torres",
+      "person_id": "Q295262",
+      "position": "DF",
+      "ovr": 90,
+      "style": "leader 2",
+      "ref": "1970 / Santos",
+      "source": "https://www.fifa.com/en/articles/brazil-italy-mexico-1970-final"
+    },
+    {
+      "name": "Lúcio",
+      "person_id": "Q156822",
+      "position": "DF",
+      "ovr": 89,
+      "style": "aerial 2",
+      "ref": "2009/10 / Inter",
+      "source": "https://www.fifa.com/en/articles/100-great-world-cup-moments-qatar-2022-2-ronaldo-brazil-2002-final-germany"
+    },
+    {
+      "name": "Marcelo",
+      "person_id": "Q38136",
+      "position": "DF",
+      "ovr": 89,
+      "style": "cross 2",
+      "ref": "2016/17 / Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Rivellino",
+      "person_id": "Q220283",
+      "position": "MF",
+      "ovr": 90,
+      "style": "distance 2",
+      "ref": "1970 / Corinthians",
+      "source": "https://www.fifa.com/en/articles/brazil-italy-mexico-1970-final"
+    },
+    {
+      "name": "Sergio Agüero",
+      "person_id": "Q119562",
+      "position": "FW",
+      "ovr": 90,
+      "style": "clinical 2",
+      "ref": "2011/12 / Manchester City",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0257-0e910cf2494a-5185150de9d4-1000/"
+    },
+    {
+      "name": "Mario Kempes",
+      "person_id": "Q180649",
+      "position": "FW",
+      "ovr": 90,
+      "style": "clinical 2",
+      "ref": "1978 / Valencia",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Hernán Crespo",
+      "person_id": "Q160206",
+      "position": "FW",
+      "ovr": 88,
+      "style": "clinical 2",
+      "ref": "2000/01 / Lazio",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Juan Román Riquelme",
+      "person_id": "Q192965",
+      "position": "MF",
+      "ovr": 90,
+      "style": "vision 2",
+      "ref": "2006/07 / Villarreal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Juan Sebastián Verón",
+      "person_id": "Q46502",
+      "position": "MF",
+      "ovr": 88,
+      "style": "maestro 2",
+      "ref": "1998/99 / Parma",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Javier Zanetti",
+      "person_id": "Q52876",
+      "position": "DF",
+      "ovr": 90,
+      "style": "engine 2",
+      "ref": "2009/10 / Inter",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "person_id": "Q4457",
+      "position": "DF",
+      "ovr": 95,
+      "style": "leader 2",
+      "ref": "1973/74 / Bayern",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "person_id": "Q36386",
+      "position": "MF",
+      "ovr": 92,
+      "style": "engine 2",
+      "ref": "1990 / Inter",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Gerd Müller",
+      "person_id": "Q43744",
+      "position": "FW",
+      "ovr": 93,
+      "style": "clinical 2",
+      "ref": "1972/73 / Bayern",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Miroslav Klose",
+      "person_id": "Q80471",
+      "position": "FW",
+      "ovr": 90,
+      "style": "header 2",
+      "ref": "2005/06 / Werder Bremen",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Philipp Lahm",
+      "person_id": "Q43682",
+      "position": "DF",
+      "ovr": 90,
+      "style": "intercept 2",
+      "ref": "2012/13 / Bayern",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "person_id": "Q44298",
+      "position": "MF",
+      "ovr": 89,
+      "style": "engine 2",
+      "ref": "2012/13 / Bayern",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Toni Kroos",
+      "person_id": "Q131234",
+      "position": "MF",
+      "ovr": 90,
+      "style": "maestro 2",
+      "ref": "2015/16 / Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Michael Ballack",
+      "person_id": "Q11948",
+      "position": "MF",
+      "ovr": 89,
+      "style": "distance 2",
+      "ref": "2001/02 / Bayer Leverkusen",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "David Beckham",
+      "person_id": "Q10520",
+      "position": "MF",
+      "ovr": 90,
+      "style": "cross 2",
+      "ref": "1998/99 / Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Bobby Charlton",
+      "person_id": "Q171583",
+      "position": "FW",
+      "ovr": 91,
+      "style": "distance 2",
+      "ref": "1965/66 / Manchester United",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Bobby Moore",
+      "person_id": "Q191492",
+      "position": "DF",
+      "ovr": 91,
+      "style": "wall 2",
+      "ref": "1965/66 / West Ham",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Alan Shearer",
+      "person_id": "Q483583",
+      "position": "FW",
+      "ovr": 90,
+      "style": "clinical 2",
+      "ref": "1995/96 / Blackburn",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Michael Owen",
+      "person_id": "Q128829",
+      "position": "FW",
+      "ovr": 90,
+      "style": "sprint 2",
+      "ref": "2000/01 / Liverpool",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Wayne Rooney",
+      "person_id": "Q266613",
+      "position": "FW",
+      "ovr": 90,
+      "style": "clinical 2",
+      "ref": "2009/10 / Manchester United",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Steven Gerrard",
+      "person_id": "Q459830",
+      "position": "MF",
+      "ovr": 91,
+      "style": "distance 2",
+      "ref": "2004/05 / Liverpool",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Frank Lampard",
+      "person_id": "Q41533",
+      "position": "MF",
+      "ovr": 91,
+      "style": "distance 2",
+      "ref": "2004/05 / Chelsea",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Paul Scholes",
+      "person_id": "Q45613",
+      "position": "MF",
+      "ovr": 90,
+      "style": "short_pass 2",
+      "ref": "2002/03 / Manchester United",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Rio Ferdinand",
+      "person_id": "Q483417",
+      "position": "DF",
+      "ovr": 88,
+      "style": "wall 2",
+      "ref": "2007/08 / Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Ian Wright",
+      "person_id": "Q312595",
+      "position": "FW",
+      "ovr": 88,
+      "style": "poacher 2",
+      "ref": "1990/91 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Ashley Cole",
+      "person_id": "Q133556",
+      "position": "DF",
+      "ovr": 89,
+      "style": "tackle 2",
+      "ref": "2009/10 / Chelsea",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Sol Campbell",
+      "person_id": "Q214734",
+      "position": "DF",
+      "ovr": 89,
+      "style": "aerial 2",
+      "ref": "2003/04 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Patrick Vieira",
+      "person_id": "Q46347",
+      "position": "MF",
+      "ovr": 90,
+      "style": "tackle 2",
+      "ref": "2003/04 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Marcel Desailly",
+      "person_id": "Q193625",
+      "position": "DF",
+      "ovr": 90,
+      "style": "tackle 2",
+      "ref": "1993/94 / Milan",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Laurent Blanc",
+      "person_id": "Q1839",
+      "position": "DF",
+      "ovr": 88,
+      "style": "wall 2",
+      "ref": "1997/98 / Marseille",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Eric Cantona",
+      "person_id": "Q170328",
+      "position": "FW",
+      "ovr": 90,
+      "style": "curve 2",
+      "ref": "1995/96 / Manchester United",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Claude Makélélé",
+      "person_id": "Q184362",
+      "position": "MF",
+      "ovr": 89,
+      "style": "intercept 2",
+      "ref": "2004/05 / Chelsea",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Emmanuel Petit",
+      "person_id": "Q269883",
+      "position": "MF",
+      "ovr": 88,
+      "style": "tackle 2",
+      "ref": "1997/98 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Robert Pirès",
+      "person_id": "Q113156",
+      "position": "MF",
+      "ovr": 89,
+      "style": "cross 2",
+      "ref": "2001/02 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Lilian Thuram",
+      "person_id": "Q180326",
+      "position": "DF",
+      "ovr": 90,
+      "style": "tackle 2",
+      "ref": "1997/98 / Parma",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Franck Ribéry",
+      "person_id": "Q1918",
+      "position": "FW",
+      "ovr": 90,
+      "style": "dribbler 2",
+      "ref": "2012/13 / Bayern",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Raphaël Varane",
+      "person_id": "Q489039",
+      "position": "DF",
+      "ovr": 89,
+      "style": "aerial 2",
+      "ref": "2017/18 / Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "David Trezeguet",
+      "person_id": "Q183967",
+      "position": "FW",
+      "ovr": 89,
+      "style": "header 2",
+      "ref": "2001/02 / Juventus",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Franco Baresi",
+      "person_id": "Q189984",
+      "position": "DF",
+      "ovr": 92,
+      "style": "wall 2",
+      "ref": "1989/90 / Milan",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Roberto Baggio",
+      "person_id": "Q67964",
+      "position": "FW",
+      "ovr": 91,
+      "style": "curve 2",
+      "ref": "1992/93 / Juventus",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Alessandro Del Piero",
+      "person_id": "Q624",
+      "position": "FW",
+      "ovr": 91,
+      "style": "curve 2",
+      "ref": "1997/98 / Juventus",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Alessandro Nesta",
+      "person_id": "Q227892",
+      "position": "DF",
+      "ovr": 91,
+      "style": "tackle 2",
+      "ref": "2002/03 / Milan",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Fabio Cannavaro",
+      "person_id": "Q102027",
+      "position": "DF",
+      "ovr": 92,
+      "style": "wall 2",
+      "ref": "2006/07 / Real Madrid",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Andrea Pirlo",
+      "person_id": "Q43926",
+      "position": "MF",
+      "ovr": 91,
+      "style": "maestro 2",
+      "ref": "2006/07 / Milan",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Gennaro Gattuso",
+      "person_id": "Q116980",
+      "position": "MF",
+      "ovr": 89,
+      "style": "tackle 2",
+      "ref": "2006/07 / Milan",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Gianluca Zambrotta",
+      "person_id": "Q182907",
+      "position": "DF",
+      "ovr": 89,
+      "style": "engine 2",
+      "ref": "2005/06 / Juventus",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Gianfranco Zola",
+      "person_id": "Q9354",
+      "position": "FW",
+      "ovr": 89,
+      "style": "curve 2",
+      "ref": "1996/97 / Chelsea",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Francesco Totti",
+      "person_id": "Q20110",
+      "position": "FW",
+      "ovr": 91,
+      "style": "vision 2",
+      "ref": "2006/07 / Roma",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Giorgio Chiellini",
+      "person_id": "Q80306",
+      "position": "DF",
+      "ovr": 89,
+      "style": "wall 2",
+      "ref": "2015/16 / Juventus",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Raúl",
+      "person_id": "Q11576",
+      "position": "FW",
+      "ovr": 91,
+      "style": "clinical 2",
+      "ref": "2000/01 / Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0257-0e910cf2494a-5185150de9d4-1000/"
+    },
+    {
+      "name": "Iker Casillas",
+      "person_id": "Q11584",
+      "position": "GK",
+      "ovr": 91,
+      "style": "reflex 2",
+      "ref": "2009/10 / Real Madrid",
+      "source": "https://www.fifa.com/en/articles/golden-glove-winners-goalkeepers-highlights"
+    },
+    {
+      "name": "Carles Puyol",
+      "person_id": "Q17158",
+      "position": "DF",
+      "ovr": 90,
+      "style": "wall 2",
+      "ref": "2008/09 / Barcelona",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Fernando Torres",
+      "person_id": "Q42731",
+      "position": "FW",
+      "ovr": 90,
+      "style": "clinical 2",
+      "ref": "2007/08 / Liverpool",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Fernando Hierro",
+      "person_id": "Q205499",
+      "position": "DF",
+      "ovr": 89,
+      "style": "header 2",
+      "ref": "1997/98 / Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Emilio Butragueño",
+      "person_id": "Q41235",
+      "position": "FW",
+      "ovr": 89,
+      "style": "clinical 2",
+      "ref": "1986/87 / Real Madrid",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Xabi Alonso",
+      "person_id": "Q208104",
+      "position": "MF",
+      "ovr": 90,
+      "style": "maestro 2",
+      "ref": "2008/09 / Liverpool",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "David Silva",
+      "person_id": "Q161069",
+      "position": "MF",
+      "ovr": 89,
+      "style": "vision 2",
+      "ref": "2011/12 / Manchester City",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Marco van Basten",
+      "person_id": "Q483629",
+      "position": "FW",
+      "ovr": 93,
+      "style": "clinical 2",
+      "ref": "1988/89 / Milan",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Ruud Gullit",
+      "person_id": "Q173972",
+      "position": "MF",
+      "ovr": 91,
+      "style": "dribbler 2",
+      "ref": "1988/89 / Milan",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Dennis Bergkamp",
+      "person_id": "Q185389",
+      "position": "FW",
+      "ovr": 91,
+      "style": "first_touch 2",
+      "ref": "1997/98 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Ronald Koeman",
+      "person_id": "Q192635",
+      "position": "DF",
+      "ovr": 90,
+      "style": "distance 2",
+      "ref": "1991/92 / Barcelona",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Patrick Kluivert",
+      "person_id": "Q189686",
+      "position": "FW",
+      "ovr": 89,
+      "style": "header 2",
+      "ref": "1994/95 / Ajax",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Edwin van der Sar",
+      "person_id": "Q482955",
+      "position": "GK",
+      "ovr": 90,
+      "style": "reach 2",
+      "ref": "2007/08 / Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Ruud van Nistelrooy",
+      "person_id": "Q45626",
+      "position": "FW",
+      "ovr": 89,
+      "style": "clinical 2",
+      "ref": "2002/03 / Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0257-0e910cf2494a-5185150de9d4-1000/"
+    },
+    {
+      "name": "Robin van Persie",
+      "person_id": "Q2339",
+      "position": "FW",
+      "ovr": 89,
+      "style": "volley 2",
+      "ref": "2011/12 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Mia Hamm",
+      "person_id": "Q222086",
+      "position": "FW",
+      "ovr": 90,
+      "style": "clinical 2",
+      "ref": "1999 / United States",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Julie Foudy",
+      "person_id": "Q437398",
+      "position": "MF",
+      "ovr": 88,
+      "style": "leader 2",
+      "ref": "1999 / United States",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    }
+  ],
+  "total_icons_after": 105,
+  "blocked": [
+    {
+      "name": "John Barnes",
+      "person_id": "Q10536",
+      "birth_date": "1963-11-07",
+      "reason": "QID/DOB confirmados por Wikidata/Wikipedia, mas identidade ausente em fd.sqlite, fd_history e raw/people.csv; curated_special.build falharia na checagem de identidade. Criar exigiria inventar linha de catalogo."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "name_fixes": [
+    {
+      "person_id": "Q56424307",
+      "old_name": "Karim Benzema",
+      "new_name": "Karim Adeyemi",
+      "evidence": "Wikidata Q56424307 label 'Karim Adeyemi', DOB 2002-01-18, German; transferência Dortmund->Barcelona 24/07/2026 Reuters"
+    },
+    {
+      "person_id": "Q119454675",
+      "old_name": "Jostin Banegas",
+      "new_name": "Manuel Ángel",
+      "evidence": "Wikidata Q119454675 label 'Manuel Ángel', DOB 2004-03-15, Spain"
+    },
+    {
+      "person_id": "Q112570858",
+      "old_name": "Noel Aseko",
+      "new_name": "Noël Aséko",
+      "evidence": "Wikidata Q112570858 label 'Noël Aséko', DOB 2005-11-22, Equatorial Guinea"
+    }
+  ],
+  "missing_people_added": [
+    {
+      "person_id": "Q140685654",
+      "name": "Albert Millgramm",
+      "birth_date": "2004-11-12",
+      "nationality": "Germany",
+      "position": "FW",
+      "already_existed": false
+    },
+    {
+      "person_id": "Q139571248",
+      "name": "Raphael Canut",
+      "birth_date": "2009-03-31",
+      "nationality": "Denmark",
+      "position": "DF",
+      "already_existed": false
+    },
+    {
+      "person_id": "Q140311510",
+      "name": "Oscar Fryer",
+      "birth_date": "2006-04-16",
+      "nationality": "Australia",
+      "position": "FW",
+      "already_existed": false
+    },
+    {
+      "person_id": "Q140607859",
+      "name": "Mohamed Iyadh Riahi",
+      "birth_date": "2005-12-21",
+      "nationality": "Tunisia",
+      "position": "DF",
+      "already_existed": false
+    }
+  ],
+  "performance_verified": [
+    {
+      "version_id": "cd650cafb4c6311144f1947b",
+      "person_id": "Q56424307",
+      "player": "Karim Adeyemi",
+      "club": "FC Barcelona",
+      "season": "2026/27",
+      "before": {
+        "apps": 16,
+        "goals": 2,
+        "assists": null,
+        "confidence": "unverified_source"
+      },
+      "after": {
+        "apps": 16,
+        "goals": 2,
+        "assists": 3,
+        "confidence": "verified"
+      },
+      "source": "https://fbref.com/en/squads/206d90db/Barcelona-Stats",
+      "note": "FBref Standard Stats 2026-2027 Barcelona: Adeyemi 16 MP, 6 starts, 621 min, 2 Gls, 3 Ast. O grupo A tinha marcado no_evidence por engano."
+    }
+  ],
+  "unchanged": {
+    "fd_people_count": 404976,
+    "fd_players_count": 401065,
+    "perf_unverified_2026_27": 101,
+    "perf_verified_2026_27": 3954
+  },
+  "manifest_updated": true
+}

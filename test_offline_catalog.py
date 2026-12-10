@@ -55,7 +55,7 @@ class OfflineCatalogTest(unittest.TestCase):
             self.assertEqual(db.execute("SELECT overall FROM versions WHERE player_id='Q28967995'").fetchone()[0],94)
             self.assertEqual(len(specials), self.report['offline_database']['special_cards'])
             self.assertEqual(dict(db.execute('SELECT kind,count(*) FROM special_cards GROUP BY kind')),
-                             {'historical':2,'hero':1,'icon':6})
+                             {'historical':2,'hero':1,'icon':141})
             self.assertEqual(db.execute('SELECT count(*) FROM special_attributes').fetchone()[0],8*len(specials))
 
     def test_candidates_do_not_unlock_gameplay(self):
@@ -63,17 +63,29 @@ class OfflineCatalogTest(unittest.TestCase):
             packs = dict(db.execute("SELECT id,available FROM packs"))
             self.assertEqual((packs["bronze"], packs["silver"], packs["gold"]), (1, 1, 1))
             self.assertEqual([packs[x] for x in ("historical", "hero", "icon")], [1, 1, 1])
-            # 17,171 FC26/FC27-calibrated styles (17,086 after round 7
-            # plus 85 in round 12, from the subsequence tier — see
-            # CALIBRATION.md, round 12) plus the 8 curated styles, of
-            # which 6 overlap a calibrated row.
-            self.assertEqual(db.execute("SELECT count(*) FROM approved_playstyles").fetchone()[0], 17173)
+            # 15,595 FC26/FC27-calibrated styles after the cut of the 457
+            # no-evidence versions (2026-12-09, opção 4): six approved
+            # style rows belonged to cut versions (Adam Mayor/Hibernian
+            # 4, Gonzalo Ríos/Independiente Rivadavia 1, Jonathan
+            # Herrera/Sarmiento 1) — 15,601 before the cut, minus 6.
+            # (15,601 after the cut of the 221 no-evidence versions:
+            # 15,602 before that cut, minus 1) plus the 8 curated
+            # styles, of which 6 overlap a calibrated row.
+            # Carta do Benzema 2026/27 no Al-Hilal (10/12/2026): +6
+            # estilos aprovados (curve, header, clinical, comeback,
+            # vision, first_touch) — 15,597 passa a 15,603.
+            self.assertEqual(db.execute("SELECT count(*) FROM approved_playstyles").fetchone()[0], 15603)
             self.assertEqual(db.execute("SELECT count(*) FROM proposed_playstyles").fetchone()[0], 1)
             self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics").fetchone()[0], 4)
-            self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics WHERE formation='4-2-3-1' AND engine_supported=0").fetchone()[0], 2)
+            # Motor ampliado (10/12/2026) para 19 formações: 4-2-3-1 passou
+            # a ser suportado, então as 2 linhas históricas com ela deixam
+            # de ser engine_supported=0 (antes eram 2; agora 0) e as 4
+            # linhas históricas passam a ser todas suportadas.
+            self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics WHERE formation='4-2-3-1' AND engine_supported=0").fetchone()[0], 0)
+            self.assertEqual(db.execute("SELECT count(*) FROM historical_tactics WHERE engine_supported=1").fetchone()[0], 4)
             self.assertEqual(db.execute("SELECT count(*) FROM crest_review WHERE asset_path IS NOT NULL").fetchone()[0], 0)
             self.assertGreater(db.execute("SELECT count(*) FROM special_review WHERE status='pending_review'").fetchone()[0], 0)
-            self.assertEqual(db.execute('SELECT count(*) FROM special_review').fetchone()[0]+9,
+            self.assertEqual(db.execute('SELECT count(*) FROM special_review').fetchone()[0]+144,
                              self.report['historical_candidates']+self.report['icon_nominations'])
             self.assertEqual(db.execute("SELECT sum(weight) FROM pack_odds WHERE pack_id='silver'").fetchone()[0], 100)
             db.execute("PRAGMA foreign_keys=ON")

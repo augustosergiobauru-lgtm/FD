@@ -1,0 +1,21 @@
+{
+  "squad_row_id": 272764,
+  "before": {
+    "shirt_number": null,
+    "source_title": "Reuters — Benzema moves to Al-Hilal following Al-Ittihad departure (2026-02-02)",
+    "source_revid": null
+  },
+  "after": {
+    "shirt_number": 90,
+    "source_title": "Al Hilal SFC",
+    "source_revid": 1384278934
+  },
+  "sibling_provenance": [
+    [
+      "Al Hilal SFC",
+      1384278934
+    ]
+  ],
+  "applied": true,
+  "provenance_null_rows_after": 0
+}

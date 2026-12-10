@@ -1,0 +1,92 @@
+{
+  "player": "Karim Benzema",
+  "person_id": "Q1912",
+  "club": "Al Hilal SFC",
+  "club_id": "Q73965",
+  "season": "2026/27",
+  "position": "FW",
+  "version_id": "7211facc06695ba47d6f399f",
+  "ovr": 82,
+  "old_ovr_fd_v02": 73,
+  "method": "FC27-calibrated",
+  "rarity": "gold",
+  "attributes": {
+    "pace": 82,
+    "finishing": 85,
+    "passing": 77,
+    "dribbling": 82,
+    "defending": 52,
+    "physical": 77,
+    "mentality": 77,
+    "goalkeeping": 32
+  },
+  "fc_source": {
+    "file": "raw/fc27_full_players.csv",
+    "player_id": "165153",
+    "ovr": 82,
+    "snapshot": "2026-09-12",
+    "transfer_evidence": "https://www.reuters.com/sports/soccer/benzema-moves-al-hilal-following-al-ittihad-departure-2026-02-02/"
+  },
+  "playstyles": [
+    {
+      "ea": "Finesse Shot",
+      "fd": "curve",
+      "level": 2
+    },
+    {
+      "ea": "Precision Header",
+      "fd": "header",
+      "level": 2
+    },
+    {
+      "ea": "Low Driven Shot",
+      "fd": "clinical",
+      "level": 2
+    },
+    {
+      "ea": "Gamechanger",
+      "fd": "comeback",
+      "level": 2
+    },
+    {
+      "ea": "Incisive Pass",
+      "fd": "vision",
+      "level": 2
+    },
+    {
+      "ea": "First Touch",
+      "fd": "first_touch",
+      "level": 2
+    }
+  ],
+  "checks": {
+    "base_person": [
+      "Karim Benzema",
+      "1987-12-19",
+      "France"
+    ],
+    "history_person": [
+      "Karim Benzema",
+      "Q1912"
+    ],
+    "club_season_exists": true,
+    "squad_row_already_exists": false,
+    "excluded": false,
+    "version_already_exists": false
+  },
+  "applied": true,
+  "before": {
+    "cards_2026_27": 13111,
+    "hilal_2026_27": 24,
+    "approved_playstyle_links_total": 15595
+  },
+  "after": {
+    "cards_2026_27": 13112,
+    "hilal_2026_27": 25,
+    "approved_playstyle_links_total": 15601,
+    "benzema_attributes_rows": 8,
+    "benzema_styles_rows": 6,
+    "benzema_calibration_rows": 1,
+    "squad_rows": 1
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-10",
+  "dry_run": false,
+  "icons_created": [
+    {
+      "name": "Gérson",
+      "person_id": "Q280306",
+      "position": "MF",
+      "ovr": 89,
+      "style": "maestro 2",
+      "ref": "1970 / São Paulo",
+      "source": "https://www.fifa.com/en/articles/brazil-italy-mexico-1970-final"
+    },
+    {
+      "name": "Gary Lineker",
+      "person_id": "Q47778",
+      "position": "FW",
+      "ovr": 89,
+      "style": "clinical 2",
+      "ref": "1986 / Barcelona",
+      "source": "https://www.uefa.com/uefachampionsleague/news/01e8-0e752d41467d-2fb342e6fc16-1000--the-ambassador-gary-lineker/"
+    },
+    {
+      "name": "Ian Rush",
+      "person_id": "Q219354",
+      "position": "FW",
+      "ovr": 89,
+      "style": "poacher 2",
+      "ref": "1984 / Liverpool",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0230-0e94c11a43cb-36600d97e322-1000--ambassador-ian-rush/"
+    },
+    {
+      "name": "Djalma Santos",
+      "person_id": "Q299693",
+      "position": "DF",
+      "ovr": 89,
+      "style": "tackle 2",
+      "ref": "1958 / Palmeiras",
+      "source": "https://www.fifa.com/en/articles/brazil-sweden-1958"
+    },
+    {
+      "name": "Carlos Valderrama",
+      "person_id": "Q204089",
+      "position": "MF",
+      "ovr": 89,
+      "style": "vision 2",
+      "ref": "1990 / Montpellier",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/colombia-possession-1994"
+    },
+    {
+      "name": "Ademir de Menezes",
+      "person_id": "Q332012",
+      "position": "FW",
+      "ovr": 88,
+      "style": "clinical 2",
+      "ref": "1950 / Vasco",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Vavá",
+      "person_id": "Q311445",
+      "position": "FW",
+      "ovr": 88,
+      "style": "header 2",
+      "ref": "1958 / Vasco",
+      "source": "https://www.fifa.com/en/articles/highest-scoring-south-americans-history"
+    },
+    {
+      "name": "Tostão",
+      "person_id": "Q311407",
+      "position": "FW",
+      "ovr": 89,
+      "style": "vision 2",
+      "ref": "1970 / Cruzeiro",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/brazil-selecao-pele-mexico-1970-statistics-stats"
+    },
+    {
+      "name": "Clodoaldo",
+      "person_id": "Q464419",
+      "position": "MF",
+      "ovr": 87,
+      "style": "intercept 2",
+      "ref": "1970 / Santos",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/brazil-selecao-pele-mexico-1970-statistics-stats"
+    },
+    {
+      "name": "Domingos da Guia",
+      "person_id": "Q717927",
+      "position": "DF",
+      "ovr": 88,
+      "style": "wall 2",
+      "ref": "1938 / Boca Juniors",
+      "source": "https://www.fifa.com/en/articles/fathers-sons"
+    },
+    {
+      "name": "Leônidas",
+      "person_id": "Q311739",
+      "position": "FW",
+      "ovr": 89,
+      "style": "volley 2",
+      "ref": "1938 / Flamengo",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer"
+    },
+    {
+      "name": "Dunga",
+      "person_id": "Q215890",
+      "position": "MF",
+      "ovr": 88,
+      "style": "tackle 2",
+      "ref": "1994 / Stuttgart",
+      "source": "https://www.fifa.com/en/articles/brazil-stats-usa-1994"
+    },
+    {
+      "name": "Brian Laudrup",
+      "person_id": "Q212854",
+      "position": "MF",
+      "ovr": 88,
+      "style": "dribbler 2",
+      "ref": "1992 / Bayern",
+      "source": "https://www.uefa.com/uefaeuro/history/news/025e-0fbdf5b6944c-2f5c7037e8ef-1000--laudrup-recalls-denmark-s-euro-92-triumph/"
+    }
+  ],
+  "total_icons_after": 30,
+  "extra_note": "Augusto adicionou Brian Laudrup depois das 12 (OVR 88, Q212854 validado). Bryan Robson (Q296583) NAO criado, por ordem expressa."
+}

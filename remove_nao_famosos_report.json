@@ -1,0 +1,762 @@
+{
+  "date": "2026-12-10",
+  "decision": "Augusto 2026-12-10 04:54 -03",
+  "scope": "30 nao-famosos: todas as versoes de jogador, todas as temporadas; pessoas e carreira de treinador preservadas",
+  "dry_run": false,
+  "validated_qids": {
+    "Theodoros Zagorakis": {
+      "qid": "Q296452",
+      "db_name": "Theodoros Zagorakis",
+      "birth_date": "1971-10-27"
+    },
+    "Yıldıray Baştürk": {
+      "qid": "Q76322",
+      "db_name": "Yıldıray Baştürk",
+      "birth_date": "1978-12-24"
+    },
+    "Andreas Köpke": {
+      "qid": "Q154856",
+      "db_name": "Andreas Köpke",
+      "birth_date": "1962-03-12"
+    },
+    "Bodo Illgner": {
+      "qid": "Q833002",
+      "db_name": "Bodo Illgner",
+      "birth_date": "1967-04-07"
+    },
+    "Iván Helguera": {
+      "qid": "Q296975",
+      "db_name": "Iván Helguera",
+      "birth_date": "1975-03-28"
+    },
+    "Olaf Thon": {
+      "qid": "Q366493",
+      "db_name": "Olaf Thon",
+      "birth_date": "1966-05-01"
+    },
+    "Thomas Häßler": {
+      "qid": "Q155911",
+      "db_name": "Thomas Häßler",
+      "birth_date": "1966-05-30"
+    },
+    "Enzo Scifo": {
+      "qid": "Q221432",
+      "db_name": "Enzo Scifo",
+      "birth_date": "1966-02-19"
+    },
+    "Predrag Mijatović": {
+      "qid": "Q237964",
+      "db_name": "Predrag Mijatović",
+      "birth_date": "1969-01-19"
+    },
+    "Stefan Reuter": {
+      "qid": "Q327285",
+      "db_name": "Stefan Reuter",
+      "birth_date": "1966-10-16"
+    },
+    "Sami Hyypiä": {
+      "qid": "Q192840",
+      "db_name": "Sami Hyypiä",
+      "birth_date": "1973-10-07"
+    },
+    "Samuel Kuffour": {
+      "qid": "Q951342",
+      "db_name": "Samuel Kuffour",
+      "birth_date": "1976-09-03"
+    },
+    "Vincent Candela": {
+      "qid": "Q299624",
+      "db_name": "Vincent Candela",
+      "birth_date": "1973-10-24"
+    },
+    "Traianos Dellas": {
+      "qid": "Q313722",
+      "db_name": "Traianos Dellas",
+      "birth_date": "1976-01-31"
+    },
+    "Antonios Nikopolidis": {
+      "qid": "Q221138",
+      "db_name": "Antonios Nikopolidis",
+      "birth_date": "1971-01-14"
+    },
+    "Jimmy Floyd Hasselbaink": {
+      "qid": "Q223176",
+      "db_name": "Jimmy Floyd Hasselbaink",
+      "birth_date": "1972-03-27"
+    },
+    "Ebbe Sand": {
+      "qid": "Q313913",
+      "db_name": "Ebbe Sand",
+      "birth_date": "1972-07-19"
+    },
+    "Emmanuel Olisadebe": {
+      "qid": "Q354346",
+      "db_name": "Emmanuel Olisadebe",
+      "birth_date": "1978-12-22"
+    },
+    "Rubén Baraja": {
+      "qid": "Q299488",
+      "db_name": "Rubén Baraja",
+      "birth_date": "1975-07-11"
+    },
+    "Damiano Tommasi": {
+      "qid": "Q350271",
+      "db_name": "Damiano Tommasi",
+      "birth_date": "1974-05-17"
+    },
+    "Nihat Kahveci": {
+      "qid": "Q284359",
+      "db_name": "Nihat Kahveci",
+      "birth_date": "1979-11-23"
+    },
+    "Juan Carlos Valerón": {
+      "qid": "Q311089",
+      "db_name": "Juan Carlos Valerón",
+      "birth_date": "1975-06-17"
+    },
+    "Bernd Schneider": {
+      "qid": "Q152458",
+      "db_name": "Bernd Schneider",
+      "birth_date": "1973-11-17"
+    },
+    "Yuri Zhirkov": {
+      "qid": "Q184261",
+      "db_name": "Yuri Zhirkov",
+      "birth_date": "1983-08-20"
+    },
+    "Simon Kjær": {
+      "qid": "Q208638",
+      "db_name": "Simon Kjær",
+      "birth_date": "1989-03-26"
+    },
+    "Roy Makaay": {
+      "qid": "Q152725",
+      "db_name": "Roy Makaay",
+      "birth_date": "1975-03-09"
+    },
+    "Aggelos Charisteas": {
+      "qid": "Q109417",
+      "db_name": "Aggelos Charisteas",
+      "birth_date": "1980-02-09"
+    },
+    "Hasan Şaş": {
+      "qid": "Q313474",
+      "db_name": "Hasan Şaş",
+      "birth_date": "1976-08-01"
+    },
+    "Eric Carrière": {
+      "qid": "Q288053",
+      "db_name": "Eric Carrière",
+      "birth_date": "1973-05-24"
+    },
+    "Vicente Rodríguez": {
+      "qid": "Q296180",
+      "db_name": "Vicente Rodríguez",
+      "birth_date": "1981-07-16"
+    }
+  },
+  "per_player": {
+    "Aggelos Charisteas": {
+      "qid": "Q109417",
+      "versions_removed": 12,
+      "seasons": [
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10",
+        "2010/11"
+      ],
+      "clubs": [
+        "1. FC Nürnberg",
+        "AC Arles-Avignon",
+        "AFC Ajax",
+        "Bayer 04 Leverkusen",
+        "FC Schalke 04",
+        "Feyenoord",
+        "SV Werder Bremen"
+      ]
+    },
+    "Andreas Köpke": {
+      "qid": "Q154856",
+      "versions_removed": 1,
+      "seasons": [
+        "2000/01"
+      ],
+      "clubs": [
+        "1. FC Nürnberg"
+      ]
+    },
+    "Antonios Nikopolidis": {
+      "qid": "Q221138",
+      "versions_removed": 11,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10",
+        "2010/11"
+      ],
+      "clubs": [
+        "Olympiacos F.C.",
+        "Panathinaikos F.C."
+      ]
+    },
+    "Bernd Schneider": {
+      "qid": "Q152458",
+      "versions_removed": 9,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09"
+      ],
+      "clubs": [
+        "Bayer 04 Leverkusen"
+      ]
+    },
+    "Bodo Illgner": {
+      "qid": "Q833002",
+      "versions_removed": 1,
+      "seasons": [
+        "2000/01"
+      ],
+      "clubs": [
+        "Real Madrid CF"
+      ]
+    },
+    "Damiano Tommasi": {
+      "qid": "Q350271",
+      "versions_removed": 7,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2008/09"
+      ],
+      "clubs": [
+        "AS Roma",
+        "Queens Park Rangers F.C."
+      ]
+    },
+    "Ebbe Sand": {
+      "qid": "Q313913",
+      "versions_removed": 6,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06"
+      ],
+      "clubs": [
+        "FC Schalke 04"
+      ]
+    },
+    "Emmanuel Olisadebe": {
+      "qid": "Q354346",
+      "versions_removed": 7,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06"
+      ],
+      "clubs": [
+        "Panathinaikos F.C.",
+        "Portsmouth F.C."
+      ]
+    },
+    "Enzo Scifo": {
+      "qid": "Q221432",
+      "versions_removed": 1,
+      "seasons": [
+        "2000/01"
+      ],
+      "clubs": [
+        "Royal Charleroi SC"
+      ]
+    },
+    "Eric Carrière": {
+      "qid": "Q288053",
+      "versions_removed": 9,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08"
+      ],
+      "clubs": [
+        "FC Nantes",
+        "Olympique Lyonnais",
+        "RC Lens"
+      ]
+    },
+    "Hasan Şaş": {
+      "qid": "Q313474",
+      "versions_removed": 9,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09"
+      ],
+      "clubs": [
+        "Galatasaray S.K. (football)"
+      ]
+    },
+    "Iván Helguera": {
+      "qid": "Q296975",
+      "versions_removed": 9,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09"
+      ],
+      "clubs": [
+        "Real Madrid CF",
+        "Valencia CF"
+      ]
+    },
+    "Jimmy Floyd Hasselbaink": {
+      "qid": "Q223176",
+      "versions_removed": 8,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08"
+      ],
+      "clubs": [
+        "Cardiff City F.C.",
+        "Charlton Athletic F.C.",
+        "Chelsea F.C.",
+        "Middlesbrough F.C."
+      ]
+    },
+    "Juan Carlos Valerón": {
+      "qid": "Q311089",
+      "versions_removed": 15,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10",
+        "2010/11",
+        "2012/13",
+        "2013/14",
+        "2014/15",
+        "2015/16"
+      ],
+      "clubs": [
+        "Deportivo de La Coruña",
+        "UD Las Palmas"
+      ]
+    },
+    "Nihat Kahveci": {
+      "qid": "Q284359",
+      "versions_removed": 8,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10",
+        "2010/11"
+      ],
+      "clubs": [
+        "Beşiktaş J.K.",
+        "Real Sociedad",
+        "Villarreal CF"
+      ]
+    },
+    "Olaf Thon": {
+      "qid": "Q366493",
+      "versions_removed": 2,
+      "seasons": [
+        "2000/01",
+        "2001/02"
+      ],
+      "clubs": [
+        "FC Schalke 04"
+      ]
+    },
+    "Predrag Mijatović": {
+      "qid": "Q237964",
+      "versions_removed": 1,
+      "seasons": [
+        "2001/02"
+      ],
+      "clubs": [
+        "ACF Fiorentina"
+      ]
+    },
+    "Roy Makaay": {
+      "qid": "Q152725",
+      "versions_removed": 10,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10"
+      ],
+      "clubs": [
+        "Deportivo de La Coruña",
+        "FC Bayern Munich",
+        "Feyenoord"
+      ]
+    },
+    "Rubén Baraja": {
+      "qid": "Q299488",
+      "versions_removed": 10,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10"
+      ],
+      "clubs": [
+        "Valencia CF"
+      ]
+    },
+    "Sami Hyypiä": {
+      "qid": "Q192840",
+      "versions_removed": 13,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10",
+        "2010/11",
+        "2011/12"
+      ],
+      "clubs": [
+        "Bayer 04 Leverkusen",
+        "Liverpool F.C."
+      ]
+    },
+    "Samuel Kuffour": {
+      "qid": "Q951342",
+      "versions_removed": 9,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08"
+      ],
+      "clubs": [
+        "AFC Ajax",
+        "AS Roma",
+        "FC Bayern Munich",
+        "U.S. Livorno 1915"
+      ]
+    },
+    "Simon Kjær": {
+      "qid": "Q208638",
+      "versions_removed": 17,
+      "seasons": [
+        "2008/09",
+        "2009/10",
+        "2010/11",
+        "2011/12",
+        "2012/13",
+        "2013/14",
+        "2014/15",
+        "2015/16",
+        "2016/17",
+        "2017/18",
+        "2018/19",
+        "2019/20",
+        "2020/21",
+        "2021/22",
+        "2022/23",
+        "2023/24"
+      ],
+      "clubs": [
+        "AC Milan",
+        "AS Roma",
+        "Atalanta BC",
+        "Fenerbahçe S.K. (football)",
+        "Lille OSC",
+        "Sevilla FC",
+        "US Città di Palermo",
+        "VfL Wolfsburg"
+      ]
+    },
+    "Stefan Reuter": {
+      "qid": "Q327285",
+      "versions_removed": 4,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04"
+      ],
+      "clubs": [
+        "Borussia Dortmund"
+      ]
+    },
+    "Theodoros Zagorakis": {
+      "qid": "Q296452",
+      "versions_removed": 7,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07"
+      ],
+      "clubs": [
+        "AEK Athens F.C.",
+        "Bologna FC 1909",
+        "PAOK FC"
+      ]
+    },
+    "Thomas Häßler": {
+      "qid": "Q155911",
+      "versions_removed": 3,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03"
+      ],
+      "clubs": [
+        "TSV 1860 Munich"
+      ]
+    },
+    "Traianos Dellas": {
+      "qid": "Q313722",
+      "versions_removed": 10,
+      "seasons": [
+        "2000/01",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2010/11",
+        "2011/12"
+      ],
+      "clubs": [
+        "AEK Athens F.C.",
+        "AS Roma",
+        "Anorthosis Famagusta FC"
+      ]
+    },
+    "Vicente Rodríguez": {
+      "qid": "Q296180",
+      "versions_removed": 13,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10",
+        "2010/11",
+        "2011/12",
+        "2012/13"
+      ],
+      "clubs": [
+        "Brighton & Hove Albion F.C.",
+        "Valencia CF"
+      ]
+    },
+    "Vincent Candela": {
+      "qid": "Q299624",
+      "versions_removed": 9,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07"
+      ],
+      "clubs": [
+        "ACR Messina",
+        "AS Roma",
+        "Bolton Wanderers F.C.",
+        "S.S. Robur Siena",
+        "Udinese Calcio"
+      ]
+    },
+    "Yuri Zhirkov": {
+      "qid": "Q184261",
+      "versions_removed": 17,
+      "seasons": [
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10",
+        "2010/11",
+        "2011/12",
+        "2012/13",
+        "2013/14",
+        "2014/15",
+        "2015/16",
+        "2016/17",
+        "2017/18",
+        "2018/19",
+        "2019/20",
+        "2020/21"
+      ],
+      "clubs": [
+        "Chelsea F.C.",
+        "FC Anzhi Makhachkala",
+        "FC Dynamo Moscow",
+        "FC Zenit Saint Petersburg",
+        "PFC CSKA Moscow"
+      ]
+    },
+    "Yıldıray Baştürk": {
+      "qid": "Q76322",
+      "versions_removed": 11,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03",
+        "2003/04",
+        "2004/05",
+        "2005/06",
+        "2006/07",
+        "2007/08",
+        "2008/09",
+        "2009/10"
+      ],
+      "clubs": [
+        "Bayer 04 Leverkusen",
+        "Blackburn Rovers F.C.",
+        "Hertha BSC",
+        "VfB Stuttgart",
+        "VfL Bochum"
+      ]
+    }
+  },
+  "before": {
+    "versions_total": 262228,
+    "versions_2026_27": 13112,
+    "distinct_players_total": 61993,
+    "attributes_total": 2097824,
+    "squads_total": 263411,
+    "evidence_total": 109347,
+    "facecard_queue_total": 262228
+  },
+  "removed": {
+    "versions": 249,
+    "versions_2026_27": 0,
+    "attributes": 1992,
+    "version_playstyles": 0,
+    "version_calibration": 0,
+    "facecard_queue": 249,
+    "career_playstyle_progress": 0,
+    "squads": 249,
+    "evidence": 164,
+    "club_ratings_recomputed": 211,
+    "club_ratings_dropped_lt11": 0
+  },
+  "excluded_versions_before": 678,
+  "excluded_versions_after": 927,
+  "after": {
+    "versions_total": 261979,
+    "versions_2026_27": 13112,
+    "distinct_players_total": 61963,
+    "attributes_total": 2095832,
+    "squads_total": 263162,
+    "evidence_total": 109183,
+    "facecard_queue_total": 261979,
+    "integrity": {
+      "history": "ok",
+      "ratings": "ok",
+      "performance": "ok"
+    },
+    "foreign_key_errors": {
+      "history": 0,
+      "ratings": 0,
+      "performance": 0
+    },
+    "coaches_preserved": 16,
+    "coach_tenures_preserved": 7,
+    "coach_profiles_preserved": 4
+  }
+}

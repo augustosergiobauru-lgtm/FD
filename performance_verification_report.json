@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-10",
+  "stats": {
+    "total_csv": 4055,
+    "verified": 1426,
+    "corrected": 2492,
+    "not_applicable": 36,
+    "no_evidence": 102,
+    "discarded": [
+      {
+        "version_id": "83c06f0a83c5478ee1e00c73",
+        "player": "Ognjen Mimović",
+        "verdict": "not_applicable",
+        "reason": "version_id sem linha em evidence 2026/27",
+        "correction": "version_id correto 72c06f0a83c5478ee1e00c73 (Ognjen Mimović, Fenerbahçe, 2026/27, FD 0/0, FBref 0/0) marcado como verified com a mesma fonte; a linha descartada era erro de digitação do grupo C"
+      }
+    ],
+    "assists_filled": 3784,
+    "apps_changed": 2481,
+    "goals_changed": 542,
+    "remaining_unverified_2026_27": 102,
+    "verified_2026_27": 3953,
+    "integrity": "ok",
+    "fk_errors": 0
+  }
+}

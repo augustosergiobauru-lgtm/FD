@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-10",
+  "dry_run": false,
+  "icons_created": [
+    {
+      "name": "Alex Morgan",
+      "person_id": "Q233510",
+      "position": "FW",
+      "ovr": 89,
+      "style": "clinical 2",
+      "ref": "2019 / Orlando Pride",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Tobin Heath",
+      "person_id": "Q445796",
+      "position": "MF",
+      "ovr": 88,
+      "style": "dribbler 2",
+      "ref": "2019 / Portland Thorns",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Henrik Larsson",
+      "person_id": "Q179334",
+      "position": "FW",
+      "ovr": 89,
+      "style": "clinical 2",
+      "ref": "2004/05 / Barcelona",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Zlatan Ibrahimović",
+      "person_id": "Q46896",
+      "position": "FW",
+      "ovr": 90,
+      "style": "volley 2",
+      "ref": "2011/12 / Milan",
+      "source": "https://www.uefa.com/uefachampionsleague/news/020f-0e87949ca443-ef9c22279858-1000--ibrahimovic-brings-up-champions-league-century/"
+    },
+    {
+      "name": "Lotta Schelin",
+      "person_id": "Q267563",
+      "position": "FW",
+      "ovr": 88,
+      "style": "sprint 2",
+      "ref": "2013/14 / Lyon",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Caroline Seger",
+      "person_id": "Q460924",
+      "position": "MF",
+      "ovr": 88,
+      "style": "engine 2",
+      "ref": "2017/18 / Wolfsburg",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Eusébio",
+      "person_id": "Q162043",
+      "position": "FW",
+      "ovr": 93,
+      "style": "sprint 2",
+      "ref": "1966 / Benfica",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Luís Figo",
+      "person_id": "Q483145",
+      "position": "MF",
+      "ovr": 92,
+      "style": "dribbler 2",
+      "ref": "2000/01 / Real Madrid",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Pepe",
+      "person_id": "Q485697",
+      "position": "DF",
+      "ovr": 89,
+      "style": "wall 2",
+      "ref": "2016/17 / Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0257-0e9a10f58015-92c648e6303d-1000--who-has-played-100-games/"
+    },
+    {
+      "name": "Homare Sawa",
+      "person_id": "Q230865",
+      "position": "MF",
+      "ovr": 89,
+      "style": "vision 2",
+      "ref": "2011 / INAC Kobe Leonessa",
+      "source": "https://www.fifa.com/en/articles/every-fifa-womens-world-cup-golden-ball-winner"
+    },
+    {
+      "name": "Aya Miyama",
+      "person_id": "Q236534",
+      "position": "MF",
+      "ovr": 88,
+      "style": "short_pass 2",
+      "ref": "2011 / Okayama Yunogo Belle",
+      "source": "https://www.fifa.com/en/articles/every-fifa-womens-world-cup-golden-ball-winner"
+    },
+    {
+      "name": "Yūki Nagasato",
+      "person_id": "Q266873",
+      "position": "FW",
+      "ovr": 88,
+      "style": "clinical 2",
+      "ref": "2011 / Turbine Potsdam",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Hristo Stoichkov",
+      "person_id": "Q187125",
+      "position": "FW",
+      "ovr": 91,
+      "style": "distance 2",
+      "ref": "1994 / Barcelona",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Samuel Eto'o",
+      "person_id": "Q1255625",
+      "position": "FW",
+      "ovr": 91,
+      "style": "sprint 2",
+      "ref": "2008/09 / Barcelona",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Davor Šuker",
+      "person_id": "Q189217",
+      "position": "FW",
+      "ovr": 89,
+      "style": "clinical 2",
+      "ref": "1998 / Real Madrid",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer"
+    },
+    {
+      "name": "Petr Čech",
+      "person_id": "Q483137",
+      "position": "GK",
+      "ovr": 90,
+      "style": "reflex 2",
+      "ref": "2004/05 / Chelsea",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0213-0e15737f3f78-6fa63a22edc9-1000--cech-becomes-latest-member-of-100-club/"
+    },
+    {
+      "name": "Pavel Nedvěd",
+      "person_id": "Q171295",
+      "position": "MF",
+      "ovr": 92,
+      "style": "engine 2",
+      "ref": "2002/03 / Juventus",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Michael Laudrup",
+      "person_id": "Q188720",
+      "position": "MF",
+      "ovr": 91,
+      "style": "vision 2",
+      "ref": "1994/95 / Real Madrid",
+      "source": "https://www.uefa.com/uefaeuro/history/news/0254-0d4166b2024e-56305c33f8b7-1000--uefa-euro-2020-ambassadors/"
+    },
+    {
+      "name": "Peter Schmeichel",
+      "person_id": "Q182314",
+      "position": "GK",
+      "ovr": 91,
+      "style": "reach 2",
+      "ref": "1998/99 / Manchester United",
+      "source": "https://www.uefa.com/uefaeuro/history/news/0254-0d4166b2024e-56305c33f8b7-1000--uefa-euro-2020-ambassadors/"
+    },
+    {
+      "name": "Michael Essien",
+      "person_id": "Q969520",
+      "position": "MF",
+      "ovr": 88,
+      "style": "strength 2",
+      "ref": "2006/07 / Chelsea",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Ferenc Puskás",
+      "person_id": "Q482931",
+      "position": "FW",
+      "ovr": 93,
+      "style": "clinical 2",
+      "ref": "1960 / Real Madrid",
+      "source": "https://www.fifa.com/en/the-best-fifa-football-awards/2025/articles/all-award-winners-history"
+    },
+    {
+      "name": "Roy Keane",
+      "person_id": "Q188632",
+      "position": "MF",
+      "ovr": 89,
+      "style": "leader 2",
+      "ref": "1998/99 / Manchester United",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Didier Drogba",
+      "person_id": "Q48892",
+      "position": "FW",
+      "ovr": 90,
+      "style": "strength 2",
+      "ref": "2009/10 / Chelsea",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Yaya Touré",
+      "person_id": "Q184277",
+      "position": "MF",
+      "ovr": 89,
+      "style": "engine 2",
+      "ref": "2013/14 / Manchester City",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Luis Hernández",
+      "person_id": "Q433097",
+      "position": "FW",
+      "ovr": 88,
+      "style": "poacher 2",
+      "ref": "1998 / Necaxa",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer"
+    },
+    {
+      "name": "Hugo Sánchez",
+      "person_id": "Q487155",
+      "position": "FW",
+      "ovr": 90,
+      "style": "volley 2",
+      "ref": "1989/90 / Real Madrid",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer"
+    },
+    {
+      "name": "George Best",
+      "person_id": "Q164521",
+      "position": "FW",
+      "ovr": 92,
+      "style": "dribbler 2",
+      "ref": "1968 / Manchester United",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Gheorghe Hagi",
+      "person_id": "Q189892",
+      "position": "MF",
+      "ovr": 90,
+      "style": "vision 2",
+      "ref": "1994 / Barcelona",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Lev Yashin",
+      "person_id": "Q167828",
+      "position": "GK",
+      "ovr": 93,
+      "style": "reflex 2",
+      "ref": "1963 / Dynamo Moscow",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Kenny Dalglish",
+      "person_id": "Q187198",
+      "position": "FW",
+      "ovr": 90,
+      "style": "clinical 2",
+      "ref": "1985/86 / Liverpool",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Nemanja Vidić",
+      "person_id": "Q163564",
+      "position": "DF",
+      "ovr": 88,
+      "style": "wall 2",
+      "ref": "2010/11 / Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Andriy Shevchenko",
+      "person_id": "Q41244",
+      "position": "FW",
+      "ovr": 92,
+      "style": "clinical 2",
+      "ref": "2003/04 / Milan",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Gareth Bale",
+      "person_id": "Q184586",
+      "position": "FW",
+      "ovr": 90,
+      "style": "sprint 2",
+      "ref": "2012/13 / Tottenham",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Ryan Giggs",
+      "person_id": "Q10524",
+      "position": "MF",
+      "ovr": 90,
+      "style": "dribbler 2",
+      "ref": "1998/99 / Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/01c8-0e6ed2c0d8b5-98ba07bc5773-1000--giggs-eyes-place-in-100-club/"
+    },
+    {
+      "name": "Cha Bum-kun",
+      "person_id": "Q346751",
+      "position": "FW",
+      "ovr": 89,
+      "style": "sprint 2",
+      "ref": "1985/86 / Bayer Leverkusen",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer"
+    },
+    {
+      "name": "Christine Sinclair",
+      "person_id": "Q262802",
+      "position": "FW",
+      "ovr": 89,
+      "style": "clinical 2",
+      "ref": "2013 / Portland Thorns",
+      "source": "https://www.fifa.com/fifaplus/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/every-fifa-womens-world-cup-top-scorer-akers-prinz-marta-sawa-rapinoe"
+    },
+    {
+      "name": "Hege Riise",
+      "person_id": "Q260207",
+      "position": "MF",
+      "ovr": 88,
+      "style": "distance 2",
+      "ref": "1995 / Norway",
+      "source": "https://www.fifa.com/en/articles/every-fifa-womens-world-cup-golden-ball-winner"
+    },
+    {
+      "name": "Clarence Seedorf",
+      "person_id": "Q484909",
+      "position": "MF",
+      "ovr": 90,
+      "style": "distance 2",
+      "ref": "2006/07 / Milan",
+      "source": "https://www.uefa.com/uefaeuro/history/news/0254-0d4166b2024e-56305c33f8b7-1000--uefa-euro-2020-ambassadors/"
+    },
+    {
+      "name": "Marc Overmars",
+      "person_id": "Q219248",
+      "position": "MF",
+      "ovr": 88,
+      "style": "sprint 2",
+      "ref": "1998/99 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Jens Lehmann",
+      "person_id": "Q57114",
+      "position": "GK",
+      "ovr": 88,
+      "style": "penalty 2",
+      "ref": "2005/06 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-glove-winners-goalkeepers-highlights"
+    },
+    {
+      "name": "Jari Litmanen",
+      "person_id": "Q209650",
+      "position": "MF",
+      "ovr": 88,
+      "style": "vision 2",
+      "ref": "1994/95 / Ajax",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/"
+    },
+    {
+      "name": "Christian Vieri",
+      "person_id": "Q188696",
+      "position": "FW",
+      "ovr": 90,
+      "style": "header 2",
+      "ref": "1999/00 / Inter",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition"
+    },
+    {
+      "name": "Filippo Inzaghi",
+      "person_id": "Q126503",
+      "position": "FW",
+      "ovr": 89,
+      "style": "poacher 2",
+      "ref": "2006/07 / Milan",
+      "source": "https://www.uefa.com/uefachampionsleague/news/01c0-0ea8acdf0184-7d877f10ed72-1000--seedorf-leads-way-for-past-winners/"
+    },
+    {
+      "name": "Rui Costa",
+      "person_id": "Q190608",
+      "position": "MF",
+      "ovr": 90,
+      "style": "vision 2",
+      "ref": "2000/01 / Fiorentina",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Deco",
+      "person_id": "Q659634",
+      "position": "MF",
+      "ovr": 90,
+      "style": "maestro 2",
+      "ref": "2003/04 / Porto",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "name": "Hidetoshi Nakata",
+      "person_id": "Q128725",
+      "position": "MF",
+      "ovr": 88,
+      "style": "engine 2",
+      "ref": "1998/99 / Perugia",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Jay-Jay Okocha",
+      "person_id": "Q605817",
+      "position": "MF",
+      "ovr": 89,
+      "style": "improvise 2",
+      "ref": "2003/04 / Bolton",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights"
+    },
+    {
+      "name": "Sissi",
+      "person_id": "Q898237",
+      "position": "FW",
+      "ovr": 88,
+      "style": "dribbler 2",
+      "ref": "1999 / São Paulo",
+      "source": "https://www.fifa.com/fifaplus/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/every-fifa-womens-world-cup-top-scorer-akers-prinz-marta-sawa-rapinoe"
+    },
+    {
+      "name": "Formiga",
+      "person_id": "Q441135",
+      "position": "MF",
+      "ovr": 88,
+      "style": "intercept 2",
+      "ref": "2011 / São José",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Nadine Angerer",
+      "person_id": "Q273530",
+      "position": "GK",
+      "ovr": 88,
+      "style": "reflex 2",
+      "ref": "2013 / Frankfurt",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Birgit Prinz",
+      "person_id": "Q109868",
+      "position": "FW",
+      "ovr": 89,
+      "style": "header 2",
+      "ref": "2003 / Frankfurt",
+      "source": "https://www.fifa.com/en/articles/every-fifa-womens-world-cup-golden-ball-winner"
+    },
+    {
+      "name": "Steffi Jones",
+      "person_id": "Q290127",
+      "position": "DF",
+      "ovr": 88,
+      "style": "tackle 2",
+      "ref": "2003 / Frankfurt",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Camille Abily",
+      "person_id": "Q450725",
+      "position": "MF",
+      "ovr": 88,
+      "style": "maestro 2",
+      "ref": "2011/12 / Lyon",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Marinette Pichon",
+      "person_id": "Q273563",
+      "position": "FW",
+      "ovr": 88,
+      "style": "clinical 2",
+      "ref": "2003 / Philadelphia Charge",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Kelly Smith",
+      "person_id": "Q9675",
+      "position": "FW",
+      "ovr": 88,
+      "style": "curve 2",
+      "ref": "2006/07 / Arsenal",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    },
+    {
+      "name": "Ellen White",
+      "person_id": "Q10911",
+      "position": "FW",
+      "ovr": 88,
+      "style": "poacher 2",
+      "ref": "2019 / Birmingham City",
+      "source": "https://www.fifa.com/en/articles/players-two-titles-trophies"
+    }
+  ],
+  "total_icons_after": 161,
+  "women_note": "18 mulheres com QID+DOB validados em fd.sqlite; nenhuma tem versao 2026/27; so Camille Abily tem 1 versao historica (2010/11, Lyon) em fd_ratings; as outras 17 tem 0 versoes.",
+  "dob_notes": "Pepe: Wikidata tem 2 datas (1984 e 1983); vale fd.sqlite 1983-02-26, a data real. Yashin: Wikidata tem 2 datas (21 e 22 out); vale fd.sqlite 1929-10-22, a data real. Luis Hernandez: Q433097 (El Matador, 1968-12-22), nao o homonimo Q107185314 (1998).",
+  "backup": "hidden_files/fd-backup-fifa-icones-nz/ (estado pre-lote com 30 icones + snapshots .pre-nz-105 com 105 icones)"
+}

@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-10",
+  "decision": "Augusto 2026-12-10 05:26 -03",
+  "scope": "20 Tier 2: todas as versoes de jogador, todas as temporadas; pessoas e carreira de treinador preservadas",
+  "dry_run": false,
+  "validated_qids": {
+    "Stefan Effenberg": {
+      "qid": "Q44522",
+      "db_name": "Stefan Effenberg",
+      "birth_date": "1968-08-02"
+    },
+    "Gordon Banks": {
+      "qid": "Q213879",
+      "db_name": "Gordon Banks",
+      "birth_date": "1937-12-30"
+    },
+    "Denis Law": {
+      "qid": "Q233565",
+      "db_name": "Denis Law",
+      "birth_date": "1940-02-24"
+    },
+    "Frank Rijkaard": {
+      "qid": "Q169098",
+      "db_name": "Frank Rijkaard",
+      "birth_date": "1962-09-30"
+    },
+    "Omar Sívori": {
+      "qid": "Q220700",
+      "db_name": "Omar Sívori",
+      "birth_date": "1935-10-02"
+    },
+    "Josef Masopust": {
+      "qid": "Q223158",
+      "db_name": "Josef Masopust",
+      "birth_date": "1931-02-09"
+    },
+    "Flórián Albert": {
+      "qid": "Q201534",
+      "db_name": "Flórián Albert",
+      "birth_date": "1941-09-15"
+    },
+    "Matthias Sammer": {
+      "qid": "Q57183",
+      "db_name": "Matthias Sammer",
+      "birth_date": "1967-09-05"
+    },
+    "Günter Netzer": {
+      "qid": "Q44326",
+      "db_name": "Günter Netzer",
+      "birth_date": "1944-09-14"
+    },
+    "Gaetano Scirea": {
+      "qid": "Q299608",
+      "db_name": "Gaetano Scirea",
+      "birth_date": "1953-05-25"
+    },
+    "Sepp Maier": {
+      "qid": "Q44194",
+      "db_name": "Sepp Maier",
+      "birth_date": "1944-02-28"
+    },
+    "Sándor Kocsis": {
+      "qid": "Q295265",
+      "db_name": "Sándor Kocsis",
+      "birth_date": "1929-09-21"
+    },
+    "László Kubala": {
+      "qid": "Q295732",
+      "db_name": "László Kubala",
+      "birth_date": "1927-06-10"
+    },
+    "Jimmy Greaves": {
+      "qid": "Q297271",
+      "db_name": "Jimmy Greaves",
+      "birth_date": "1940-02-20"
+    },
+    "Just Fontaine": {
+      "qid": "Q192749",
+      "db_name": "Just Fontaine",
+      "birth_date": "1933-08-18"
+    },
+    "Giacinto Facchetti": {
+      "qid": "Q219390",
+      "db_name": "Giacinto Facchetti",
+      "birth_date": "1942-07-18"
+    },
+    "Gigi Riva": {
+      "qid": "Q276026",
+      "db_name": "Gigi Riva",
+      "birth_date": "1944-11-07"
+    },
+    "Jean Tigana": {
+      "qid": "Q295559",
+      "db_name": "Jean Tigana",
+      "birth_date": "1955-06-23"
+    },
+    "Alain Giresse": {
+      "qid": "Q312170",
+      "db_name": "Alain Giresse",
+      "birth_date": "1952-08-02"
+    },
+    "Allan Simonsen": {
+      "qid": "Q153463",
+      "db_name": "Allan Simonsen",
+      "birth_date": "1952-12-15"
+    }
+  },
+  "per_player": {
+    "Alain Giresse": {
+      "qid": "Q312170",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Allan Simonsen": {
+      "qid": "Q153463",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Denis Law": {
+      "qid": "Q233565",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Flórián Albert": {
+      "qid": "Q201534",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Frank Rijkaard": {
+      "qid": "Q169098",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Gaetano Scirea": {
+      "qid": "Q299608",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Giacinto Facchetti": {
+      "qid": "Q219390",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Gigi Riva": {
+      "qid": "Q276026",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Gordon Banks": {
+      "qid": "Q213879",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Günter Netzer": {
+      "qid": "Q44326",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Jean Tigana": {
+      "qid": "Q295559",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Jimmy Greaves": {
+      "qid": "Q297271",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Josef Masopust": {
+      "qid": "Q223158",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Just Fontaine": {
+      "qid": "Q192749",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "László Kubala": {
+      "qid": "Q295732",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Matthias Sammer": {
+      "qid": "Q57183",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Omar Sívori": {
+      "qid": "Q220700",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Sepp Maier": {
+      "qid": "Q44194",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    },
+    "Stefan Effenberg": {
+      "qid": "Q44522",
+      "versions_removed": 4,
+      "seasons": [
+        "2000/01",
+        "2001/02",
+        "2002/03"
+      ],
+      "clubs": [
+        "FC Bayern Munich",
+        "VfL Wolfsburg"
+      ]
+    },
+    "Sándor Kocsis": {
+      "qid": "Q295265",
+      "versions_removed": 0,
+      "seasons": [],
+      "clubs": []
+    }
+  },
+  "before": {
+    "versions_total": 261979,
+    "versions_2026_27": 13112,
+    "distinct_players_total": 61963,
+    "attributes_total": 2095832,
+    "squads_total": 263162,
+    "evidence_total": 109183,
+    "facecard_queue_total": 261979
+  },
+  "removed": {
+    "versions": 4,
+    "versions_2026_27": 0,
+    "attributes": 32,
+    "version_playstyles": 0,
+    "version_calibration": 0,
+    "facecard_queue": 4,
+    "career_playstyle_progress": 0,
+    "squads": 4,
+    "evidence": 3,
+    "club_ratings_recomputed": 4,
+    "club_ratings_dropped_lt11": 0
+  },
+  "excluded_versions_before": 927,
+  "excluded_versions_after": 931,
+  "after": {
+    "versions_total": 261975,
+    "versions_2026_27": 13112,
+    "distinct_players_total": 61962,
+    "attributes_total": 2095800,
+    "squads_total": 263158,
+    "evidence_total": 109180,
+    "facecard_queue_total": 261975,
+    "integrity": {
+      "history": "ok",
+      "ratings": "ok",
+      "performance": "ok"
+    },
+    "foreign_key_errors": {
+      "history": 0,
+      "ratings": 0,
+      "performance": 0
+    },
+    "coaches_preserved": 16,
+    "coach_tenures_preserved": 9,
+    "coach_profiles_preserved": 5
+  }
+}

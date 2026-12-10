@@ -1,0 +1,338 @@
+{
+ "Alex Morgan": {
+  "qid": "Q233510",
+  "label": "Alex Morgan",
+  "desc": "American soccer player",
+  "dob": "1989-07-02"
+ },
+ "Tobin Heath": {
+  "qid": "Q445796",
+  "label": "Tobin Heath",
+  "desc": "American soccer player",
+  "dob": "1988-05-29"
+ },
+ "Henrik Larsson": {
+  "qid": "Q179334",
+  "label": "Henrik Larsson",
+  "desc": "Swedish association football player and manager and floorball player",
+  "dob": "1971-09-20"
+ },
+ "Zlatan Ibrahimović": {
+  "qid": "Q46896",
+  "label": "Zlatan Ibrahimović",
+  "desc": "Swedish association football player (born 1981)",
+  "dob": "1981-10-03"
+ },
+ "Lotta Schelin": {
+  "qid": "Q267563",
+  "label": "Lotta Schelin",
+  "desc": "Swedish association football player",
+  "dob": "1984-02-27"
+ },
+ "Caroline Seger": {
+  "qid": "Q460924",
+  "label": "Caroline Seger",
+  "desc": "Swedish association football player",
+  "dob": "1985-03-19"
+ },
+ "Eusébio": {
+  "qid": "Q162043",
+  "label": "Eusébio",
+  "desc": "Portuguese footballer (1942–2014)",
+  "dob": "1942-01-25"
+ },
+ "Luís Figo": {
+  "qid": "Q483145",
+  "label": "Luís Figo",
+  "desc": "Portuguese football player and philatelist (born 1972)",
+  "dob": "1972-11-04"
+ },
+ "Pepe": {
+  "qid": "Q485697",
+  "label": "Pepe",
+  "desc": "Portuguese association football player",
+  "dob": "1984-02-26"
+ },
+ "Homare Sawa": {
+  "qid": "Q230865",
+  "label": "Homare Sawa",
+  "desc": "Japanese footballer (born 1978)",
+  "dob": "1978-09-06"
+ },
+ "Aya Miyama": {
+  "qid": "Q236534",
+  "label": "Aya Miyama",
+  "desc": "Japanese association football player",
+  "dob": "1985-01-28"
+ },
+ "Yūki Nagasato": {
+  "qid": "Q266873",
+  "label": "Yūki Nagasato",
+  "desc": "Japanese association football player (1987-)",
+  "dob": "1987-07-15"
+ },
+ "Hristo Stoichkov": {
+  "qid": "Q187125",
+  "label": "Hristo Stoichkov",
+  "desc": "Bulgarian footballer and manager (born 1966)",
+  "dob": "1966-02-08"
+ },
+ "Samuel Eto'o": {
+  "qid": "Q1255625",
+  "label": "Samuel Eto'o",
+  "desc": "Cameroonian association football player",
+  "dob": "1981-03-10"
+ },
+ "Davor Šuker": {
+  "qid": "Q189217",
+  "label": "Davor Šuker",
+  "desc": "Croatian footballer (born 1968)",
+  "dob": "1968-01-01"
+ },
+ "Petr Čech": {
+  "qid": "Q483137",
+  "label": "Petr Čech",
+  "desc": "Czech footballer (born 1982)",
+  "dob": "1982-05-20"
+ },
+ "Pavel Nedvěd": {
+  "qid": "Q171295",
+  "label": "Pavel Nedvěd",
+  "desc": "Czech association football player",
+  "dob": "1972-08-30"
+ },
+ "Michael Laudrup": {
+  "qid": "Q188720",
+  "label": "Michael Laudrup",
+  "desc": "Danish association football player and coach",
+  "dob": "1964-06-15"
+ },
+ "Peter Schmeichel": {
+  "qid": "Q182314",
+  "label": "Peter Schmeichel",
+  "desc": "Danish footballer (born 1963)",
+  "dob": "1963-11-18"
+ },
+ "Michael Essien": {
+  "qid": "Q969520",
+  "label": "Michael Essien",
+  "desc": "Ghanaian footballer (born 1982)",
+  "dob": "1982-12-03"
+ },
+ "Ferenc Puskás": {
+  "qid": "Q482931",
+  "label": "Ferenc Puskás",
+  "desc": "Hungarian association football player (1927–2006)",
+  "dob": "1927-04-01"
+ },
+ "Roy Keane": {
+  "qid": "Q188632",
+  "label": "Roy Keane",
+  "desc": "Irish football manager",
+  "dob": "1971-08-10"
+ },
+ "Didier Drogba": {
+  "qid": "Q48892",
+  "label": "Didier Drogba",
+  "desc": "Ivorian and French association football player",
+  "dob": "1978-03-11"
+ },
+ "Yaya Touré": {
+  "qid": "Q184277",
+  "label": "Yaya Touré",
+  "desc": "Ivorian association football player",
+  "dob": "1983-05-13"
+ },
+ "Luis Hernández": {
+  "qid": "Q107185314",
+  "label": "Luis Hernández",
+  "desc": "association football player (1998-)",
+  "dob": "1998-08-01"
+ },
+ "Hugo Sánchez": {
+  "qid": "Q487155",
+  "label": "Hugo Sánchez",
+  "desc": "Mexican footballer and manager",
+  "dob": "1958-07-11"
+ },
+ "George Best": {
+  "qid": "Q164521",
+  "label": "George Best",
+  "desc": "Northern Irish footballer (1946–2005)",
+  "dob": "1946-05-22"
+ },
+ "Gheorghe Hagi": {
+  "qid": "Q189892",
+  "label": "Gheorghe Hagi",
+  "desc": "Romanian association football player and manager",
+  "dob": "1965-02-05"
+ },
+ "Lev Yashin": {
+  "qid": "Q167828",
+  "label": "Lev Yashin",
+  "desc": "Player for U.S.S.R (1929–1990)",
+  "dob": "1929-10-21"
+ },
+ "Kenny Dalglish": {
+  "qid": "Q187198",
+  "label": "Kenny Dalglish",
+  "desc": "Scottish association football player and manager",
+  "dob": "1951-03-04"
+ },
+ "Nemanja Vidić": {
+  "qid": "Q163564",
+  "label": "Nemanja Vidić",
+  "desc": "Serbian association football player (born 1981)",
+  "dob": "1981-10-21"
+ },
+ "Andriy Shevchenko": {
+  "qid": "Q41244",
+  "label": "Andriy Shevchenko",
+  "desc": "Ukrainian association football player",
+  "dob": "1976-09-29"
+ },
+ "Gareth Bale": {
+  "qid": "Q184586",
+  "label": "Gareth Bale",
+  "desc": "Welsh association football player",
+  "dob": "1989-07-16"
+ },
+ "Ryan Giggs": {
+  "qid": "Q10524",
+  "label": "Ryan Giggs",
+  "desc": "Welsh association football player and coach",
+  "dob": "1973-11-29"
+ },
+ "Cha Bum-kun": {
+  "qid": "Q346751",
+  "label": "Cha Bum-kun",
+  "desc": "South Korean association football player",
+  "dob": "1953-05-22"
+ },
+ "Christine Sinclair": {
+  "qid": "Q262802",
+  "label": "Christine Sinclair",
+  "desc": "Canadian association football player",
+  "dob": "1983-06-12"
+ },
+ "Hege Riise": {
+  "qid": "Q260207",
+  "label": "Hege Riise",
+  "desc": "Norwegian football coach (born 1969)",
+  "dob": "1969-07-18"
+ },
+ "Clarence Seedorf": {
+  "qid": "Q484909",
+  "label": "Clarence Seedorf",
+  "desc": "Dutch professional football manager and former player",
+  "dob": "1976-04-01"
+ },
+ "Marc Overmars": {
+  "qid": "Q219248",
+  "label": "Marc Overmars",
+  "desc": "Dutch association football player (born 1973)",
+  "dob": "1973-03-29"
+ },
+ "Jens Lehmann": {
+  "qid": "Q57114",
+  "label": "Jens Lehmann",
+  "desc": "German association football player (born 1969)",
+  "dob": "1969-11-10"
+ },
+ "Jari Litmanen": {
+  "qid": "Q209650",
+  "label": "Jari Litmanen",
+  "desc": "Finnish footballer (born 1951)",
+  "dob": "1971-02-20"
+ },
+ "Christian Vieri": {
+  "qid": "Q188696",
+  "label": "Christian Vieri",
+  "desc": "Italian footballer (born 1973)",
+  "dob": "1973-07-12"
+ },
+ "Filippo Inzaghi": {
+  "qid": "Q126503",
+  "label": "Filippo Inzaghi",
+  "desc": "Italian footballer and manager",
+  "dob": "1973-08-09"
+ },
+ "Rui Costa": {
+  "qid": "Q190608",
+  "label": "Rui Costa",
+  "desc": "Portuguese footballer (born 1972)",
+  "dob": "1972-03-29"
+ },
+ "Deco": {
+  "qid": "Q659634",
+  "label": "Deco",
+  "desc": "Portuguese footballer (born 1977)",
+  "dob": "1977-08-27"
+ },
+ "Hidetoshi Nakata": {
+  "qid": "Q128725",
+  "label": "Hidetoshi Nakata",
+  "desc": "Japanese association football player",
+  "dob": "1977-01-22"
+ },
+ "Jay-Jay Okocha": {
+  "qid": "Q605817",
+  "label": "Jay-Jay Okocha",
+  "desc": "Nigerian footballer",
+  "dob": "1973-08-14"
+ },
+ "Sissi": {
+  "qid": "Q898237",
+  "label": "Sissi",
+  "desc": "Brazilian footballer and coach (born 1967)",
+  "dob": "1967-06-02"
+ },
+ "Formiga": {
+  "qid": "Q441135",
+  "label": "Formiga",
+  "desc": "Brazilian association football player",
+  "dob": "1978-03-03"
+ },
+ "Nadine Angerer": {
+  "qid": "Q273530",
+  "label": "Nadine Angerer",
+  "desc": "German footballer",
+  "dob": "1978-11-10"
+ },
+ "Birgit Prinz": {
+  "qid": "Q109868",
+  "label": "Birgit Prinz",
+  "desc": "German footballer (born 1977)",
+  "dob": "1977-10-25"
+ },
+ "Steffi Jones": {
+  "qid": "Q290127",
+  "label": "Steffi Jones",
+  "desc": "German-American soccer player, executive, and coach",
+  "dob": "1972-12-22"
+ },
+ "Camille Abily": {
+  "qid": "Q450725",
+  "label": "Camille Abily",
+  "desc": "French association football player",
+  "dob": "1984-12-05"
+ },
+ "Marinette Pichon": {
+  "qid": "Q273563",
+  "label": "Marinette Pichon",
+  "desc": "Association footballer wuilmer Devera",
+  "dob": "1975-11-26"
+ },
+ "Kelly Smith": {
+  "qid": "Q9675",
+  "label": "Kelly Smith",
+  "desc": "English footballer (born 1978)",
+  "dob": "1978-10-29"
+ },
+ "Ellen White": {
+  "qid": "Q10911",
+  "label": "Ellen White",
+  "desc": "English footballer (born 1989)",
+  "dob": "1989-05-09"
+ }
+}
