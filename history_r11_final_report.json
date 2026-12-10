@@ -1,0 +1,321 @@
+{
+  "round": "11",
+  "date": "2026-12-10",
+  "linked_total": 35,
+  "linked": [
+    {
+      "history_id": "Q19559968",
+      "catalog_id": "reep_pb427ffd2",
+      "name": "Miloš Antić",
+      "birth_date": "1994-10-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 1994-10-28 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Miloš Antić' vs base 'Milos Antic')"
+    },
+    {
+      "history_id": "Q140705183",
+      "catalog_id": "reep_pd1cb9621",
+      "name": "Eldin Lolić",
+      "birth_date": "2004-05-15",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2004-05-15 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Eldin Lolić' vs base 'Eldin Lolic')"
+    },
+    {
+      "history_id": "Q141321308",
+      "catalog_id": "reep_pec0bb502",
+      "name": "Andro Babić",
+      "birth_date": "2004-09-08",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2004-09-08 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Andro Babić' vs base 'Andro Babic')"
+    },
+    {
+      "history_id": "Q140406220",
+      "catalog_id": "reep_p106f4229",
+      "name": "Lamarana Jallow",
+      "birth_date": "2002-03-21",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2002-03-21 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Lamarana Jallow' vs base 'Lamarana Jallow')"
+    },
+    {
+      "history_id": "Q141506487",
+      "catalog_id": "reep_p86fbb2a8",
+      "name": "Mohamed Yassine Azzouz",
+      "birth_date": "2007-05-17",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2007-05-17 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Mohamed Yassine Azzouz' vs base 'Yassine Azzouz')"
+    },
+    {
+      "history_id": "Q140643854",
+      "catalog_id": "reep_p8e78abad",
+      "name": "José Luis Catalá",
+      "birth_date": "2004-08-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2004-08-16 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'José Luis Catalá' vs base 'Català')"
+    },
+    {
+      "history_id": "Q134396101",
+      "catalog_id": "reep_p3e9e7cfa",
+      "name": "Vladimir Perišić",
+      "birth_date": "2004-08-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2004-08-26 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Vladimir Perišić' vs base 'Vladimir Perisic')"
+    },
+    {
+      "history_id": "Q139785191",
+      "catalog_id": "reep_pec7248c8",
+      "name": "Dani Martínez",
+      "birth_date": "2004-05-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2004-05-05 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Dani Martínez' vs base 'Dani Martinez')"
+    },
+    {
+      "history_id": "Q139856103",
+      "catalog_id": "reep_p9d05c8bd",
+      "name": "Otávio",
+      "birth_date": "2005-12-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2005-12-27 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Otávio' vs base 'Otávio Costa'); position GK matches history squads; nationality brazil matches history squads"
+    },
+    {
+      "history_id": "Q141185116",
+      "catalog_id": "reep_pb4427c26",
+      "name": "Luca Szimionaș",
+      "birth_date": "2006-09-03",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2006-09-03 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Luca Szimionaș' vs base 'Luca Szimionas')"
+    },
+    {
+      "history_id": "Q141776511",
+      "catalog_id": "reep_p86bc0d88",
+      "name": "Kauan Jesus",
+      "birth_date": "2003-04-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2003-04-27 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Kauan Jesus' vs base 'Kauan'); position GK matches history squads; nationality brazil matches history squads"
+    },
+    {
+      "history_id": "Q132407148",
+      "catalog_id": "reep_p98fbcd1f",
+      "name": "Liu Chengyu",
+      "birth_date": "2006-07-02",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2006-07-02 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Liu Chengyu' vs base 'Chengyu Liu'); position FW matches history squads; nationality china matches history squads"
+    },
+    {
+      "history_id": "Q138092262",
+      "catalog_id": "reep_p7015d6d8",
+      "name": "Rubens Ricoldi",
+      "birth_date": "2003-03-28",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2003-03-28 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Rubens Ricoldi' vs base 'Rubens'); position FW matches history squads; nationality brazil matches history squads"
+    },
+    {
+      "history_id": "Q140855458",
+      "catalog_id": "reep_p45807bc7",
+      "name": "Kimiss Zavala",
+      "birth_date": "2004-05-08",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2004-05-08 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Kimiss Zavala' vs base 'Kimiss')"
+    },
+    {
+      "history_id": "Q141252856",
+      "catalog_id": "reep_p8192e035",
+      "name": "Geovanni Vianney Ndjee",
+      "birth_date": "2007-09-25",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2007-09-25 == Wikidata P569 (day precision) for history QID; name tier 2 (history 'Geovanni Vianney Ndjee' vs base 'Geovanni Vianney')"
+    },
+    {
+      "history_id": "Q131341707",
+      "catalog_id": "reep_p6a15385d",
+      "name": "Hugo Solozábal",
+      "birth_date": "2003-02-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2003-02-07 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Hugo Solozábal' vs base 'Hugo Solozabal')"
+    },
+    {
+      "history_id": "Q140855242",
+      "catalog_id": "reep_p3359571a",
+      "name": "Emmanuel Chigozie Owen",
+      "birth_date": "2007-06-11",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2007-06-11 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Emmanuel Chigozie Owen' vs base 'Emmanuel Owen')"
+    },
+    {
+      "history_id": "Q140626969",
+      "catalog_id": "reep_p8b33ea0a",
+      "name": "Aleks Zeković",
+      "birth_date": "2006-11-16",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2006-11-16 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Aleks Zeković' vs base 'Aleks Zekovic')"
+    },
+    {
+      "history_id": "Q139588143",
+      "catalog_id": "reep_p71b7c68d",
+      "name": "Sven Šunta",
+      "birth_date": "2007-05-07",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2007-05-07 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Sven Šunta' vs base 'Sven Sunta')"
+    },
+    {
+      "history_id": "Q140069463",
+      "catalog_id": "reep_p3e600d69",
+      "name": "Ada Yüzgeç",
+      "birth_date": "2009-04-03",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2009-04-03 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Ada Yüzgeç' vs base 'Ada Yüzgec')"
+    },
+    {
+      "history_id": "Q140460486",
+      "catalog_id": "reep_p84f8bd3b",
+      "name": "Jean Ives Valou",
+      "birth_date": "2005-12-22",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2005-12-22 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Jean Ives Valou' vs base 'Jean Valou')"
+    },
+    {
+      "history_id": "Q139268857",
+      "catalog_id": "reep_p28fe6974",
+      "name": "Tino Jukić",
+      "birth_date": "2001-10-10",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2001-10-10 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Tino Jukić' vs base 'Tino Jukic')"
+    },
+    {
+      "history_id": "Q139472442",
+      "catalog_id": "reep_p60928a1b",
+      "name": "Gabriel Ersoy",
+      "birth_date": "2005-06-27",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2005-06-27 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Gabriel Ersoy' vs base 'Gabriel Elias Ersoy'); position DF matches history squads; nationality sweden matches history squads"
+    },
+    {
+      "history_id": "Q138854555",
+      "catalog_id": "reep_p35897bf5",
+      "name": "Samuel Adindu",
+      "birth_date": "2006-06-04",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2006-06-04 == Wikidata P569 (day precision) for history QID; name tier 2 (history 'Samuel Adindu' vs base 'Odera Samuel Adindu'); position FW matches history squads; nationality nigeria matches history squads"
+    },
+    {
+      "history_id": "Q140429555",
+      "catalog_id": "reep_pc71f4c30",
+      "name": "Malte Frejd",
+      "birth_date": "2006-02-20",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2006-02-20 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Malte Frejd' vs base 'Malte Frejd Pålsson'); position DF matches history squads; nationality sweden matches history squads"
+    },
+    {
+      "history_id": "Q141505238",
+      "catalog_id": "reep_p762ec105",
+      "name": "Matej Mamić",
+      "birth_date": "2002-01-09",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2002-01-09 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Matej Mamić' vs base 'Matej Mamic')"
+    },
+    {
+      "history_id": "Q141436007",
+      "catalog_id": "reep_p5db40a99",
+      "name": "Anes Mašić",
+      "birth_date": "2000-02-08",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2000-02-08 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Anes Mašić' vs base 'Anes Masic')"
+    },
+    {
+      "history_id": "Q140855718",
+      "catalog_id": "reep_p324b9726",
+      "name": "Dominik Drobnič",
+      "birth_date": "2007-04-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2007-04-05 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Dominik Drobnič' vs base 'Dominik Drobnic')"
+    },
+    {
+      "history_id": "Q141175719",
+      "catalog_id": "reep_p447c70d8",
+      "name": "Gnangoro Bouare",
+      "birth_date": "2004-06-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2004-06-13 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'Gnangoro Bouare' vs base 'Gnangoro Bouare Samake')"
+    },
+    {
+      "history_id": "Q141357021",
+      "catalog_id": "reep_p67720413",
+      "name": "Jaidyn Contreras",
+      "birth_date": "2007-09-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2007-09-26 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Jaidyn Contreras' vs base 'Jaidyn Contreras')"
+    },
+    {
+      "history_id": "Q141505290",
+      "catalog_id": "reep_p5b7d24b0",
+      "name": "Gergő Bodnár",
+      "birth_date": "2005-04-18",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2005-04-18 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Gergő Bodnár' vs base 'Gergo Bodnár')"
+    },
+    {
+      "history_id": "Q141494393",
+      "catalog_id": "reep_p7167d271",
+      "name": "Simão Pedro",
+      "birth_date": "2006-08-31",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2006-08-31 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Simão Pedro' vs base 'Simão Pedro'); duplicate base rows share name+DOB; linked the data-bearing row (see disambiguate_duplicates)"
+    },
+    {
+      "history_id": "Q139253830",
+      "catalog_id": "reep_pbd8b8e1d",
+      "name": "Cabral Carter",
+      "birth_date": "2004-07-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2004-07-05 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Cabral Carter' vs base 'Cabral Carter'); position GK matches history squads; nationality united states matches history squads; duplicate base rows share name+DOB; linked the data-bearing row (see disambiguate_duplicates)"
+    },
+    {
+      "history_id": "Q139892070",
+      "catalog_id": "reep_p74793d48",
+      "name": "William Nieroth",
+      "birth_date": "2006-03-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2006-03-13 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'William Nieroth' vs base 'William Nieroth Lundgren'); position GK matches history squads; nationality sweden matches history squads; duplicate base rows share name+DOB; linked the data-bearing row (see disambiguate_duplicates)"
+    },
+    {
+      "history_id": "Q139469466",
+      "catalog_id": "reep_p238594f7",
+      "name": "Harvey Sarajian",
+      "birth_date": "2005-01-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2005-01-26 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Harvey Sarajian' vs base 'Harvey Sarajian'); nationality united states matches history squads; duplicate base rows share name+DOB; linked the data-bearing row (see disambiguate_duplicates)"
+    }
+  ],
+  "still_pending": 929,
+  "by_reason": {
+    "name_match_but_not_corroborated": 98,
+    "ambiguous_name": 60,
+    "no_base_name_match": 700,
+    "dob_differs": 33,
+    "dob_unknown": 31,
+    "duplicate_qid_review": 1,
+    "not_in_curated_list_unresolved": 4,
+    "not_in_curated_list_no_p569": 2
+  },
+  "nationality": {
+    "resolved": "Q141306669 Victor Sanchez -> ESP",
+    "still_pending": "Q106766052 Brooklyn Ezeh (dual DEU/NGA, uncapped)"
+  },
+  "notes": [
+    "Round 11a: 31 links (DOB-indexed search, accent-normalized names, aliases, token-subset names).",
+    "Round 11b: 4 links (duplicate base rows with same name+DOB disambiguated to the data-bearing row).",
+    "One false link caught in review and NOT applied: Q140987869 Ismaila Simpara vs base Andreas Chapeshis (DOB coincidence only; tier-2 alias clause bug fixed).",
+    "Remaining 929: 154 no day-precision P569, 740 DOB exists in base but no name match, 34 no base person with that DOB, 60 ambiguous_name, 33 dob_differs, 31 dob_unknown, 1 duplicate_qid_review (Chatzigiovanis, never link), 6 extra not in curated list."
+  ],
+  "audit_before": {
+    "missing_nationality": 2,
+    "history_people_unlinked": 964,
+    "cards": 13111
+  },
+  "audit_after": {
+    "missing_nationality": 1,
+    "history_people_unlinked": 929,
+    "cards": 13111,
+    "integrity": "ok all DBs, 0 FK errors, 0 orphans",
+    "release_ready": false
+  },
+  "tests": "python -m unittest: 116/116 OK (com pycountry+duckdb instalados via pip --user; sem eles 7 erros de import pre-existentes)"
+}

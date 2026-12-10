@@ -1,0 +1,136 @@
+{
+  "linked": [
+    {
+      "history_id": "Q141494393",
+      "catalog_id": "reep_p7167d271",
+      "name": "Simão Pedro",
+      "birth_date": "2006-08-31",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2006-08-31 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Simão Pedro' vs base 'Simão Pedro'); duplicate base rows share name+DOB; linked the data-bearing row (see disambiguate_duplicates)"
+    },
+    {
+      "history_id": "Q139253830",
+      "catalog_id": "reep_pbd8b8e1d",
+      "name": "Cabral Carter",
+      "birth_date": "2004-07-05",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2004-07-05 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Cabral Carter' vs base 'Cabral Carter'); position GK matches history squads; nationality united states matches history squads; duplicate base rows share name+DOB; linked the data-bearing row (see disambiguate_duplicates)"
+    },
+    {
+      "history_id": "Q139892070",
+      "catalog_id": "reep_p74793d48",
+      "name": "William Nieroth",
+      "birth_date": "2006-03-13",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2006-03-13 == Wikidata P569 (day precision) for history QID; name tier 3 (history 'William Nieroth' vs base 'William Nieroth Lundgren'); position GK matches history squads; nationality sweden matches history squads; duplicate base rows share name+DOB; linked the data-bearing row (see disambiguate_duplicates)"
+    },
+    {
+      "history_id": "Q139469466",
+      "catalog_id": "reep_p238594f7",
+      "name": "Harvey Sarajian",
+      "birth_date": "2005-01-26",
+      "method": "dob_verified",
+      "evidence": "Reep birth_date 2005-01-26 == Wikidata P569 (day precision) for history QID; name tier 1 (history 'Harvey Sarajian' vs base 'Harvey Sarajian'); nationality united states matches history squads; duplicate base rows share name+DOB; linked the data-bearing row (see disambiguate_duplicates)"
+    }
+  ],
+  "linked_count": 4,
+  "shared_base": [],
+  "skipped": {
+    "no_day_precision_p569": 154,
+    "dob_no_name_match": 740,
+    "no_base_person_with_dob": 34,
+    "duplicate_qid_review": 1
+  },
+  "still_pending": 929,
+  "by_reason": {
+    "name_match_but_not_corroborated": 98,
+    "ambiguous_name": 60,
+    "no_base_name_match": 700,
+    "dob_differs": 33,
+    "dob_unknown": 31,
+    "duplicate_qid_review": 1,
+    "not_in_curated_list_unresolved": 4,
+    "not_in_curated_list_no_p569": 2
+  },
+  "remaining_sample": [
+    {
+      "history_id": "Q4598156",
+      "name": "Adam Hardy",
+      "reason": "name_match_but_not_corroborated",
+      "base_candidates": [
+        "Q60462216"
+      ]
+    },
+    {
+      "history_id": "Q4594240",
+      "name": "John Williamson",
+      "reason": "ambiguous_name",
+      "base_candidates": [
+        "Q55367588",
+        "Q6264400",
+        "Q6264401"
+      ]
+    },
+    {
+      "history_id": "Q21483054",
+      "name": "Cribari",
+      "reason": "no_base_name_match",
+      "base_candidates": []
+    },
+    {
+      "history_id": "Q2315329",
+      "name": "Francesco D'Aniello",
+      "reason": "name_match_but_not_corroborated",
+      "base_candidates": [
+        "Q102222959"
+      ]
+    },
+    {
+      "history_id": "Q458174",
+      "name": "Laurent Pichon",
+      "reason": "dob_differs",
+      "base_candidates": [
+        "Q107484810"
+      ]
+    },
+    {
+      "history_id": "Q139023397",
+      "name": "Stuart King",
+      "reason": "no_base_name_match",
+      "base_candidates": []
+    },
+    {
+      "history_id": "Q566374",
+      "name": "Jan Hoffmann",
+      "reason": "dob_differs",
+      "base_candidates": [
+        "Q6149062",
+        "Q1449162"
+      ]
+    },
+    {
+      "history_id": "Q685898",
+      "name": "Christoph Büchel",
+      "reason": "name_match_but_not_corroborated",
+      "base_candidates": [
+        "Q133862296"
+      ]
+    },
+    {
+      "history_id": "Q64459",
+      "name": "Daniel Graf",
+      "reason": "dob_differs",
+      "base_candidates": [
+        "Q1160925"
+      ]
+    },
+    {
+      "history_id": "Q384215",
+      "name": "Martin Fischer",
+      "reason": "dob_differs",
+      "base_candidates": [
+        "Q1553964"
+      ]
+    }
+  ]
+}

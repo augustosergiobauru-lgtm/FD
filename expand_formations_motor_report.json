@@ -1,0 +1,758 @@
+{
+  "corrigidos": 124,
+  "por_formacao_real": {
+    "4-2-3-1": 88,
+    "3-4-3": 14,
+    "3-4-2-1": 18,
+    "3-4-1-2": 1,
+    "3-3-3-1": 1,
+    "5-3-2": 1,
+    "4-3-1-2": 1
+  },
+  "lista": [
+    {
+      "person_id": "Q318415",
+      "nome": "Abel Ferreira",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q362506",
+      "nome": "Adi Hütter",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q1560347",
+      "nome": "Alexander Blessin",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q317216",
+      "nome": "Andoni Iraola",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q58755430",
+      "nome": "André Jardine",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q26580",
+      "nome": "Antonio Conte",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q603690",
+      "nome": "Antonio Mohamed",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q1029223",
+      "nome": "Arne Slot",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q47576",
+      "nome": "Arsène Wenger",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q4801622",
+      "nome": "Artur Jorge",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q4931102",
+      "nome": "Bo Henriksen",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q4965230",
+      "nome": "Brian Schmetzer",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q431216",
+      "nome": "Bruce Arena",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q2926833",
+      "nome": "Bruno Génésio",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q119505783",
+      "nome": "Carles Martínez",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q17499",
+      "nome": "Cesc Fàbregas",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q303090",
+      "nome": "Chris Armas",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q20534503",
+      "nome": "Claudio Giráldez",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q2600663",
+      "nome": "Cuca",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q30015253",
+      "nome": "Daniel Farke",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q123126",
+      "nome": "Daniel Thioune",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q168497",
+      "nome": "Daniele De Rossi",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q297252",
+      "nome": "David Moyes",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q113627113",
+      "nome": "Davide Ancelotti",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q5246473",
+      "nome": "Dean Smith",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q2212041",
+      "nome": "Dick Schreuder",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q508711",
+      "nome": "Didier Deschamps",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q267128",
+      "nome": "Didier Digard",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q28916689",
+      "nome": "Domenico Tedesco",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q24082703",
+      "nome": "Domènec Torrent",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q1608978",
+      "nome": "Dorival Júnior",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q586415",
+      "nome": "Eduardo Berizzo",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q2547652",
+      "nome": "Eduardo Coudet",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q315702",
+      "nome": "Efraín Juárez",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q317282",
+      "nome": "Enzo Maresca",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q2844569",
+      "nome": "Erik ten Hag",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q359118",
+      "nome": "Ernesto Valverde",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q115819313",
+      "nome": "Fabian Hürzeler",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q10281320",
+      "nome": "Fernando Diniz",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q125404072",
+      "nome": "Fernando Seabra",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q350547",
+      "nome": "Filipe Luís",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q41533",
+      "nome": "Frank Lampard",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q27057684",
+      "nome": "Fábio Carille",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q316681",
+      "nome": "Gareth Southgate",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q731946",
+      "nome": "Gary O'Neil",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q367846",
+      "nome": "Gian Piero Gasperini",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q5593150",
+      "nome": "Graham Potter",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q5888276",
+      "nome": "Guillermo Almada",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q509165",
+      "nome": "Guillermo Barros Schelotto",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q2428403",
+      "nome": "Hajime Moriyasu",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q577384",
+      "nome": "Hansi Flick",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q160206",
+      "nome": "Hernán Crespo",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-1-2"
+    },
+    {
+      "person_id": "Q213007",
+      "nome": "Ignazio Abate",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q276544",
+      "nome": "Igor Tudor",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q556688",
+      "nome": "Ivan Jurić",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q4462",
+      "nome": "Joachim Löw",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q17163",
+      "nome": "Johan Cruyff",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q527550",
+      "nome": "Jorge Jesus",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q1089864",
+      "nome": "Jorge Sampaoli",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q2287077",
+      "nome": "Joseph Oosting",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q79983",
+      "nome": "José Mourinho",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q192565",
+      "nome": "João Pereira",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q41777366",
+      "nome": "Juan Pablo Vojvoda",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q21226404",
+      "nome": "Julian Nagelsmann",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q66301",
+      "nome": "Julian Schuster",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q2406011",
+      "nome": "Kasper Hjulmand",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q2162382",
+      "nome": "Leonardo Jardim",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q1336865",
+      "nome": "Liam Rosenior",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q310813",
+      "nome": "Luciano Spalletti",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q27960236",
+      "nome": "Lukas Kwasniok",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q1779261",
+      "nome": "Luís Zubeldía",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q81115",
+      "nome": "Mano Menezes",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q296036",
+      "nome": "Manuel Pellegrini",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q31575",
+      "nome": "Marcelo Bielsa",
+      "antes": "3-5-2",
+      "formacao_real": "3-3-3-1"
+    },
+    {
+      "person_id": "Q1317738",
+      "nome": "Marco Baroni",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q6757714",
+      "nome": "Marco Silva",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q150947",
+      "nome": "Martín Demichelis",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q690028",
+      "nome": "Matthias Jaissle",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q313000",
+      "nome": "Mauricio Pochettino",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q51924094",
+      "nome": "Maurício Barbieri",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q124514448",
+      "nome": "Merlin Polzin",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q29566",
+      "nome": "Michael Carrick",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q550732",
+      "nome": "Michael Skibbe",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q32981622",
+      "nome": "Nicolás Larcamón",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q372372",
+      "nome": "Nuno Espírito Santo",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q444318",
+      "nome": "Okan Buruk",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q874777",
+      "nome": "Oliver Glasner",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q2073968",
+      "nome": "Olivier Pantaloni",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q20978395",
+      "nome": "Pascal Jansen",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q46347",
+      "nome": "Patrick Vieira",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q10346582",
+      "nome": "Paulo Fonseca",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q83712",
+      "nome": "Pedro Caixinha",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q80310717",
+      "nome": "Pellegrino Matarazzo",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q218063",
+      "nome": "Phil Neville",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q352313",
+      "nome": "Quique Sánchez Flores",
+      "antes": "4-4-2",
+      "formacao_real": "5-3-2"
+    },
+    {
+      "person_id": "Q144048",
+      "nome": "Rafa Benítez",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q282551",
+      "nome": "Raffaele Palladino",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q348557",
+      "nome": "Ramón Díaz",
+      "antes": "4-4-2",
+      "formacao_real": "4-3-1-2"
+    },
+    {
+      "person_id": "Q1345763",
+      "nome": "Renato Gaúcho",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q104524446",
+      "nome": "Renato Paiva",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q2032119",
+      "nome": "Roberto De Zerbi",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q197565",
+      "nome": "Roger Machado",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q368682",
+      "nome": "Ruben Amorim",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q121147850",
+      "nome": "Rui Borges",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q3455749",
+      "nome": "Régis Le Bris",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q64626953",
+      "nome": "Sebastian Hoeneß",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q1388570",
+      "nome": "Sergen Yalçın",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q923088",
+      "nome": "Stefano Pioli",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q2338559",
+      "nome": "Steffen Baumgart",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q312002",
+      "nome": "Sylvinho",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q7783831",
+      "nome": "Thiago Carpini",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q191885",
+      "nome": "Thiago Motta",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q702233",
+      "nome": "Thomas Tuchel",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q40652",
+      "nome": "Tite",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q295610",
+      "nome": "Unai Emery",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q7916419",
+      "nome": "Vasco Matos",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q657360",
+      "nome": "Vicente del Bosque",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q201381",
+      "nome": "Vincent Kompany",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q1091404",
+      "nome": "Vincenzo Italiano",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q556610",
+      "nome": "Vítor Pereira",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    },
+    {
+      "person_id": "Q105826035",
+      "nome": "Wilfried Nancy",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-3"
+    },
+    {
+      "person_id": "Q42097340",
+      "nome": "Will Still",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q208104",
+      "nome": "Xabi Alonso",
+      "antes": "3-5-2",
+      "formacao_real": "3-4-2-1"
+    },
+    {
+      "person_id": "Q388904",
+      "nome": "Şenol Güneş",
+      "antes": "4-4-2",
+      "formacao_real": "4-2-3-1"
+    }
+  ]
+}
