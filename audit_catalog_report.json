@@ -19,32 +19,33 @@
     }
   },
   "totals": {
-    "player_identities": 401061,
+    "player_identities": 401065,
     "coach_identities": 43646,
     "stadiums": 258,
     "clubs": 3476,
     "leagues": 480,
-    "season_versions": 271615,
-    "attributes": 2172920,
-    "coach_profiles": 4387,
-    "facecard_queue": 271615
+    "season_versions": 262228,
+    "attributes": 2097824,
+    "coach_profiles": 4391,
+    "facecard_queue": 262228
   },
   "season_coverage": {
-    "cards": 22499,
-    "distinct_players": 22139,
-    "performance_rows_unverified": 5356,
+    "cards": 13112,
+    "distinct_players": 12931,
+    "performance_rows_unverified": 101,
+    "performance_rows_verified": 3954,
     "award_supported": 0,
-    "approved_playstyle_links": 17171,
-    "missing_nationality": 62
+    "approved_playstyle_links": 15601,
+    "missing_nationality": 1
   },
   "quality": {
     "orphan_person_versions": 0,
     "orphan_club_versions": 0,
     "versions_without_eight_attributes": 0,
-    "coach_profiles_with_formation": 0,
+    "coach_profiles_with_formation": 191,
     "facecard_paths_present": 0,
-    "history_people_unlinked": 964
+    "history_people_unlinked": 929
   },
   "release_ready": false,
-  "note": "Integrity is not factual completeness. Performance source unverified; 9740 FC26-calibrated, 314 eFootball-calibrated, 295 pesdb-calibrated, 700 FC25-calibrated and 2854 FC27-calibrated of 22,499 season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."
+  "note": "Integrity is not factual completeness. Performance: 3954 rows verified against FBref (2026-12-10), 101 still unverified; 7471 FC26-calibrated, 602 eFootball-calibrated, 416 pesdb-calibrated, 479 FC25-calibrated, 4043 FC27-calibrated and 40 PES2021-calibrated of 13112 season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."
 }

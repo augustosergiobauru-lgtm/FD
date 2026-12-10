@@ -27,5 +27,8 @@ class Ratings(unittest.TestCase):
             self.assertEqual(d.execute('PRAGMA foreign_key_check').fetchall(),[])
             self.assertEqual(d.execute('SELECT count(*) FROM attributes').fetchone()[0],8*d.execute('SELECT count(*) FROM versions').fetchone()[0])
             self.assertEqual(d.execute("SELECT count(*) FROM facecard_queue WHERE status<>'pending'").fetchone()[0],0)
-            self.assertEqual(d.execute('SELECT count(*) FROM coach_profiles WHERE formation IS NOT NULL').fetchone()[0],0)
+            # Formações (10/12/2026): 191 treinadores famosos com formação real
+            # documentada em coach_formations_evidence.json; resto continua sem
+            # formação fixa (sorteada na hora do jogo, decisão Augusto 07/12/2026).
+            self.assertEqual(d.execute('SELECT count(*) FROM coach_profiles WHERE formation IS NOT NULL').fetchone()[0],191)
 if __name__=='__main__': unittest.main()

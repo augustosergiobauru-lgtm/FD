@@ -1,16 +1,2144 @@
 {
-  "rating_method": "FD original editorial game-balance estimates; no EA or FUTBIN ratings copied",
+  "icon_display": "Futbin-style: an Icon card shows only kind=icon, name, position and OVR, no year. 'era' below is the internal reference season (evidence only) and 'display_era' is what the generated card carries (ICON); the 6 pre-existing icons keep their original era, untouched.",
   "icons": [
-    {"person_id":"Q12897","name":"Pelé","birth_date":"1940-10-23","era":"1970","position":"FW","nation":"BRA","target_ovr":96,"styles":{"clinical":2},"source":"https://www.fifa.com/en/articles/santos-academy-pele-pepe-clodoaldo-neymar-rodrygo-best-graduates"},
-    {"person_id":"Q17515","name":"Diego Maradona","birth_date":"1960-10-30","era":"1986","position":"MF","nation":"ARG","target_ovr":95,"styles":{"dribbler":2},"source":"https://publications.fifa.com/en/annual-report-2020/obituaries-20/"},
-    {"person_id":"Q180642","name":"Garrincha","birth_date":"1933-10-28","era":"1962","position":"FW","nation":"BRA","target_ovr":92,"styles":{"dribbler":2},"source":"https://www.fifa.com/en/articles/botafogo-club-profile-history-players-qualified"},
-    {"person_id":"Q178649","name":"Romário","birth_date":"1966-01-29","era":"1994","position":"FW","nation":"BRA","target_ovr":92,"styles":{"clinical":2},"source":"https://www.fifa.com/pt/tournaments/mens/worldcup/canadamexicousa2026/articles/video-todos-gols-romario-na-copa-do-mundo"},
-    {"person_id":"Q47526","name":"Zico","catalog_name":"Arthur Antunes Coimbra","birth_date":"1953-03-03","era":"1981","position":"MF","nation":"BRA","target_ovr":91,"styles":{"specialist":2},"source":"https://www.fifa.com/en/tournaments/mens/club-world-cup/usa-2025/articles/zico-flamengo-determination-love-passion"},
-    {"person_id":"Q17163","name":"Johan Cruyff","birth_date":"1947-04-25","era":"1974","position":"FW","nation":"NLD","target_ovr":94,"styles":{"vision":2},"source":"https://www.fifa.com/en/archive/johan-cruyff"}
+    {
+      "birth_date": "1940-10-23",
+      "era": "1970",
+      "name": "Pelé",
+      "nation": "BRA",
+      "person_id": "Q12897",
+      "position": "FW",
+      "source": "https://www.fifa.com/en/articles/santos-academy-pele-pepe-clodoaldo-neymar-rodrygo-best-graduates",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 96
+    },
+    {
+      "birth_date": "1960-10-30",
+      "era": "1986",
+      "name": "Diego Maradona",
+      "nation": "ARG",
+      "person_id": "Q17515",
+      "position": "MF",
+      "source": "https://publications.fifa.com/en/annual-report-2020/obituaries-20/",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 95
+    },
+    {
+      "birth_date": "1933-10-28",
+      "era": "1962",
+      "name": "Garrincha",
+      "nation": "BRA",
+      "person_id": "Q180642",
+      "position": "FW",
+      "source": "https://www.fifa.com/en/articles/botafogo-club-profile-history-players-qualified",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1966-01-29",
+      "era": "1994",
+      "name": "Romário",
+      "nation": "BRA",
+      "person_id": "Q178649",
+      "position": "FW",
+      "source": "https://www.fifa.com/pt/tournaments/mens/worldcup/canadamexicousa2026/articles/video-todos-gols-romario-na-copa-do-mundo",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1953-03-03",
+      "catalog_name": "Arthur Antunes Coimbra",
+      "era": "1981",
+      "name": "Zico",
+      "nation": "BRA",
+      "person_id": "Q47526",
+      "position": "MF",
+      "source": "https://www.fifa.com/en/tournaments/mens/club-world-cup/usa-2025/articles/zico-flamengo-determination-love-passion",
+      "styles": {
+        "specialist": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1947-04-25",
+      "era": "1974",
+      "name": "Johan Cruyff",
+      "nation": "NLD",
+      "person_id": "Q17163",
+      "position": "FW",
+      "source": "https://www.fifa.com/en/archive/johan-cruyff",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 94
+    },
+    {
+      "birth_date": "1976-09-18",
+      "display_era": "ICON",
+      "era": "2001/02",
+      "name": "Ronaldo",
+      "nation": "BRA",
+      "person_id": "Q529207",
+      "position": "FW",
+      "reference_club": "Inter",
+      "source": "https://www.fifa.com/en/articles/100-great-world-cup-moments-qatar-2022-2-ronaldo-brazil-2002-final-germany",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 94
+    },
+    {
+      "birth_date": "1972-06-23",
+      "display_era": "ICON",
+      "era": "2000/01",
+      "name": "Zinedine Zidane",
+      "nation": "FRA",
+      "person_id": "Q1835",
+      "position": "MF",
+      "reference_club": "Juventus",
+      "source": "https://www.fifa.com/en/archive/zinedine-zidane",
+      "styles": {
+        "maestro": 2
+      },
+      "target_ovr": 94
+    },
+    {
+      "birth_date": "1980-03-21",
+      "display_era": "ICON",
+      "era": "2004/05",
+      "name": "Ronaldinho",
+      "nation": "BRA",
+      "person_id": "Q39444",
+      "position": "MF",
+      "reference_club": "Barcelona",
+      "source": "https://www.uefa.com/news/01a4-0e108f2a3810-16b6f6585740-1000--ronaldinho-collects-world-crown/",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 93
+    },
+    {
+      "birth_date": "1982-04-22",
+      "display_era": "ICON",
+      "era": "2006/07",
+      "name": "Kaká",
+      "nation": "BRA",
+      "person_id": "Q531814",
+      "position": "MF",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/news/0250-0c50f2621f57-658fc57a2a14-1000--kaka-collects-world-crown/",
+      "styles": {
+        "burst": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1977-08-17",
+      "display_era": "ICON",
+      "era": "2002/03",
+      "name": "Thierry Henry",
+      "nation": "FRA",
+      "person_id": "Q45901",
+      "position": "FW",
+      "reference_club": "Arsenal",
+      "source": "https://www.uefa.com/news/021c-0e8ec1687d78-c169cffabb8f-1000--france-icon-henry-s-finest-hours/",
+      "styles": {
+        "sprint": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1968-06-26",
+      "display_era": "ICON",
+      "era": "2002/03",
+      "name": "Paolo Maldini",
+      "nation": "ITA",
+      "person_id": "Q483027",
+      "position": "DF",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/uefachampionsleague/news/024e-0e99786bb0fa-6f7268847500-1000--happy-birthday-paolo-maldini/",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1980-01-25",
+      "catalog_name": "Xavi Hernández",
+      "display_era": "ICON",
+      "era": "2008/09",
+      "name": "Xavi",
+      "nation": "ESP",
+      "person_id": "Q17500",
+      "position": "MF",
+      "reference_club": "Barcelona",
+      "source": "https://www.uefa.com/news/01eb-0f863a5c0864-c93b217b7ef4-1000--xavi-hernandez/",
+      "styles": {
+        "short_pass": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1984-05-11",
+      "display_era": "ICON",
+      "era": "2009/10",
+      "name": "Andrés Iniesta",
+      "nation": "ESP",
+      "person_id": "Q43729",
+      "position": "MF",
+      "reference_club": "Barcelona",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/watch-stunning-final-goals",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1973-04-10",
+      "display_era": "ICON",
+      "era": "2001/02",
+      "name": "Roberto Carlos",
+      "nation": "BRA",
+      "person_id": "Q429039",
+      "position": "DF",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/01b9-0e9f72adcfaf-ad3bd159fd4c-1000--roberto-carlos-joins-century-club/",
+      "styles": {
+        "distance": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1978-01-28",
+      "display_era": "ICON",
+      "era": "2005/06",
+      "name": "Gianluigi Buffon",
+      "nation": "ITA",
+      "person_id": "Q68060",
+      "position": "GK",
+      "reference_club": "Juventus",
+      "source": "https://www.fifa.com/en/articles/golden-glove-winners-goalkeepers-highlights",
+      "styles": {
+        "reflex": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1969-06-15",
+      "display_era": "ICON",
+      "era": "2000/01",
+      "name": "Oliver Kahn",
+      "nation": "DEU",
+      "person_id": "Q131261",
+      "position": "GK",
+      "reference_club": "Bayern",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "penalty": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1941-01-11",
+      "display_era": "ICON",
+      "era": "1970",
+      "name": "Gérson",
+      "nation": "BRA",
+      "person_id": "Q280306",
+      "position": "MF",
+      "reference_club": "São Paulo",
+      "source": "https://www.fifa.com/en/articles/brazil-italy-mexico-1970-final",
+      "styles": {
+        "maestro": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1960-11-30",
+      "display_era": "ICON",
+      "era": "1986",
+      "name": "Gary Lineker",
+      "nation": "ENG",
+      "person_id": "Q47778",
+      "position": "FW",
+      "reference_club": "Barcelona",
+      "source": "https://www.uefa.com/uefachampionsleague/news/01e8-0e752d41467d-2fb342e6fc16-1000--the-ambassador-gary-lineker/",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1961-10-20",
+      "display_era": "ICON",
+      "era": "1984",
+      "name": "Ian Rush",
+      "nation": "WAL",
+      "person_id": "Q219354",
+      "position": "FW",
+      "reference_club": "Liverpool",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0230-0e94c11a43cb-36600d97e322-1000--ambassador-ian-rush/",
+      "styles": {
+        "poacher": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1929-02-27",
+      "display_era": "ICON",
+      "era": "1958",
+      "name": "Djalma Santos",
+      "nation": "BRA",
+      "person_id": "Q299693",
+      "position": "DF",
+      "reference_club": "Palmeiras",
+      "source": "https://www.fifa.com/en/articles/brazil-sweden-1958",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1961-09-02",
+      "display_era": "ICON",
+      "era": "1990",
+      "name": "Carlos Valderrama",
+      "nation": "COL",
+      "person_id": "Q204089",
+      "position": "MF",
+      "reference_club": "Montpellier",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/colombia-possession-1994",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1922-11-08",
+      "display_era": "ICON",
+      "era": "1950",
+      "name": "Ademir de Menezes",
+      "nation": "BRA",
+      "person_id": "Q332012",
+      "position": "FW",
+      "reference_club": "Vasco",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1934-11-12",
+      "display_era": "ICON",
+      "era": "1958",
+      "name": "Vavá",
+      "nation": "BRA",
+      "person_id": "Q311445",
+      "position": "FW",
+      "reference_club": "Vasco",
+      "source": "https://www.fifa.com/en/articles/highest-scoring-south-americans-history",
+      "styles": {
+        "header": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1947-01-25",
+      "display_era": "ICON",
+      "era": "1970",
+      "name": "Tostão",
+      "nation": "BRA",
+      "person_id": "Q311407",
+      "position": "FW",
+      "reference_club": "Cruzeiro",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/brazil-selecao-pele-mexico-1970-statistics-stats",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1949-09-25",
+      "display_era": "ICON",
+      "era": "1970",
+      "name": "Clodoaldo",
+      "nation": "BRA",
+      "person_id": "Q464419",
+      "position": "MF",
+      "reference_club": "Santos",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/brazil-selecao-pele-mexico-1970-statistics-stats",
+      "styles": {
+        "intercept": 2
+      },
+      "target_ovr": 87
+    },
+    {
+      "birth_date": "1912-11-19",
+      "display_era": "ICON",
+      "era": "1938",
+      "name": "Domingos da Guia",
+      "nation": "BRA",
+      "person_id": "Q717927",
+      "position": "DF",
+      "reference_club": "Boca Juniors",
+      "source": "https://www.fifa.com/en/articles/fathers-sons",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1913-09-06",
+      "display_era": "ICON",
+      "era": "1938",
+      "name": "Leônidas",
+      "nation": "BRA",
+      "person_id": "Q311739",
+      "position": "FW",
+      "reference_club": "Flamengo",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer",
+      "styles": {
+        "volley": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1963-10-31",
+      "display_era": "ICON",
+      "era": "1994",
+      "name": "Dunga",
+      "nation": "BRA",
+      "person_id": "Q215890",
+      "position": "MF",
+      "reference_club": "Stuttgart",
+      "source": "https://www.fifa.com/en/articles/brazil-stats-usa-1994",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1969-02-22",
+      "display_era": "ICON",
+      "era": "1992",
+      "name": "Brian Laudrup",
+      "nation": "DNK",
+      "person_id": "Q212854",
+      "position": "MF",
+      "reference_club": "Bayern",
+      "source": "https://www.uefa.com/uefaeuro/history/news/025e-0fbdf5b6944c-2f5c7037e8ef-1000--laudrup-recalls-denmark-s-euro-92-triumph/",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1954-02-09",
+      "display_era": "ICON",
+      "era": "1982",
+      "name": "Sócrates",
+      "nation": "BRA",
+      "person_id": "Q102331",
+      "position": "MF",
+      "reference_club": "Corinthians",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1970-06-07",
+      "display_era": "ICON",
+      "era": "2001/02",
+      "name": "Cafu",
+      "nation": "BRA",
+      "person_id": "Q178683",
+      "position": "DF",
+      "reference_club": "Roma",
+      "source": "https://www.fifa.com/en/articles/100-great-world-cup-moments-qatar-2022-2-ronaldo-brazil-2002-final-germany",
+      "styles": {
+        "engine": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1972-04-19",
+      "display_era": "ICON",
+      "era": "1998/99",
+      "name": "Rivaldo",
+      "nation": "BRA",
+      "person_id": "Q483577",
+      "position": "FW",
+      "reference_club": "Barcelona",
+      "source": "https://www.fifa.com/en/articles/100-great-world-cup-moments-qatar-2022-2-ronaldo-brazil-2002-final-germany",
+      "styles": {
+        "specialist": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1944-12-25",
+      "display_era": "ICON",
+      "era": "1970",
+      "name": "Jairzinho",
+      "nation": "BRA",
+      "person_id": "Q210102",
+      "position": "FW",
+      "reference_club": "Botafogo",
+      "source": "https://www.fifa.com/en/articles/brazil-italy-mexico-1970-final",
+      "styles": {
+        "sprint": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1944-07-17",
+      "display_era": "ICON",
+      "era": "1970",
+      "name": "Carlos Alberto Torres",
+      "nation": "BRA",
+      "person_id": "Q295262",
+      "position": "DF",
+      "reference_club": "Santos",
+      "source": "https://www.fifa.com/en/articles/brazil-italy-mexico-1970-final",
+      "styles": {
+        "leader": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1978-05-08",
+      "display_era": "ICON",
+      "era": "2009/10",
+      "name": "Lúcio",
+      "nation": "BRA",
+      "person_id": "Q156822",
+      "position": "DF",
+      "reference_club": "Inter",
+      "source": "https://www.fifa.com/en/articles/100-great-world-cup-moments-qatar-2022-2-ronaldo-brazil-2002-final-germany",
+      "styles": {
+        "aerial": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1988-05-12",
+      "display_era": "ICON",
+      "era": "2016/17",
+      "name": "Marcelo",
+      "nation": "BRA",
+      "person_id": "Q38136",
+      "position": "DF",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "cross": 2
+      },
+      "target_ovr": 89,
+      "catalog_name": "Marcelo Vieira"
+    },
+    {
+      "birth_date": "1946-01-01",
+      "display_era": "ICON",
+      "era": "1970",
+      "name": "Rivellino",
+      "nation": "BRA",
+      "person_id": "Q220283",
+      "position": "MF",
+      "reference_club": "Corinthians",
+      "source": "https://www.fifa.com/en/articles/brazil-italy-mexico-1970-final",
+      "styles": {
+        "distance": 2
+      },
+      "target_ovr": 90,
+      "catalog_name": "Rivelino"
+    },
+    {
+      "birth_date": "1988-06-02",
+      "display_era": "ICON",
+      "era": "2011/12",
+      "name": "Sergio Agüero",
+      "nation": "ARG",
+      "person_id": "Q119562",
+      "position": "FW",
+      "reference_club": "Manchester City",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0257-0e910cf2494a-5185150de9d4-1000/",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1954-07-15",
+      "display_era": "ICON",
+      "era": "1978",
+      "name": "Mario Kempes",
+      "nation": "ARG",
+      "person_id": "Q180649",
+      "position": "FW",
+      "reference_club": "Valencia",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1975-07-05",
+      "display_era": "ICON",
+      "era": "2000/01",
+      "name": "Hernán Crespo",
+      "nation": "ARG",
+      "person_id": "Q160206",
+      "position": "FW",
+      "reference_club": "Lazio",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1978-06-24",
+      "display_era": "ICON",
+      "era": "2006/07",
+      "name": "Juan Román Riquelme",
+      "nation": "ARG",
+      "person_id": "Q192965",
+      "position": "MF",
+      "reference_club": "Villarreal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1975-03-09",
+      "display_era": "ICON",
+      "era": "1998/99",
+      "name": "Juan Sebastián Verón",
+      "nation": "ARG",
+      "person_id": "Q46502",
+      "position": "MF",
+      "reference_club": "Parma",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "maestro": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1973-08-10",
+      "display_era": "ICON",
+      "era": "2009/10",
+      "name": "Javier Zanetti",
+      "nation": "ARG",
+      "person_id": "Q52876",
+      "position": "DF",
+      "reference_club": "Inter",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "engine": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1945-09-11",
+      "display_era": "ICON",
+      "era": "1973/74",
+      "name": "Franz Beckenbauer",
+      "nation": "DEU",
+      "person_id": "Q4457",
+      "position": "DF",
+      "reference_club": "Bayern",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "leader": 2
+      },
+      "target_ovr": 95
+    },
+    {
+      "birth_date": "1961-03-21",
+      "display_era": "ICON",
+      "era": "1990",
+      "name": "Lothar Matthäus",
+      "nation": "DEU",
+      "person_id": "Q36386",
+      "position": "MF",
+      "reference_club": "Inter",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "engine": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1945-11-03",
+      "display_era": "ICON",
+      "era": "1972/73",
+      "name": "Gerd Müller",
+      "nation": "DEU",
+      "person_id": "Q43744",
+      "position": "FW",
+      "reference_club": "Bayern",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 93
+    },
+    {
+      "birth_date": "1978-06-09",
+      "display_era": "ICON",
+      "era": "2005/06",
+      "name": "Miroslav Klose",
+      "nation": "DEU",
+      "person_id": "Q80471",
+      "position": "FW",
+      "reference_club": "Werder Bremen",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "header": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1983-11-11",
+      "display_era": "ICON",
+      "era": "2012/13",
+      "name": "Philipp Lahm",
+      "nation": "DEU",
+      "person_id": "Q43682",
+      "position": "DF",
+      "reference_club": "Bayern",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "intercept": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1984-08-01",
+      "display_era": "ICON",
+      "era": "2012/13",
+      "name": "Bastian Schweinsteiger",
+      "nation": "DEU",
+      "person_id": "Q44298",
+      "position": "MF",
+      "reference_club": "Bayern",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "engine": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1990-01-04",
+      "display_era": "ICON",
+      "era": "2015/16",
+      "name": "Toni Kroos",
+      "nation": "DEU",
+      "person_id": "Q131234",
+      "position": "MF",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "maestro": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1976-09-26",
+      "display_era": "ICON",
+      "era": "2001/02",
+      "name": "Michael Ballack",
+      "nation": "DEU",
+      "person_id": "Q11948",
+      "position": "MF",
+      "reference_club": "Bayer Leverkusen",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "distance": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1975-05-02",
+      "display_era": "ICON",
+      "era": "1998/99",
+      "name": "David Beckham",
+      "nation": "ENG",
+      "person_id": "Q10520",
+      "position": "MF",
+      "reference_club": "Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "cross": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1937-10-11",
+      "display_era": "ICON",
+      "era": "1965/66",
+      "name": "Bobby Charlton",
+      "nation": "ENG",
+      "person_id": "Q171583",
+      "position": "FW",
+      "reference_club": "Manchester United",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "distance": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1941-04-12",
+      "display_era": "ICON",
+      "era": "1965/66",
+      "name": "Bobby Moore",
+      "nation": "ENG",
+      "person_id": "Q191492",
+      "position": "DF",
+      "reference_club": "West Ham",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1970-08-13",
+      "display_era": "ICON",
+      "era": "1995/96",
+      "name": "Alan Shearer",
+      "nation": "ENG",
+      "person_id": "Q483583",
+      "position": "FW",
+      "reference_club": "Blackburn",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1979-12-14",
+      "display_era": "ICON",
+      "era": "2000/01",
+      "name": "Michael Owen",
+      "nation": "ENG",
+      "person_id": "Q128829",
+      "position": "FW",
+      "reference_club": "Liverpool",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "sprint": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1985-10-24",
+      "display_era": "ICON",
+      "era": "2009/10",
+      "name": "Wayne Rooney",
+      "nation": "ENG",
+      "person_id": "Q266613",
+      "position": "FW",
+      "reference_club": "Manchester United",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1980-05-30",
+      "display_era": "ICON",
+      "era": "2004/05",
+      "name": "Steven Gerrard",
+      "nation": "ENG",
+      "person_id": "Q459830",
+      "position": "MF",
+      "reference_club": "Liverpool",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "distance": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1978-06-20",
+      "display_era": "ICON",
+      "era": "2004/05",
+      "name": "Frank Lampard",
+      "nation": "ENG",
+      "person_id": "Q41533",
+      "position": "MF",
+      "reference_club": "Chelsea",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "distance": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1974-11-16",
+      "display_era": "ICON",
+      "era": "2002/03",
+      "name": "Paul Scholes",
+      "nation": "ENG",
+      "person_id": "Q45613",
+      "position": "MF",
+      "reference_club": "Manchester United",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "short_pass": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1978-11-07",
+      "display_era": "ICON",
+      "era": "2007/08",
+      "name": "Rio Ferdinand",
+      "nation": "ENG",
+      "person_id": "Q483417",
+      "position": "DF",
+      "reference_club": "Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1963-11-03",
+      "display_era": "ICON",
+      "era": "1990/91",
+      "name": "Ian Wright",
+      "nation": "ENG",
+      "person_id": "Q312595",
+      "position": "FW",
+      "reference_club": "Arsenal",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "poacher": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1980-12-20",
+      "display_era": "ICON",
+      "era": "2009/10",
+      "name": "Ashley Cole",
+      "nation": "ENG",
+      "person_id": "Q133556",
+      "position": "DF",
+      "reference_club": "Chelsea",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1974-09-18",
+      "display_era": "ICON",
+      "era": "2003/04",
+      "name": "Sol Campbell",
+      "nation": "ENG",
+      "person_id": "Q214734",
+      "position": "DF",
+      "reference_club": "Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "aerial": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1976-06-23",
+      "display_era": "ICON",
+      "era": "2003/04",
+      "name": "Patrick Vieira",
+      "nation": "FRA",
+      "person_id": "Q46347",
+      "position": "MF",
+      "reference_club": "Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1968-09-07",
+      "display_era": "ICON",
+      "era": "1993/94",
+      "name": "Marcel Desailly",
+      "nation": "FRA",
+      "person_id": "Q193625",
+      "position": "DF",
+      "reference_club": "Milan",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1965-11-19",
+      "display_era": "ICON",
+      "era": "1997/98",
+      "name": "Laurent Blanc",
+      "nation": "FRA",
+      "person_id": "Q1839",
+      "position": "DF",
+      "reference_club": "Marseille",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1966-05-24",
+      "display_era": "ICON",
+      "era": "1995/96",
+      "name": "Eric Cantona",
+      "nation": "FRA",
+      "person_id": "Q170328",
+      "position": "FW",
+      "reference_club": "Manchester United",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "curve": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1973-02-18",
+      "display_era": "ICON",
+      "era": "2004/05",
+      "name": "Claude Makélélé",
+      "nation": "FRA",
+      "person_id": "Q184362",
+      "position": "MF",
+      "reference_club": "Chelsea",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "intercept": 2
+      },
+      "target_ovr": 89,
+      "catalog_name": "Claude Makelélé"
+    },
+    {
+      "birth_date": "1970-09-22",
+      "display_era": "ICON",
+      "era": "1997/98",
+      "name": "Emmanuel Petit",
+      "nation": "FRA",
+      "person_id": "Q269883",
+      "position": "MF",
+      "reference_club": "Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1973-10-29",
+      "display_era": "ICON",
+      "era": "2001/02",
+      "name": "Robert Pirès",
+      "nation": "FRA",
+      "person_id": "Q113156",
+      "position": "MF",
+      "reference_club": "Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "cross": 2
+      },
+      "target_ovr": 89,
+      "catalog_name": "Robert Pires"
+    },
+    {
+      "birth_date": "1972-01-01",
+      "display_era": "ICON",
+      "era": "1997/98",
+      "name": "Lilian Thuram",
+      "nation": "FRA",
+      "person_id": "Q180326",
+      "position": "DF",
+      "reference_club": "Parma",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1983-04-07",
+      "display_era": "ICON",
+      "era": "2012/13",
+      "name": "Franck Ribéry",
+      "nation": "FRA",
+      "person_id": "Q1918",
+      "position": "FW",
+      "reference_club": "Bayern",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1993-04-25",
+      "display_era": "ICON",
+      "era": "2017/18",
+      "name": "Raphaël Varane",
+      "nation": "FRA",
+      "person_id": "Q489039",
+      "position": "DF",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "aerial": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1977-10-15",
+      "display_era": "ICON",
+      "era": "2001/02",
+      "name": "David Trezeguet",
+      "nation": "FRA",
+      "person_id": "Q183967",
+      "position": "FW",
+      "reference_club": "Juventus",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "header": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1960-05-08",
+      "display_era": "ICON",
+      "era": "1989/90",
+      "name": "Franco Baresi",
+      "nation": "ITA",
+      "person_id": "Q189984",
+      "position": "DF",
+      "reference_club": "Milan",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1967-02-18",
+      "display_era": "ICON",
+      "era": "1992/93",
+      "name": "Roberto Baggio",
+      "nation": "ITA",
+      "person_id": "Q67964",
+      "position": "FW",
+      "reference_club": "Juventus",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "curve": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1974-11-09",
+      "display_era": "ICON",
+      "era": "1997/98",
+      "name": "Alessandro Del Piero",
+      "nation": "ITA",
+      "person_id": "Q624",
+      "position": "FW",
+      "reference_club": "Juventus",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "curve": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1976-03-19",
+      "display_era": "ICON",
+      "era": "2002/03",
+      "name": "Alessandro Nesta",
+      "nation": "ITA",
+      "person_id": "Q227892",
+      "position": "DF",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1973-09-13",
+      "display_era": "ICON",
+      "era": "2006/07",
+      "name": "Fabio Cannavaro",
+      "nation": "ITA",
+      "person_id": "Q102027",
+      "position": "DF",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1979-05-19",
+      "display_era": "ICON",
+      "era": "2006/07",
+      "name": "Andrea Pirlo",
+      "nation": "ITA",
+      "person_id": "Q43926",
+      "position": "MF",
+      "reference_club": "Milan",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "maestro": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1978-01-09",
+      "display_era": "ICON",
+      "era": "2006/07",
+      "name": "Gennaro Gattuso",
+      "nation": "ITA",
+      "person_id": "Q116980",
+      "position": "MF",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "tackle": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1977-02-19",
+      "display_era": "ICON",
+      "era": "2005/06",
+      "name": "Gianluca Zambrotta",
+      "nation": "ITA",
+      "person_id": "Q182907",
+      "position": "DF",
+      "reference_club": "Juventus",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "engine": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1966-07-05",
+      "display_era": "ICON",
+      "era": "1996/97",
+      "name": "Gianfranco Zola",
+      "nation": "ITA",
+      "person_id": "Q9354",
+      "position": "FW",
+      "reference_club": "Chelsea",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "curve": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1976-09-27",
+      "display_era": "ICON",
+      "era": "2006/07",
+      "name": "Francesco Totti",
+      "nation": "ITA",
+      "person_id": "Q20110",
+      "position": "FW",
+      "reference_club": "Roma",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1984-08-14",
+      "display_era": "ICON",
+      "era": "2015/16",
+      "name": "Giorgio Chiellini",
+      "nation": "ITA",
+      "person_id": "Q80306",
+      "position": "DF",
+      "reference_club": "Juventus",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1977-06-27",
+      "display_era": "ICON",
+      "era": "2000/01",
+      "name": "Raúl",
+      "nation": "ESP",
+      "person_id": "Q11576",
+      "position": "FW",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0257-0e910cf2494a-5185150de9d4-1000/",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1981-05-20",
+      "display_era": "ICON",
+      "era": "2009/10",
+      "name": "Iker Casillas",
+      "nation": "ESP",
+      "person_id": "Q11584",
+      "position": "GK",
+      "reference_club": "Real Madrid",
+      "source": "https://www.fifa.com/en/articles/golden-glove-winners-goalkeepers-highlights",
+      "styles": {
+        "reflex": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1978-04-13",
+      "display_era": "ICON",
+      "era": "2008/09",
+      "name": "Carles Puyol",
+      "nation": "ESP",
+      "person_id": "Q17158",
+      "position": "DF",
+      "reference_club": "Barcelona",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1984-03-20",
+      "display_era": "ICON",
+      "era": "2007/08",
+      "name": "Fernando Torres",
+      "nation": "ESP",
+      "person_id": "Q42731",
+      "position": "FW",
+      "reference_club": "Liverpool",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1968-03-23",
+      "display_era": "ICON",
+      "era": "1997/98",
+      "name": "Fernando Hierro",
+      "nation": "ESP",
+      "person_id": "Q205499",
+      "position": "DF",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "header": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1963-07-22",
+      "display_era": "ICON",
+      "era": "1986/87",
+      "name": "Emilio Butragueño",
+      "nation": "ESP",
+      "person_id": "Q41235",
+      "position": "FW",
+      "reference_club": "Real Madrid",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1981-11-25",
+      "display_era": "ICON",
+      "era": "2008/09",
+      "name": "Xabi Alonso",
+      "nation": "ESP",
+      "person_id": "Q208104",
+      "position": "MF",
+      "reference_club": "Liverpool",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "maestro": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1986-01-08",
+      "display_era": "ICON",
+      "era": "2011/12",
+      "name": "David Silva",
+      "nation": "ESP",
+      "person_id": "Q161069",
+      "position": "MF",
+      "reference_club": "Manchester City",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1964-10-31",
+      "display_era": "ICON",
+      "era": "1988/89",
+      "name": "Marco van Basten",
+      "nation": "NLD",
+      "person_id": "Q483629",
+      "position": "FW",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 93
+    },
+    {
+      "birth_date": "1962-09-01",
+      "display_era": "ICON",
+      "era": "1988/89",
+      "name": "Ruud Gullit",
+      "nation": "NLD",
+      "person_id": "Q173972",
+      "position": "MF",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1969-05-10",
+      "display_era": "ICON",
+      "era": "1997/98",
+      "name": "Dennis Bergkamp",
+      "nation": "NLD",
+      "person_id": "Q185389",
+      "position": "FW",
+      "reference_club": "Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "first_touch": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1963-03-21",
+      "display_era": "ICON",
+      "era": "1991/92",
+      "name": "Ronald Koeman",
+      "nation": "NLD",
+      "person_id": "Q192635",
+      "position": "DF",
+      "reference_club": "Barcelona",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "distance": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1976-07-01",
+      "display_era": "ICON",
+      "era": "1994/95",
+      "name": "Patrick Kluivert",
+      "nation": "NLD",
+      "person_id": "Q189686",
+      "position": "FW",
+      "reference_club": "Ajax",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "header": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1970-10-29",
+      "display_era": "ICON",
+      "era": "2007/08",
+      "name": "Edwin van der Sar",
+      "nation": "NLD",
+      "person_id": "Q482955",
+      "position": "GK",
+      "reference_club": "Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "reach": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1976-07-01",
+      "display_era": "ICON",
+      "era": "2002/03",
+      "name": "Ruud van Nistelrooy",
+      "nation": "NLD",
+      "person_id": "Q45626",
+      "position": "FW",
+      "reference_club": "Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0257-0e910cf2494a-5185150de9d4-1000/",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1983-08-06",
+      "display_era": "ICON",
+      "era": "2011/12",
+      "name": "Robin van Persie",
+      "nation": "NLD",
+      "person_id": "Q2339",
+      "position": "FW",
+      "reference_club": "Arsenal",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "volley": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1971-09-20",
+      "display_era": "ICON",
+      "era": "2004/05",
+      "name": "Henrik Larsson",
+      "nation": "SWE",
+      "person_id": "Q179334",
+      "position": "FW",
+      "reference_club": "Barcelona",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1981-10-03",
+      "display_era": "ICON",
+      "era": "2011/12",
+      "name": "Zlatan Ibrahimović",
+      "nation": "SWE",
+      "person_id": "Q46896",
+      "position": "FW",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/uefachampionsleague/news/020f-0e87949ca443-ef9c22279858-1000--ibrahimovic-brings-up-champions-league-century/",
+      "styles": {
+        "volley": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1942-01-25",
+      "display_era": "ICON",
+      "era": "1966",
+      "name": "Eusébio",
+      "nation": "PRT",
+      "person_id": "Q162043",
+      "position": "FW",
+      "reference_club": "Benfica",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "sprint": 2
+      },
+      "target_ovr": 93
+    },
+    {
+      "birth_date": "1972-11-04",
+      "display_era": "ICON",
+      "era": "2000/01",
+      "name": "Luís Figo",
+      "nation": "PRT",
+      "person_id": "Q483145",
+      "position": "MF",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1983-02-26",
+      "display_era": "ICON",
+      "era": "2016/17",
+      "name": "Pepe",
+      "nation": "PRT",
+      "person_id": "Q485697",
+      "position": "DF",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0257-0e9a10f58015-92c648e6303d-1000--who-has-played-100-games/",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1966-02-08",
+      "display_era": "ICON",
+      "era": "1994",
+      "name": "Hristo Stoichkov",
+      "nation": "BGR",
+      "person_id": "Q187125",
+      "position": "FW",
+      "reference_club": "Barcelona",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "distance": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1981-03-10",
+      "display_era": "ICON",
+      "era": "2008/09",
+      "name": "Samuel Eto'o",
+      "nation": "CMR",
+      "person_id": "Q1255625",
+      "position": "FW",
+      "reference_club": "Barcelona",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "sprint": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1968-01-01",
+      "display_era": "ICON",
+      "era": "1998",
+      "name": "Davor Šuker",
+      "nation": "HRV",
+      "person_id": "Q189217",
+      "position": "FW",
+      "reference_club": "Real Madrid",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1982-05-20",
+      "display_era": "ICON",
+      "era": "2004/05",
+      "name": "Petr Čech",
+      "nation": "CZE",
+      "person_id": "Q483137",
+      "position": "GK",
+      "reference_club": "Chelsea",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0213-0e15737f3f78-6fa63a22edc9-1000--cech-becomes-latest-member-of-100-club/",
+      "styles": {
+        "reflex": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1972-08-30",
+      "display_era": "ICON",
+      "era": "2002/03",
+      "name": "Pavel Nedvěd",
+      "nation": "CZE",
+      "person_id": "Q171295",
+      "position": "MF",
+      "reference_club": "Juventus",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "engine": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1964-06-15",
+      "display_era": "ICON",
+      "era": "1994/95",
+      "name": "Michael Laudrup",
+      "nation": "DNK",
+      "person_id": "Q188720",
+      "position": "MF",
+      "reference_club": "Real Madrid",
+      "source": "https://www.uefa.com/uefaeuro/history/news/0254-0d4166b2024e-56305c33f8b7-1000--uefa-euro-2020-ambassadors/",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1963-11-18",
+      "display_era": "ICON",
+      "era": "1998/99",
+      "name": "Peter Schmeichel",
+      "nation": "DNK",
+      "person_id": "Q182314",
+      "position": "GK",
+      "reference_club": "Manchester United",
+      "source": "https://www.uefa.com/uefaeuro/history/news/0254-0d4166b2024e-56305c33f8b7-1000--uefa-euro-2020-ambassadors/",
+      "styles": {
+        "reach": 2
+      },
+      "target_ovr": 91
+    },
+    {
+      "birth_date": "1982-12-03",
+      "display_era": "ICON",
+      "era": "2006/07",
+      "name": "Michael Essien",
+      "nation": "GHA",
+      "person_id": "Q969520",
+      "position": "MF",
+      "reference_club": "Chelsea",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "strength": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1927-04-01",
+      "display_era": "ICON",
+      "era": "1960",
+      "name": "Ferenc Puskás",
+      "nation": "HUN",
+      "person_id": "Q482931",
+      "position": "FW",
+      "reference_club": "Real Madrid",
+      "source": "https://www.fifa.com/en/the-best-fifa-football-awards/2025/articles/all-award-winners-history",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 93
+    },
+    {
+      "birth_date": "1971-08-10",
+      "display_era": "ICON",
+      "era": "1998/99",
+      "name": "Roy Keane",
+      "nation": "IRL",
+      "person_id": "Q188632",
+      "position": "MF",
+      "reference_club": "Manchester United",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "leader": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1978-03-11",
+      "display_era": "ICON",
+      "era": "2009/10",
+      "name": "Didier Drogba",
+      "nation": "CIV",
+      "person_id": "Q48892",
+      "position": "FW",
+      "reference_club": "Chelsea",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "strength": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1983-05-13",
+      "display_era": "ICON",
+      "era": "2013/14",
+      "name": "Yaya Touré",
+      "nation": "CIV",
+      "person_id": "Q184277",
+      "position": "MF",
+      "reference_club": "Manchester City",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "engine": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1968-12-22",
+      "display_era": "ICON",
+      "era": "1998",
+      "name": "Luis Hernández",
+      "nation": "MEX",
+      "person_id": "Q433097",
+      "position": "FW",
+      "reference_club": "Necaxa",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer",
+      "styles": {
+        "poacher": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1958-07-11",
+      "display_era": "ICON",
+      "era": "1989/90",
+      "name": "Hugo Sánchez",
+      "nation": "MEX",
+      "person_id": "Q487155",
+      "position": "FW",
+      "reference_club": "Real Madrid",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer",
+      "styles": {
+        "volley": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1946-05-22",
+      "display_era": "ICON",
+      "era": "1968",
+      "name": "George Best",
+      "nation": "NIR",
+      "person_id": "Q164521",
+      "position": "FW",
+      "reference_club": "Manchester United",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1965-02-05",
+      "display_era": "ICON",
+      "era": "1994",
+      "name": "Gheorghe Hagi",
+      "nation": "ROU",
+      "person_id": "Q189892",
+      "position": "MF",
+      "reference_club": "Barcelona",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1929-10-22",
+      "display_era": "ICON",
+      "era": "1963",
+      "name": "Lev Yashin",
+      "nation": "URS",
+      "person_id": "Q167828",
+      "position": "GK",
+      "reference_club": "Dynamo Moscow",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "reflex": 2
+      },
+      "target_ovr": 93
+    },
+    {
+      "birth_date": "1951-03-04",
+      "display_era": "ICON",
+      "era": "1985/86",
+      "name": "Kenny Dalglish",
+      "nation": "SCO",
+      "person_id": "Q187198",
+      "position": "FW",
+      "reference_club": "Liverpool",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1981-10-21",
+      "display_era": "ICON",
+      "era": "2010/11",
+      "name": "Nemanja Vidić",
+      "nation": "SRB",
+      "person_id": "Q163564",
+      "position": "DF",
+      "reference_club": "Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "wall": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1976-09-29",
+      "display_era": "ICON",
+      "era": "2003/04",
+      "name": "Andriy Shevchenko",
+      "nation": "UKR",
+      "person_id": "Q41244",
+      "position": "FW",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "clinical": 2
+      },
+      "target_ovr": 92
+    },
+    {
+      "birth_date": "1989-07-16",
+      "display_era": "ICON",
+      "era": "2012/13",
+      "name": "Gareth Bale",
+      "nation": "WAL",
+      "person_id": "Q184586",
+      "position": "FW",
+      "reference_club": "Tottenham",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "sprint": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1973-11-29",
+      "display_era": "ICON",
+      "era": "1998/99",
+      "name": "Ryan Giggs",
+      "nation": "WAL",
+      "person_id": "Q10524",
+      "position": "MF",
+      "reference_club": "Manchester United",
+      "source": "https://www.uefa.com/uefachampionsleague/news/01c8-0e6ed2c0d8b5-98ba07bc5773-1000--giggs-eyes-place-in-100-club/",
+      "styles": {
+        "dribbler": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1953-05-22",
+      "display_era": "ICON",
+      "era": "1985/86",
+      "name": "Cha Bum-kun",
+      "nation": "KOR",
+      "person_id": "Q346751",
+      "position": "FW",
+      "reference_club": "Bayer Leverkusen",
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fontaine-mbappe-ronaldo-and-more-every-world-cup-top-scorer",
+      "styles": {
+        "sprint": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1976-04-01",
+      "display_era": "ICON",
+      "era": "2006/07",
+      "name": "Clarence Seedorf",
+      "nation": "NLD",
+      "person_id": "Q484909",
+      "position": "MF",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/uefaeuro/history/news/0254-0d4166b2024e-56305c33f8b7-1000--uefa-euro-2020-ambassadors/",
+      "styles": {
+        "distance": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1973-03-29",
+      "display_era": "ICON",
+      "era": "1998/99",
+      "name": "Marc Overmars",
+      "nation": "NLD",
+      "person_id": "Q219248",
+      "position": "MF",
+      "reference_club": "Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "sprint": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1969-11-10",
+      "display_era": "ICON",
+      "era": "2005/06",
+      "name": "Jens Lehmann",
+      "nation": "DEU",
+      "person_id": "Q57114",
+      "position": "GK",
+      "reference_club": "Arsenal",
+      "source": "https://www.fifa.com/en/articles/golden-glove-winners-goalkeepers-highlights",
+      "styles": {
+        "penalty": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1971-02-20",
+      "display_era": "ICON",
+      "era": "1994/95",
+      "name": "Jari Litmanen",
+      "nation": "FIN",
+      "person_id": "Q209650",
+      "position": "MF",
+      "reference_club": "Ajax",
+      "source": "https://www.uefa.com/uefachampionsleague/news/0252-0e98c715bb79-dea77f56e2bd-1000/",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1973-07-12",
+      "display_era": "ICON",
+      "era": "1999/00",
+      "name": "Christian Vieri",
+      "nation": "ITA",
+      "person_id": "Q188696",
+      "position": "FW",
+      "reference_club": "Inter",
+      "source": "https://www.fifa.com/en/articles/top-goalscorers-one-edition",
+      "styles": {
+        "header": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1973-08-09",
+      "display_era": "ICON",
+      "era": "2006/07",
+      "name": "Filippo Inzaghi",
+      "nation": "ITA",
+      "person_id": "Q126503",
+      "position": "FW",
+      "reference_club": "Milan",
+      "source": "https://www.uefa.com/uefachampionsleague/news/01c0-0ea8acdf0184-7d877f10ed72-1000--seedorf-leads-way-for-past-winners/",
+      "styles": {
+        "poacher": 2
+      },
+      "target_ovr": 89
+    },
+    {
+      "birth_date": "1972-03-29",
+      "display_era": "ICON",
+      "era": "2000/01",
+      "name": "Rui Costa",
+      "nation": "PRT",
+      "person_id": "Q190608",
+      "position": "MF",
+      "reference_club": "Fiorentina",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "vision": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1977-08-27",
+      "display_era": "ICON",
+      "era": "2003/04",
+      "name": "Deco",
+      "nation": "PRT",
+      "person_id": "Q659634",
+      "position": "MF",
+      "reference_club": "Porto",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/",
+      "styles": {
+        "maestro": 2
+      },
+      "target_ovr": 90
+    },
+    {
+      "birth_date": "1977-01-22",
+      "display_era": "ICON",
+      "era": "1998/99",
+      "name": "Hidetoshi Nakata",
+      "nation": "JPN",
+      "person_id": "Q128725",
+      "position": "MF",
+      "reference_club": "Perugia",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "engine": 2
+      },
+      "target_ovr": 88
+    },
+    {
+      "birth_date": "1973-08-14",
+      "display_era": "ICON",
+      "era": "2003/04",
+      "name": "Jay-Jay Okocha",
+      "nation": "NGA",
+      "person_id": "Q605817",
+      "position": "MF",
+      "reference_club": "Bolton",
+      "source": "https://www.fifa.com/en/articles/golden-ball-winners-highlights",
+      "styles": {
+        "improvise": 2
+      },
+      "target_ovr": 89
+    }
   ],
+  "rating_method": "FD original editorial game-balance estimates; no EA or FUTBIN ratings copied",
   "seasons": [
-    {"person_id":"Q102027","name":"Fabio Cannavaro","club":"Q1422","season":"2005/06","award_rank":1,"kind":"historical","source":"https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"},
-    {"person_id":"Q20851003","name":"Ousmane Dembélé","club":"Q483020","season":"2024/25","award_rank":1,"kind":"historical","source":"https://www.uefa.com/uefachampionsleague/news/029e-1eeae3a29e5c-64e217276491-1000--2025-ballon-d-or-voting-results-official-rankings/"},
-    {"person_id":"Q1354960","name":"Mohamed Salah","club":"Q1130849","season":"2024/25","award_rank":4,"kind":"hero","source":"https://www.uefa.com/uefachampionsleague/news/029e-1eeae3a29e5c-64e217276491-1000--2025-ballon-d-or-voting-results-official-rankings/"}
+    {
+      "award_rank": 1,
+      "club": "Q1422",
+      "kind": "historical",
+      "name": "Fabio Cannavaro",
+      "person_id": "Q102027",
+      "season": "2005/06",
+      "source": "https://www.uefa.com/ballondor/news/0292-1c27056169a7-bc88d1fdba43-1000--ballon-d-or-laureates-who-have-won-football-s-most-prestigious-award/"
+    },
+    {
+      "award_rank": 1,
+      "club": "Q483020",
+      "kind": "historical",
+      "name": "Ousmane Dembélé",
+      "person_id": "Q20851003",
+      "season": "2024/25",
+      "source": "https://www.uefa.com/uefachampionsleague/news/029e-1eeae3a29e5c-64e217276491-1000--2025-ballon-d-or-voting-results-official-rankings/"
+    },
+    {
+      "award_rank": 4,
+      "club": "Q1130849",
+      "kind": "hero",
+      "name": "Mohamed Salah",
+      "person_id": "Q1354960",
+      "season": "2024/25",
+      "source": "https://www.uefa.com/uefachampionsleague/news/029e-1eeae3a29e5c-64e217276491-1000--2025-ballon-d-or-voting-results-official-rankings/"
+    }
   ]
 }

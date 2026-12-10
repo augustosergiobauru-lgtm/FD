@@ -82,7 +82,7 @@ def run(root, season, output, as_of="2026-12-08"):
             "approved_special_cards":len(specials),
             "approved_special_by_kind":dict(sorted(Counter(c['kind'] for c in specials).items())),
             "release_ready":False,
-            "note":"FD gameplay estimates, not EA/FUTBIN ratings. Nine curated specials use source citations and text placeholders; crests remain pending."}
+            "note":"FD gameplay estimates, not EA/FUTBIN ratings. One hundred and sixty-four curated specials use source citations and text placeholders; crests remain pending."}
     report["offline_database"] = build_offline_catalog(
         output/"fd_manager.sqlite", root, season, as_of, cards, metadata, individual, crests, legends, specials)
     for filename,payload in (

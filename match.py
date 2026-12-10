@@ -3,7 +3,24 @@ from dataclasses import dataclass, field
 import random, math
 from playstyles import STYLES, effect, stamina
 STYLE={r[0]:r for r in STYLES}
-FORMATIONS={'4-4-2':('GK',)+('DF',)*4+('MF',)*4+('FW',)*2,'4-3-3':('GK',)+('DF',)*4+('MF',)*3+('FW',)*3,'3-5-2':('GK',)+('DF',)*3+('MF',)*5+('FW',)*2}
+def _slots(df, mf, fw):
+    return ('GK',) + ('DF',) * df + ('MF',) * mf + ('FW',) * fw
+# 19 formações comuns (ampliado 10/12/2026, decisão do Augusto): antes só
+# 4-4-2, 4-3-3 e 3-5-2. Cada tupla tem 11 slots, GK primeiro, DF+MF+FW=10.
+# Formações com mesmo DF/MF/FW (ex: 4-2-3-1 e 4-1-4-1) são chaves distintas
+# porque o nome da formação é o que o treinador usa; o motor só distingue
+# a posição geral de cada slot.
+FORMATIONS = {
+    '4-4-2': _slots(4, 4, 2), '4-3-3': _slots(4, 3, 3), '3-5-2': _slots(3, 5, 2),
+    '4-2-3-1': _slots(4, 5, 1), '4-1-4-1': _slots(4, 5, 1),
+    '4-2-2-2': _slots(4, 4, 2), '4-1-2-1-2': _slots(4, 4, 2),
+    '3-4-3': _slots(3, 4, 3), '3-4-2-1': _slots(3, 6, 1),
+    '3-4-1-2': _slots(3, 5, 2), '3-3-3-1': _slots(3, 6, 1),
+    '5-3-2': _slots(5, 3, 2), '5-4-1': _slots(5, 4, 1), '5-2-3': _slots(5, 2, 3),
+    '4-5-1': _slots(4, 5, 1), '4-4-1-1': _slots(4, 5, 1),
+    '3-6-1': _slots(3, 6, 1), '4-3-2-1': _slots(4, 5, 1),
+    '4-3-1-2': _slots(4, 4, 2),
+}
 def clamp(x,a=0,b=1): return max(a,min(b,x))
 @dataclass
 class Player:
@@ -158,9 +175,9 @@ class Match:
         return self.result()
     def result(self):
         return dict(minute=self.minute,score=self.score[:],stats=self.stats,events=self.events)
-def demo_team(name,level=70,styles=False):
+def demo_team(name,level=70,styles=False,formation='4-4-2'):
     keys=('pace','finishing','passing','dribbling','defending','physical','mentality','goalkeeping')
-    players=[Player(f'{name}-{i}',pos,{k:level for k in keys},({'reflex':2} if pos=='GK' else {'engine':2}) if styles else {}) for i,pos in enumerate(FORMATIONS['4-4-2'])]
+    players=[Player(f'{name}-{i}',pos,{k:level for k in keys},({'reflex':2} if pos=='GK' else {'engine':2}) if styles else {}) for i,pos in enumerate(FORMATIONS[formation])]
     return Team(name,players,chemistry=25,bonding=.6)
 if __name__=='__main__':
     import json

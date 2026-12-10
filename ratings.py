@@ -74,6 +74,11 @@ def build(history,out,raw):
     groups={}
     for p,c,t,pos,level,code in rows:
         groups.setdefault((p,c,t),[]).append((pos,level,code))
+    # Guarda duplo dos cortes das 221 + 457 (2026-12-09): sem o squad, o grupo
+    # nem existe; se o squad voltar, a versão continua excluída aqui.
+    _excl_path = ROOT / "excluded_versions.json"
+    _excluded = {(v["person_id"], v["club_id"], v["season"]) for v in json.loads(_excl_path.read_text(encoding="utf-8"))["versions"]} if _excl_path.exists() else set()
+    groups = {k: v for k, v in groups.items() if k not in _excluded}
     conflicts=0
     for (p,c,t),items in groups.items():
         if len(items)!=1: conflicts+=1; continue

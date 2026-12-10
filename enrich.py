@@ -4,8 +4,46 @@ from nation_codes import normalize_code
 ROOT=pathlib.Path(__file__).resolve().parent
 URL='https://github.com/florentfougeres/OpenFootballBase-Data/releases/download/data-1.38.4/openfootballbase-data.tar.gz'
 SHA='34d325a8f8ac2f60d47240d029fe4c46f287d91b724df50233ef0485d6fcd09e'
+def load_excluded_competitions():
+    """Competitions approved for removal from the 2026/27 season only
+    (user decision 2026-12-08, see excluded_competitions.json). Other
+    seasons keep their history; clubs/people are never deleted."""
+    path = ROOT / "excluded_competitions.json"
+    if not path.exists():
+        return set()
+    return {c["code"] for c in json.loads(path.read_text(encoding="utf-8"))["competitions"]}
+
+
+def load_excluded_clubs():
+    """Clubs approved for removal from the 2026/27 season only
+    (user decision 2026-12-08, see excluded_clubs.json). The club
+    stays in the cadastro and in other seasons; only its 2026/27
+    squad/version lines go. The league it plays in is kept."""
+    path = ROOT / "excluded_clubs.json"
+    if not path.exists():
+        return set()
+    return {c["code"] for c in json.loads(path.read_text(encoding="utf-8"))["clubs"]}
+
+
+def load_excluded_versions():
+    """Individual 2026/27 versions approved for removal (user decision
+    2026-12-09, see excluded_versions.json): 678 (person, club) pairs
+    without evidence in any accessible source — 221 no corte das 221 e
+    457 no corte final (opção 4). Only those squad rows are skipped;
+    the calibrated versions of the same clubs stay, and the clubs/people
+    stay in the cadastro and in other seasons."""
+    path = ROOT / "excluded_versions.json"
+    if not path.exists():
+        return set()
+    return {(v["person_id"], v["club_id"])
+            for v in json.loads(path.read_text(encoding="utf-8"))["versions"]}
+
+
 def build(base, out, root):
     if out.exists(): raise FileExistsError(out)
+    excluded = load_excluded_competitions()
+    excluded_clubs = load_excluded_clubs()
+    excluded_versions = load_excluded_versions()
     d=duckdb.connect()
     db=sqlite3.connect(out)
     db.execute('PRAGMA foreign_keys=ON')
@@ -33,6 +71,8 @@ def build(base, out, root):
         db.execute('INSERT OR IGNORE INTO clubs VALUES (?,?,?,?,?,?)',(cid,title,country,city,stadium,cap))
     db.executemany('INSERT INTO competitions VALUES (?,?,?,?)',rows('competition','code,name_en,country_code,level'))
     for season,comp,club,lang,title,rev,n,gap in rows('club_season','season,competition,club,source_lang,source_title,source_revid,players,known_gap_reason'):
+        if season == '2026/27' and comp in excluded: continue
+        if season == '2026/27' and clubs.get(club) in excluded_clubs: continue
         if club in clubs and db.execute('SELECT 1 FROM competitions WHERE code=?',(comp,)).fetchone():
             db.execute('INSERT OR IGNORE INTO club_seasons VALUES (?,?,?,?,?,?,?,?)',(season,comp,clubs[club],lang,title,rev,n,gap))
     catalog={q:i for q,i in db.execute('SELECT wikidata,id FROM catalog.people WHERE wikidata IS NOT NULL')}
@@ -46,6 +86,7 @@ def build(base, out, root):
         if not q or not re.fullmatch(r'Q[0-9]+',q): skip('no_qid'); continue
         if not name or not rev or not lang or not title: skip('no_provenance'); continue
         cid=clubs.get(club)
+        if season == '2026/27' and (q, cid) in excluded_versions: skip('excluded_version_221'); continue
         if not db.execute('SELECT 1 FROM club_seasons WHERE season=? AND competition=? AND club_id=?',(season,comp,cid)).fetchone(): skip('no_club_season'); continue
         person(q,name)
         if not db.execute('INSERT OR IGNORE INTO squads(season,competition,club_id,person_id,shirt_number,position,nationality,stint,source_lang,source_title,source_revid) VALUES (?,?,?,?,?,?,?,?,?,?,?)',(season,comp,cid,q,num,pos,nat,stint or 'unknown',lang,title,rev)).rowcount: skip('duplicate_squad')

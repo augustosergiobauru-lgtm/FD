@@ -1,5 +1,6 @@
 """Offline Manager prototype. Catalog entries must be supplied by caller."""
 import random, sqlite3
+from match import FORMATIONS
 PACKS={'bronze':(400,3,{'bronze':90,'silver':10}),
        'silver':(900,3,{'bronze':15,'silver':75,'gold':10}),
        'gold':(2000,3,{'silver':25,'gold':70,'elite':5})}
@@ -23,9 +24,10 @@ class Manager:
     def balance(self):
         return self.db.execute('SELECT coins FROM manager_account WHERE id=1').fetchone()[0]
     def starter(self,coach,formation):
-        slots={'4-4-2':['GK']+['DF']*4+['MF']*4+['FW']*2,
-               '4-3-3':['GK']+['DF']*4+['MF']*3+['FW']*3,
-               '3-5-2':['GK']+['DF']*3+['MF']*5+['FW']*2}
+        # Slots vêm do motor (match.FORMATIONS) — não duplicar o dicionário
+        # aqui: antes manager.py tinha só 4-4-2/4-3-3/3-5-2 hardcoded e
+        # divergia do motor quando ele foi ampliado (10/12/2026).
+        slots = FORMATIONS
         if formation not in slots or not coach: raise ValueError('coach')
         chosen=[]
         people=set()

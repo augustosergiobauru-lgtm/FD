@@ -27,8 +27,12 @@ def build(root, season_candidates):
                 raise ValueError('icon identity mismatch: '+entry['person_id'])
             ovr,values=estimate_target(entry['position'],entry['target_ovr'])
             if ovr!=entry['target_ovr']: raise ValueError('icon OVR not reproducible')
+            # Futbin-style Icon card: no year on the card. Entries with
+            # display_era carry it instead of the internal reference era;
+            # entries without it (the 6 original icons) keep their era.
+            display_era=entry.get('display_era',entry['era'])
             cards.append(dict(id='icon:'+entry['person_id'],person_id=entry['person_id'],name=entry['name'],
-                era=entry['era'],season=entry['era'],club=None,league=None,nation=entry['nation'],
+                era=display_era,season=display_era,club=None,league=None,nation=entry['nation'],
                 position=entry['position'],ovr=ovr,attributes=dict(zip(ATTR,values)),
                 styles=entry['styles'],kind='icon',approved=True,facecard=None,
                 evidence=entry['source'],rating_status='simulation_estimate'))

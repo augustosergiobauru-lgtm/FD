@@ -24,7 +24,8 @@ def audit(root, season):
         current = {key:count(sql,(season,)) for key,sql in {
             "cards":"SELECT count(*) FROM ratings.versions WHERE season=?",
             "distinct_players":"SELECT count(DISTINCT person_id) FROM ratings.versions WHERE season=?",
-            "performance_rows_unverified":"SELECT count(*) FROM ratings.versions v JOIN performance.evidence e ON e.version_id=v.id WHERE v.season=?",
+            "performance_rows_unverified":"SELECT count(*) FROM ratings.versions v JOIN performance.evidence e ON e.version_id=v.id WHERE v.season=? AND e.confidence='unverified_source'",
+            "performance_rows_verified":"SELECT count(*) FROM ratings.versions v JOIN performance.evidence e ON e.version_id=v.id WHERE v.season=? AND e.confidence='verified'",
             "award_supported":"SELECT count(*) FROM ratings.versions WHERE season=? AND confidence='award_supported'",
             "approved_playstyle_links":"SELECT count(*) FROM ratings.version_playstyles s JOIN ratings.versions v ON v.id=s.version_id WHERE v.season=? AND s.approved=1",
             "missing_nationality":"SELECT count(*) FROM ratings.versions v WHERE v.season=? AND NOT EXISTS (SELECT 1 FROM history.squads s WHERE s.person_id=v.person_id AND s.club_id=v.club_id AND s.season=v.season AND s.nationality IS NOT NULL AND trim(s.nationality)!='')",
@@ -43,8 +44,14 @@ def audit(root, season):
         pb_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='pesdb'")
         f25_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='FC25'")
         f27_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='FC27'")
+        p21_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='PES2021'")
+        pr_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='PesRetro'")
+        t5_cal=count("SELECT count(*) FROM ratings.version_calibration WHERE source='Top5'")
+        season_cards=count("SELECT count(*) FROM ratings.versions WHERE season=?",(season,))
+        perf_verified=count("SELECT count(*) FROM ratings.versions v JOIN performance.evidence e ON e.version_id=v.id WHERE v.season=? AND e.confidence='verified'",(season,))
+        perf_unverified=count("SELECT count(*) FROM ratings.versions v JOIN performance.evidence e ON e.version_id=v.id WHERE v.season=? AND e.confidence='unverified_source'",(season,))
         return {"season":season,"integrity":integrity,"totals":totals,"season_coverage":current,"quality":quality,
-                "release_ready":False,"note":f"Integrity is not factual completeness. Performance source unverified; {fc_cal} FC26-calibrated, {ef_cal} eFootball-calibrated, {pb_cal} pesdb-calibrated, {f25_cal} FC25-calibrated and {f27_cal} FC27-calibrated of 22,499 season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."}
+                "release_ready":False,"note":f"Integrity is not factual completeness. Performance: {perf_verified} rows verified against FBref (2026-12-10), {perf_unverified} still unverified; {fc_cal} FC26-calibrated, {ef_cal} eFootball-calibrated, {pb_cal} pesdb-calibrated, {f25_cal} FC25-calibrated, {f27_cal} FC27-calibrated, {p21_cal} PES2021-calibrated, {pr_cal} PesRetro-calibrated and {t5_cal} Top5-calibrated of {season_cards} season ratings (see CALIBRATION.md), the rest are provisional FD estimates; facecards deferred."}
     finally:
         db.close()
 

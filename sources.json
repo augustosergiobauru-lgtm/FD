@@ -17,6 +17,7 @@
     "file": "people.csv",
     "revision": "0ec59faa5d81615b7a8200ae6121023a3bc14ce3",
     "url": "https://raw.githubusercontent.com/withqwerty/reep/0ec59faa5d81615b7a8200ae6121023a3bc14ce3/data/people.csv",
-    "sha256": "9c3c1eb59ab149dfd45ba43eceafd8f71820aad0451adee8be9d2d9e279adf7e"
+    "sha256": "a12682362996df8514d615331220f7883ba6a06f6981bd6f9694f089c7746bbc",
+    "note": "Rodada 16 (2026-12-09): o ficheiro e a revisao upstream 0ec59faa... com 3 correcoes verificadas aplicadas por apply_data_corrections.py (ver data_corrections.json): Denis Simani DOB 1998-09-23 -> 1991-10-13, Yimmi Chara DOB 1992-04-02 -> 1991-04-02, Mauricio nacionalidade Paraguay -> Brazil (dual: nascido no Brasil, naturalizado paraguaio fev/2026). O sha256 aqui e o do ficheiro corrigido, nao o do upstream puro; para reproduzir, aplicar apply_data_corrections.py apos fetch.py."
   }
 }
