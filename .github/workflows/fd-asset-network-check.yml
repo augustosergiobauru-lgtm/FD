@@ -1,0 +1,15 @@
+name: FD asset network check
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/fd-asset-network-check.yml'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check Wikimedia API connectivity
+        run: |
+          curl --fail --show-error --silent --retry 2 --max-time 30 -A 'FD personal game asset reference audit/1.0' 'https://commons.wikimedia.org/w/api.php?action=query&meta=siteinfo&format=json' -o /tmp/fd-wikimedia.json
+          python -c "import json; print(json.load(open('/tmp/fd-wikimedia.json'))['query']['general']['sitename'])"
