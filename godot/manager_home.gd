@@ -146,12 +146,7 @@ func show_manager_data(page: String) -> void:
 		for kind in runtime.earned_pack_inventory():
 			var count: int = int(runtime.earned_pack_inventory()[kind])
 			if count > 0: action("Abrir prêmio %s (%d)" % [kind,count],open_earned.bind(kind))
-		for kind in ["bronze","silver","gold"]:
-			var button := Button.new()
-			button.text = "Pack %s · %d moedas" % [kind,int(runtime.PACKS[kind][0])]
-			button.disabled = int(runtime.state.coins) < int(runtime.PACKS[kind][0])
-			button.pressed.connect(buy_pack.bind(kind))
-			content.add_child(button)
+		show_pack_art_gallery()
 		return
 	var entries: Array = runtime.lineup() if page == "Elenco" else runtime.inventory()
 	add_text("Jogadores: %d" % entries.size())
@@ -166,6 +161,42 @@ func show_manager_data(page: String) -> void:
 		var label := Label.new()
 		label.text = "%s  |  %s  |  OVR %d" % [str(card.get("name",card.id)),str(card.position),int(card.ovr)]
 		rows.add_child(label)
+
+# Approved original art; purchasing rules and save data remain unchanged.
+func show_pack_art_gallery() -> void:
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	content.add_child(scroll)
+	var grid := GridContainer.new()
+	grid.columns = 3
+	grid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	scroll.add_child(grid)
+	for entry in [
+		["bronze", "Bronze", "bronze"], ["prata", "Prata", "silver"],
+		["ouro", "Ouro", "gold"], ["heroi", "Herói", ""],
+		["heroi_br", "Herói BR", ""], ["lendas", "Lendas", ""],
+		["treinadores", "Treinadores", ""],
+		["uniformes_escudos", "Uniformes e Escudos", ""],
+		["consumiveis", "Consumíveis", ""]
+	]:
+		var tile := VBoxContainer.new()
+		grid.add_child(tile)
+		var art := TextureRect.new()
+		art.texture = load("res://art/packs/%s.png" % entry[0])
+		art.custom_minimum_size = Vector2(210, 180)
+		art.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		art.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		tile.add_child(art)
+		var button := Button.new()
+		var kind: String = entry[2]
+		if kind.is_empty():
+			button.text = "%s · integração pendente" % entry[1]
+			button.disabled = true
+		else:
+			button.text = "Pack %s · %d moedas" % [entry[1], int(runtime.PACKS[kind][0])]
+			button.disabled = int(runtime.state.coins) < int(runtime.PACKS[kind][0])
+			button.pressed.connect(buy_pack.bind(kind))
+		tile.add_child(button)
 
 func buy_pack(kind: String) -> void:
 	var drawn: Array = runtime.open_pack(kind)
